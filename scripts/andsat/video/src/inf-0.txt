@@ -1,0 +1,87 @@
+@id inf-0
+@sk INF
+@sec R
+@lv 1000
+@t Kết luận nào đi ra từ đoạn văn?
+@d Phân biệt điều đoạn văn cho biết với điều mình tự nghĩ thêm.
+
+## What is an inference?
+P {a:Mai walked in with a wet umbrella.} {b:Her shoes left small puddles on the floor.}
+V Inference, tức là suy luận, là rút ra một điều mà đoạn văn không nói thẳng, nhưng các chi tiết cho thấy.
+> hl a b y
+V Mai cầm cái ô ướt, giày thì để lại vũng nước. Bạn suy ra được gì?
+? Which inference does the text support?
++ It was raining outside. || Đúng. Ô ướt và giày ướt đều chỉ về trời mưa. || Correct. The wet umbrella and the wet shoes both point to rain.
+- Mai forgot her raincoat. || Đoạn văn không nhắc tới áo mưa. || The text never mentions a raincoat.
+- Mai was late for class. || Không có chi tiết nào về thời gian. || No detail tells us about the time.
+
+V Bạn chỉ dùng hai chi tiết có trong bài. Còn chuyện áo mưa hay đi trễ là mình tự nghĩ thêm.
+R Use only what the text gives you. || Chỉ dùng những gì đoạn văn cho.
+
+## How the question looks
+N … It follows that the festival ______
+N **Which choice most logically completes the text?**
+V Trên SAT, dạng này cắt mất phần cuối của đoạn văn và hỏi câu nào hoàn thành hợp logic nhất.
+V Cách làm có ba bước. Đầu tiên, kể lại từng fact bằng lời của mình. Sau đó, nối các fact lại với nhau. Cuối cùng, chọn đáp án không thêm gì mới.
+L **1.** List the facts.
+L **2.** Connect them.
+L **3.** Choose the answer that adds nothing new.
+?sat 1 E
+P Moonflowers open only after sunset, and {a:they close before the sun is high.} {b:The moths that feed on them fly only in the dark.} {c:A visitor who wants to see moths feeding on moonflowers should therefore} ______
+Q Which choice most logically completes the text?
+- bring food for the moths. || Đoạn văn nói moth ăn từ hoa, không cần ai cho ăn. || The moths feed on the flowers. Nobody needs to feed them.
+- come early in the afternoon. || Buổi chiều hoa chưa nở và moth chưa bay. || In the afternoon the flowers are closed and the moths are not flying.
+- look for flowers of other kinds. || Câu này nói về chính moonflowers. || The sentence is about moonflowers, not other flowers.
++ come after dark.
+X Hoa nở sau khi mặt trời lặn, moth chỉ bay khi trời tối. Muốn thấy cả hai thì phải tới lúc trời tối. || The flowers open after sunset and the moths fly only in the dark, so a visitor must come after dark to see both.
+K Tìm lúc mà cả hai điều cùng xảy ra.
+
+V Fact một: moonflower nở sau khi mặt trời lặn.
+> hl b y
+V Fact hai: moth, tức là bướm đêm, chỉ bay khi trời tối.
+E Both things happen at night. || Cả hai đều xảy ra vào ban đêm.
+> hl c g
+V Vậy muốn thấy thì phải tới lúc trời tối.
+> ch A B C x
+> ch D g
+V Đáp án đúng gần như hiển nhiên. Dạng này là vậy đó: đáp án đúng không làm bạn bất ngờ.
+
+## Words that go too far
+T
+Careful | Too strong
+some, many | all, every
+may, might | must, always
+probably | certainly, never
+V Trước khi làm câu sau, nhìn bảng này nhé. Bên trái là những từ nói vừa phải. Bên phải là những từ nói quá mạnh.
+E If the text is careful, the answer must be careful too. || Đoạn văn nói dè dặt thì đáp án cũng phải dè dặt.
+V Đoạn văn nói some, mà đáp án nói all, là sai.
+?sat 2 M
+P {a:Employees at two branches of a bank received the same training, but only the branch in Dalton also gave each new employee an experienced partner for the first month.} {b:A year later, most of the new employees in Dalton were still at the bank, while more than half of those at the other branch had left.} This suggests that having an experienced partner ______
+Q Which choice most logically completes the text?
+- makes every new employee stay at a job. || "Most" nghĩa là phần lớn, không phải every. || The text says "most," not "every."
++ may help new employees stay at the bank.
+- is more useful than training. || Cả hai nơi đều được đào tạo như nhau, nên không so được với training. || Both branches had the same training, so the text cannot compare the two.
+- is common at most banks. || Đoạn văn chỉ nói về hai chi nhánh. || The text describes only two branches, not most banks.
+X Hai chi nhánh giống nhau về đào tạo, khác nhau ở người đi kèm. Nơi có người đi kèm giữ được nhiều nhân viên hơn, nên người đi kèm có thể có ích. || The branches had the same training and differed in the partner. The branch with partners kept more people, so a partner may help.
+K Hai nơi khác nhau ở điểm nào?
+
+> hl a y
+V Hai chi nhánh được đào tạo giống nhau. Chỉ khác một điểm: ở Dalton, người mới có một người đi kèm.
+> hl b g
+V Một năm sau, ở Dalton phần lớn còn ở lại. Bên kia hơn một nửa đã nghỉ.
+E One difference, two different results. || Một điểm khác, hai kết quả khác nhau.
+> ch A x
+V A có chữ every. Quá mạnh.
+> ch C D x
+V C so với training, mà training hai bên như nhau. D nói về most banks, trong bài không có.
+> ch B g
+V B chỉ nói may help, có thể giúp. Vừa đủ.
+
+## Recap in English
+N **1.** List the facts.
+E One. List the facts. || Liệt kê dữ kiện.
+N **2.** Connect them.
+E Two. Connect them. || Nối chúng lại.
+N **3.** Add nothing new.
+E Three. Add nothing new. || Không thêm gì mới.
+V Nếu bạn phải kể thêm một câu chuyện để đáp án đúng, thì đáp án đó sai rồi.

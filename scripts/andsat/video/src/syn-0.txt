@@ -1,0 +1,90 @@
+@id syn-0
+@sk SYN
+@sec R
+@lv 1000
+@t Đọc mục tiêu rồi mới đọc ghi chú
+@d Dạng Rhetorical Synthesis trông thế nào và vì sao chỉ cần một câu trong đề.
+
+## What the question looks like
+N The student wants to **tell readers when the bridge was built**.
+V Dạng này đưa vài dòng notes, tức là ghi chú của một học sinh. Rồi đề nói: học sinh này muốn làm một việc, câu nào làm được việc đó?
+V Việc đó gọi là goal, mục tiêu. Nó nằm ngay sau chữ wants to.
+E The goal comes right after the words wants to. || Mục tiêu nằm ngay sau "wants to".
+V Ở đây goal là cho biết cây cầu được xây khi nào.
+? Which sentence meets this goal?
+- The bridge is made of stone. || Cho biết vật liệu, không cho biết thời gian. || This tells us the material, not the time.
+- The bridge crosses the Lune River. || Cho biết vị trí, không cho biết thời gian. || This tells us the place, not the time.
++ The bridge was built in 1882. || Đúng: có năm xây. || Correct: it gives the year.
+
+V Cả ba câu đều đúng sự thật. Nhưng chỉ một câu làm đúng việc được giao.
+R Do the job in the goal, nothing else. || Làm đúng việc trong mục tiêu, không làm việc khác.
+
+## Goal words
+T
+Goal | The answer must have
+a similarity | both things + what is the same
+a difference | both things + what is different
+where / when | a place / a time
+introduce someone | who the person is
+V Mấy goal hay gặp nhất nằm trong bảng này. Similarity là điểm giống. Difference là điểm khác. Introduce là giới thiệu.
+V Muốn nói giống hay khác thì phải có cả hai thứ. Nhắc một thứ thôi là thiếu.
+E Same or different, you always need both. || Giống hay khác thì đều cần cả hai.
+?sat 1 E
+N The lemur leaf frog lives in Costa Rica and Panama.
+N It is active at night.
+N The glass frog lives in Central and South America.
+N It is active at night.
+N Its skin is partly transparent.
+Q The student wants to emphasize a similarity between the two frogs. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Both the lemur leaf frog and the glass frog are active at night.
+- The glass frog has skin that is partly transparent. || Chỉ nói về một loài. || This is about only one frog.
+- The lemur leaf frog lives in Costa Rica and Panama, and it is active at night. || Cũng chỉ một loài. || This also describes only one frog.
+- Unlike the lemur leaf frog, the glass frog has partly transparent skin. || Đây là điểm khác nhau. || This is a difference, not a similarity.
+X Mục tiêu: điểm giống giữa hai loài. Cần cả hai loài và một điều chung: cùng hoạt động ban đêm. || The goal is a similarity, so the answer needs both frogs and one thing they share: both are active at night.
+K Similarity là giống nhau. Tìm chữ both.
+
+V Goal là similarity, tức là điểm giống.
+> ch B C x
+V B và C mỗi câu chỉ có một con ếch. Một con thì giống với ai?
+> ch D x
+V D có cả hai con, nhưng mở đầu bằng unlike, tức là khác với.
+> ch A g
+E Both frogs, one shared fact. || Cả hai con ếch, một điểm chung.
+
+## Two people, one goal
+N The student wants to **introduce the writer** and **say what she is known for**.
+V Goal dài hơn thì cứ tách ra từng việc. Ở đây có hai việc: giới thiệu nhà văn, và nói bà nổi tiếng vì điều gì.
+L **1.** who she is
+L **2.** what she is known for
+?sat 2 M
+N Rosa Lindgren (1901–1978) was a Swedish photographer.
+N She is known for her pictures of fishing villages.
+N She traveled by bicycle with one small camera.
+N Her book "Salt and Nets" was published in 1949.
+Q The student wants to introduce Rosa Lindgren and indicate what she is known for. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+- Rosa Lindgren, who lived from 1901 to 1978, traveled by bicycle with one small camera. || Có giới thiệu, nhưng thiếu điều bà nổi tiếng. || It introduces her but never says what she is known for.
+- Pictures of fishing villages appear in a book published in 1949. || Không nhắc tên Lindgren. || Lindgren is not even named.
++ Rosa Lindgren was a Swedish photographer known for her pictures of fishing villages.
+- The book "Salt and Nets" was published in 1949, when Lindgren was 48 years old. || Nói về cuốn sách và tuổi, không cho biết bà là ai. || It gives the date of a book and her age, not who she was or what she is known for.
+X Hai việc: bà là ai (a Swedish photographer) và nổi tiếng vì gì (ảnh làng chài). Chỉ C làm đủ. || The answer needs two things: who she was (a Swedish photographer) and what she is known for (pictures of fishing villages). Only C has both.
+K Đếm việc trong mục tiêu: một, hai.
+
+V Việc một, bà là ai. Việc hai, nổi tiếng vì gì.
+> ch B x
+V B không có tên bà luôn.
+> ch A x
+V A kể chuyện đi xe đạp rất dễ thương, nhưng thiếu việc thứ hai.
+> ch D x
+V D nói về năm xuất bản.
+> ch C g
+E C does both jobs in one short sentence. || C làm cả hai việc trong một câu ngắn.
+C Đáp án **ngắn** mà **đủ việc** vẫn hơn đáp án dài mà thiếu.
+
+## Recap in English
+N **1.** Find "wants to".
+E One. Find the words wants to. || Tìm chữ "wants to".
+N **2.** Count the jobs.
+E Two. Count the jobs. || Đếm số việc.
+N **3.** Choose the answer that does them all.
+E Three. Choose the answer that does them all. || Chọn đáp án làm đủ việc.
+V Dạng này làm đúng cách thì rất nhanh, nên đây là chỗ lấy điểm trước của bạn đó.

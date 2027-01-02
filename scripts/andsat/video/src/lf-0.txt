@@ -1,0 +1,81 @@
+@id lf-0
+@sk LF
+@sec M
+@lv 1000
+@t Hàm số f(x) là gì và đọc hàm số bậc nhất
+@d Hiểu ký hiệu function, thay số và giải thích từng con số trong một câu chuyện.
+
+## A function is a machine
+M $f(x) = 4x + 3$
+V Nhiều bạn thấy f mở ngoặc x là sợ. Thật ra function giống một cái máy: bỏ một số vào, nó trả ra một số.
+E f of x. The number in the parentheses is the input. || f(x): số trong ngoặc là số bỏ vào.
+M[a] $f(2) = 4(2) + 3 = 11$
+> hl a y
+V f of two nghĩa là bỏ số hai vào chỗ x. Bốn nhân hai cộng ba, ra mười một.
+V f of x không phải là f nhân x nhé.
+M[b] $f(x) = 23$
+> hl b b
+V Còn câu này ngược lại: máy trả ra hai mươi ba, hỏi đã bỏ vào số mấy.
+M $4x + 3 = 23 \Rightarrow x = 5$
+R f of five: put in five. f of x equals five: five comes out. || f(5): bỏ 5 vào. f(x) = 5: 5 đi ra.
+? For $g(x) = 2x - 1$, what is $g(6)$?
++ $11$ || Đúng: $2(6) - 1 = 11$. || Correct: $2(6) - 1 = 11$.
+- $3.5$ || Bạn cho $g(x) = 6$ rồi tìm $x$. Đề bỏ 6 vào. || You solved $g(x) = 6$. Here 6 is the input.
+- $12$ || Quên trừ 1. || You forgot to subtract 1.
+
+?sat 1 E
+Q The function $f$ is defined by $f(x) = 7x - 4$. For what value of $x$ does $f(x) = 31$?
+- $213$ || Bạn thay $x = 31$. Nhưng 31 là kết quả, không phải số bỏ vào. || You substituted 31 for $x$, but 31 is the output.
+- $\dfrac{27}{7}$ || Bạn trừ 4 thay vì cộng 4. || You subtracted 4 instead of adding it.
+- $35$ || Đây là $7x$. Còn phải chia 7. || This is $7x$. Divide by 7.
++ $5$
+X $f(x) = 31$ nghĩa là $7x - 4 = 31$. || $f(x) = 31$ means $7x - 4 = 31$.
+X $7x = 35$, nên $x = 5$. || $7x = 35$, so $x = 5$.
+K 31 là số bỏ vào hay số đi ra?
+
+V Ba mươi mốt nằm bên phải dấu bằng, vậy nó là output, tức là số đi ra.
+M $7x - 4 = 31$
+M $7x = 35$
+M $x = 5$
+> ch A x
+V A là bỏ ba mươi mốt vào máy, ngược mất rồi.
+> ch B C x
+> ch D g
+
+## What do the numbers mean?
+M $C(n) = 15 + 2n$
+N Cost, in dollars, of printing $n$ photos
+V SAT hay hỏi: con số này trong câu chuyện có nghĩa là gì?
+L[a] $15$: the cost when $n = 0$
+L[b] $2$: the added cost for each photo
+> hl a y
+V Khi n bằng không, tức là chưa in tấm nào, vẫn phải trả mười lăm đô.
+> hl b g
+V Mỗi tấm thêm vào thì trả thêm hai đô. Đó chính là slope.
+E The number with no variable is the starting value. || Số không đi với biến là giá trị ban đầu.
+E The number next to the variable is the change for each one. || Số đi với biến là phần thay đổi cho mỗi đơn vị.
+?sat 2 M
+Q The function $W(t) = 900 - 35t$ gives the amount of water, in liters, in a tank $t$ minutes after a valve is opened. What is the best interpretation of $35$ in this context?
+- The amount of water, in liters, in the tank when the valve is opened || Đó là 900. || That is 900, the value when $t = 0$.
++ The amount of water, in liters, that leaves the tank each minute
+- The number of minutes it takes for the tank to empty || Số phút đó là $900 \div 35$, khoảng 25.7. || That would be $900 \div 35$, about 25.7 minutes.
+- The amount of water, in liters, in the tank after one minute || Sau một phút còn $900 - 35 = 865$ lít. || After one minute the tank holds $900 - 35 = 865$ liters.
+X 35 đi với $t$ (số phút) và có dấu trừ: mỗi phút giảm 35 lít. || The 35 is multiplied by $t$, in minutes, and subtracted, so the tank loses 35 liters each minute.
+K Số đi với biến cho biết thay đổi mỗi phút.
+
+V Ba mươi lăm đứng cạnh t, mà t là số phút. Vậy nó là lượng thay đổi trong mỗi phút.
+V Trước nó là dấu trừ, nên nước giảm đi.
+> ch A x
+V A là nói về chín trăm.
+> ch C D x
+E Each minute, thirty-five liters leave the tank. || Mỗi phút 35 lít chảy ra.
+> ch B g
+
+## Recap in English
+N **1.** $f(5)$: put 5 in.
+E One. f of five means put five in. || f(5) là bỏ 5 vào.
+N **2.** $f(x) = 5$: 5 comes out.
+E Two. f of x equals five means five comes out. || f(x) = 5 là 5 đi ra.
+N **3.** Starting value, and change for each one.
+E Three. Find the starting value, and the change for each one. || Tìm giá trị ban đầu và phần thay đổi cho mỗi đơn vị.
+V Gặp câu chuyện dài, cứ khoanh hai con số đó trước là hết rối.

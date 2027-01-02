@@ -1,0 +1,92 @@
+@id ctc-0
+@sk CTC
+@sec R
+@lv 1000
+@t Hai đoạn văn, mỗi đoạn một câu tóm tắt
+@d Cách đọc Text 1 và Text 2 mà không lẫn người này với người kia.
+
+## Hai người nói về một chuyện
+P **Text 1** \n{a:Homework helps students remember what they learn in class.}
+P **Text 2** \n{b:Homework takes away time that children need for sleep and play.}
+V Dạng này cho hai đoạn ngắn, Text 1 và Text 2, cùng nói về một topic. Đề hỏi hai tác giả nghĩ gì về nhau.
+> hl a g
+V Người thứ nhất ủng hộ homework.
+> hl b r
+V Người thứ hai thấy homework có hại.
+E Same topic, different opinions. || Cùng đề tài, khác ý kiến.
+V Việc quan trọng nhất là nhớ ai nói gì. Lẫn hai người là sai liền.
+R Write one short line for each text. || Viết một dòng ngắn cho mỗi đoạn.
+
+## Viết một dòng cho mỗi đoạn
+N Text 1: tác giả tin rằng …
+N Text 2: tác giả tin rằng …
+V Trên giấy nháp, bạn viết hai dòng, dòng nào cũng bắt đầu bằng: tác giả tin rằng. Viết tiếng Việt cũng được.
+P {c:Many people think that bats are blind. In fact, bats see quite well, and some species use their eyes more than their ears to find food.}
+> hl c y
+? Which summary of this text is correct?
+- The author believes that bats are blind. || Đó là điều nhiều người nghĩ. Tác giả nói ngược lại ngay sau chữ In fact. || Many people think so, but the author says the opposite after "In fact."
++ The author believes that bats see quite well. || Đúng. Ý của tác giả nằm sau In fact. || Correct. The author's own view comes after "In fact."
+- The author believes that bats use only their ears. || Đoạn văn nói vài loài dùng mắt nhiều hơn tai. || The text says that some species use their eyes more than their ears.
+
+V Cẩn thận chỗ này nhé. Many people think không phải là ý của tác giả. Ý của tác giả nằm sau in fact.
+
+## Người thứ hai sẽ nói gì?
+N How would the author of **Text 2** most likely respond to the claim in **Text 1**?
+V Câu hỏi hay gặp nhất là: tác giả của Text 2 sẽ phản ứng thế nào với một ý trong Text 1?
+?sat 1 E
+P1 {a:Cities should plant more trees along their streets.} Trees cool the air, and people who live near them report feeling happier.
+P2 Street trees are pleasant, {b:but they are costly to care for.} Roots break sidewalks, and branches must be cut every few years. {c:A city should be sure it can pay for this work before it plants.}
+Q Based on the texts, how would the author of Text 2 most likely respond to the recommendation in Text 1?
++ By warning that cities should first consider the cost of caring for the trees
+- By claiming that trees do not really cool the air || Text 2 không hề bàn chuyện cây có làm mát hay không. || Text 2 never discusses whether trees cool the air.
+- By agreeing that every city should plant trees at once || Text 2 nói phải chắc là có tiền đã, nên không phải làm ngay. || Text 2 wants cities to be sure they can pay first, so not "at once."
+- By saying that people dislike living near trees || Text 2 nói cây rất dễ chịu: "Street trees are pleasant". || Text 2 says that street trees are pleasant.
+X Text 1: nên trồng thêm cây. Text 2: cây thì tốt, nhưng chăm sóc tốn tiền, phải chắc đủ tiền rồi hãy trồng. Phản ứng hợp nhất là lời nhắc về chi phí. || Text 1 says to plant more trees. Text 2 says trees are good but costly, so a city must be sure it can pay. A warning about cost fits best.
+K Viết một dòng cho Text 2 trước khi đọc đáp án.
+
+> hl a b
+V Dòng thứ nhất nói nên trồng thêm cây trên phố.
+> hl b c g
+V Dòng thứ hai nói cây thì hay, nhưng tốn tiền chăm. Chắc là có tiền thì hãy trồng.
+E Text 2 does not say no. It says, think about the cost first. || Text 2 không nói không. Nó nói: nghĩ tới chi phí trước đã.
+> ch B D x
+V B và D gán cho tác giả hai câu mà người này chưa từng nói.
+> ch C x
+V C thì đồng ý quá mức: at once là ngay lập tức.
+> ch A g
+
+## Đồng ý hay không?
+L đồng ý: **agree, support, confirm**
+L không đồng ý: **question, challenge, dispute**
+V Trong đáp án hay có những động từ này. Question ở đây là nghi ngờ, không phải là câu hỏi nhé.
+?sat 2 M
+P1 {a:The small stone circles on Harn Island were probably used to keep sheep.} They are found near grassy fields, and farmers on the island still build similar circles today.
+P2 Researcher Ana Duarte tested the soil inside ten of the stone circles on Harn Island. {b:She found burned wood and fish bones but almost none of the chemicals that animals leave behind.}
+Q Based on the texts, Duarte's findings (Text 2) would most likely lead her to do what with the claim in Text 1?
+- Support it, because farmers on the island still build stone circles || Chuyện nông dân ngày nay nằm ở Text 1, không phải phát hiện của Duarte. || The modern farmers appear in Text 1. They are not Duarte's finding.
+- Support it, because the soil contained bones || Đó là xương cá, không phải dấu vết của cừu. || They were fish bones, not a sign of sheep.
++ Question it, because there is little sign that animals were kept in the circles
+- Question it, because there are no fields near the circles || Text 1 nói có đồng cỏ ở gần, và Duarte không bàn tới đồng cỏ. || Text 1 says there are fields nearby, and Duarte does not discuss them.
+X Text 1: vòng đá để nhốt cừu. Duarte hầu như không thấy chất mà động vật để lại, nên có lý do để nghi ngờ ý đó. || Text 1 says the circles held sheep. Duarte found almost none of the chemicals animals leave, so she has reason to question the claim.
+K Hỏi hai câu: cô ấy đồng ý hay nghi ngờ? Lý do có đúng là của cô ấy không?
+
+> hl a b
+V Text 1 nói: mấy vòng đá này để nhốt cừu.
+> hl b g
+V Text 2: trong đất có gỗ cháy với xương cá, mà gần như không có dấu vết của động vật nuôi.
+E If sheep lived there, the soil would show it. || Nếu từng nhốt cừu thì đất phải còn dấu vết.
+> ch A B x
+V Vậy là nghi ngờ. Hai đáp án có chữ support bị loại.
+V Còn C với D thì xem phần lý do. D nói không có đồng cỏ, mà Text 1 nói có.
+> ch D x
+> ch C g
+V Đáp án có chữ because thì phải kiểm tra cả phần sau because nữa nha.
+
+## Recap in English
+N **1.** One line for each text.
+E One. Write one line for each text. || Mỗi đoạn một dòng.
+N **2.** Agree or disagree?
+E Two. Ask if they agree or disagree. || Hỏi họ đồng ý hay không.
+N **3.** Check the reason too.
+E Three. Check the reason too. || Kiểm tra cả lý do.
+V Nhớ nhé, hai tác giả chứ không phải một. Trước khi chọn, hỏi lại: câu này ai nói?

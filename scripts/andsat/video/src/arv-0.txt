@@ -1,0 +1,97 @@
+@id arv-0
+@sk ARV
+@sec M
+@lv 1000
+@t Diện tích, chu vi và thể tích
+@d Khi nào dùng area, perimeter, volume và cách ghép hình.
+
+## Three different questions
+G x=-1..10 y=-1.5..6 plain k=26 alt=Hình_chữ_nhật_8_x_5
+poly !r k bold | 0,0 8,0 8,5 0,5
+poly f b fill | 0,0 8,0 8,5 0,5
+tx !w k mid | 4,0 | 8 | 0,22
+tx !h k | 8,2.5 | 5 | 10,5
+
+V Một hình chữ nhật, dài tám, rộng năm. Có hai câu hỏi khác nhau.
+E Perimeter is the distance around. || Chu vi là độ dài đi vòng quanh.
+M $2(8) + 2(5) = 26$
+> show f
+E Area is the space inside. || Diện tích là phần bên trong.
+M $8 \times 5 = 40$
+V Hàng rào thì tính perimeter. Trải thảm, sơn tường thì tính area.
+V Còn volume là thể tích: một cái hộp chứa được bao nhiêu.
+M $\text{Volume of a box} = \text{length} \times \text{width} \times \text{height}$
+V Tin vui: phòng thi có sẵn công thức diện tích và thể tích cho bạn mở ra xem.
+? You want to cover a floor with tiles. Which one do you need?
+- Perimeter || Chu vi chỉ là đường viền. || The perimeter is only the edge.
++ Area || Đúng: phủ kín bề mặt. || Correct: you cover the surface.
+- Volume || Nền nhà là mặt phẳng, không có chiều cao. || A floor is flat, with no height.
+
+?sat 1 E
+Q A rectangular garden has a width of 6 meters and an area of 84 square meters. What is the perimeter, in meters, of the garden?
+- $14$ || Đây là chiều dài. || This is the length.
+- $20$ || Bạn mới cộng một chiều dài và một chiều rộng. || You added one length and one width. Count each side twice.
++ $40$
+- $504$ || Bạn nhân 84 với 6. || You multiplied 84 by 6.
+X Chiều dài: $84 \div 6 = 14$. || The length is $84 \div 6 = 14$.
+X Chu vi: $2(14) + 2(6) = 40$. || The perimeter is $2(14) + 2(6) = 40$.
+K Từ diện tích tìm chiều dài trước.
+
+V Area bằng dài nhân rộng, nên muốn tìm chiều dài thì chia.
+M $84 \div 6 = 14$
+> ch A y
+V Đây mới là chiều dài thôi. Muốn đi hết một vòng, bạn cần hai chiều dài và hai chiều rộng.
+M $2(14) + 2(6) = 40$
+> ch A B D x
+> ch C g
+E Two lengths and two widths. || Hai chiều dài và hai chiều rộng.
+
+## Circles and triangles
+G x=-1..14 y=-1.5..6 plain k=24 alt=Tam_giác_và_hình_tròn
+poly !t k bold | 0,0 6,0 2,4
+ln !hh r dash | 2,0 2,4
+tx !b k mid | 3,0 | 6 | 0,22
+tx !hl r | 2,1.8 | 4 | 6,0
+arc !c k | 10.5,2.3 2.3 0 360
+ln !rr b | 10.5,2.3 12.8,2.3
+tx !rl b mid | 11.6,2.3 | r | 0,-8
+
+M $\text{triangle: } A = \dfrac{1}{2}bh$
+V Tam giác là nửa hình chữ nhật, nên có một phần hai. Height phải vuông góc với đáy nhé.
+M $\dfrac{1}{2}(6)(4) = 12$
+M $\text{circle: } A = \pi r^2$
+M $\text{circumference} = 2\pi r$
+V Hình tròn: diện tích có r bình phương, chu vi thì không.
+E Radius is half of the diameter. || Bán kính bằng nửa đường kính.
+V Đề hay cho diameter, đường kính. Nhớ chia đôi trước.
+
+## A cylinder holds water
+M $V = \pi r^2 h$
+V Cylinder là hình trụ, như cái lon. Thể tích bằng diện tích đáy nhân chiều cao.
+?sat 2 M
+Q A can in the shape of a right circular cylinder has a diameter of 6 centimeters and a height of 10 centimeters. What is the volume, in cubic centimeters, of the can?
+- $360\pi$ || Bạn dùng đường kính 6 thay cho bán kính. || You used the diameter, 6, as the radius.
+- $60\pi$ || Đây là $\pi \cdot 6 \cdot 10$, quên bình phương và dùng đường kính. || This is $\pi \cdot 6 \cdot 10$. Use the radius, and square it.
+- $30\pi$ || Quên bình phương bán kính. || You forgot to square the radius.
++ $90\pi$
+X Bán kính: $6 \div 2 = 3$. || The radius is $6 \div 2 = 3$.
+X $V = \pi (3)^2 (10) = 90\pi$. || $V = \pi (3)^2 (10) = 90\pi$ cubic centimeters.
+K Đề cho diameter hay radius?
+
+V Diameter là sáu, vậy radius là ba. Viết ra giấy liền cho khỏi quên.
+> ch A x
+V A là dùng luôn số sáu.
+M $V = \pi (3)^2 (10)$
+V Ba bình là chín, nhân mười là chín mươi.
+> ch B C x
+> ch D g
+E Ninety pi cubic centimeters. || 90 pi xăng-ti-mét khối.
+
+## Recap in English
+N **1.** Around, inside, or filled?
+E One. Around is perimeter. Inside is area. Filled is volume. || Vòng quanh là chu vi, bên trong là diện tích, chứa đầy là thể tích.
+N **2.** Cut the diameter in half.
+E Two. Cut the diameter in half. || Chia đôi đường kính.
+N **3.** Write the formula first.
+E Three. Write the formula first. || Viết công thức trước.
+V Vẽ hình ra nháp, dù xấu cũng được. Nhìn thấy hình là bớt sai hẳn.

@@ -1,7 +1,7 @@
 @id ang-1
 @sk ANG
 @sec M
-@lv 1600
+@lv 1400
 @t Angles and triangles: đánh dấu trước, tính sau
 @d Đồng dạng, đường song song và tam giác cân lồng nhau.
 
@@ -28,17 +28,17 @@ V Góc ở E bằng góc ở C.
 E Two pairs of equal angles, so the triangles are similar. || Hai cặp góc bằng nhau, nên hai tam giác đồng dạng.
 M $\triangle ADE \sim \triangle ABC$
 R Parallel lines inside a triangle make similar triangles. || Đường song song với một cạnh tạo ra tam giác đồng dạng.
-? Cạnh $AD$ của tam giác nhỏ ứng với cạnh nào của tam giác lớn?
-- $DB$ || $DB$ là phần còn lại, không phải cạnh của tam giác nào trong hai tam giác đồng dạng.
-+ $AB$ || Đúng: cùng xuất phát từ $A$, chữ thứ hai D ứng với B.
-- $AC$ || $AC$ ứng với $AE$.
+? Which side of the large triangle matches side $AD$ of the small one?
+- $DB$ || $DB$ là phần còn lại, không phải cạnh của tam giác nào trong hai tam giác đồng dạng. || $DB$ is the leftover part. It is not a side of either similar triangle.
++ $AB$ || Đúng: cùng xuất phát từ $A$, chữ thứ hai D ứng với B. || Correct: both start at $A$, and D matches B.
+- $AC$ || $AC$ ứng với $AE$. || $AC$ matches $AE$.
 
 V Chỗ này mất điểm nhiều nè: lấy phần còn lại, thay vì lấy cả cạnh.
 ?sat 1 H
 Q In triangle $ABC$, point $D$ lies on side $AB$ and point $E$ lies on side $AC$ so that $DE$ is parallel to $BC$. If $AD = 6$, $DB = 4$, and $DE = 9$, what is the length of $BC$?
-- $6$ || Bạn dùng tỉ số $\frac{4}{6}$ và lấy phần còn lại $DB$.
-- $13$ || Bạn cộng $9 + 4$. Đồng dạng là nhân, không phải cộng.
-- $13.5$ || Bạn dùng tỉ số $\frac{AD}{DB} = \frac{6}{4}$ thay vì $\frac{AB}{AD}$.
+- $6$ || Bạn dùng tỉ số $\frac{4}{6}$ và lấy phần còn lại $DB$. || You used $\frac{4}{6}$ and the leftover part, $DB$.
+- $13$ || Bạn cộng $9 + 4$. Đồng dạng là nhân, không phải cộng. || You added $9 + 4$. Similar figures multiply.
+- $13.5$ || Bạn dùng tỉ số $\frac{AD}{DB} = \frac{6}{4}$ thay vì $\frac{AB}{AD}$. || You used $\frac{AD}{DB} = \frac{6}{4}$ instead of $\frac{AB}{AD}$.
 + $15$
 X $AB = AD + DB = 10$.
 X $\dfrac{BC}{DE} = \dfrac{AB}{AD} = \dfrac{10}{6}$.
@@ -84,12 +84,12 @@ V Bạn có đủ hết rồi đó. Thử tự làm nốt nhé.
 ?sat 2 X
 Q In triangle $ABC$, $AB = AC$. Point $D$ lies on side $AC$ so that $AD = BD = BC$. What is the measure, in degrees, of angle $A$?
 + $36$
-- $45$ || Khi đó góc $C = 90^\circ$ và góc $ABC = 90^\circ$: tổng vượt quá $180^\circ$.
-- $60$ || Đây là tam giác đều, khi đó $D$ trùng với $C$.
-- $72$ || Đây là góc $C$, tức là $2x$.
-X Gọi góc $A = x$. Vì $AD = BD$, góc $ABD = x$.
-X Góc $BDC = x + x = 2x$ (góc ngoài). Vì $BD = BC$, góc $C = 2x$.
-X $AB = AC$ nên góc $ABC = 2x$. Tổng: $x + 2x + 2x = 180$, $x = 36$.
+- $45$ || Khi đó góc $C = 90^\circ$ và góc $ABC = 90^\circ$: tổng vượt quá $180^\circ$. || Then angle $C = 90^\circ$ and angle $ABC = 90^\circ$, and the sum is more than $180^\circ$.
+- $60$ || Đây là tam giác đều, khi đó $D$ trùng với $C$. || The triangle would be equilateral, and $D$ would be the same point as $C$.
+- $72$ || Đây là góc $C$, tức là $2x$. || This is angle $C$, which is $2x$.
+X Gọi góc $A = x$. Vì $AD = BD$, góc $ABD = x$. || Let angle $A = x$. Since $AD = BD$, angle $ABD = x$.
+X Góc $BDC = x + x = 2x$ (góc ngoài). Vì $BD = BC$, góc $C = 2x$. || Angle $BDC = x + x = 2x$ (an exterior angle). Since $BD = BC$, angle $C = 2x$.
+X $AB = AC$ nên góc $ABC = 2x$. Tổng: $x + 2x + 2x = 180$, $x = 36$. || $AB = AC$, so angle $ABC = 2x$. The sum is $x + 2x + 2x = 180$, so $x = 36$.
 K Mỗi cặp cạnh bằng nhau cho một cặp góc bằng nhau. Có ba cặp, dùng cả ba.
 
 V Còn một dữ kiện chưa dùng, đó là AB bằng AC. Vậy góc ABC bằng góc C, và bằng hai x.

@@ -9,19 +9,19 @@
 V Linear function cực khó không đưa công thức. Nó đưa một câu ký hiệu, và slope nằm trong đó.
 M $f(x + 2) - f(x) = 10$
 E When x goes up by two, f goes up by ten. || Khi x tăng 2 thì f tăng 10.
-? Hệ số góc của $f$ là bao nhiêu?
-- $10$ || Đó là thay đổi sau 2 bước, chưa phải 1 bước.
-+ $5$ || Đúng: tăng 10 trong 2 bước, mỗi bước tăng 5.
-- $2$ || Đó là thay đổi của $x$.
+? What is the slope of $f$?
+- $10$ || Đó là thay đổi sau 2 bước, chưa phải 1 bước. || That is the change over 2 steps, not 1.
++ $5$ || Đúng: tăng 10 trong 2 bước, mỗi bước tăng 5. || Correct: up 10 in 2 steps, so up 5 in each step.
+- $2$ || Đó là thay đổi của $x$. || That is the change in $x$.
 
 ?sat 1 X
 Q For the linear function $f$, $f(x + 3) - f(x) = -12$ for all values of $x$, and $f(5) = 2$. What is the value of $f(-1)$?
-- $-22$ || Bạn đi đúng 24 đơn vị nhưng sai chiều. Lùi $x$ về bên trái thì $f$ tăng.
-- $14$ || Bạn chỉ lùi 3 đơn vị. Từ 5 về $-1$ là 6 đơn vị.
+- $-22$ || Bạn đi đúng 24 đơn vị nhưng sai chiều. Lùi $x$ về bên trái thì $f$ tăng. || You moved the right distance, 24, in the wrong direction. Going left in $x$ makes $f$ increase.
+- $14$ || Bạn chỉ lùi 3 đơn vị. Từ 5 về $-1$ là 6 đơn vị. || You went back only 3 units. From 5 to $-1$ is 6 units.
 + $26$
-- $74$ || Bạn lấy $-12$ làm hệ số góc, quên chia cho 3.
-X Hệ số góc: $-12/3 = -4$.
-X Từ $x = 5$ về $x = -1$ là lùi 6: $f(-1) = 2 + 4(6) = 26$.
+- $74$ || Bạn lấy $-12$ làm hệ số góc, quên chia cho 3. || You used $-12$ as the slope and forgot to divide by 3.
+X Hệ số góc: $-12/3 = -4$. || The slope is $-12/3 = -4$.
+X Từ $x = 5$ về $x = -1$ là lùi 6: $f(-1) = 2 + 4(6) = 26$. || From $x = 5$ back to $x = -1$ is 6 units: $f(-1) = 2 + 4(6) = 26$.
 K Đổi câu ký hiệu thành hệ số góc, rồi đi từng bước.
 
 E Here x goes up by three, and f goes down by twelve. || Ở đây x tăng 3, còn f giảm 12.
@@ -49,13 +49,13 @@ R x | f(x)
 R −2 | 4k
 R 1 | 15
 R 5 | k − 3
-- $6$ || Đây là $k$, chưa phải giao điểm với trục $y$.
-- $12$ || Bạn đi sai chiều. Từ $x = 1$ lùi về $x = 0$ thì $f$ tăng 3.
+- $6$ || Đây là $k$, chưa phải giao điểm với trục $y$. || This is $k$, not the y-intercept.
+- $12$ || Bạn đi sai chiều. Từ $x = 1$ lùi về $x = 0$ thì $f$ tăng 3. || You went the wrong way. From $x = 1$ back to $x = 0$, $f$ increases by 3.
 + $18$
-- $24$ || Đây là $f(-2)$.
-X Hệ số góc bằng nhau: $\dfrac{15 - 4k}{3} = \dfrac{(k - 3) - 15}{4}$.
-X $60 - 16k = 3k - 54$, nên $19k = 114$ và $k = 6$.
-X Hệ số góc: $\dfrac{15 - 24}{3} = -3$. Vậy $f(0) = 15 + 3 = 18$.
+- $24$ || Đây là $f(-2)$. || This is $f(-2)$.
+X Hệ số góc bằng nhau: $\dfrac{15 - 4k}{3} = \dfrac{(k - 3) - 15}{4}$. || The slopes are equal: $\dfrac{15 - 4k}{3} = \dfrac{(k - 3) - 15}{4}$.
+X $60 - 16k = 3k - 54$, nên $19k = 114$ và $k = 6$. || $60 - 16k = 3k - 54$, so $19k = 114$ and $k = 6$.
+X Hệ số góc: $\dfrac{15 - 24}{3} = -3$. Vậy $f(0) = 15 + 3 = 18$. || The slope is $\dfrac{15 - 24}{3} = -3$, so $f(0) = 15 + 3 = 18$.
 K Hai đoạn, một hệ số góc.
 
 M $\dfrac{15 - 4k}{3} = \dfrac{k - 18}{4}$
@@ -76,11 +76,11 @@ V Dạng cuối là đọc mô hình. Nhiều bạn thấy số năm là nói ng
 E Check the domain first. This model starts at twenty. || Xem miền xác định trước. Mô hình này bắt đầu từ 20.
 ?sat 3 X
 Q A shop charges one fixed price for the first 20 posters in an order and the same amount for each additional poster. For $n \ge 20$, the function $C(n) = 0.35n + 5$ gives the total charge, in dollars, for an order of $n$ posters. What is the fixed price, in dollars, for the first 20 posters?
-- $0.35$ || Đây là giá của mỗi tấm thêm.
-- $5$ || Đây là $C(0)$, nhưng công thức chỉ đúng khi $n \ge 20$.
-- $7$ || Đây là $0.35 \times 20$, quên cộng 5.
+- $0.35$ || Đây là giá của mỗi tấm thêm. || This is the price of each added print.
+- $5$ || Đây là $C(0)$, nhưng công thức chỉ đúng khi $n \ge 20$. || This is $C(0)$, but the formula works only when $n \ge 20$.
+- $7$ || Đây là $0.35 \times 20$, quên cộng 5. || This is $0.35 \times 20$ without the 5.
 + $12$
-X Giá cố định cho 20 tấm đầu chính là $C(20) = 0.35(20) + 5 = 12$.
+X Giá cố định cho 20 tấm đầu chính là $C(20) = 0.35(20) + 5 = 12$. || The fixed price for the first 20 is $C(20) = 0.35(20) + 5 = 12$.
 K Giá cho 20 tấm thì thay $n = 20$, không phải $n = 0$.
 
 V Order hai mươi tấm thì trả đúng cái giá cố định, chưa có tấm nào thêm.
@@ -91,6 +91,34 @@ M $C(20) = 7 + 5 = 12$
 > ch D g
 V Còn số năm thì sao? Nó ứng với n bằng không, mà chỗ đó công thức không dùng được.
 R The constant has a meaning only if zero is in the domain. || Hằng số chỉ có nghĩa khi số 0 nằm trong miền xác định.
+
+## A function inside a function
+M $f(g(2))$
+V Thấy ngoặc lồng ngoặc thì làm từ trong ra ngoài.
+E Work from the inside out. || Làm từ trong ra ngoài.
+M[a] $f(x) = 3x - 1,\quad f(\square) = 3\square - 1$
+> hl a y
+V Coi x là một ô trống. Trong ngoặc có gì thì bỏ nguyên vào ô đó.
+?sat 4 X
+Q The functions $f$ and $g$ are defined by $f(x) = 3x - 1$ and $g(x) = ax + 5$, where $a$ is a constant. If $f(g(x)) = g(f(x))$ for all values of $x$, what is the value of $a$?
+- $3$ || Thử lại: $f(g(0)) = 14$ nhưng $g(f(0)) = 2$. || Check it: $f(g(0)) = 14$, but $g(f(0)) = 2$.
+- $-10$ || Bạn quên trừ 1 khi tính $f(g(x))$, nên có $15 = 5 - a$. || You forgot to subtract 1 in $f(g(x))$, which gave $15 = 5 - a$.
+- $9$ || Sai dấu: hằng số của $g(f(x))$ là $5 - a$, không phải $5 + a$. || A sign error: the constant in $g(f(x))$ is $5 - a$, not $5 + a$.
++ $-9$
+X $f(g(x)) = 3(ax + 5) - 1 = 3ax + 14$. || $f(g(x)) = 3(ax + 5) - 1 = 3ax + 14$.
+X $g(f(x)) = a(3x - 1) + 5 = 3ax - a + 5$. || $g(f(x)) = a(3x - 1) + 5 = 3ax - a + 5$.
+X Phần có $x$ đã giống nhau. Cho hằng số bằng nhau: $14 = 5 - a$, nên $a = -9$. || The $x$ terms already match. Set the constants equal: $14 = 5 - a$, so $a = -9$.
+K Viết từng vế ra, rồi so hằng số.
+
+V Viết vế trái: bỏ nguyên cả g vào ô trống của f.
+M $3(ax + 5) - 1 = 3ax + 14$
+V Vế phải: bỏ cả f vào ô trống của g.
+M $a(3x - 1) + 5 = 3ax - a + 5$
+E The x terms match already. Compare the constants. || Phần có x đã khớp. So hằng số.
+M $14 = 5 - a \Rightarrow a = -9$
+> ch A B C x
+> ch D g
+V Đáp số âm nhìn hơi lạ, nên nhiều bạn bỏ mất dấu trừ. Tin vào phép tính nhé.
 
 ## Recap in English
 N **1.** Change in f, over change in x.

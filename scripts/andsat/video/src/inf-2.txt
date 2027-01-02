@@ -6,7 +6,7 @@
 @d Hai kiểu lập luận khó nhất của Inferences và cách loại đáp án á quân.
 
 ## Two hard patterns
-V Bài một mình đã đánh số facts rồi. Bài này lên hẳn hai kiểu reasoning khó nhất.
+V Ở bài trước, mình đã đánh số facts rồi. Bài này lên hẳn hai kiểu reasoning khó nhất.
 L **Missing evidence**: không tìm thấy, có phải là không có?
 L **Rival explanation**: còn cách giải thích nào khác không?
 E Not finding something is different from proving that it was never there. || Không tìm thấy khác với chứng minh là chưa từng có.
@@ -14,11 +14,11 @@ V Nhớ câu này nha, vì text đầu tiên chơi đúng trò đó.
 ?sat 1 X
 P {a:Stone fishhooks are almost absent from the earliest layers of Arel Cave, and some archaeologists concluded that the cave's first occupants did not fish.} {b:Yet the same layers contain many bones of tuna and other fast, open-water fish, which cannot be caught by hand from the shore,} {c:and nothing in them points to contact with other communities.} {d:Objects of wood or plant fiber, which rot quickly in the cave's damp soil, are missing from these layers as well; stone and bone survive there for thousands of years.} The findings therefore suggest that the cave's first occupants ______
 Q Which choice most logically completes the text?
-- acquired most of their fish by trading with neighboring groups. || Đáp án á quân. Nhưng dữ kiện 3 nói không có dấu hiệu tiếp xúc với cộng đồng khác.
-- depended on fish more heavily than the cave's later occupants did. || Đoạn văn không nói gì về những người ở sau, nên không so sánh được.
+- acquired most of their fish by trading with neighboring groups. || Đáp án á quân. Nhưng dữ kiện 3 nói không có dấu hiệu tiếp xúc với cộng đồng khác. || The second-best choice. But fact 3 says there is no sign of contact with other groups.
+- depended on fish more heavily than the cave's later occupants did. || Đoạn văn không nói gì về những người ở sau, nên không so sánh được. || The text says nothing about later occupants, so no comparison is possible.
 + probably fished with equipment made of materials that did not survive.
-- stopped making stone fishhooks after they learned to use nets. || Không có dấu hiệu nào cho thấy họ từng làm móc câu đá trước đó.
-X Có xương cá ngừ, không thể bắt tay không, không có trao đổi. Vậy họ đánh cá. Không thấy dụng cụ vì gỗ và sợi đã mục.
+- stopped making stone fishhooks after they learned to use nets. || Không có dấu hiệu nào cho thấy họ từng làm móc câu đá trước đó. || Nothing shows that they ever made stone fishhooks.
+X Có xương cá ngừ, không thể bắt tay không, không có trao đổi. Vậy họ đánh cá. Không thấy dụng cụ vì gỗ và sợi đã mục. || There are tuna bones, tuna cannot be caught by hand, and there was no trade. So they fished, and their tools, made of wood and fiber, have rotted away.
 K Câu cuối trước chỗ trống nói về đồ gỗ và sợi bị mục. Đáp án phải dùng tới nó.
 
 > hl a r
@@ -46,10 +46,10 @@ E When a rival is removed, the claim gets stronger, but it is not proved. || Khi
 P {a:In a study of forty villages, school attendance was higher in villages with a paved road than in villages without one.} {b:Skeptics replied that wealthier villages could simply afford both roads and schooling.} {c:But the roads had been laid by the national government along the shortest route between two ports, with no regard to the villages' wealth,} {d:and attendance in the two groups of villages had been nearly identical before the roads were built.} It is therefore reasonable to conclude that ______
 Q Which choice most logically completes the text?
 + the difference in attendance was probably not caused by differences in wealth that existed before the roads.
-- paving a road will raise school attendance in any village that lacks one. || Đi quá xa: mới có bốn mươi làng trong một nghiên cứu, không phải mọi làng.
-- the government chose to build roads near villages that valued education. || Trái với dữ kiện 3: đường đi theo tuyến ngắn nhất, không xét tới làng.
-- attendance fell in the villages without roads after the roads were built. || Không có dữ kiện nào nói nhóm không có đường bị giảm.
-X Đường được đặt không theo mức giàu, và trước khi có đường hai nhóm ngang nhau. Vậy khó đổ cho sự giàu có sẵn từ trước.
+- paving a road will raise school attendance in any village that lacks one. || Đi quá xa: mới có bốn mươi làng trong một nghiên cứu, không phải mọi làng. || Too far: this is one study of forty villages, not every village.
+- the government chose to build roads near villages that valued education. || Trái với dữ kiện 3: đường đi theo tuyến ngắn nhất, không xét tới làng. || This goes against fact 3: the roads took the shortest route and ignored the villages.
+- attendance fell in the villages without roads after the roads were built. || Không có dữ kiện nào nói nhóm không có đường bị giảm. || No fact says that attendance fell in the villages without roads.
+X Đường được đặt không theo mức giàu, và trước khi có đường hai nhóm ngang nhau. Vậy khó đổ cho sự giàu có sẵn từ trước. || The roads were not placed according to wealth, and the two groups were equal beforehand. So earlier wealth is an unlikely explanation.
 K Đáp án đúng trả lời thẳng cho những người hoài nghi ở dữ kiện 2, không hứa hẹn thêm.
 
 > hl a b
@@ -65,6 +65,32 @@ E Any village is far too strong. The study covers forty villages. || Any village
 > ch A g
 V Đáp án A chỉ nói: probably không phải do giàu. Khiêm tốn vậy thôi, và đúng.
 C Đoạn văn có người **object** thì đáp án đúng thường **trả lời chính người đó**.
+
+## What you can still see
+V Kiểu thứ ba rất hay: những gì còn sót lại không đại diện cho tất cả những gì từng có.
+E The things that survive are not always the things that were common. || Thứ còn sót lại chưa chắc là thứ từng phổ biến.
+V Người ta gọi là survivorship bias. Ví dụ, nhà cổ còn đứng tới nay toàn nhà xây chắc, đâu có nghĩa là ngày xưa nhà nào cũng chắc.
+?sat 3 X
+P Nearly all the medieval bridges that still stand in the Orlen valley are made of stone. {a:Yet town records from the period mention repairs to dozens of wooden bridges, none of which survives,} and {b:wood left in a damp valley rots within a few decades.} The bridges standing today therefore ______
+Q Which choice most logically completes the text?
+- show that stone cost less than wood in the medieval Orlen valley. || Không có dữ kiện nào về giá cả. || No fact is about cost.
+- prove that wooden bridges outnumbered stone ones in the valley. || Quá mạnh. Hồ sơ nói có hàng chục cầu gỗ, nhưng không cho biết có bao nhiêu cầu đá. || Too strong. The records mention dozens of wooden bridges but not how many stone ones there were.
++ may give a misleading picture of which material the valley's builders commonly used.
+- must have been built after the wooden bridges had rotted away. || Không có dữ kiện nào về thứ tự xây. || No fact tells us which bridges were built first.
+X Cầu gỗ từng có nhiều nhưng đã mục hết. Vì vậy những gì còn đứng nghiêng hẳn về phía đá, và dễ làm người ta hiểu sai. || Wooden bridges existed in numbers but rotted away. What survives leans toward stone, so it can mislead us about what was common.
+K Hỏi: những cây cầu nào đã biến mất?
+
+> hl a y
+V Fact một: có hàng chục cầu gỗ, và không cây nào còn.
+> hl b b
+V Fact hai: gỗ mục rất nhanh, nên chúng biến mất không phải vì hiếm.
+E So the bridges we see are a selected group. || Những cây cầu ta thấy là một nhóm đã bị lọc.
+> ch A D x
+> ch B y
+V Đáp án B là bẫy. Dozens nghe nhiều thật, nhưng có bao nhiêu cầu đá thì đoạn văn đâu có nói. Chữ prove ở đây mạnh quá.
+> ch B x
+> ch C g
+V Đáp án C chỉ nói may give a misleading picture. Khiêm tốn, và vừa đúng với các facts.
 
 ## Recap in English
 N **1.** Could the evidence survive?

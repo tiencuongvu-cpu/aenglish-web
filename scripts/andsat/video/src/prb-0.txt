@@ -1,0 +1,92 @@
+@id prb-0
+@sk PRB
+@sec M
+@lv 1000
+@t Xác suất và bảng hai chiều
+@d Xác suất là phần trên tổng, và chữ given cho biết tổng là nhóm nào.
+
+## Part over total
+N A bag has 3 red, 5 blue, and 2 green marbles.
+V Probability là xác suất: khả năng một việc xảy ra. Cách tính là số cái mình muốn, chia cho tổng số.
+M $P(\text{blue}) = \dfrac{5}{10} = \dfrac{1}{2}$
+E Five blue marbles, out of ten marbles in all. || 5 viên xanh trên tổng 10 viên.
+V Lỗi hay gặp là lấy năm chia cho năm viên còn lại. Không phải, mẫu số là tổng tất cả.
+R The bottom number is the whole group. || Mẫu số là cả nhóm.
+? What is the probability of choosing a red marble?
+- $\dfrac{3}{7}$ || 7 là số viên không đỏ. Mẫu số phải là tổng, 10. || Seven is the number that are not red. The total is 10.
++ $\dfrac{3}{10}$ || Đúng: 3 viên đỏ trên 10 viên. || Correct: 3 red marbles out of 10.
+- $\dfrac{1}{3}$ || Có ba màu, nhưng số viên mỗi màu không bằng nhau. || There are three colors, but not the same number of each.
+
+## Read a two-way table
+T
+ | Bus | Walk | Total
+Grade 9 | 30 | 20 | 50
+Grade 10 | 24 | {t:26} | {u:50}
+Total | 54 | 46 | {w:100}
+V Trên SAT, xác suất gần như luôn đi với bảng hai chiều, two-way table. Mỗi ô là một nhóm thuộc cả hàng lẫn cột.
+> hl t y
+V Ô này là hai mươi sáu bạn lớp mười đi bộ.
+V Chọn một bạn bất kỳ trong cả trường: xác suất là lớp mười và đi bộ bằng bao nhiêu?
+> hl w b
+M $\dfrac{26}{100}$
+V Chọn trong tất cả, nên mẫu số là một trăm.
+E From all the students. So the total is one hundred. || Chọn từ tất cả, nên tổng là 100.
+?sat 1 E
+T How students get to school
+R | Bus | Walk | Total
+R Grade 9 | 30 | 20 | 50
+R Grade 10 | 24 | 26 | 50
+R Total | 54 | 46 | 100
+Q If one of the 100 students is selected at random, what is the probability that the student is in grade 9 and takes the bus?
+- $\dfrac{30}{54}$ || Mẫu số này chỉ là các bạn đi xe buýt. || This total counts only the students who take the bus.
+- $\dfrac{54}{100}$ || Đây là mọi bạn đi xe buýt, cả hai lớp. || This counts bus riders from both grades.
+- $\dfrac{30}{50}$ || Mẫu số này chỉ là lớp 9. || This total counts only grade 9.
++ $\dfrac{30}{100}$
+X Ô lớp 9 và xe buýt: 30. Chọn trong cả 100 bạn: $\dfrac{30}{100}$. || The grade 9 bus cell is 30, and the student is chosen from all 100: $\dfrac{30}{100}$.
+K "One of the 100 students": mẫu số là 100.
+
+V Hàng grade nine, cột bus: ba mươi.
+V Chọn từ đâu? One of the one hundred students. Vậy mẫu số là một trăm.
+> ch A C x
+V A với C có tử số đúng mà mẫu số sai.
+> ch B x
+> ch D g
+
+## The word "given"
+N **Given that** the student is in grade 10, …
+V Giờ tới chữ quan trọng nhất: given. Nó nghĩa là biết rằng.
+V Biết bạn đó học lớp mười rồi, thì mình chỉ nhìn hàng lớp mười thôi.
+E Given tells you which group to look at. || "Given" cho biết nhìn vào nhóm nào.
+M $\dfrac{26}{50}$
+V Mẫu số bây giờ là năm mươi, không còn là một trăm.
+R The group after "given" is the new total. || Nhóm đứng sau "given" là tổng mới.
+?sat 2 M
+T Plants in a greenhouse
+R | In flower | Not in flower | Total
+R Roses | 18 | 12 | 30
+R Lilies | 27 | 23 | 50
+R Total | 45 | 35 | 80
+Q One plant is selected at random from the greenhouse. What is the probability that the plant is a rose, given that it is in flower?
+- $\dfrac{18}{30}$ || Đây là "đang nở hoa, biết rằng là hoa hồng". Ngược rồi. || This is the probability that a rose is in flower. The condition is reversed.
++ $\dfrac{18}{45}$
+- $\dfrac{18}{80}$ || Mẫu số này là mọi cây, bỏ qua chữ given. || This uses every plant and ignores the word "given."
+- $\dfrac{30}{80}$ || Đây là xác suất chọn được hoa hồng nói chung. || This is the probability of choosing any rose.
+X Given that it is in flower: chỉ nhìn cột In flower, tổng 45. || "Given that it is in flower" limits the group to the In flower column, 45 plants.
+X Trong 45 cây đó có 18 cây hoa hồng: $\dfrac{18}{45}$. || Of those 45 plants, 18 are roses: $\dfrac{18}{45}$.
+K Sau chữ given là nhóm nào?
+
+V Sau given là it is in flower, tức là đang nở hoa. Nhìn cột đó thôi.
+E Forty-five plants are in flower. Eighteen of them are roses. || 45 cây đang nở hoa, trong đó 18 cây là hoa hồng.
+> ch A x
+V A lấy mẫu số là ba mươi, tức là nhóm hoa hồng. Ngược điều kiện rồi.
+> ch C D x
+> ch B g
+
+## Recap in English
+N **1.** Part over total.
+E One. Part over total. || Phần trên tổng.
+N **2.** "Given" changes the total.
+E Two. The word given changes the total. || Chữ "given" đổi tổng.
+N **3.** Point to the row or column first.
+E Three. Point to the row or the column first. || Chỉ vào hàng hoặc cột trước.
+V Tìm mẫu số trước, tử số sau. Làm theo thứ tự đó là hiếm khi sai.

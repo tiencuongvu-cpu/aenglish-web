@@ -1,7 +1,7 @@
 @id wic-1
 @sk WIC
 @sec R
-@lv 1600
+@lv 1400
 @t Words in Context: đoán từ trước, xem đáp án sau
 @d Tìm manh mối, cân độ mạnh của từ và nhận ra nghĩa thứ hai.
 
@@ -11,10 +11,10 @@ V Nhìn qua thì dạng này giống như đang kiểm tra vocabulary. Nhưng th
 E Cover the choices, and predict your own word first. || Che đáp án, tự đoán từ của mình trước.
 > hl a y
 V Far from hostile nghĩa là không hề hostile chút nào. Rồi tới in fact, tức là nhấn mạnh thêm đúng cái ý đó.
-? Từ bạn tự đoán nên mang nghĩa nào?
-- Lạnh nhạt || Lạnh nhạt vẫn nghiêng về phía chê, chưa khớp với "không hề thù địch, thậm chí".
-+ Khen ngợi || Đúng chiều: không thù địch, thậm chí còn khen.
-- Do dự || Không có dấu hiệu nào về sự lưỡng lự.
+? What should the missing word mean?
+- cold and distant || Lạnh nhạt vẫn nghiêng về phía chê, chưa khớp với "không hề thù địch, thậm chí". || Coldness still leans toward criticism, so it does not fit "far from hostile, even."
++ full of praise || Đúng chiều: không thù địch, thậm chí còn khen. || Right direction: not hostile, and even admiring.
+- unsure || Không có dấu hiệu nào về sự lưỡng lự. || Nothing in the sentence suggests doubt.
 
 V Chỉ cần đoán được từ này mang nghĩa positive, bạn đã loại được hai, ba đáp án rồi.
 R The clue is always in the text, never in your feeling. || Manh mối luôn nằm trong đoạn văn, không nằm trong cảm giác.
@@ -30,11 +30,11 @@ E Find the signal word, then decide: same direction or opposite direction? || T�
 V Câu hard sẽ đặt hai cái signal ngược chiều sát nhau. Thử một câu nhé.
 ?sat 1 H
 P Last spring a state committee published its review of the water agency. The committee's report is {a:hardly the sweeping condemnation} that newspapers {b:claimed} it to be. {c:Its criticisms are few, and nearly every one is followed by an acknowledgment of what the agency did well.} The tone, on the whole, is ______
-- scathing. || Scathing là chê gay gắt, chính là điều mà báo chí nói sai.
-- indifferent. || Báo cáo có khen có chê, tức là có quan tâm, không hề thờ ơ.
+- scathing. || Scathing là chê gay gắt, chính là điều mà báo chí nói sai. || "Scathing" means harshly critical, which is exactly what the press got wrong.
+- indifferent. || Báo cáo có khen có chê, tức là có quan tâm, không hề thờ ơ. || The report both criticizes and gives credit, so its author clearly cares.
 + measured.
-- celebratory. || Vẫn còn lời phê bình, dù ít, nên không thể là ăn mừng.
-X Báo cáo không phải lời lên án toàn diện; phê bình ít và luôn kèm lời ghi nhận. Giọng điệu đó là measured: chừng mực, cân nhắc.
+- celebratory. || Vẫn còn lời phê bình, dù ít, nên không thể là ăn mừng. || It still contains criticism, even if only a little, so it is not a celebration.
+X Báo cáo không phải lời lên án toàn diện; phê bình ít và luôn kèm lời ghi nhận. Giọng điệu đó là measured: chừng mực, cân nhắc. || The report is not a sweeping attack. Its few criticisms always come with credit, and that balanced tone is "measured."
 K hardly lật ngược sweeping condemnation. Rồi câu sau cho biết cụ thể: có chê, có khen.
 
 > hl a y
@@ -67,11 +67,11 @@ L admire → praise → **worship**
 V Bước cuối là cân cái strength. Hai đáp án có thể cùng direction, nhưng một cái mạnh quá mức.
 ?sat 2 X
 P Because the only surviving copies of the poem were made two centuries after it was composed, {a:and because the copyists are known to have altered other works}, scholars treat the wording of the text as {b:______: they cite it, but seldom without a warning.}
-- fraudulent || Quá mạnh. Fraudulent là giả mạo, nhưng các học giả vẫn trích dẫn nó.
-- definitive || Ngược chiều. Nếu coi là bản chuẩn thì đâu cần cảnh báo.
-- obscure || Obscure là khó hiểu hoặc ít người biết. Đoạn văn nói về độ tin cậy, không nói về độ khó.
+- fraudulent || Quá mạnh. Fraudulent là giả mạo, nhưng các học giả vẫn trích dẫn nó. || Too strong. "Fraudulent" means fake, yet scholars still cite the text.
+- definitive || Ngược chiều. Nếu coi là bản chuẩn thì đâu cần cảnh báo. || The opposite direction. A definitive text would need no warning.
+- obscure || Obscure là khó hiểu hoặc ít người biết. Đoạn văn nói về độ tin cậy, không nói về độ khó. || "Obscure" means hard to understand or little known. The text is about reliability, not difficulty.
 + provisional
-X Học giả vẫn dùng văn bản nhưng luôn kèm cảnh báo, nên họ coi câu chữ là tạm chấp nhận: provisional.
+X Học giả vẫn dùng văn bản nhưng luôn kèm cảnh báo, nên họ coi câu chữ là tạm chấp nhận: provisional. || Scholars use the text but always add a warning, so they accept its wording only for now: it is provisional.
 K Phần sau dấu hai chấm có hai nửa: vẫn trích dẫn, nhưng kèm cảnh báo. Từ đúng phải chứa cả hai.
 
 > hl b y

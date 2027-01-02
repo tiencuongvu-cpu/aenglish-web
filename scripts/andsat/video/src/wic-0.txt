@@ -1,0 +1,79 @@
+@id wic-0
+@sk WIC
+@sec R
+@lv 1000
+@t Tìm từ bằng manh mối trong câu
+@d Dạng này hỏi gì, manh mối nằm ở đâu và ba bước để chọn từ.
+
+## Dạng này hỏi gì?
+P The path up the hill is {a:steep and covered with loose stones}, so most visitors find the climb ______
+V Đây là dạng Words in Context. Đề cho một đoạn ngắn, bỏ trống một từ, và bạn chọn từ hợp nhất.
+V Khoan nghĩ tới nghĩa của bốn đáp án. Việc đầu tiên là tìm clue, tức là manh mối.
+E A clue is the part of the text that tells you the meaning of the blank. || Manh mối là phần cho biết nghĩa của chỗ trống.
+> hl a y
+V Ở đây đường thì steep, tức là dốc, lại đầy đá rời. Vậy leo lên đó thế nào?
+? Which word of your own fits the blank?
++ hard || Đúng. Dốc và nhiều đá thì leo khó. Trên đáp án có thể là difficult hoặc challenging. || Correct. Steep and stony means hard to climb. The choices might say "difficult" or "challenging."
+- beautiful || Có thể đường rất đẹp, nhưng câu này không nói gì về cảnh đẹp. || The path may be beautiful, but nothing in the sentence says so.
+- short || Câu không cho biết đường dài hay ngắn. || The sentence does not tell us how long the path is.
+
+V Bạn vừa làm đúng cách rồi đó: tự đoán bằng tiếng Việt trước, rồi mới mở đáp án ra so.
+R Find the clue first, then choose the word. || Tìm manh mối trước, rồi mới chọn từ.
+
+## Ba bước
+N **1.** Tìm clue trong câu
+N **2.** Tự đoán một từ, tiếng Việt cũng được
+N **3.** Thử từng đáp án, loại từ không khớp clue
+V Ba bước thôi. Tìm clue, tự đoán một từ, rồi thử từng đáp án.
+V Nếu gặp đáp án mà bạn không biết nghĩa thì sao? Đừng loại nó. Cứ xét ba từ kia trước.
+?sat 1 E
+P The town library was once nearly empty on weekday mornings. Since it began offering free computer classes, {a:however, every chair is taken by nine o'clock}, and the building has become one of the most ______ places in town.
+- distant || Distant là xa xôi. Đoạn văn không nói gì về khoảng cách. || The text says nothing about distance.
+- silent || Silent là im lặng. Đông người như vậy thì khó mà im lặng. || With so many people, the building is not likely to be silent.
++ popular
+- expensive || Lớp học miễn phí, và đoạn văn không nhắc tới giá cả. || The classes are free, and the text never mentions prices.
+X Trước đây gần như trống, bây giờ chín giờ đã kín ghế: nơi này được nhiều người tìm đến, tức là popular. || It was nearly empty before, and now every chair is taken by nine. Many people come, so the place is popular.
+K Chữ however báo rằng bây giờ trái ngược với ngày trước.
+
+> hl a y
+V Clue nằm ở đây: chín giờ là hết ghế. Nghĩa là rất đông người tới.
+E So we need a word that means many people like it. || Cần một từ nghĩa là được nhiều người thích.
+> ch A B D x
+> ch C g
+V Popular là được nhiều người ưa chuộng. Ba từ còn lại không có clue nào đỡ cho nó hết.
+
+## Từ nối chỉ đường
+L **because, so, and** → cùng chiều
+L **but, although, however** → ngược chiều
+V Trong câu hay có một từ nhỏ chỉ đường cho bạn. Because, so, and thì hai vế cùng chiều. But, although, however thì hai vế ngược chiều nhau.
+E Although he is shy, he speaks with confidence on stage. || Dù nhút nhát, lên sân khấu anh ấy nói rất tự tin.
+V Nhút nhát với tự tin là ngược nhau, nên người ta mới dùng although.
+?sat 2 M
+P Critics expected the young architect's first building to be showy. {b:Instead}, it turned out to be quite ______: {a:its walls are plain brick, its windows are ordinary, and nothing about it calls for attention.}
+- costly || Gạch trơn và cửa sổ bình thường không cho biết tòa nhà đắt hay rẻ. || Plain brick and ordinary windows do not tell us what the building cost.
++ modest
+- dramatic || Dramatic là gây ấn tượng mạnh, gần nghĩa với showy. Chữ Instead báo là phải ngược lại. || "Dramatic" is close to "showy," and "Instead" tells us to expect the opposite.
+- fragile || Fragile là dễ vỡ. Đoạn văn không nói tòa nhà yếu. || Nothing suggests that the building is weak.
+X Instead báo nghĩa ngược với showy (phô trương). Sau dấu hai chấm: gạch trơn, cửa sổ bình thường, không có gì gây chú ý. Từ đúng là modest, giản dị. || "Instead" signals the opposite of "showy." The details after the colon, plain brick and ordinary windows, describe something modest.
+K Có hai manh mối: chữ Instead và phần sau dấu hai chấm.
+
+> hl b r
+V Clue một là instead, tức là trái với dự đoán. Người ta đoán showy, phô trương, vậy thực tế là không phô trương.
+> hl a g
+V Clue hai nằm sau dấu hai chấm: gạch trơn, cửa sổ bình thường.
+E Plain, ordinary, nothing that calls for attention. || Trơn, bình thường, không có gì gây chú ý.
+> ch C x
+V Dramatic cùng chiều với showy, nên bị loại.
+> ch A D x
+V Costly với fragile thì nghe có thể đúng ngoài đời, nhưng trong đoạn không có chữ nào nói vậy.
+> ch B g
+V Modest vừa là khiêm tốn, vừa là giản dị. Khớp cả hai clue.
+
+## Recap in English
+N **1.** Find the clue.
+E One. Find the clue. || Tìm manh mối.
+N **2.** Say your own word.
+E Two. Say your own word. || Tự nói ra một từ.
+N **3.** Test every choice.
+E Three. Test every choice against the clue. || Thử từng đáp án với manh mối.
+V Từ nào mới gặp trong bài thì ghi vào sổ cả câu nhé, đừng chỉ ghi mỗi từ.

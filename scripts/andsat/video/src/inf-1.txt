@@ -1,7 +1,7 @@
 @id inf-1
 @sk INF
 @sec R
-@lv 1600
+@lv 1400
 @t Inferences: kết luận khiêm tốn nhất thường thắng
 @d Cách dùng hết mọi dữ kiện và loại đáp án nghe hợp lý mà đi quá xa.
 
@@ -28,10 +28,10 @@ V Ba. Đảo bên cạnh nóng y chang, nhưng không có gulls, tức là mòng
 
 ##+ Step 2: Find the fact that does not fit
 V Bước hai. Tìm cái fact chống lại old hypothesis. Nó hay đứng sau but, yet hoặc however.
-? Dữ kiện nào làm giả thuyết "vì nóng" sụp đổ?
-- Chỉ dữ kiện 2 || Dữ kiện 2 đúng là chống lại, nhưng dữ kiện 3 cũng vậy: nóng y hệt mà thằn lằn vẫn ra.
-- Chỉ dữ kiện 3 || Dữ kiện 3 chống lại, nhưng dữ kiện 2 cũng vậy: trời mát mà vẫn tránh.
-+ Cả 2 và 3 || Mát mà vẫn tránh, nóng mà vẫn ra. Nhiệt độ không khớp ở cả hai phía.
+? Which fact defeats the explanation "because of the heat"?
+- Fact 2 only || Dữ kiện 2 đúng là chống lại, nhưng dữ kiện 3 cũng vậy: nóng y hệt mà thằn lằn vẫn ra. || Fact 2 does, but so does fact 3: in the same heat, the lizards still came out.
+- Fact 3 only || Dữ kiện 3 chống lại, nhưng dữ kiện 2 cũng vậy: trời mát mà vẫn tránh. || Fact 3 does, but so does fact 2: on cool days, the lizards still stayed away.
++ Both fact 2 and fact 3 || Mát mà vẫn tránh, nóng mà vẫn ra. Nhiệt độ không khớp ở cả hai phía. || They stayed away when it was cool and came out when it was hot. Heat fails on both sides.
 
 E Cool, and they stay away. Hot, and they come out. So heat is not the reason. || Mát mà vẫn tránh, nóng mà vẫn ra. Vậy nóng không phải lý do.
 V Vậy cái gì thay đổi cùng với behavior của lizard? Có gulls thì tránh, không có gulls thì ra.
@@ -55,11 +55,11 @@ V Tới lượt bạn. Nhớ đánh số facts và tìm fact lạ trước khi m
 ?sat 1 H
 P {a:Ledgers from a medieval port record that imports of pepper fell sharply in the 1340s.} {b:Yet recipes written in the town during that decade call for pepper as often as earlier recipes did,} {c:and the price of pepper in the town's markets did not rise.} {d:The ledgers, however, list only goods on which a tax was paid.} It is therefore possible that ______
 Q Which choice most logically completes the text?
-- cooks in the town largely stopped using pepper during the 1340s. || Trái với dữ kiện 2: công thức nấu ăn vẫn dùng pepper nhiều như trước.
-- pepper became too expensive for most of the town's residents. || Trái với dữ kiện 3: giá không tăng.
+- cooks in the town largely stopped using pepper during the 1340s. || Trái với dữ kiện 2: công thức nấu ăn vẫn dùng pepper nhiều như trước. || This goes against fact 2: recipes used as much pepper as before.
+- pepper became too expensive for most of the town's residents. || Trái với dữ kiện 3: giá không tăng. || This goes against fact 3: the price did not rise.
 + some of the pepper that reached the town in the 1340s was never recorded in the ledgers.
-- the recipes were copied from books written long before the 1340s. || Đoạn văn nói rõ công thức được viết trong chính thập niên đó.
-X Sổ ghi nhập khẩu giảm, nhưng nhu cầu và giá không đổi. Dữ kiện cuối cho biết sổ chỉ ghi hàng đã nộp thuế, nên có thể một phần pepper không được ghi.
+- the recipes were copied from books written long before the 1340s. || Đoạn văn nói rõ công thức được viết trong chính thập niên đó. || The text says that the recipes were written in that same decade.
+X Sổ ghi nhập khẩu giảm, nhưng nhu cầu và giá không đổi. Dữ kiện cuối cho biết sổ chỉ ghi hàng đã nộp thuế, nên có thể một phần pepper không được ghi. || Recorded imports fell, but use and price did not. The last fact says that the records list only taxed goods, so some pepper may have gone unrecorded.
 K Hỏi: vì sao tác giả nhắc tới chuyện thuế ở câu cuối? Đáp án đúng phải dùng tới nó.
 
 > hl a b
@@ -78,11 +78,11 @@ V Câu cuối khó hơn hẳn. Sẽ có một runner-up rất hấp dẫn. Đi t
 ?sat 2 X
 P {a:When researchers halved the nectar in a patch of artificial flowers, bumblebees that had foraged there for a week kept visiting at nearly their earlier rate,} {b:whereas bees new to the patch soon left for other patches.} {c:Both groups had equal access to richer patches close by,} {d:and earlier tests showed that the experienced bees could detect the reduced reward just as well as the new bees could.} The experienced bees' persistence therefore most likely reflects ______
 Q Which choice most logically completes the text?
-- a general tendency of bumblebees to remain loyal to any patch they find. || Đây là đáp án á quân. Nhưng những con ong mới cũng tìm thấy bãi này mà vẫn bỏ đi, nên không thể nói ong nói chung đều trung thành.
-- an inability to tell that the reward had become smaller. || Trái với dữ kiện 4: ong cũ nhận ra phần thưởng giảm không kém ong mới.
-- the absence of better sources of nectar within reach. || Trái với dữ kiện 3: cả hai nhóm đều tới được những bãi giàu mật hơn.
+- a general tendency of bumblebees to remain loyal to any patch they find. || Đây là đáp án á quân. Nhưng những con ong mới cũng tìm thấy bãi này mà vẫn bỏ đi, nên không thể nói ong nói chung đều trung thành. || The second-best choice. But the new bees also found this patch and left it, so bumblebees in general are not loyal.
+- an inability to tell that the reward had become smaller. || Trái với dữ kiện 4: ong cũ nhận ra phần thưởng giảm không kém ong mới. || This goes against fact 4: the old bees noticed the smaller reward as well as the new bees did.
+- the absence of better sources of nectar within reach. || Trái với dữ kiện 3: cả hai nhóm đều tới được những bãi giàu mật hơn. || This goes against fact 3: both groups could reach richer patches.
 + an effect of their earlier experience at the patch.
-X Hai nhóm ong giống nhau về khả năng nhận biết và về lựa chọn xung quanh. Điểm khác duy nhất đoạn văn nêu ra là kinh nghiệm một tuần tại bãi hoa.
+X Hai nhóm ong giống nhau về khả năng nhận biết và về lựa chọn xung quanh. Điểm khác duy nhất đoạn văn nêu ra là kinh nghiệm một tuần tại bãi hoa. || The two groups were equally able to notice the change and had the same choices nearby. The only difference the text gives is a week of experience at the patch.
 K Lập bảng hai nhóm: giống nhau ở đâu, khác nhau ở đâu. Kết luận nằm ở điểm khác.
 
 E Two groups are compared. What is the same, and what is different? || Có hai nhóm được so sánh. Giống nhau ở đâu, khác nhau ở đâu?

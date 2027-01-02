@@ -1,0 +1,89 @@
+@id tsp-0
+@sk TSP
+@sec R
+@lv 1000
+@t Main purpose và function là gì?
+@d Hiểu hai kiểu câu hỏi và dùng động từ để gọi tên việc mà câu văn làm.
+
+## Hai kiểu câu hỏi
+N **Main purpose**: cả đoạn viết ra để làm gì?
+N **Function**: một câu có mặt để làm gì?
+V Dạng này có hai kiểu câu hỏi. Main purpose là mục đích của cả đoạn. Function là nhiệm vụ của một câu trong đoạn.
+E Both questions ask why, not what. || Cả hai đều hỏi để làm gì, không hỏi nội dung là gì.
+V Cho dễ hiểu nhé. Mẹ nói: ngoài trời đang mưa đó con. Nội dung là trời mưa. Nhưng mục đích là nhắc con mang áo mưa.
+V Đề thi hỏi đúng chỗ đó: người viết nói câu này để làm gì?
+R Ask why the author wrote it. || Hỏi xem tác giả viết ra để làm gì.
+
+## Học vài động từ
+T
+Verb | Nghĩa
+describe | mô tả
+explain | giải thích
+give an example | đưa ví dụ
+compare | so sánh
+argue | đưa ra ý kiến
+V Đáp án của dạng này luôn mở đầu bằng một động từ. Bạn chỉ cần thuộc năm động từ này là đọc được phần lớn đáp án.
+P {a:Some birds use tools.} {b:The New Caledonian crow, for instance, bends twigs into hooks to pull insects out of wood.}
+> hl a b
+V Câu đầu là một ý chung: vài loài chim biết dùng dụng cụ.
+> hl b y
+? What does the second sentence do?
+- It gives an opposite opinion. || Câu hai cùng chiều với câu một, không phản đối gì cả. || The second sentence agrees with the first one.
++ It gives an example. || Đúng. Chữ for instance nghĩa là ví dụ như. || Correct. "For instance" introduces an example.
+- It compares two kinds of birds. || Chỉ có một loài được nhắc tới. || Only one kind of bird is named.
+
+V Chữ for instance nói thẳng ra luôn: đây là một ví dụ cho ý ở câu đầu.
+
+## Main purpose
+N Which choice best states the **main purpose** of the text?
+V Giờ tới câu main purpose. Đọc hết đoạn, rồi tự nói một câu: tác giả viết đoạn này để làm gì.
+?sat 1 E
+P {a:Seahorses are poor swimmers, and a strong current can carry them away.} {b:To stay in place, a seahorse wraps its tail around a blade of sea grass and holds on.} The tail is square rather than round, which gives it a firm grip.
+Q Which choice best states the main purpose of the text?
+- To compare seahorses with faster swimmers || Không có loài nào khác được đem ra so sánh. || No other animal is used for comparison.
+- To argue that sea grass should be protected || Đoạn văn không kêu gọi bảo vệ gì cả. || The text does not call for protecting anything.
+- To describe where seahorses can be found || Đoạn văn không nói seahorse sống ở vùng nào. || The text does not say where seahorses live.
++ To explain how seahorses keep from being carried away
+X Câu 1 nêu khó khăn: bơi kém, dễ bị cuốn đi. Câu 2 và 3 cho biết seahorse giữ mình lại bằng cách nào. Mục đích là giải thích cách đó. || Sentence 1 gives a problem: seahorses are easily carried away. Sentences 2 and 3 show how they hold on. The purpose is to explain how.
+K Nối ba câu lại: khó khăn gì, giải quyết thế nào.
+
+> hl a r
+V Câu đầu nêu một problem: seahorse, tức là cá ngựa, bơi kém nên dễ bị nước cuốn đi.
+> hl b g
+V Câu hai cho solution: nó quấn đuôi vào cỏ biển để giữ mình lại.
+E Problem, then solution. The text explains how they stay in place. || Khó khăn rồi cách giải quyết: đoạn văn giải thích cách chúng đứng yên.
+> ch A B C x
+V Ba đáp án kia nhắc tới mấy việc mà đoạn văn không hề làm: so sánh, kêu gọi, hay chỉ nơi sống.
+> ch D g
+
+## Function của một câu
+N câu trước → **câu được hỏi** → câu sau
+V Câu function thì đọc câu ngay trước và câu ngay sau, rồi xem nó nối hai câu đó thế nào.
+?sat 2 M
+P In 1930 the village of Torvik had no road to the outside world, and its harbor froze every winter. {a:A letter mailed in December might not arrive until April.} {b:When the railway finally came in 1938, villagers said it felt as if they had moved to a new country.}
+Q Which choice best states the function of the second sentence in the text as a whole?
+- It explains why the railway was built in 1938. || Câu hai không nói gì về lý do xây đường sắt. || The second sentence says nothing about why the railway was built.
++ It gives an example of how cut off the village was.
+- It describes how villagers felt about the railway. || Đó là việc của câu thứ ba. || That is the job of the third sentence.
+- It suggests that few villagers could read or write. || Đoạn văn không nói gì về chuyện biết chữ. || The text says nothing about reading or writing.
+X Câu 1: làng không có đường, cảng đóng băng. Câu 2: thư gửi tháng mười hai tới tháng tư mới đến. Đó là một ví dụ cho thấy làng bị cô lập thế nào. || The village had no road and a frozen harbor. A letter that takes until April is an example of how cut off it was.
+K Đọc câu một trước. Câu hai cho thấy rõ hơn điều gì ở câu một?
+
+V Câu một nói làng không có đường ra ngoài, mùa đông thì cảng đóng băng.
+> hl a y
+V Câu hai kể chuyện lá thư đi mất bốn tháng. Kể ra để bạn thấy làng này bị cô lập tới mức nào.
+E The letter is an example of how cut off the village was. || Lá thư là ví dụ cho sự cô lập của làng.
+> ch C x
+> hl b r
+V Đáp án C tả đúng câu thứ ba. Nội dung thì có thật, nhưng đề hỏi câu thứ hai.
+> ch A D x
+> ch B g
+
+## Recap in English
+N **1.** Ask why, not what.
+E One. Ask why, not what. || Hỏi để làm gì, không hỏi nói gì.
+N **2.** Say it with a verb.
+E Two. Say it with a verb. Describe, explain, compare. || Gọi tên bằng một động từ.
+N **3.** Read the sentences around it.
+E Three. Read the sentences around it. || Đọc các câu xung quanh.
+V Mỗi ngày lấy một đoạn ngắn, gắn cho từng câu một động từ. Một tuần là quen liền.

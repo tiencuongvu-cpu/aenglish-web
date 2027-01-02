@@ -1,7 +1,7 @@
 @id cir-1
 @sk CIR
 @sec M
-@lv 1600
+@lv 1400
 @t Circles: tâm, tiếp tuyến và quạt tròn ở mức khó
 @d Hoàn thành bình phương không sai dấu, tìm tiếp tuyến và tính quạt không cần góc.
 
@@ -17,10 +17,10 @@ V Standard form cho bạn hai thứ: center là điểm h, k, và radius là r.
 E The center is h, k, and the radius is r. || Tâm là (h, k), bán kính là r.
 M[a] $(x - 3)^2 + (y + 4)^2 = 36$
 > show c
-? Tâm và bán kính của đường tròn này là gì?
-- Tâm $(3, 4)$, bán kính $6$ || $y + 4$ là $y - (-4)$, nên tung độ tâm là $-4$.
-- Tâm $(-3, 4)$, bán kính $36$ || Dấu bị đảo cả hai, và $36$ là $r^2$ chứ không phải $r$.
-+ Tâm $(3, -4)$, bán kính $6$ || Đúng: đổi dấu số trong ngoặc, lấy căn vế phải.
+? What are the center and the radius of this circle?
+- Center $(3, 4)$, radius $6$ || $y + 4$ là $y - (-4)$, nên tung độ tâm là $-4$. || $y + 4$ is $y - (-4)$, so the y-coordinate of the center is $-4$.
+- Center $(-3, 4)$, radius $36$ || Dấu bị đảo cả hai, và $36$ là $r^2$ chứ không phải $r$. || Both signs are reversed, and $36$ is $r^2$, not $r$.
++ Center $(3, -4)$, radius $6$ || Đúng: đổi dấu số trong ngoặc, lấy căn vế phải. || Correct: change the signs in the parentheses and take the square root of the right side.
 
 > show o
 V Trong ngoặc là trừ ba, thì center có x bằng dương ba. Trong ngoặc là cộng bốn, thì y bằng âm bốn.
@@ -42,12 +42,12 @@ E Center three, negative four. Radius six. || Tâm (3, −4), bán kính 6: chí
 R Take half, square it, add it to both sides. || Lấy một nửa, bình phương, cộng vào cả hai vế.
 ?sat 1 H
 Q In the xy-plane, the graph of $2x^2 + 2y^2 - 12x + 20y = 4$ is a circle. What is the radius of the circle?
-- $36$ || Đây là $r^2$. Còn phải lấy căn.
+- $36$ || Đây là $r^2$. Còn phải lấy căn. || This is $r^2$. You still need the square root.
 + $6$
-- $\sqrt{38}$ || Bạn chia vế trái cho 2 nhưng quên chia số 4 ở vế phải.
-- $12$ || Đây là đường kính.
-X Chia mọi số hạng cho $2$: $x^2 + y^2 - 6x + 10y = 2$.
-X Cộng $9$ và $25$ vào hai vế: $(x - 3)^2 + (y + 5)^2 = 2 + 9 + 25 = 36$.
+- $\sqrt{38}$ || Bạn chia vế trái cho 2 nhưng quên chia số 4 ở vế phải. || You divided the left side by 2 but not the 4 on the right.
+- $12$ || Đây là đường kính. || This is the diameter.
+X Chia mọi số hạng cho $2$: $x^2 + y^2 - 6x + 10y = 2$. || Divide every term by $2$: $x^2 + y^2 - 6x + 10y = 2$.
+X Cộng $9$ và $25$ vào hai vế: $(x - 3)^2 + (y + 5)^2 = 2 + 9 + 25 = 36$. || Add $9$ and $25$ to both sides: $(x - 3)^2 + (y + 5)^2 = 2 + 9 + 25 = 36$.
 X $r = \sqrt{36} = 6$.
 K Hệ số của $x^2$ phải là 1 trước khi lấy một nửa.
 D Gõ nguyên phương trình vào máy, đọc hai điểm trái và phải của đường tròn, lấy khoảng cách chia đôi.
@@ -85,12 +85,12 @@ V Câu tiếp theo dùng đúng hình này, và hỏi cái điểm có dấu h�
 ?sat 2 X
 Q In the xy-plane, line $\ell$ is tangent to the circle $(x - 2)^2 + (y - 1)^2 = 25$ at the point $(5, 5)$. What is the y-coordinate of the y-intercept of line $\ell$?
 + $\dfrac{35}{4}$
-- $\dfrac{35}{3}$ || Bạn đổi dấu mà quên nghịch đảo: dùng độ dốc $-\frac{4}{3}$.
-- $-\dfrac{5}{3}$ || Bạn dùng độ dốc của bán kính, $\frac{4}{3}$.
-- $\dfrac{5}{4}$ || Bạn nghịch đảo mà quên đổi dấu: dùng độ dốc $\frac{3}{4}$.
-X Độ dốc bán kính: $\dfrac{5 - 1}{5 - 2} = \dfrac{4}{3}$.
-X Độ dốc tiếp tuyến: $-\dfrac{3}{4}$.
-X $y - 5 = -\dfrac{3}{4}(x - 5)$. Cho $x = 0$: $y = 5 + \dfrac{15}{4} = \dfrac{35}{4}$.
+- $\dfrac{35}{3}$ || Bạn đổi dấu mà quên nghịch đảo: dùng độ dốc $-\frac{4}{3}$. || You changed the sign but did not take the reciprocal: slope $-\frac{4}{3}$.
+- $-\dfrac{5}{3}$ || Bạn dùng độ dốc của bán kính, $\frac{4}{3}$. || You used the slope of the radius, $\frac{4}{3}$.
+- $\dfrac{5}{4}$ || Bạn nghịch đảo mà quên đổi dấu: dùng độ dốc $\frac{3}{4}$. || You took the reciprocal but did not change the sign: slope $\frac{3}{4}$.
+X Độ dốc bán kính: $\dfrac{5 - 1}{5 - 2} = \dfrac{4}{3}$. || The slope of the radius is $\dfrac{5 - 1}{5 - 2} = \dfrac{4}{3}$.
+X Độ dốc tiếp tuyến: $-\dfrac{3}{4}$. || The slope of the tangent line is $-\dfrac{3}{4}$.
+X $y - 5 = -\dfrac{3}{4}(x - 5)$. Cho $x = 0$: $y = 5 + \dfrac{15}{4} = \dfrac{35}{4}$. || Let $x = 0$: $y = 5 + \dfrac{15}{4} = \dfrac{35}{4}$.
 K Thấy tangent thì vẽ bán kính tới tiếp điểm. Góc vuông làm nốt phần còn lại.
 D Vẽ đường tròn và đường thẳng vừa tìm được: nó phải chạm đường tròn tại đúng một điểm.
 
@@ -130,12 +130,12 @@ E The sector area is one half times radius times arc length. || Diện tích qu�
 V Giống hệt diện tích tam giác: một nửa đáy nhân chiều cao. Công thức này bỏ hẳn bước tìm góc.
 ?sat 3 X
 Q In a circle with center $O$ and radius $12$, arc $AB$ has length $10\pi$. What is the area of the sector bounded by radii $OA$ and $OB$ and arc $AB$?
-- $120\pi$ || Quên nhân $\frac{1}{2}$.
-- $144\pi$ || Đây là diện tích cả hình tròn.
+- $120\pi$ || Quên nhân $\frac{1}{2}$. || You forgot to multiply by $\frac{1}{2}$.
+- $144\pi$ || Đây là diện tích cả hình tròn. || This is the area of the whole circle.
 + $60\pi$
-- $30\pi$ || Nhân $\frac{1}{4}$ thay vì $\frac{1}{2}$.
+- $30\pi$ || Nhân $\frac{1}{4}$ thay vì $\frac{1}{2}$. || You multiplied by $\frac{1}{4}$ instead of $\frac{1}{2}$.
 X $A = \dfrac{1}{2} \cdot r \cdot s = \dfrac{1}{2}(12)(10\pi) = 60\pi$.
-X Kiểm tra bằng tỉ lệ: cung chiếm $\dfrac{10\pi}{24\pi} = \dfrac{5}{12}$ đường tròn, và $\dfrac{5}{12} \cdot 144\pi = 60\pi$.
+X Kiểm tra bằng tỉ lệ: cung chiếm $\dfrac{10\pi}{24\pi} = \dfrac{5}{12}$ đường tròn, và $\dfrac{5}{12} \cdot 144\pi = 60\pi$. || Check with a fraction of the circle: the arc is $\dfrac{10\pi}{24\pi} = \dfrac{5}{12}$ of it, and $\dfrac{5}{12} \cdot 144\pi = 60\pi$.
 K Có cung và bán kính, cần diện tích: đi thẳng, không cần góc.
 
 M $A = \dfrac{1}{2}(12)(10\pi) = 60\pi$
@@ -155,4 +155,4 @@ N **2.** Draw the radius to the point of tangency.
 E Two. Draw the radius to the point of tangency. || Vẽ bán kính tới tiếp điểm.
 N **3.** An arc and a sector are the same fraction of the circle.
 E Three. An arc and a sector are the same fraction of the circle. || Cung và quạt chiếm cùng một phần của đường tròn.
-V Giờ bạn làm mười câu hard để giữ chắc bài này nhé.
+V Giờ bạn làm luôn mấy câu cùng dạng để giữ chắc bài này nhé.

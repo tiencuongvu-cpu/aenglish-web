@@ -16,10 +16,10 @@ L **Parallel**: cùng độ dốc
 L **Perpendicular**: tích hai độ dốc bằng $-1$
 E Parallel lines have equal slopes. || Song song: độ dốc bằng nhau.
 E For perpendicular lines, flip the slope and change the sign. || Vuông góc: nghịch đảo rồi đổi dấu.
-? Đường thẳng $4x + 6y = 9$ có độ dốc bao nhiêu?
-- $\dfrac{2}{3}$ || Quên dấu trừ: $m = -A/B$.
-+ $-\dfrac{2}{3}$ || Đúng: $-\frac{4}{6} = -\frac{2}{3}$.
-- $-\dfrac{3}{2}$ || Bạn lấy $-B/A$.
+? What is the slope of the line $4x + 6y = 9$?
+- $\dfrac{2}{3}$ || Quên dấu trừ: $m = -A/B$. || The negative sign is missing: $m = -A/B$.
++ $-\dfrac{2}{3}$ || Đúng: $-\frac{4}{6} = -\frac{2}{3}$. || Correct: $-\frac{4}{6} = -\frac{2}{3}$.
+- $-\dfrac{3}{2}$ || Bạn lấy $-B/A$. || You used $-B/A$.
 
 V Âm bốn phần sáu, rút gọn thành âm hai phần ba.
 
@@ -40,12 +40,12 @@ V Đề hỏi x-intercept, tức là điểm mà đường thẳng cắt trục 
 R At the x-intercept, y is zero. At the y-intercept, x is zero. || Cắt trục x thì y bằng 0. Cắt trục y thì x bằng 0.
 ?sat 1 H
 Q Line $p$ has equation $5x - 2y = 8$. Line $q$ is perpendicular to line $p$ and passes through the point $(10, 1)$. What is the x-coordinate of the x-intercept of line $q$?
-- $5$ || Đây là y-intercept của $q$.
-- $\dfrac{48}{5}$ || Bạn dùng độ dốc $\frac{5}{2}$ của $p$, tức là đường song song.
-- $\dfrac{15}{2}$ || Bạn nghịch đảo nhưng quên đổi dấu.
+- $5$ || Đây là y-intercept của $q$. || This is the y-intercept of $q$.
+- $\dfrac{48}{5}$ || Bạn dùng độ dốc $\frac{5}{2}$ của $p$, tức là đường song song. || You used the slope of $p$, $\frac{5}{2}$, which gives a parallel line.
+- $\dfrac{15}{2}$ || Bạn nghịch đảo nhưng quên đổi dấu. || You took the reciprocal but did not change the sign.
 + $\dfrac{25}{2}$
-X Độ dốc của $p$: $-\dfrac{5}{-2} = \dfrac{5}{2}$. Độ dốc của $q$: $-\dfrac{2}{5}$.
-X $y - 1 = -\dfrac{2}{5}(x - 10)$. Cho $y = 0$: $x - 10 = \dfrac{5}{2}$.
+X Độ dốc của $p$: $-\dfrac{5}{-2} = \dfrac{5}{2}$. Độ dốc của $q$: $-\dfrac{2}{5}$. || The slope of $p$ is $-\dfrac{5}{-2} = \dfrac{5}{2}$, so the slope of $q$ is $-\dfrac{2}{5}$.
+X $y - 1 = -\dfrac{2}{5}(x - 10)$. Cho $y = 0$: $x - 10 = \dfrac{5}{2}$. || Let $y = 0$: $x - 10 = \dfrac{5}{2}$.
 X $x = \dfrac{25}{2}$.
 K Ba việc theo thứ tự: độ dốc của p, độ dốc của q, rồi cho y bằng 0.
 D Vẽ $5x - 2y = 8$ và $y - 1 = -\frac{2}{5}(x - 10)$, bấm vào giao điểm với trục $x$.
@@ -68,12 +68,12 @@ M $m = \dfrac{y_2 - y_1}{x_2 - x_1}$
 E Write the slope formula, then solve for the letter. || Viết công thức độ dốc, rồi giải ra chữ.
 ?sat 2 X
 Q In the xy-plane, a line with slope $-\dfrac{1}{3}$ passes through the points $(t, 12)$ and $(4t, t)$, where $t$ is a nonzero constant. What is the y-coordinate of the y-intercept of the line?
-- $6$ || Đây là giá trị của $t$.
-- $10$ || Sai dấu khi tính $b$: $12 - 2$ thay vì $12 + 2$.
+- $6$ || Đây là giá trị của $t$. || This is the value of $t$.
+- $10$ || Sai dấu khi tính $b$: $12 - 2$ thay vì $12 + 2$. || A sign error in finding $b$: $12 - 2$ instead of $12 + 2$.
 + $14$
-- $42$ || Đây là x-intercept.
-X $\dfrac{t - 12}{4t - t} = -\dfrac{1}{3}$, nên $t - 12 = -t$ và $t = 6$.
-X Đường thẳng đi qua $(6, 12)$: $12 = -\dfrac{1}{3}(6) + b$, nên $b = 14$.
+- $42$ || Đây là x-intercept. || This is the x-intercept.
+X $\dfrac{t - 12}{4t - t} = -\dfrac{1}{3}$, nên $t - 12 = -t$ và $t = 6$. || $\dfrac{t - 12}{4t - t} = -\dfrac{1}{3}$, so $t - 12 = -t$ and $t = 6$.
+X Đường thẳng đi qua $(6, 12)$: $12 = -\dfrac{1}{3}(6) + b$, nên $b = 14$. || The line passes through $(6, 12)$: $12 = -\dfrac{1}{3}(6) + b$, so $b = 14$.
 K Hai bước: dùng độ dốc để tìm $t$, rồi dùng một điểm để tìm $b$.
 
 M $\dfrac{t - 12}{4t - t} = -\dfrac{1}{3}$

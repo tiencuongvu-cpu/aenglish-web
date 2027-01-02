@@ -1,0 +1,96 @@
+@id bou-0
+@sk BOU
+@sec R
+@lv 1000
+@t Câu đủ, mảnh câu và năm dấu câu
+@d Nhận ra một complete sentence rồi dùng dấu chấm, chấm phẩy, phẩy, hai chấm cho đúng.
+
+## What makes a sentence complete?
+N **The dog** | **barked**.
+N **subject** + **verb** = complete sentence
+V Mọi câu hỏi về dấu câu đều bắt đầu từ một việc: nhìn ra đâu là complete sentence, tức là câu đầy đủ.
+V Một câu đủ cần subject, tức là chủ ngữ, và verb, tức là động từ. Trong câu này, the dog là subject, còn barked là verb. Vậy là đủ câu.
+V Nhưng có những chữ biến câu đủ thành mảnh câu. Bạn nhìn ví dụ này nhé.
+N[a] **Because** the dog barked
+> hl a r
+E Because the dog barked. Now we are waiting for the rest. || Vì con chó sủa. Giờ người nghe chờ phần còn lại.
+V Thêm because vào là câu bị treo lửng lơ. Nó thành fragment, tức là mảnh câu.
+? Which one is a complete sentence?
+- When the rain stopped || Có chữ When nên câu còn bị treo: khi mưa tạnh thì sao? || "When" leaves us waiting: when the rain stopped, what happened?
+- The boy sitting near the window || Sitting đứng một mình không phải động từ chính. || "Sitting" alone is not a main verb, so there is no verb here.
++ The old bridge fell in May || Đúng: subject là the old bridge, verb là fell. || Correct: the subject is "the old bridge" and the verb is "fell."
+
+V Câu ở giữa dài, mà vẫn thiếu verb. Dài hay ngắn không quan trọng, quan trọng là có đủ subject và verb chính không.
+R A complete sentence can stand alone. || Câu đủ là câu đứng một mình được.
+
+## Joining two sentences
+N[a] It was late**.** We went home.
+N[b] It was late**;** we went home.
+N[c] It was late**, so** we went home.
+V Khi hai bên đều là câu đủ, bạn có ba cách nối đơn giản.
+> hl a y
+V Cách thứ nhất là dùng dấu chấm.
+> hl b y
+V Cách thứ hai là semicolon, tức là dấu chấm phẩy. Cứ coi nó như dấu chấm.
+> hl c y
+V Cách thứ ba là comma cộng với một từ nối ngắn như and, but, so.
+N[d] It was late**,** we went home.
+> hl d r
+V Còn câu này sai. Chỉ một dấu phẩy thì không nối được hai câu đủ.
+R Two complete sentences need more than a comma. || Hai câu đủ cần nhiều hơn một dấu phẩy.
+?sat 1 E
+P {a:The first bicycles had no} ______ {b:riders pushed themselves along with their feet.} Pedals were added to the front wheel several decades later.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
+- pedals, || Hai vế đều là câu đủ, một dấu phẩy không nối được. || Both sides are complete sentences, and a comma alone cannot join them.
++ pedals;
+- pedals || Không có dấu gì thì hai câu dính vào nhau. || With no punctuation, the two sentences run together.
+- pedals and, || Dấu phẩy đứng sau and là sai chỗ. Phải viết ", and". || The comma is in the wrong place. It belongs before "and."
+X Vế trái: The first bicycles had no pedals. Vế phải: riders pushed themselves along. Cả hai là câu đủ nên dùng dấu chấm phẩy. || Each side has its own subject and verb, so both are complete sentences. A semicolon can join them.
+K Che dấu câu lại, đọc từng vế.
+
+> hl a b
+E The first bicycles had no pedals. Complete. || Những chiếc xe đạp đầu tiên không có bàn đạp. Đủ câu.
+> hl b g
+E Riders pushed themselves along with their feet. Complete. || Người đi xe đẩy bằng chân. Cũng đủ câu.
+> ch A C x
+V Hai câu đủ. Vậy chỉ một comma là không được, mà không có gì cũng không được.
+> ch D x
+V D có and, nhưng comma phải đứng trước and, không đứng sau.
+> ch B g
+
+## When a comma is right
+N[a] **When the rain stopped,** we went home.
+N[b] My brother**,** a nurse**,** works at night.
+V Vậy khi nào dùng comma? Có hai chỗ rất hay gặp.
+> hl a y
+V Chỗ một: một mảnh câu đứng đầu, rồi comma, rồi tới câu đủ.
+> hl b y
+V Chỗ hai: phần thêm vào giữa câu, thì có một comma trước và một comma sau.
+E Two commas, one before and one after. || Hai dấu phẩy, một trước một sau.
+?sat 2 M
+P Born in a small fishing village, Elena Ruiz learned to read the sky from her grandfather. {a:Ruiz,} {b:now a well-known weather} ______ {c:still watches the clouds every morning before she turns on her computer.}
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
+- scientist || Phần thêm đã mở bằng một dấu phẩy thì phải đóng lại. || The extra part opened with a comma, so it must close with one.
+- scientist; || Sau dấu chấm phẩy phải là câu đủ, mà "still watches ..." không có chủ ngữ. || A semicolon needs a complete sentence after it, and "still watches" has no subject.
+- scientist. || "Ruiz, now a well-known weather scientist." là mảnh câu, không có động từ. || That would leave "Ruiz, now a well-known weather scientist," which has no verb.
++ scientist,
+X Cụm "now a well-known weather scientist" là phần thêm vào giữa Ruiz và động từ watches. Nó mở bằng dấu phẩy nên đóng bằng dấu phẩy. || The phrase "now a well-known weather scientist" is extra information between "Ruiz" and "watches." It opens with a comma and closes with a comma.
+K Bỏ thử phần ở giữa: Ruiz still watches the clouds. Câu vẫn đứng vững.
+
+V Tìm subject và verb chính trước: Ruiz, watches.
+> hl b y
+V Phần vàng ở giữa chỉ nói thêm Ruiz là ai. Bỏ đi câu vẫn đủ.
+E Ruiz still watches the clouds. || Ruiz vẫn ngắm mây.
+> hl a r
+V Phần đó mở bằng comma ở đây, nên cũng phải đóng bằng comma.
+> ch A B C x
+> ch D g
+
+## Recap in English
+N **1.** Find the subject and the verb.
+E One. Find the subject and the verb. || Tìm chủ ngữ và động từ.
+N **2.** Two complete sentences: period or semicolon.
+E Two. Between two complete sentences, use a period or a semicolon. || Giữa hai câu đủ: dấu chấm hoặc chấm phẩy.
+N **3.** Extra part: two commas.
+E Three. Around an extra part, use two commas. || Quanh phần thêm vào: hai dấu phẩy.
+V Gạch chân subject và verb của mười câu mỗi ngày, bạn sẽ thấy dạng này dễ hẳn.

@@ -56,7 +56,7 @@ Q Based on the texts, how would the author of Text 2 most likely respond to Text
 + By agreeing that a story should not be broken up with questions but adding that a confused child needs help at once
 - By arguing that children learn more from a story when they are tested on every page || "I do not stop to test them".
 - By claiming that children who are left alone with a book will not want to finish it || Lo ngại là em bé không hiểu, không phải không muốn đọc tiếp.
-- By agreeing that children should wait until the end of a story before they ask about it || Tác giả dừng ngay khi thấy trẻ bối rối.
+- By agreeing that children should wait until the end of a story before they ask about it, even if they are confused || Tác giả dừng ngay khi thấy trẻ bối rối.
 E Hai bên cùng chống việc hỏi kiểm tra. Khác ở chỗ: Text 1 đợi hết truyện, Text 2 dừng ngay khi trẻ không hiểu.
 #CID E
 P The following text is from H. G. Wells's 1895 novel The Time Machine. The speaker is describing his journey into the future. I saw the sun hopping swiftly across the sky, leaping it every minute, and every minute marking a day. I supposed the laboratory had been destroyed and I had come into the open air.

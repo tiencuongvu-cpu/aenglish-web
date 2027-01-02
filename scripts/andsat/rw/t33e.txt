@@ -46,7 +46,7 @@ P Jellyfish blooms can cause trouble in unexpected places. In 2013, a power stat
 Q Which choice best states the main purpose of the text?
 + To show how jellyfish can interrupt the work of power stations
 - To explain why jellyfish are found only in warm water || Đoạn nhắc Thụy Điển, Scotland và không bàn nước ấm hay lạnh.
-- To describe how workers at power stations are trained || Chỉ nói công nhân dọn ống, không nói đào tạo.
+- To describe how workers at power stations are trained to clear pipes || Chỉ nói công nhân dọn ống, không nói đào tạo.
 - To argue that power stations should not use seawater || Đoạn kể sự việc, không đưa ra đề nghị.
 E Câu đầu nêu ý chính; ví dụ Thụy Điển cho thấy sứa làm NGỪNG nhà máy điện.
 #CTC M
@@ -200,7 +200,7 @@ Q The student wants to explain why a certain kind of lesson helps children with 
 + Since children with dyslexia often have trouble connecting letters with sounds, lessons that practice the two together help many of them.
 - Dyslexia, a condition that makes reading difficult, has nothing to do with a person's intelligence. || Định nghĩa và điều chỉnh hiểu lầm; không nhắc bài học.
 - Teachers once believed that children with dyslexia were lazy, but lessons can help many of these children. || Không nói bài học LOẠI nào và vì sao có ích.
-- Children with dyslexia often have trouble connecting letters with sounds, which makes reading difficult for them. || Nêu khó khăn, thiếu bài học.
+- Children with dyslexia, a condition that has nothing to do with intelligence, often have trouble connecting letters with sounds. || Nêu khó khăn, thiếu bài học.
 E "why a certain kind of lesson helps": khó khăn (nối chữ với âm) + bài học luyện đúng chỗ đó.
 #SYN M
 N Raku is a kind of Japanese pottery that was first made in the sixteenth century.

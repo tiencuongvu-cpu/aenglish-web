@@ -119,7 +119,7 @@ P Lines cannot always be made shorter, but perhaps they can be made more pleasan
 - most people would rather wait alone than wait with others. || Không được nghiên cứu.
 E Thời gian như nhau, chỉ khác thông tin, nên thông tin làm chờ đợi dễ chịu hơn.
 #BOU E
-P It was the last day of a long walk over the mountains, and nobody had spoken for an hour. They could see a light in the window. The hikers reached the cabin just before ______ snow had already covered the path behind them.
+P It was the last day of a long walk over the mountains, and nobody had spoken for an hour. Then the hikers saw a light in the window of a cabin. They reached it just before ______ snow had already covered the path behind them.
 + dark;
 - dark, || Hai mệnh đề độc lập nối bằng phẩy là comma splice.
 - dark || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
@@ -156,7 +156,7 @@ E Bỏ "in the top branches": The bird sings.
 #FSS M
 P We had planned the journey for months. The bags were by the door, the taxi was on its way, and then everything went wrong. Neither of my sisters could find ______ passport on the morning of the trip. We found both of them an hour later in the pocket of a coat.
 + her
-- their || Trong đề SAT, "Neither" là số ít nên đại từ số ít.
+- its || "its" chỉ dùng cho đồ vật hoặc con vật; "Neither of my sisters" là người.
 - they're || They're = they are.
 - hers || Hers đứng một mình, không đi trước danh từ.
 E Chủ ngữ là Neither (số ít, nữ), cần tính từ sở hữu số ít: her.

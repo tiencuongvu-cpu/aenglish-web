@@ -153,13 +153,13 @@ Q Which choice completes the text so that it conforms to the conventions of Stan
 - Mexico; he || Thành "Siqueiros, one of…; he thought": vế đầu không có động từ.
 E "Siqueiros, one of the three great painters of walls in modern Mexico, thought…" → cặp phẩy.
 #FSS M
-P Neither the tapir's short trunk nor its striped and spotted young ______ much like anything else in the forest. Visitors to zoos have guessed that the animal is a pig, an anteater, or a small elephant. Its closest living relatives are in fact the horse and the rhinoceros.
+P Neither the tapir's short trunk nor its striped and spotted calves ______ much like anything else in the forest. Visitors to zoos have guessed that the animal is a pig, an anteater, or a small elephant. Its closest living relatives are in fact the horse and the rhinoceros.
 Q Which choice completes the text so that it conforms to the conventions of Standard English?
 + look
-- looks || "Neither A nor B": động từ theo B; "its… young" ở đây chỉ các con non (số nhiều).
+- looks || "Neither A nor B": động từ theo B, danh từ đứng gần nhất; B là "calves" (các con non), số nhiều. "looks" chỉ hợp với "trunk".
 - has looked || Số ít, và không cần thì hoàn thành.
 - is looking || Số ít, và không phải việc đang diễn ra.
-E "Neither… nor…" → hòa hợp với danh từ gần nhất: "its striped and spotted young" (các con non) → look.
+E "Neither… nor…" → hòa hợp với danh từ gần nhất: "its striped and spotted calves" (các con non, số nhiều) → look.
 #FSS H
 P The mathematician al-Khwarizmi, who worked in Baghdad in the 800s, gave us two words without meaning to. "Algebra" comes from the title of one of his books, and "algorithm" from his own name as European scholars wrote it in Latin. He would probably have been more surprised by the second. Few people ______ into an ordinary noun.
 Q Which choice completes the text so that it conforms to the conventions of Standard English?

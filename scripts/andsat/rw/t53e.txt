@@ -133,12 +133,12 @@ P My grandmother keeps an old oil lamp on a shelf in her kitchen. She has electr
 - lamp || Thiếu dấu phẩy sau mệnh đề phụ đứng đầu câu.
 E Mệnh đề phụ "When I asked her why…" đứng trước → dấu phẩy rồi đến mệnh đề chính.
 #BOU M
-P The haka is a dance of the Maori people of New Zealand. The dancers stamp their feet, slap their chests, and call out the words together. Many people have seen it at the start of a rugby ______ it is also performed at weddings, at funerals, and when an important guest arrives. Each one has its own words and its own history.
+P Every summer, the fishermen and the bakers of the town hold a tug of war across the river. The losing team always gets wet. Last year, the fishermen won the first ______ the bakers won the next two and pulled every one of them into the water.
 + match, but
-- match, || Hai câu hoàn chỉnh chỉ cách nhau bằng dấu phẩy, thiếu từ nối như "but" (comma splice).
-- match but, || Dấu phẩy phải đứng trước "but".
-- match || Hai câu hoàn chỉnh "Many people have seen…" và "it is also performed…" dính liền, không có dấu.
-E Hai mệnh đề độc lập, ý bổ sung tương phản → ", but".
+- match, || Hai câu đủ ("the fishermen won..." và "the bakers won...") chỉ cách nhau bằng dấu phẩy, thiếu từ nối: comma splice.
+- match but, || Dấu phẩy phải đứng TRƯỚC "but", không đứng sau nó.
+- match || Không có dấu và không có từ nối giữa hai câu đủ: hai câu dính liền.
+E Hai câu đủ, ý trái nhau (thắng trận đầu, thua hai trận sau): dấu phẩy + "but".
 #BOU M
 P Samarkand was for centuries one of the great stopping places on the roads between China and the Mediterranean. Merchants there sold silk and ______ which the people of the city had learned to make from Chinese workers in the 700s. It was smoother and cheaper than anything that had been used before, and it soon spread to the west.
 + paper,

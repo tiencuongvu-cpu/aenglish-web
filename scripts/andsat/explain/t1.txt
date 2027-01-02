@@ -96,7 +96,7 @@ A Có so thành phố với rừng, nhưng đo giờ bắt đầu hót. Giả th
 C Đo độ to, không đo độ cao, và nguyên nhân là chim khác chứ không phải tiếng xe.
 D Số lượng chim tăng không cho biết chúng hót cao hay thấp.
 M Với câu support, viết "X làm Y thay đổi" rồi tìm đáp án có cả X lẫn Y. Đáp án nào đo một thứ khác Y thì loại ngay.
-@t1a.12 50ce37
+@t1a.12 e81b7d
 S Luận điểm có hai phần: có bức tường, và nó "brings two neighbors together rather than keeping them apart".
 S Vậy câu trích phải có hai người, và họ phải gần nhau hơn nhờ bức tường.
 S "We meet along its length to mend": bức tường là lý do họ gặp nhau. "Part as friend from friend": gặp xong vẫn là bạn.
@@ -341,13 +341,13 @@ A Bài chỉ có số liệu về đồ ăn, không có gì về lời lỗ củ
 B Quán giảm giá cũng có thể làm bán chạy, nhưng bài không nói gì về giá đồ ăn. Chọn nó là tự thêm một dữ kiện.
 C Bán được nhiều đồ ăn không cho biết khách thích quán hơn hiện vật.
 M Đáp án suy luận đúng chỉ dùng những gì đã có trong bài. Nếu phải tự nghĩ thêm "có thể là vì..." thì nên loại.
-@t1e.15 b83dc0
+@t1e.15 bb286c
 S Hai dữ kiện trái nhau: bảng đất sét ghi rất ít lần bán cá, nhưng bếp nào cũng đầy xương cá.
 S "Yet" nhấn vào mâu thuẫn đó, và ta phải tìm cách để cả hai cùng đúng.
 S Ăn nhiều cá mà ít ghi chép, vậy cá đến tay họ mà không qua ghi chép: tự bắt, hoặc đổi chác.
 A Xóa bỏ một nửa dữ kiện. Họ ăn ít cá thì xương cá ở gần như mọi bếp từ đâu ra?
 B Len đắt hay rẻ không giải thích được vì sao cá có nhiều mà không được ghi.
-D Trái với bài: bảng đất sét "from an ancient city", và nhà được khai quật là "the city's houses", cùng một thành phố.
+D Trái với bài: "The city's tablets" là bảng của chính thành phố này, và nhà được khai quật là "the city's houses", cùng một nơi.
 M Câu có hai dữ kiện trái nhau: đáp án đúng giữ cho cả hai cùng đúng. Đáp án phủ nhận một dữ kiện thì loại.
 @t1e.16 0e0f35
 S Bên trái: "The oldest tree in the park is a giant oak", câu đủ.
@@ -578,14 +578,14 @@ B Toàn dấu phẩy: người đọc thấy sáu điểm dừng ngang hàng, nh
 C Mục thứ nhất ngăn bằng chấm phẩy mà mục thứ hai ngăn bằng phẩy. Cả danh sách phải dùng một loại.
 D Chấm phẩy đặt giữa Osaka và Japan, cắt đôi một cặp, còn Vietnam lại dính với Osaka.
 M Danh sách có phẩy bên trong từng mục thì ngăn các mục bằng chấm phẩy, kể cả trước and. Đây là trường hợp duy nhất chấm phẩy không cần câu đủ ở hai bên.
-@t1h.17 9951dc
-S Chủ ngữ là cả mệnh đề "What distinguishes the potter's work from that of her contemporaries".
-S Động từ chính là is, và phần bổ ngữ là "the deliberate flaw...".
+@t1h.17 cdb9a7
+S Chủ ngữ là cả mệnh đề "What makes the second so much harder to forget than the first". Nó dài, nhưng chỉ trả lời một câu hỏi: cái gì?
+S Động từ chính là is, và bổ ngữ là "the half second of silence": nửa giây im lặng trước từ cuối.
 S Chủ ngữ, động từ, bổ ngữ là ba phần dính liền, không đặt dấu câu nào vào giữa.
-A Dấu phẩy sau is cắt động từ khỏi bổ ngữ: "is, the deliberate flaw".
-B Hai chấm cần một câu đủ ở trước. "What distinguishes... is" chưa xong, còn thiếu "là cái gì".
-D Dấu phẩy trước is cắt chủ ngữ khỏi động từ. Chủ ngữ dài làm ta muốn nghỉ hơi, và đó là bẫy.
-M Thay chủ ngữ dài bằng It: "It is the deliberate flaw". Không ai viết "It, is" hay "It is:", nên chủ ngữ dài cũng vậy.
+A Dấu phẩy sau is cắt động từ khỏi bổ ngữ: "is, the half second of silence".
+B Hai chấm cần một câu đủ ở trước. "What makes... is" chưa xong, còn thiếu "là cái gì".
+D Dấu phẩy trước is cắt chủ ngữ khỏi động từ. Đây là đáp án á quân, vì chủ ngữ dài làm ta muốn nghỉ hơi ở đó.
+M Thay chủ ngữ dài bằng It: "It is the half second of silence". Không ai viết "It, is" hay "It is:", nên chủ ngữ dài cũng vậy.
 @t1h.18 50f616
 S Bên trái: "The theory was elegant, widely taught, and almost certainly wrong", câu đủ với danh sách ba tính từ.
 S Bên phải: "by the time its author died, three separate experiments had contradicted it". Mở bằng cụm thời gian nhưng có mệnh đề chính, nên cũng là câu đủ.
@@ -602,13 +602,13 @@ B Dấu phẩy tách 1956 khỏi experiment, hai từ phải đi liền nhau.
 C Dấu phẩy tách Wu's khỏi thứ thuộc về bà.
 D Mất 's thì "Physicist Chien-Shiung Wu, 1956 experiment" là hai cụm đặt cạnh nhau, không thành chủ ngữ.
 M Đọc "my 1956 experiment": không ai đặt dấu phẩy vào đó. Thay tên riêng bằng my để thử mọi cụm sở hữu.
-@t1h.20 35b5ad
-S Câu mở bằng "Among the items recovered from the wreck", một cụm giới từ, nên chủ ngữ nằm sau động từ.
-S Đảo lại cho xuôi: "A bronze mirror and two sealed jars of olive oil ______ among the items".
-S Hai món nối bằng and là số nhiều. Chuyện kể ở quá khứ ("reached it last summer"). Số nhiều + quá khứ: were.
-A Is là số ít, và ở hiện tại trong khi câu chuyện ở quá khứ.
-C Đáp án á quân: đúng thì, và ngay sau chỗ trống là "a bronze mirror", nghe như số ít. Nhưng chủ ngữ còn "and two sealed jars".
-D Has been là số ít, không hợp với hai món.
+@t1h.20 e1fc58
+S Câu mở bằng "Among the letters that had been lying there since 1944", một cụm giới từ, nên chủ ngữ nằm sau động từ.
+S Đảo lại cho xuôi: "A soldier's proposal of marriage and the answer to it ______ among the letters".
+S Hai lá thư nối bằng and là số nhiều. Chuyện kể ở quá khứ ("was torn down last year"). Số nhiều + quá khứ: were.
+A Is là số ít, và ở hiện tại trong khi cả đoạn kể chuyện năm ngoái.
+C Đáp án á quân: đúng thì, và ngay sau chỗ trống là "a soldier's proposal", nghe như số ít. Nhưng chủ ngữ còn "and the answer to it".
+D Has been là số ít, không hợp với hai lá thư. Chữ "since 1944" dễ kéo ta về hiện tại hoàn thành, nhưng nó thuộc mệnh đề "that had been lying there".
 M Câu mở bằng among, in, behind, beneath thì đi tìm chủ ngữ ở phía sau, và đọc tới hết chữ and.
 @t1h.21 10e86b
 S Chủ ngữ là "the painting". Phần "along with several sketches that were found behind its frame" nằm giữa hai dấu phẩy.
@@ -642,7 +642,7 @@ A Làm một chiếc kính mới là hành động mới, không phải nói l�
 B Similarly cần hai việc giống nhau. Ở đây ông đi hướng khác hẳn.
 C Kính dùng gương không phải ví dụ cho "không thấu kính nào làm được". Nó không có thấu kính hứng sáng.
 M Câu trước có no, not, rather than và câu sau nêu việc làm thật: thử Instead trước.
-@t1h.25 371b8b
+@t1h.25 880183
 S Câu 2: độc giả "sometimes assume" rằng chương ngắn là lựa chọn nghệ thuật. Chữ assume báo đây có thể là hiểu lầm.
 S Câu 3 cho lý do thật: sách đăng báo hằng tuần, mỗi số chỉ được hai cột. Chương ngắn vì thiếu chỗ.
 S Điều người ta tưởng rồi tới sự thật: In reality.

@@ -45,7 +45,7 @@ E "With torn and bleeding hearts we smile": nụ cười là mặt nạ che nỗ
 P Most streets in Japan have no names. It is the blocks between the streets that have numbers, and the buildings on a block were often numbered in the order in which they were built. **Number 3 may stand between number 12 and number 7.** Visitors get lost, and so do taxi drivers. People who invite a guest to dinner often send a little map, and police officers in many neighborhoods spend a good part of the day telling people where to go.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It gives an example of the result of a system that has just been described.
-- It gives a reason for which a system was chosen. || Không nói vì sao chọn cách này.
+- It gives a reason for which the streets of a country were never given names. || Không nói vì sao chọn cách này.
 - It describes a way in which visitors can find a building. || Trái lại, nó cho thấy vì sao khó tìm.
 - It describes a mistake that was made by taxi drivers. || Tài xế lạc là hậu quả nói ở câu sau.
 E Đánh số theo thứ tự xây → số 3 nằm giữa số 12 và số 7: ví dụ về kết quả của cách đánh số ấy.

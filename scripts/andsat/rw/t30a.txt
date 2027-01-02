@@ -236,7 +236,7 @@ N Owls whose lower ear had been blocked struck too low.
 Q The student wants to show that the owls use the difference in loudness to judge how high a sound is. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + A sound from above is louder in one of a barn owl's ears and a sound from below in the other, and owls whose lower ear had been blocked misjudged the height of their prey.
 - A sound from the left reaches a barn owl's left ear sooner than it reaches the right, and barn owls can catch mice in complete darkness. || Nói về trái/phải và THỜI GIAN, không phải độ cao và độ to.
-- A barn owl has one ear that is higher on its head than the other, so that a sound from above is louder in one ear than it is in the other. || Có sự khác biệt về độ to nhưng chưa có bằng chứng chúng DÙNG nó.
+- A barn owl has one ear that is higher on its head than the other, so that a sound from above is louder in one ear than it is in the other, while a sound from the left reaches the left ear first. || Có sự khác biệt về độ to nhưng chưa có bằng chứng chúng DÙNG nó.
 - In experiments in complete darkness, barn owls caught mice, but owls whose lower ear had been blocked struck too low. || Có thí nghiệm nhưng không nhắc tới độ to, nên người đọc không biết vì sao.
 E "show that the owls use": cần cơ chế (độ to khác nhau theo cao thấp) VÀ bằng chứng (bịt tai thì đánh sai độ cao).
 K Hai đáp án sai gần nhất mỗi đáp án có một nửa: cơ chế không bằng chứng, hoặc bằng chứng không cơ chế.

@@ -37,7 +37,7 @@ E Không nói dối nhưng nhét ở trang 90, chữ nhỏ: cách báo tin mập
 P The following text is from William Makepeace Thackeray's 1848 novel Vanity Fair. The world is a looking-glass, and gives back to every man the reflection of his own face. Frown at it, and it will in turn look sourly upon you; laugh at it and with it, and it is a jolly kind companion; and so let all young persons take their choice.
 Q Which choice best states the main purpose of the text?
 + To advise readers that the treatment they receive depends on the attitude they show
-- To warn readers against judging other people by the look of their faces || Khuôn mặt ở đây là thái độ của chính mình, không phải của người khác.
+- To warn readers against judging the character of other people by the look of their faces || Khuôn mặt ở đây là thái độ của chính mình, không phải của người khác.
 - To complain that the world is seldom kind to those who are young || Thế giới tử tế hay không là do cách họ đối xử với nó.
 - To describe the pleasure that people take in looking at themselves || Tấm gương là hình ảnh so sánh, không nói về việc soi gương.
 E Cau có thì đời cau có lại; cười thì đời thành bạn vui: "let all young persons take their choice".
@@ -128,12 +128,12 @@ P The first escalator was not a staircase at all but a moving ______ built in 18
 - belt, and, built || Dấu phẩy sau "and" cắt sai; phần chèn phải là ", built in 1896,".
 E Mệnh đề sau là "built in 1896, it carried visitors...": độc lập, nên chấm phẩy.
 #BOU M
-P Fig trees need tiny wasps to carry their pollen, and the wasps need the figs as a place to lay their ______ can live without the other. This partnership is millions of years old, and there are hundreds of kinds of figs, most of them with a wasp of their own.
+P My two aunts keep hens on neighboring farms, and every Saturday each of them carries a basket to the market to sell her ______ will admit that the other's are just as good. Customers who want to keep the peace buy six from one and six from the other.
 + eggs. Neither
-- eggs, neither || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
-- eggs neither || Thiếu dấu giữa hai câu.
-- eggs, and, neither || Dấu phẩy sau "and" sai chỗ.
-E "Neither can live without the other" là một câu đầy đủ: cần dấu chấm.
+- eggs, neither || Hai bên đều là câu đủ; chỉ dùng dấu phẩy là comma splice.
+- eggs neither || Không có dấu giữa hai câu đủ: hai câu dính liền.
+- eggs, and, neither || Dấu phẩy sau "and" tách từ nối khỏi chính câu mà nó nối.
+E "Neither will admit that..." có chủ ngữ "Neither" và động từ "will admit": một câu đủ. Câu trước cũng đủ, nên tách bằng dấu chấm.
 #BOU M
 P The inventor of Velcro, a Swiss engineer named George de ______ got the idea in 1941, when he looked through a microscope at the seeds that had stuck to his dog. The seeds were covered with tiny hooks. He spent years learning how to make hooks like them out of nylon.
 + Mestral,

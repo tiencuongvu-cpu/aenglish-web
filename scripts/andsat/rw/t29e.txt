@@ -37,7 +37,7 @@ E Khóa tốt mà cửa mục thì trộm đạp cửa: sức mạnh bằng ch�
 P The following text is Emily Dickinson's poem "Success is counted sweetest," written about 1859. Success is counted sweetest / By those who ne'er succeed. / To comprehend a nectar / Requires sorest need.
 Q Which choice best states the main purpose of the text?
 + To suggest that people value a thing most when they do not have it
-- To suggest that people who work hard will succeed in the end || Bài nói về người KHÔNG BAO GIỜ thành công.
+- To suggest that people who work hard for a thing will succeed in the end || Bài nói về người KHÔNG BAO GIỜ thành công.
 - To suggest that people who succeed are never satisfied || Bài không tả người thành công.
 - To suggest that people should not think about success at all || Không có lời khuyên nào.
 E "counted sweetest by those who ne'er succeed", "Requires sorest need": phải thiếu mới thấy quý.
@@ -62,7 +62,7 @@ E "I am certainly faster" nhưng "What I have is more letters": nhanh hơn mà k
 P The following text is from Robert Louis Stevenson's 1886 novel Kidnapped. I will begin the story of my adventures with a certain morning early in the month of June, the year of grace 1751, when I took the key for the last time out of the door of my father's house.
 Q Based on the text, what did the narrator do on the morning that he describes?
 + He left his father's house and did not expect to live there again.
-- He returned to his father's house after many adventures. || Chuyến phiêu lưu BẮT ĐẦU từ buổi sáng ấy.
+- He returned to his father's house to live there again after his adventures. || Chuyến phiêu lưu BẮT ĐẦU từ buổi sáng ấy.
 - He lost the key to his father's house. || "took the key... out of the door": rút chìa, không phải đánh mất.
 - He told his father that he would be leaving home. || Không có cuộc nói chuyện nào.
 E "for the last time": lần cuối khóa cửa nhà cha, rồi lên đường.
@@ -71,7 +71,7 @@ P It is not true that every snowflake has six points. Some are needles, and some
 Q Which choice best states the main idea of the text?
 + The long arms of some snowflakes form because corners that stick out grow faster than the sides do.
 - All snowflakes begin with six points, but some of them lose their points as they fall. || "It is not true that every snowflake has six points", và không nói chúng rụng.
-- The snowflakes that people draw are not like any that are found in nature. || "it is true of the ones that we draw": loại ấy có thật.
+- The snowflakes that people draw have long arms and are not like any that are ever found in nature. || "it is true of the ones that we draw": loại ấy có thật.
 - Snowflakes that form in very cold air are smaller than those that form in warm air. || Đoạn không so kích thước.
 E Góc nhô ra gặp nhiều hơi nước → mọc nhanh hơn → càng nhô ra: thành cánh dài.
 #COT M
@@ -100,7 +100,7 @@ R 6 years|9|7
 P A balance bike has no pedals. A child pushes it along with his feet and learns to steer before he learns to pedal. A shop that sells both kinds of bicycle tells parents that a balance bike saves time, and that it saves the most for the youngest children. The figures from one bicycle school support this advice: ______
 Q Which choice most effectively uses data from the graph to complete the text?
 + on a balance bike, children of four needed 11 hours instead of 19, children of five 8 instead of 14, and children of six 7 instead of 9.
-- on a balance bike, children of four needed 11 hours, while children of five needed 8 hours and children of six needed only 7. || Chỉ có một loại xe, không cho thấy tiết kiệm bao nhiêu.
+- on a balance bike, children of four needed 11 hours to learn to ride, while children of five needed 8 hours and children of six, who were the oldest, needed only 7. || Chỉ có một loại xe, không cho thấy tiết kiệm bao nhiêu.
 - with training wheels, children of four needed 19 hours, and children of six needed only 9. || Chỉ có xe bánh phụ.
 - children of six needed 9 hours with training wheels and 7 on a balance bike, a difference of 2 hours. || Chỉ một tuổi, không cho thấy trẻ nhỏ nhất lợi NHIỀU NHẤT.
 E Tính chênh lệch từng tuổi: 19−11 = 8, 14−8 = 6, 9−7 = 2: càng nhỏ càng tiết kiệm nhiều.
@@ -109,7 +109,7 @@ P The ants in Mr. Oduya's kitchen walk along the wall in a line, and not one of 
 Q Which choice most logically completes the text?
 + a smell that the first of them have left on the wall.
 - the light that comes from the kitchen window. || Lau tường bằng xà phòng không làm mất ánh sáng.
-- the sound of the ants that are walking in front. || Xà phòng không xóa được âm thanh.
+- the sound of the other ants that are walking in front of them. || Xà phòng không xóa được âm thanh.
 - a crack that runs along the middle of the wall. || Ngón tay không làm mất vết nứt.
 E Ngón tay hay xà phòng xóa được thứ chúng đi theo: đó phải là mùi để lại trên tường.
 #INF M
@@ -212,5 +212,5 @@ Q The student wants to emphasize a difference in the sound of the two kinds of p
 + Three of the five lines of a limerick rhyme, while a haiku in English does not usually rhyme at all.
 - A haiku is usually about nature, while a limerick is usually funny. || Khác về NỘI DUNG, không phải âm thanh.
 - Haiku and limericks are both short poems, and a limerick has five lines. || Nêu điểm giống và độ dài.
-- The first, second, and fifth lines of a limerick rhyme, and the poem is usually funny. || Chỉ nói một loại thơ.
+- The first, second, and fifth lines of a limerick rhyme with one another, and the poem is usually funny. || Chỉ nói một loại thơ.
 E "sound": vần. Limerick có vần, haiku tiếng Anh thường không.

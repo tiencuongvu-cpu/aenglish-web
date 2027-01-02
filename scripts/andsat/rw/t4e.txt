@@ -133,7 +133,7 @@ P The museum of computers is full of surprises. Some of the machines in it are a
 - wood, || Câu không thể kết thúc bằng phẩy.
 E Câu bắt đầu bằng "Did you know": câu hỏi trực tiếp, dấu hỏi.
 #BOU M
-P Readers who loved her first two books had almost given up hope of a third. It came out at last in October. The author's newest ______ The Salt Road, took her nine years to write. It tells the story of two sisters who walk across a desert to find their father.
+P Readers who loved the author's first two books had almost given up hope of a third. It came out at last in October. Her newest ______ The Salt Road, took her nine years to write. It tells the story of two sisters who walk across a desert to find their father.
 + novel,
 - novel || Tên sách có dấu phẩy đóng phía sau nên phải có dấu phẩy mở.
 - novel: || Hai chấm cần mệnh đề độc lập phía trước.

@@ -84,7 +84,7 @@ Q Which finding, if true, would most directly support Sato's hypothesis?
 - The spots on the moths' wings were brighter in females than in males, although both sexes were eaten by birds equally often. || Không liên quan tới sự chần chừ của chim.
 E Giả thuyết có hai vế: chim chần chừ VÀ bướm có thời gian thoát. Chỉ một đáp án có đủ cả hai, lại có nhóm so sánh (đốm bị sơn che).
 #COT M
-P "The Clockmaker" is a poem by an imagined twentieth-century poet. The speaker presents the clockmaker as someone whose attention to his work has made him careless of the passing of his own life. He can tell visitors the exact minute, yet he seems surprised to hear which year it is.
+P "The Clockmaker" is a poem written for a school contest. The speaker presents the clockmaker as someone whose attention to his work has made him careless of the passing of his own life. He can tell visitors the exact minute, yet he seems surprised to hear which year it is.
 Q Which quotation from "The Clockmaker" most effectively illustrates the claim?
 + "He set ten thousand hands to tell the hour, / and never once looked up to see it go."
 - "His shop was narrow, and its window dim; / the street outside ran noisily to the sea." || Chỉ tả cửa tiệm.
@@ -98,7 +98,7 @@ R No change in habits|31|30
 R No screens after 9 p.m.|32|21
 R Afternoon exercise|30|24
 R Both changes|31|15
-P Most advice about sleep comes without any numbers. For four weeks, groups of adults stopped looking at screens late in the evening, got up at the same hour every day, did both, or did neither. Researchers studied whether two changes in habits help adults fall asleep faster. They concluded that each change helped on its own but that combining the two was most effective. For example, ______
+P Most advice about sleep comes without any numbers. In one study, groups of adults spent four weeks without screens late in the evening, exercised every afternoon, did both, or did neither. The researchers wanted to know whether these changes in habits help adults fall asleep faster. They concluded that each change helped on its own but that combining the two was most effective. For example, ______
 Q Which choice most effectively uses data from the table to complete the example?
 + by week 4, the group that made both changes fell asleep in 15 minutes on average, compared with 21 and 24 minutes for the groups that made one change.
 - in week 1, all four groups took about the same time to fall asleep, with averages between 30 and 32 minutes, before anyone had made any change in habits. || Số đúng nhưng chỉ là tuần 1, chưa cho thấy hiệu quả.

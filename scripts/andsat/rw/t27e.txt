@@ -99,7 +99,7 @@ R 2023|78%|11%
 P The police in one city will mark a bicycle with its owner's name for nothing. They say that it is worth the ten minutes it takes. When a stolen bicycle is found, it cannot be given back unless somebody can say whose it is, and most owners do not know the number on the frame. The records of the police show how much a mark can matter: ______
 Q Which choice most effectively uses data from the table to complete the text?
 + in 2023, 78% of the marked bicycles that were found were returned, but only 11% of the unmarked ones.
-- in 2023, 78% of the marked bicycles that were found were returned, up from 64% in 2021. || So các năm với nhau, không so CÓ dấu với KHÔNG dấu.
+- in 2023, 78% of the marked bicycles that were found were returned, up from 64% in 2021 and 71% in 2022. || So các năm với nhau, không so CÓ dấu với KHÔNG dấu.
 - in 2022, only 8% of the unmarked bicycles that were found were returned, fewer than in 2021. || Chỉ có xe không dấu.
 - in 2021, 64% of the marked bicycles that were found were returned, and 71% in 2022. || Chỉ có xe có dấu.
 E "how much a mark can matter": so xe có dấu và không dấu trong CÙNG một năm.
@@ -116,7 +116,7 @@ P The vampire bat drinks blood, and it must find some every two nights or it wil
 Q Which choice most logically completes the text?
 + remembers which of the others have been generous.
 - shares its meal only with its own young. || Đoạn nói về những con đã từng chia, không nói con non.
-- finds blood more easily when it is hungry. || Không có thông tin về việc tìm máu dễ hơn.
+- finds blood more easily when it has been hungry for a night. || Không có thông tin về việc tìm máu dễ hơn.
 - will give blood to any bat that asks for it. || "not every hungry bat was fed".
 E Con từng chia sẻ thì được cho nhanh, con ích kỷ phải chờ: chúng nhớ ai tốt với mình.
 #BOU E
@@ -198,7 +198,7 @@ N A hailstone falls when it becomes too heavy for the wind to hold.
 Q The student wants to explain how a hailstone grows. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Strong winds in a thundercloud carry a frozen drop upward again and again, and each time more ice freezes onto it.
 - A hailstone, which forms inside a thundercloud, falls when it becomes too heavy for the wind to hold. || Nói vì sao nó RƠI, không nói vì sao nó lớn.
-- When a hailstone that has fallen from a thundercloud is cut in half, rings of ice can be seen inside it. || Nói bên trong trông thế nào.
+- When a hailstone that has fallen from the strong winds of a thundercloud is cut in half, rings of ice can be seen inside it. || Nói bên trong trông thế nào.
 - Hailstones form inside thunderclouds, where there are strong winds and frozen drops. || Nói nơi hình thành, không nói cách lớn lên.
 E "how ... grows": được gió đưa lên nhiều lần, mỗi lần thêm một lớp băng.
 #SYN M

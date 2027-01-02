@@ -6,7 +6,7 @@ P The conductor's instructions to the cellos were ______ to the point of comedy.
 - repetitive || Lặp lại: mỗi lời dặn là một việc khác nhau.
 E Dặn tới nhịp nào, bao nhiêu inch, chờ bao lâu: chính xác tới mức buồn cười, precise.
 #WIC H
-P For most of a decade, laboratories on three continents competed to find the cause of the inherited condition, and more than one announced too early that it had won. Geneticists had hoped that a single gene would explain the trait. What they found was a great many genes, each with an influence so slight as to be almost ______, which together accounted for no more than half of the variation observed.
+P For most of a decade, laboratories on three continents competed to find the cause of an inherited condition, and more than one announced too early that it had won. Geneticists had hoped that a single gene would explain it. What they found was a great many genes, each with an influence so slight as to be almost ______, which together accounted for no more than half of the variation observed.
 + negligible
 - inheritable || Di truyền được: gen nào cũng vậy, không diễn tả sự nhỏ bé.
 - decisive || Quyết định: ngược với "so slight".
@@ -20,7 +20,7 @@ P The novelist's portrait of village life has been called affectionate, and so i
 - sardonic || Mỉa mai cay độc: tình cảm quý mến vốn không làm ai cay độc, nên "has not made her" vô nghĩa.
 E Yêu mến nhưng không cả tin: bà biết rõ ai lừa ai, credulous = nhẹ dạ.
 #WIC H
-P Both theories explain why the universe is expanding, and each has distinguished defenders who regard the other as needlessly complicated. The two theories make identical predictions for every experiment that has so far been performed. Choosing between them is therefore, for the present, a matter of taste, though a satellite to be launched next year may at last make the question ______.
+P Two rival theories explain why the universe is expanding, and each has distinguished defenders who regard the other as needlessly complicated. The two make identical predictions for every experiment that has so far been performed. Choosing between them is therefore, for the present, a matter of taste, though a satellite to be launched next year may at last make the question ______.
 + empirical
 - aesthetic || Thẩm mỹ: đó là tình trạng hiện nay ("a matter of taste").
 - academic || Chỉ có tính lý thuyết: ngược với việc sắp kiểm chứng được.

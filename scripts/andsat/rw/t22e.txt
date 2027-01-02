@@ -212,5 +212,5 @@ Q The student wants to emphasize the importance of Latimer's 1882 patent to peop
 + The first electric lamps burned out within hours or days, but those made by the method that Latimer patented in 1882 lasted longer and cost less.
 - Lewis Latimer, who had drawn the plans for the patent of Bell's telephone, received a patent of his own in 1882. || Không nói bằng sáng chế có ích gì cho người dùng đèn.
 - In 1882, Latimer patented a better way of making the carbon threads that glowed inside electric lamps. || Cho biết nó là gì, chưa nói lợi ích cho người dùng.
-- Before Latimer received a patent in 1882, people who used electric lamps had to replace them after a few hours or days. || Chỉ có tình trạng trước đó, không nói bằng sáng chế đã thay đổi gì.
+- Before Latimer received a patent in 1882, people who used electric lamps had to replace them often, since the lamps burned out after a few hours or days. || Chỉ có tình trạng trước đó, không nói bằng sáng chế đã thay đổi gì.
 E Tầm quan trọng với người dùng: từ cháy sau vài giờ tới bền hơn và rẻ hơn.

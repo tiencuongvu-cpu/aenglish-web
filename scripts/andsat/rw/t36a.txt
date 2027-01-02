@@ -150,7 +150,7 @@ K Nhấc "they now realized" ra: "What... was a dog". Câu còn nguyên, tức l
 P The two sisters agreed about almost nothing: the elder thought that the house should be sold, that the piano was worthless, and that their father had been a ______ the younger had already moved back in. They have shared the kitchen ever since, and each of them keeps her own salt.
 + fool;
 - fool, || Nối thêm câu độc lập mới bằng dấu phẩy là sai; danh sách đã khép bằng "and that...".
-- fool: || Dấu hai chấm thứ hai sai: câu sau không giải thích cho "fool", và trong câu đã có một dấu hai chấm.
+- fool: and || Hai chấm không đứng trước "and" để nối thêm một câu, và câu này đã có một dấu hai chấm mở danh sách rồi.
 - fool || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E Sau dấu hai chấm là hai vế cân nhau: "the elder thought...; the younger had already moved back in".
 K Phần sau dấu hai chấm có thể gồm nhiều câu độc lập; giữa chúng dùng dấu chấm phẩy, nhất là khi vế đầu đã có dấu phẩy bên trong.
@@ -231,6 +231,6 @@ N Carver published more than one hundred ways to use peanuts.
 Q The student wants to explain why Carver, whose first concern was the soil, came to write about uses for peanuts. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Farmers who followed Carver's advice to restore their soil by planting peanuts after cotton had more peanuts than they could sell, so he published more than one hundred ways to use them.
 - Carver, who published more than one hundred ways to use peanuts, urged farmers in Alabama to grow different crops in a field in different years. || Hai việc đứng cạnh nhau, không có mối nối "vì sao".
-- Cotton takes nitrogen from the soil and peanuts put it back, which is why Carver urged farmers in Alabama to plant peanuts after cotton. || Giải thích lời khuyên TRỒNG, chưa tới chuyện viết về công dụng.
+- Cotton takes nitrogen from the soil and peanuts put it back, which is why the scientist George Washington Carver urged farmers in Alabama to plant peanuts in their fields after cotton. || Giải thích lời khuyên TRỒNG, chưa tới chuyện viết về công dụng.
 - Since farmers in Alabama had more peanuts than they could sell, Carver urged them to plant cotton, which takes nitrogen from the soil. || Đảo lộn sự việc.
 E Chuỗi: cứu đất → trồng lạc → thừa lạc → tìm công dụng. Đáp án phải đi hết chuỗi.

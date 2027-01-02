@@ -51,7 +51,7 @@ Q Which choice best describes the function of the bolded sentence in the text as
 + It mentions a detail that turns out to say more about the hospital than the longer parts of the report do.
 - It mentions a detail that shows how carefully the hospital looks after the safety of its staff. || Người ta mua giày vì ngại tìm người chịu trách nhiệm về cái quầy.
 - It gives an example of the subjects that are discussed at length in the hospital's report. || Đây chỉ là một dòng ở trang cuối, không được bàn tới.
-- It states a problem that the hospital was not able to solve because of what it would cost. || Vấn đề là không biết hỏi ai, không phải thiếu tiền.
+- It states a problem that the hospital had known about for years and was not able to solve because of what it would cost. || Vấn đề là không biết hỏi ai, không phải thiếu tiền.
 E "In that one line is most of what I learned": một dòng nhỏ nói nhiều hơn hai trăm trang.
 K Câu cuối của đoạn nhìn lại câu in đậm ("that one line") và nói rõ giá trị của nó.
 #CTC H

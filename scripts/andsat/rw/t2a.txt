@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support Vega's claim?
 - The lizards change color more slowly as they grow older. || Tốc độ theo tuổi không cho biết mục đích.
 E Màu đổi theo nhiệt độ trong ngày VÀ không theo màu nền: vừa ủng hộ nhiệt độ vừa loại trừ ngụy trang.
 #COT H
-P "Night Ferry" is a short story by an imagined writer, Ines Calloway, about a boat that crosses a wide bay after dark and the few passengers who travel on it. In the story, the narrator describes the ferry's captain as someone whose outward calm hides a constant attention to danger: ______
+P "Night Ferry," a short story that won a student prize, is about a boat that crosses a wide bay after dark and the few passengers who travel on it. In the story, the narrator describes the ferry's captain as someone whose outward calm hides a constant attention to danger: ______
 Q Which quotation from "Night Ferry" most effectively illustrates the claim?
 + "She hummed as she steered, and you might have thought her half asleep, until you noticed that her eyes never once left the black water ahead."
 - "She had crossed the bay nine thousand times, she told us, and had been afraid on only two of them, both in her first winter as captain of the ferry." || Nói về nỗi sợ hiếm hoi, không cho thấy sự cảnh giác liên tục ẩn dưới vẻ bình thản.
@@ -139,7 +139,7 @@ P The concert was nearly called off when the soloist fell ill on Friday morning.
 - Mai Duong; || Chấm phẩy cắt chủ ngữ khỏi động từ performed.
 E Sau "week" có dấu phẩy đóng, nên trước "who" phải có dấu phẩy mở.
 #BOU H
-P Each summer, tens of thousands of people buy a ticket and follow the signs along the road. Last year, they were asked at the gate what they had enjoyed most. The survey revealed something the park rangers had not ______ most visitors came not for the famous waterfall but for the quiet meadow beside the parking lot.
+P Each summer, tens of thousands of people visit the park and follow the signs along its one long road. Last year, they were asked at the gate what they had enjoyed most. The survey revealed something the park rangers had not ______ most visitors came not for the famous waterfall but for the quiet meadow beside the parking lot.
 + expected:
 - expected, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - expected || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.

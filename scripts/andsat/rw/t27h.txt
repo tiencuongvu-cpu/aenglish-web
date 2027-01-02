@@ -80,7 +80,7 @@ P Every autumn, people send a certain museum the meteorites that they have found
 Q Which choice best states the main idea of the text?
 + Telling people how to recognize a rare thing may do more to make them think that they have found it than to help them judge.
 - People who are given clear information about how to recognize a rare thing are more likely to find a real one. || Danh sách làm số thư TĂNG gấp đôi, không làm số thiên thạch thật tăng.
-- A museum should answer every letter that it receives, since even a mistaken person may one day send something real. || Hai viên thật là chi tiết cuối, đoạn không khuyên các bảo tàng.
+- A museum should answer every letter that it receives from the public, since even a person who is usually mistaken may one day send it something real. || Hai viên thật là chi tiết cuối, đoạn không khuyên các bảo tàng.
 - People who find real meteorites are usually more careful than people who find pieces of slag. || Hai người ấy ngại làm phiền, đoạn không nói họ cẩn thận hơn.
 E Công bố danh sách → người ta cầm danh sách đi tìm → xỉ sắt khớp gần hết danh sách → càng nhiều người nhầm.
 K Ý chính nằm ở chỗ bất ngờ: một việc làm để GIẢM thư lại làm thư TĂNG. Đáp án phải giải thích nghịch lý ấy.
@@ -121,7 +121,7 @@ Q Which choice most logically completes the text?
 + the middle of the book was copied by several people, one of whom made most of the mistakes.
 - the monk copied the middle of the book more quickly than the beginning and the end. || Chép nhanh thì lỗi rải đều, không rơi vào đúng mỗi trang thứ tư.
 - the history that the monk was copying already had mistakes on every fourth page. || Bản gốc có lỗi cũng cần giải thích; đoạn đưa ra chi tiết chia trang cho nhiều người.
-- the monk asked other people to correct the mistakes that he had made in the middle. || Nếu có người sửa thì lỗi phải ÍT đi ở giữa.
+- the monk asked several other people to correct the mistakes that he had made in the middle part. || Nếu có người sửa thì lỗi phải ÍT đi ở giữa.
 E Lỗi lặp theo chu kỳ bốn trang + tục chia trang cho nhiều người chép lần lượt: một trong bốn người chép cẩu thả.
 K Con số "every fourth" phải được giải thích. Đáp án nào không giải thích được chu kỳ thì loại.
 #INF H
@@ -235,7 +235,7 @@ N Both groups were told beforehand how long similar tasks had taken other people
 Q The student wants to argue that the first group's error did not come from a lack of information. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Adults who had been told how long similar tasks took still guessed 34 minutes for a task that took them 55, while others who had been told the same thing guessed 53 for a stranger.
 - Adults who were asked how long a task would take them guessed 34 minutes, on average, although it took them 55, an error of more than 20 minutes. || Nêu lỗi, nhưng không cho thấy họ ĐÃ CÓ thông tin.
-- Adults who were asked how long a task would take a stranger made a better guess, on average, than adults who were asked how long it would take them. || So hai nhóm nhưng không nhắc cả hai có cùng thông tin.
+- Adults who were asked how long a task would take a stranger guessed 53 minutes, on average, which was a much better guess than that of the adults who were asked how long it would take them. || So hai nhóm nhưng không nhắc cả hai có cùng thông tin.
 - Before they guessed, all of the adults in both groups were told how long tasks similar to the one in the study had taken other people. || Có thông tin, nhưng không nhắc tới lỗi hay kết quả của nhóm kia.
 E Muốn nói "không phải vì thiếu thông tin": hai nhóm có CÙNG thông tin, một nhóm đoán đúng, một nhóm sai.
 K Lập luận loại trừ nguyên nhân cần hai điều: yếu tố ấy giống nhau, mà kết quả khác nhau. Đáp án phải có cả hai.

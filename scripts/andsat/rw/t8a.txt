@@ -75,7 +75,7 @@ Q Based on the text, how does Mrs. Fitz-Adam respond to being ignored by Mrs. Ja
 - She pretends that she has not noticed Mrs. Jamieson come in. || Chính bà Jamieson giả vờ không thấy.
 E Đứng dậy, cúi chào rất thấp, "still Mrs. Fitz-Adam persevered": tiếp tục chào hỏi lễ phép thấy rõ.
 #COT M
-P The map was printed in Seville in 1561, and it made the man who signed it famous. He told his readers that he had seen every bay with his own eyes. Historian Diego Salas argues that a sixteenth-century map of a South American coast was drawn from the reports of sailors and not, as its maker claimed, from his own voyage there.
+P A map of a South American coast, printed in Seville in 1561, made the man who signed it famous. He told his readers that he had seen every bay with his own eyes. Historian Diego Salas argues that the map was drawn from the reports of sailors and not, as its maker claimed, from his own voyage there.
 Q Which finding, if true, would most directly support Salas's argument?
 + The map shows harbors that could be seen from the sea in detail but leaves out towns that any visitor who had landed would have passed.
 - The map contains several errors that also appear in maps of the same coast that were drawn by other people more than fifty years later. || Bản đồ sau chép lại lỗi, không cho biết nguồn của bản này.

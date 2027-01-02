@@ -5,6 +5,7 @@ import AppShell from "@/components/app/AppShell";
 import DemoBanner from "@/components/DemoBanner";
 import NavProgress from "@/components/NavProgress";
 import PigLauncher from "@/components/pig/PigLauncher";
+import SpeedReport from "@/components/SpeedReport";
 import { getSettings } from "@/lib/content/settings";
 import { Suspense } from "react";
 import "./globals.css";
@@ -55,6 +56,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
         {/* Installed app: opens PDFs and files with a Back button (iPhone shows them full screen with no way out). Shared with ADSAT. */}
         <script src="/andsat/js/file-view.js?v=4" defer />
         {game.enabled && <PigLauncher showButton={game.launcher} />}
+        <SpeedReport />
       </body>
     </html>
   );

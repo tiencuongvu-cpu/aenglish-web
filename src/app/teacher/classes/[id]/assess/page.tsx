@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import AppHeader from "@/components/AppHeader";
 import FillAll from "@/components/assess/FillAll";
+import { matchLessons } from "@/lib/course/timetable-data";
 import { requireRole } from "@/lib/auth";
 import { CAN_DO, formView, ratingSummary, tableMissing, type EntryRow } from "@/lib/assessment-entries";
 import { classRole } from "@/lib/class-access";
@@ -55,7 +56,7 @@ export default async function AssessPage({
   const [{ data: members }, entriesRes, { data: lessons }] = await Promise.all([
     supabase.from("class_members").select("profiles(id, full_name)").eq("class_id", id),
     supabase.from("assessment_entries").select("*").eq("class_id", id),
-    supabase.from("class_sessions").select("id, starts_at").eq("class_id", id).order("starts_at"),
+    supabase.from("class_sessions").select("id, starts_at, topic").eq("class_id", id).order("starts_at"),
   ]);
   const students = (members ?? [])
     .map((m) => m.profiles as unknown as { id: string; full_name: string } | null)
@@ -64,7 +65,9 @@ export default async function AssessPage({
   const missing = tableMissing(entriesRes.error);
   const entries = ((entriesRes.data ?? []) as EntryRow[]);
   const done = (formId: string) => entries.filter((e) => e.form_id === formId).length;
-  const classLessons = (lessons ?? []) as { id: string; starts_at: string }[];
+  const classLessons = (lessons ?? []) as { id: string; starts_at: string; topic: string | null }[];
+  // Course lesson number -> the class lesson that teaches it.
+  const lessonNo = new Map([...matchLessons(level, classLessons)].map(([sid, k]) => [k.no, classLessons.find((l) => l.id === sid)!]));
   const plan = courseSessions(level);
 
   const off = missing ? (
@@ -108,10 +111,10 @@ export default async function AssessPage({
           </section>
           <section className="card space-y-3">
             <h2 className="h2 text-2xl">Lesson forms</h2>
-            <p className="text-sm text-mute">The class&apos;s lessons follow the course plan in order, so lesson 1 on the timetable uses course lesson 1&apos;s form.</p>
+            <p className="text-sm text-mute">Each lesson on the timetable uses the form of its course lesson.</p>
             <ul className="divide-y divide-line">
               {plan.filter((s) => s.form).map((s) => {
-                const lesson = classLessons[s.no - 1];
+                const lesson = lessonNo.get(s.no);
                 const q = new URLSearchParams({ form: s.form!.id });
                 if (lesson) q.set("session", lesson.id);
                 return (

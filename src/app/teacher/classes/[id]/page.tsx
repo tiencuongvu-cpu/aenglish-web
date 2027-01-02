@@ -247,6 +247,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
         <section className="card space-y-5">
           {manage && (
             <CoursePlanForm
+              classId={id}
               action={courseHomework.bind(null, id)}
               classLevel={cls.course ?? cls.level}
               planned={COURSES.map((c) => ({ name: c.name, units: 15, set: tasks.filter((a) => a.ielts_kind === "lesson" && String(a.ielts_item ?? "").startsWith(`course-${c.level.toLowerCase()}-`) && !/-(prep|extra)$/.test(String(a.ielts_item))).length })).filter((p) => p.set > 0)}

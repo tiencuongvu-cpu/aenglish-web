@@ -2,10 +2,12 @@ import Link from "next/link";
 import type { Session } from "@/lib/course/assessment";
 import { courseOfLevel } from "@/lib/course/catalogue";
 import { coursePath } from "@/lib/course/online";
+import { dayText } from "@/lib/course/timetable";
+import type { TimetableLesson } from "@/lib/course/timetable-data";
 
 /**
  * "This lesson in the course": the course plan for one timetable lesson (Vu, 17 Dec 2026).
- * The class's lessons are matched to the course plan by order: the class's 1st lesson is course session 1, and so on.
+ * A lesson from an automatic timetable carries its course topic; lessons typed by hand are matched to the plan by order.
  */
 export default function CourseSessionCard({
   level,
@@ -15,6 +17,7 @@ export default function CourseSessionCard({
   teacher,
   classId,
   lessonId,
+  dated,
 }: {
   level: string;
   session: Session | null;
@@ -23,6 +26,8 @@ export default function CourseSessionCard({
   teacher: boolean;
   classId?: string;
   lessonId?: string;
+  /** The same lesson on the class timetable: homework with real dates, and what to read and practise. */
+  dated?: TimetableLesson;
 }) {
   const course = courseOfLevel(level);
   const lv = level.toLowerCase();
@@ -51,7 +56,7 @@ export default function CourseSessionCard({
           {course?.name ?? level} · Week {s.week}
           {s.unit ? ` · Unit ${s.unit.no}: ${s.unit.title}` : ""} · about {s.minutes} minutes
         </p>
-        {teacher && (
+        {teacher && dated?.topic !== undefined && !dated?.topic?.includes(s.title) && (
           <p className="mt-1 text-xs text-mute">
             Matched by order: this is the class&apos;s lesson {lessonNo}, so it follows course lesson {s.no}.
           </p>
@@ -102,7 +107,7 @@ export default function CourseSessionCard({
           <ul className="mt-1 space-y-2 text-sm text-ink-2">
             {s.homework.map((h, i) => (
               <li key={i}>
-                <span className="font-semibold text-ink">{h.title}</span> · {h.day} · about {h.minutes} minutes
+                <span className="font-semibold text-ink">{h.title}</span> · {dated?.homework?.[i]?.date ? dayText(dated.homework[i].date!) : h.day} · about {h.minutes} minutes
                 {h.tasks.length > 0 && (
                   <ul className="mt-1 list-disc pl-5">
                     {h.tasks.map((t, j) => (
@@ -113,6 +118,19 @@ export default function CourseSessionCard({
               </li>
             ))}
           </ul>
+        </div>
+      )}
+
+      {dated?.work && (
+        <div className="grid gap-3 sm:grid-cols-2" data-lesson-reading>
+          {([["Before class", dated.work.before], ["Read in the books", dated.work.read], ["Do more", dated.work.more]] as const).map(([title, list]) => list.length > 0 && (
+            <div key={title}>
+              <h3 className="font-bold">{title}</h3>
+              <ul className="mt-1 space-y-1 text-sm">
+                {list.map((r) => <li key={r.href}><Link href={r.href} prefetch={false} className="font-semibold text-brand-600 underline-offset-2 hover:underline">{r.label}</Link></li>)}
+              </ul>
+            </div>
+          ))}
         </div>
       )}
 

@@ -24,13 +24,30 @@ async function push() {
 }
 /* the earliest wish wins: saving happens every few seconds during a set, so a later wish must not push the sending back */
 let dueAt = 0; const later = ms => { if (!Sync.on) return; const t = Date.now() + ms; if (timer && dueAt <= t) return; clearTimeout(timer); dueAt = t; timer = setTimeout(push, ms); };
-const paint = () => { const b = document.getElementById('acc'); if (b) b.outerHTML = Sync.button(); };
+const paint = () => { const b = document.getElementById('acc'), h = Sync.button(); if (b && h !== painted) b.outerHTML = h; };
 
+/* The account corner, always in the header (Vu, 2 Jan 2027): sign in and sign up for visitors; for someone signed in, their own pages, another account, sign out. */
+let painted = '';
 Sync.button = () => {
-  const u = Sync.user; if (!u) return Sync.api === false ? '<span id="acc" hidden></span>' : '<a class="btn s" id="acc" href="/andsat/login">Đăng nhập</a>';
-  const n = u.name.trim().split(/\s+/).pop() || 'Tài khoản', w = Sync.state === 'err' ? 'Chưa lưu được, sẽ thử lại' : Sync.state === 'out' ? 'Hãy đăng nhập lại để lưu' : 'Tiến độ được lưu vào tài khoản';
-  return `<a class="btn s acc" id="acc" href="${Sync.state === 'out' ? '/andsat/login' : '/andsat/app'}" title="${w}">${{ admin: 'Quản trị', teacher: 'Lớp của tôi' }[u.role] || root.Exam.esc(n)}${Sync.state === 'err' || Sync.state === 'out' ? ' !' : ''}</a>`;
+  const u = Sync.user; if (!u) return painted = Sync.api === false ? '<span id="acc" hidden></span>' : '<span class="acc" id="acc"><a class="btn s" href="/andsat/login">Đăng nhập</a><a class="btn s y" href="/andsat/join">Đăng ký</a></span>';
+  const esc = root.Exam.esc, out = Sync.state === 'out', bad = out || Sync.state === 'err', name = u.name.trim() || 'Tài khoản';
+  const own = { admin: 'Vào trang quản trị', teacher: 'Vào lớp của tôi' }[u.role] || 'Vào trang của tôi';
+  return painted = `<span class="acc" id="acc"><button class="btn s" type="button" id="accb" aria-expanded="false" aria-controls="accm"><span class="an">${esc(name.split(/\s+/).pop())}</span>${bad ? ' <b>!</b>' : ''}<i aria-hidden="true"></i></button><span class="am" id="accm" hidden><span class="aw"><b>${esc(name)}</b>${{ admin: 'Quản trị', teacher: 'Giáo viên' }[u.role] || 'Học sinh'}${bad ? `<em>${out ? 'Hãy đăng nhập lại để lưu bài' : 'Chưa lưu được, máy sẽ thử lại'}</em>` : ''}</span><a class="go" href="${out ? '/andsat/login' : '/andsat/app'}">${out ? 'Đăng nhập lại' : own}</a>${out ? '' : '<a href="/andsat/tai-khoan">Tài khoản và mật khẩu</a>'}<a href="/andsat/login?khac=1">Đăng nhập tài khoản khác</a><a href="/andsat/join?khac=1">Đăng ký tài khoản mới</a>${out ? '' : '<button type="button" id="acco">Đăng xuất</button>'}</span></span>`;
 };
+const menu = on => { const b = document.getElementById('accb'), m = document.getElementById('accm'); if (!b || m.hidden !== on) return; m.hidden = !on; b.setAttribute('aria-expanded', on); };
+document.addEventListener('click', e => {
+  if (e.target.closest('#accb')) { const on = document.getElementById('accm').hidden; menu(on); if (on) { const n = document.getElementById('nav'); if (n.classList.contains('on')) document.querySelector('.mb').click(); } return; }
+  const o = e.target.closest('#acco'); if (o) { o.disabled = true; o.textContent = 'Đang đăng xuất…'; leave().catch(() => { o.disabled = false; o.textContent = 'Đăng xuất'; root.App.toast('Chưa đăng xuất được. Kiểm tra mạng rồi thử lại.'); }); return; }
+  if (!e.target.closest('#accm')) menu(false);
+});
+document.addEventListener('keydown', e => { const m = document.getElementById('accm'); if (e.key === 'Escape' && m && !m.hidden) { menu(false); document.getElementById('accb').focus(); } });
+document.addEventListener('focusin', e => { if (!e.target.closest('#acc')) menu(false); });
+/* send what is not saved yet, then end the session; work that could not be sent stays on this device under its own account */
+async function leave() {
+  await Promise.race([push(), new Promise(k => setTimeout(k, 4000))]);
+  const r = await call('/sign-out', { method: 'POST' }); if (!r.ok) throw new Error(r.status);
+  Sync.on = false; ls.set(UID, null); location.replace('/andsat/index.html');
+}
 /* called by the exam room when a set or test ends */
 Sync.result = R => { if (!Sync.on) { if (Sync.wait) Sync.wait.then(() => Sync.on && Sync.result(R)); return; } ls.set(outKey(), JSON.stringify([...outbox(), R].slice(-30))); later(50); };
 Sync.flush = push;

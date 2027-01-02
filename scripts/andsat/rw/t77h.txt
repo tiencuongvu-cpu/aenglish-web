@@ -1,0 +1,258 @@
+#WIC H
+P A picket fence keeps nobody out. A child can climb it, and a dog can jump over it without taking a run. My neighbor has painted hers white every June for forty years, and she knows all this as well as anyone. A wall would say that strangers are feared here. What her fence says is only that the street ends at this point and the roses begin. It is not a barrier but a ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ boundary
+- decoration || Á quân: hàng rào trắng đẹp thật, nhưng câu trước nói nó báo một điều: đường hết ở đây, vườn bắt đầu.
+- warning || Ngược: lời đe người lạ là việc của bức tường.
+- habit || Việc sơn mỗi tháng Sáu là thói quen, còn hàng rào thì không.
+E "The street ends at this point and the roses begin" → nó đánh dấu chỗ này hết, chỗ kia bắt đầu.
+K Câu cuối dựa vào điều hàng rào NÓI, không dựa vào vẻ ngoài của nó. Đổi lời ấy thành một danh từ.
+#WIC H
+P The first dashboards were boards. They stood at the front of a carriage and stopped the mud that the horses dashed up with their hooves. When the horse was taken away, there was no mud from that side, but the board stayed, and since it was in front of the driver's eyes, people began to hang clocks and dials on it. Its first purpose was gone. Its position had turned out to be the more ______ of the two.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ durable
+- accidental || Á quân: việc gắn đồng hồ lên đó có vẻ tình cờ, nhưng câu này so cái đã mất (công dụng) với cái còn lại (vị trí).
+- dangerous || Không có chi tiết nào về sự nguy hiểm.
+- muddy || Bùn chỉ thuộc về công dụng đầu tiên, nay không còn.
+E Công dụng đầu đã hết, vị trí thì còn và sinh ra công dụng mới → vị trí bền hơn.
+K "Of the two" báo một phép so giữa hai thứ vừa nêu. Tìm chúng (purpose, position) rồi hỏi cái nào còn, cái nào mất.
+#WIC X
+P My aunt said for years that the print in the newspaper was getting smaller. She wrote to the editor about it. When she was given reading glasses at last, she saw that the print was as it had always been, and she saw a good deal more: the dust on the piano, and her own face. She wears them now for the newspaper and takes them off before she looks around the room. There was a good deal, she says, that her bad eyes had ______ her.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ spared
+- shown || Ngược: mắt kém làm bà KHÔNG thấy bụi và mặt mình.
+- cost || Á quân: mắt kém thường làm người ta mất mát, nhưng bà lại tháo kính ra, tức là thấy không nhìn rõ là điều hay.
+- promised || Đoạn không nói mắt kém hứa hẹn điều gì với bà.
+E Bà tháo kính để khỏi thấy bụi và mặt mình → không thấy là một sự may mắn mà mắt kém đã cho bà.
+K Việc bà LÀM (tháo kính ra) cho biết bà coi sự không thấy là tốt hay xấu. Từ cần điền phải mang thái độ ấy.
+#WIC X
+P A photograph on film had to be paid for before anyone had seen it. People therefore stood still, put an arm around somebody, and looked as they wished to be remembered. My grandparents' whole summer of 1961 is in twelve pictures, and in all of them they are happy. I have four thousand of my last holiday. I am yawning in some and quarreling in others, and I have looked at none of them twice. It was scarcity that had made my grandparents ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ selective
+- cheerful || Á quân: trong ảnh họ vui, nhưng đoạn gợi rằng họ CHỌN chụp lúc trông vui; ít phim không làm ai vui.
+- forgetful || Ngược: mười hai tấm ấy để nhớ cả một mùa hè.
+- wasteful || Ngược: người có bốn nghìn tấm mới là người phung phí.
+E Phim đắt và ít → phải chọn lúc nào đáng chụp → selective.
+K Hỏi sự ÍT ỎI làm được gì cho người ta. Nó không đổi được tâm trạng, chỉ đổi được cách họ dùng mười hai tấm.
+#WIC X
+P Every company has a rule that important letters must be stamped by the director. Ours receives two hundred a day. The director bought a rubber stamp, the stamp was given to a secretary, and the secretary, who has children to fetch at four, stamps the whole pile at half past three. Nothing has ever been refused. And yet no letter leaves without the stamp, and everyone feels safer for it. What had been a judgment has become a ______.
+Q Which choice completes the text with the most logical and precise word or phrase?
++ ritual
+- verdict || Á quân: nghe cùng họ với "judgment", nhưng verdict vẫn là một sự phán xét, mà ở đây không ai xét gì nữa.
+- forgery || Cô thư ký được giao con dấu, nên không có gì giả mạo.
+- burden || Đóng dấu cả chồng trong ít phút thì không nặng nề với ai.
+E Không ai đọc, không thư nào bị từ chối, nhưng ai cũng phải làm và thấy yên tâm → một nghi thức.
+K "What had been X has become Y": Y phải mất đúng cái làm nên X. X là việc cân nhắc; bỏ sự cân nhắc đi thì còn lại gì?
+#TSP H
+P The following text is from Arnold Bennett's 1923 novel Riceyman Steps. On an autumn afternoon of 1919 a hatless man with a slight limp might have been observed ascending the gentle, broad acclivity of Riceyman Steps, which lead from King's Cross Road up to Riceyman Square in the great metropolitan industrial district of Clerkenwell. He was rather less than stout and rather more than slim. His thin hair had begun to turn from black to grey, but his complexion was still fairly good, and the rich, very red lips, under a small greyish moustache and over a short, pointed beard, were quite remarkable in their suggestion of vitality.
+Q Which choice best states the main purpose of the text?
++ To introduce a man of mostly ordinary appearance in whom one feature stands out
+- To explain how a man was injured before he came to live in a district of London || Ông đi hơi khập khiễng, nhưng đoạn không kể vì sao.
+- To show that a man is unhappy because he can no longer walk as fast as he used to || Á quân: có chi tiết chân và tóc bạc, nhưng không có lời nào về nỗi buồn; đôi môi lại gợi sức sống.
+- To describe a part of London in which hardly anybody goes out without a hat || "Hatless" chỉ là một nét tả ông, không nói về thói quen của cả khu.
+E "Rather less than stout and rather more than slim", "fairly good": cái gì cũng vừa vừa; riêng đôi môi "quite remarkable" → đáp án tả một người bình thường có một nét nổi bật.
+K Xếp các chi tiết theo độ mạnh của chữ: "slight", "rather", "fairly", rồi bỗng "quite remarkable". Chỗ vọt lên là điều đoạn muốn em để ý.
+#TSP X
+P Visitors to our village ask why there is a telephone booth in the middle of a field. There used to be a road, and the road was moved. The telephone was taken out in 1998. **Since then the booth has been painted red every second year at the expense of the village.** Nobody has ever proposed to stop it, and nobody has ever been able to tell the visitors why. I have noticed, though, that people who have bad news to think over are often seen walking in that direction.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It reports a care that seems pointless until the last sentence hints at a use.
+- It answers the question that visitors to the village ask about the telephone booth. || Ngược: ngay sau đó người viết nói không ai trả lời được.
+- It gives an example of the way in which the village wastes what its people pay. || Á quân: sơn một cái bốt không có điện thoại nghe như phí tiền, nhưng câu cuối cho thấy người ta cần nó.
+- It explains why the road that used to pass the booth had to be moved elsewhere. || Con đường được dời trước đó, không liên quan tới việc sơn.
+E Bốt không có điện thoại mà vẫn sơn đều: vô lý. Câu cuối: người có tin buồn hay đi về phía ấy → hóa ra có ích.
+K Người viết nói không biết vì sao, rồi kể điều mình "noticed". Điều để ý ấy là câu trả lời không được nói thẳng.
+#CTC X
+P1 Workers who stop for coffee together are worth more than workers who do not. When we compared forty offices, those with a shared coffee break solved more of their problems and lost fewer of their people. Any manager who wants the same results needs only a kettle and fifteen minutes.
+P2 We had always drunk our coffee together, because we liked each other. Then it was put on the timetable. We were to meet at half past ten, beside the machine, and to talk. I have never known fifteen minutes to last so long. By spring three of us had discovered that we preferred tea, at our desks.
+Q Based on the texts, what would the author of Text 2 most likely say about the last sentence of Text 1?
++ It takes for a cause what may be a sign that people already get along.
+- It forgets that many of those who work in offices do not care for coffee. || Á quân: cuối bài có người bảo thích trà, nhưng đó là cái cớ để tránh cuộc gặp, không phải lý do thật.
+- It promises more time for talking than any manager would be ready to give. || Người quản lý trong Text 2 đã cho đủ mười lăm phút.
+- It overlooks the problems that people solve when they are left at their desks. || Text 2 không nói gì về việc giải quyết vấn đề tại bàn.
+E Text 2: chúng tôi uống chung VÌ quý nhau; bị bắt uống chung thì hết vui → uống chung là dấu hiệu, không phải nguyên nhân.
+K Text 1 đi từ "đi cùng nhau" tới "làm ra nhau". Tìm ở Text 2 chữ "because": nó đảo chiều mũi tên.
+#CID H
+P When a player in chess moves a pawn two squares to slip past an enemy pawn, the enemy may take it as if it had moved only one. This is called en passant, and he must do it at once or not at all. The rule looks like a trick. In fact it repairs one. Pawns used to move a single square at a time. When they were allowed two at the start, in order to make the game quicker, a pawn could suddenly run past a guard that it had always had to face. The capture gives the guard back his chance.
+Q Which choice best states the main idea of the text?
++ A rule that seems strange was made to undo an unfair effect of another rule.
+- A rule that was meant to make chess quicker has made it harder to understand. || Á quân: có nhắc việc làm ván cờ nhanh hơn, nhưng đó là luật kia; đoạn bàn vì sao có luật bắt tốt.
+- A rule that allows a pawn to move two squares has been taken out of the game. || Ngược: luật ấy vẫn còn, nên mới cần luật bắt tốt qua đường.
+- A rule that must be used at once is often forgotten by players who are in a hurry. || Đoạn nói luật này sửa điều gì, không nói người chơi hay quên nó.
+E Đi hai ô làm tốt thoát khỏi kẻ canh → luật bắt tốt trả lại cơ hội cho kẻ canh.
+K "In fact it repairs one" là câu chủ đề. Xác định "one" là gì, rồi chọn câu có cả thứ hỏng lẫn thứ sửa.
+#CID X
+P The bank asked its customers to give a reason when they closed an account, and it made a list from which they could choose. In nine years "I am moving" was chosen four times as often as anything else. The bank was proud of this. A young man in the archive looked up the addresses. Of those who were moving, two thirds had still been at the old address a year later. He also found that it was the first reason on the list, and that the clerk waited beside the customer until he had put his cross.
+Q Based on the text, what did the young man's discoveries suggest about most of those who chose "I am moving"?
++ They had picked an answer that would let them leave without a discussion.
+- They had meant to move when they closed the account but had changed their minds. || Á quân: có thể có vài người như vậy, nhưng chi tiết "first on the list" và người nhân viên đứng chờ chỉ về một lý do khác.
+- They had not understood that the bank wanted to know their new address. || Ngân hàng hỏi lý do, không hỏi địa chỉ mới.
+- They had been told by the clerk which of the reasons they ought to choose. || Nhân viên chỉ đứng chờ, không ai nói ông gợi ý.
+E Không hề chuyển nhà + lý do đứng đầu danh sách + có người đứng chờ → họ chọn câu dễ nhất để được đi.
+K Ba phát hiện phải cùng giải thích bằng MỘT điều. Thử từng lựa chọn với cả ba, không chỉ với phát hiện đầu.
+#COT X
+P George Meredith's 1862 work "Modern Love" is a series of poems about an unhappy marriage. In one of them the husband and wife are giving a dinner. A student claims that what astonishes the husband most is not that the guests are deceived but that he and his wife take pleasure in each other's performance.
+Q Which quotation from the poem most effectively illustrates the claim?
++ "But here's the greater wonder; in that we / Enamoured of an acting naught can tire, / Each other, like true hypocrites, admire"
+- "At dinner, she is hostess, I am host. / Went the feast ever cheerfuller? She keeps / The Topic over intellectual deeps / In buoyancy afloat. They see no ghost." || Nói khách không thấy gì, tức là phần mà nhận định bảo KHÔNG phải điều lạ nhất.
+- "It is in truth a most contagious game: / 'Hiding the skeleton,' shall be its name." || Á quân: gọi việc giấu giếm là một trò chơi, nhưng chưa nói hai người thích thú ngắm nhau diễn.
+- "We waken envy of our happy lot. / Fast, sweet, and golden, shows the marriage-knot." || Nói khách ghen tị, không nói vợ chồng nghĩ gì về nhau.
+E "Greater wonder" = điều lạ hơn; "each other... admire" = thích thú ngắm nhau → khớp cả hai phần.
+K Nhận định có khuôn "not A but B, and B astonishes him most". Câu trích phải có chữ so sánh ("greater") đi cùng B.
+#COT H
+P Many people who have just dyed their hair look younger to their friends. The obvious reason is the color. Psychologist Ines Calder thinks that the color does only part of the work. She claims that the dyed hair changes the way in which its owner behaves, and that it is largely the behavior that makes her look younger.
+Q Which finding, if true, would most directly support Calder's claim?
++ Women who had been told that their hair was dyed, though only water had been used, were judged younger than before by people who watched them talk.
+- Women whose hair had been dyed while they were asleep, and who had not yet seen a mirror, were judged younger than before by people who watched them talk. || Ngược: họ chưa biết gì mà vẫn trông trẻ hơn thì công là của màu tóc.
+- Women whose hair had been dyed were judged younger than before by people who were shown only a photograph of them, in which they did not smile. || Á quân: có trẻ hơn thật, nhưng ảnh không cho thấy cách cư xử, nên lại hợp với màu tóc.
+- Women whose hair had been dyed said that they felt younger than before, and that they meant to have it dyed again as soon as the color had faded. || Nói họ cảm thấy thế nào, không nói người khác nhìn họ ra sao.
+E Màu không đổi (chỉ là nước) mà họ TƯỞNG đã nhuộm → cách cư xử đổi → trông trẻ hơn → đúng ý Calder.
+K Để biết B có tác dụng mà không cần A, tìm tình huống có B mà không có A. Ở đây: có niềm tin mà không có màu.
+#COQ X
+P A publisher wanted to know which of two covers sold more books, and she put them side by side in the same shops for a year. The yellow cover won. Her assistant was not convinced. Most of the yellow books, he pointed out, had been sent to the large shops, where anything sells. To judge a cover, one must compare it with the other in shops of the same size, and there the gray cover had done better both times: ______
+T Copies sold of every 100 sent out
+R Cover|Large shops|Small shops|All shops together
+R yellow|62|18|57
+R gray|70|25|34
+Q Which choice most effectively uses data from the table to complete the argument?
++ in large shops 70 of every 100 gray copies were sold and only 62 of every 100 yellow ones, and in small shops it was 25 against 18.
+- in all the shops together 57 of every 100 yellow copies were sold and only 34 of every 100 gray ones, in spite of the small shops. || Đây là con số làm bà chủ tin vào bìa vàng, đúng cái mà anh trợ lý bác.
+- in large shops 62 of every 100 yellow copies were sold and in small shops only 18, so that the size of the shop mattered a great deal. || Á quân: cho thấy cỡ tiệm có ảnh hưởng, nhưng chưa so bìa vàng với bìa xám.
+- in large shops 70 of every 100 gray copies were sold, which is more than the 57 of every 100 yellow copies that were sold in all the shops. || So hai cột khác nhau, đúng lỗi mà lập luận bảo phải tránh.
+E "In shops of the same size... both times": so xám với vàng trong tiệm lớn (70, 62) và trong tiệm nhỏ (25, 18).
+K Lập luận đòi so trong CÙNG một cột, và "both times" đòi hai cặp. Đếm số cặp cùng cột trong mỗi lựa chọn.
+#INF H
+P The town put a bath for birds in the park, and beside it a sign with pictures of the twelve kinds that might be seen there. Nobody has seen more than two. Last week I sat on the bench for an hour. Eleven people came. Each of them walked up to the sign, looked for some time at the pictures, bent down to the water, and went back to the sign. If the town wants to know why the other ten kinds do not come, it should count ______
+Q Which choice most logically completes the text?
++ how many people the sign brings to the water.
+- how many birds are shown on the sign in the park. || Con số ấy đã biết: mười hai loài.
+- how many benches there are beside the bath. || Á quân: người ngồi ghế cũng có thể làm chim sợ, nhưng đoạn kể những người đi theo tấm biển tới sát nước.
+- how many of the eleven people could name a bird. || Việc ai biết tên chim không làm chim đến hay đi.
+E Trong một giờ, mười một người cúi xuống nước vì tấm biển → chim không dám tới → đếm số người mà tấm biển kéo tới.
+K Người kể mô tả tỉ mỉ đường đi của khách: biển, nước, biển. Chi tiết ấy chỉ ra thủ phạm.
+#INF X
+P A woman who was asked to watch my sister's children for an evening brought a letter of praise from every family for which she had worked. There were nine of them. My sister was delighted. My mother read the letters through and asked only one question, which was how long the woman had been doing this. Fourteen years, the woman said, with a different family nearly every spring. My mother gave the letters back. What she would have liked to see, she told my sister afterward, was ______
+Q Which choice most logically completes the text?
++ a family that had asked the woman to stay.
+- a letter from a family with more children. || Không có chi tiết nào về số con của các gia đình.
+- a letter that had something bad to say of her. || Á quân: toàn lời khen thì đáng ngờ, nhưng câu hỏi của bà mẹ là về thời gian, không phải về giọng thư.
+- a family that had written more than one letter. || Thư có chín lá rồi; điều thiếu không phải là thêm thư.
+E Mười bốn năm, gần như mỗi xuân một nhà khác → thư khen đẹp nhưng không ai giữ bà lại.
+K Câu hỏi của bà mẹ ("how long") cho biết bà đang chia: mười bốn năm cho số gia đình. Đáp án phải nói về việc Ở LẠI.
+#BOU H
+P Six farms in our valley once shared a single telephone wire. When it rang twice, the call was for my grandmother, and when it rang three times, it was for the Hales. Anyone could pick up and listen, and everyone did. She says that there were no secrets in those days and that nobody was ever ______ the doctor was sent for, five neighbors were standing at the door before he was.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ alone. When
+- alone, when || Á quân: "nobody was ever alone when..." nghe trọn nghĩa, nhưng khi ấy "five neighbors were standing" chỉ còn dính vào câu trước bằng dấu phẩy.
+- alone when || Không có dấu nào thì hai câu đủ chạy liền vào nhau.
+- alone; when, || Dấu phẩy sau "when" cắt nó khỏi mệnh đề "the doctor was sent for".
+E "When the doctor was sent for, five neighbors were standing at the door" là một câu đủ → bắt đầu câu mới.
+K "When" có thể thuộc về câu trước hoặc câu sau. Nhìn dấu phẩy sau "sent for": nó báo mệnh đề "when" đang mở đầu cho phần sau.
+#BOU H
+P A man who rents a photograph booth for weddings tells me that nobody behaves in front of a photographer as he does behind a curtain. Grandmothers put out their tongues. Judges wear paper ears. The pictures come out in strips of four, and it is always the ______ when everyone believes that the machine has finished, that is worth keeping.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ last, taken
+- last; taken || Sau dấu chấm phẩy không có câu đủ, và khung "it is... that" bị cắt đôi.
+- last taken, || Á quân: có một dấu phẩy, nhưng đặt sai chỗ nên "when everyone believes..." bị tách khỏi "taken" mà nó bổ nghĩa.
+- last. Taken || Dấu chấm bỏ lại phía sau một mảnh câu không có chủ ngữ đứng riêng được.
+E Khung: "it is always the last that is worth keeping"; phần "taken when... finished" chen giữa, có dấu phẩy hai đầu.
+K Đi từ "that is worth keeping" ngược lên: nó thuộc về "the last". Mọi thứ nằm giữa là phần chen, mở ở đâu thì dấu phẩy ở đó.
+#BOU X
+P The polygraph does not know a lie when it meets one. It knows a fast heart and a wet hand. An honest man who is afraid of not being believed has ______ who has told the same story for twenty years may have neither. Courts in many countries have therefore stopped listening to the machine, though it is still found useful by those who want somebody to confess before it is switched on.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ both; a liar
+- both a liar || Thiếu dấu thì nghe như "both a liar and...", một cặp không hề có vế sau.
+- both, a liar || Á quân: hai vế đối nhau rất gọn nên dễ chấp nhận dấu phẩy, nhưng đó là hai câu đủ.
+- both; a liar, || Dấu phẩy sau "liar" cắt danh từ khỏi mệnh đề "who has told..." cần để biết là kẻ nói dối nào.
+E Hai câu đủ đối nhau: "An honest man... has both" / "a liar who has told... may have neither" → chấm phẩy, không phẩy sau "liar".
+K "Who has told the same story for twenty years" chọn ra MỘT loại kẻ nói dối, nên không tách bằng dấu phẩy. Xét dấu này riêng.
+#BOU X
+P The will was read on a Thursday. My great-uncle left the house to his sister, the piano to a pupil who had never ______ to the three nephews who had telephoned him every week to ask about his health, the telephone. There was a silence, and then my aunt asked whether it was the one in the hall.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ practiced, and,
+- practiced and— || Gạch ngang mở ra mà không được đóng lại, và cắt "and" khỏi món thứ ba.
+- practiced; and, || Á quân: dấu chấm phẩy ngăn được món dài, nhưng món một và món hai đã ngăn nhau bằng dấu phẩy.
+- practiced. And, || Phần sau sẽ thành mảnh câu: "to the three nephews..., the telephone" không có chủ ngữ và động từ.
+E Danh sách: "the house to his sister, the piano to a pupil..., and, to the three nephews..., the telephone". Cụm "to the three nephews..." được đưa lên trước nên có dấu phẩy hai đầu.
+K Món thứ ba bị đảo: người nhận đứng trước, món đồ đứng sau. Dấu phẩy trước "the telephone" đóng cụm ấy, vậy phải có dấu mở.
+#FSS H
+P The water cooler in our office makes a noise like a large fish. Nobody is thirsty as often as he goes there. Not one of the people who were standing around it when the director came in yesterday ______ a cup, and she had the kindness to ask whether the cups had run out.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ was holding
+- were holding || Á quân: "the people who were standing" là số nhiều, nhưng chủ ngữ là "Not one" (số ít).
+- holding || Câu sẽ không có động từ chính được chia.
+- have held || Sai cả số (one là số ít) lẫn thì (mốc là "yesterday").
+E Bỏ "of the people who were standing around it when the director came in yesterday": "Not one ___ a cup" → số ít, quá khứ.
+K Trong phần chen có sẵn một "were". Nó thuộc về "who", đừng để nó lan sang động từ chính.
+#FSS X
+P My grandfather's toolbox was never locked, and he lent out whatever anyone asked for. When he died, we found a list inside the lid. It went back to 1958. Written in pencil and crossed out again in ink, ______ Only one line had not been crossed out, and my grandmother went across the street that evening and came back with a hammer.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ the names of his neighbors filled four columns.
+- he had put down the names of his neighbors. || Á quân: kể đúng việc ông làm, nhưng theo cấu trúc thì ông bị viết bằng bút chì rồi gạch đi.
+- there were four columns of his neighbors' names. || "There" không phải thứ được viết rồi gạch đi.
+- his neighbors had their names in four columns. || Theo cấu trúc thì chính những người hàng xóm bị gạch đi.
+E "Written in pencil and crossed out" → cái gì? Những cái tên → "the names of his neighbors".
+K "His neighbors" và "the names of his neighbors" chỉ khác nhau một chữ đầu. Hỏi: bút chì viết ra người hay viết ra tên?
+#FSS H
+P The old cinema is to be taken down on Monday. The crane with the iron ball is here already, and children are photographed beside it. If the owner had sold the building when the bank first made him an offer, he ______ a rich man today, and there would be a parking lot where I first saw the sea.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ would be
+- would have been || Á quân: thường đi với "if... had sold", nhưng "today" cho biết kết quả nằm ở hiện tại.
+- will be || Chuyện không có thật nên không dùng "will".
+- had been || Vế chính của câu giả định cần "would".
+E Điều kiện ở quá khứ ("had sold"), kết quả ở hiện tại ("today") → would be.
+K Đừng chọn theo khuôn học thuộc. Nhìn vế sau: "there would be a parking lot" cùng thời gian với chỗ trống.
+#TRA H
+P Sixty people work on our floor, each of them in a small gray box without a door. The boxes were meant to give everyone some peace. I can hear my neighbor's telephone, his sandwich, and his opinion of his brother. ______ I could not tell you the color of his eyes. We have sat four feet apart since March.
+Q Which choice completes the text with the most logical transition?
++ At the same time,
+- As a consequence, || Không biết màu mắt không phải là kết quả của việc nghe thấy mọi thứ.
+- To be exact, || Câu sau không nói chính xác hơn câu trước; nó nói một điều trái chiều.
+- In that case, || Á quân: nghe như rút ra điều gì, nhưng không có giả định nào ở trước để "in that case" trỏ về.
+E Nghe thấy hết / không biết mặt: hai sự thật trái chiều cùng đúng một lúc.
+K Cả hai câu đều đúng cùng một lúc và kéo về hai phía (quá gần, quá xa). Tìm từ nối giữ cả hai mà không coi câu nào là nguyên nhân.
+#TRA X
+P Anyone who leaves our company is asked on his last day to say frankly what was wrong with it. He is thanked, and he may speak as long as he likes. He then walks out of the door and is never seen again. ______ the company hears the truth only from people for whom it can no longer do anything, and the rest of us are told that no one has complained.
+Q Which choice completes the text with the most logical transition?
++ In effect,
+- By contrast, || Câu sau không trái câu trước; nó nói ra ý nghĩa của cách làm ấy.
+- Even so, || Á quân: có giọng chê nên dễ nghĩ tới "dù vậy", nhưng câu sau là điều cách làm ấy dẫn tới, không phải điều xảy ra bất chấp nó.
+- For a start, || Không có danh sách nào được mở ra ở đây.
+E Hỏi vào ngày cuối rồi người ấy đi mất → xét cho cùng, công ty chỉ nghe sự thật khi đã muộn → In effect.
+K Câu sau không thêm việc mới. Nó nói lại việc cũ theo cách cho thấy kết quả thật. Đó là nghĩa của "in effect".
+#TRA H
+P The man who returned the wallet would not take the money that my sister offered him. He would not take a cup of coffee, either. He said that anyone would have done the same, and my sister, who had lost three wallets before this one, told him what she thought of that. ______ he agreed to let her write a letter about him to his mother.
+Q Which choice completes the text with the most logical transition?
++ Finally,
+- Specifically, || Lá thư không phải phần chi tiết của lời ông từ chối.
+- Otherwise, || Không có điều kiện nào để nói "nếu không thì".
+- Similarly, || Á quân: cùng là chuyện trả ơn, nhưng hai lần trước ông từ chối, lần này ông nhận.
+E Từ chối tiền → từ chối cà phê → cãi qua lại → cuối cùng chịu nhận một lá thư.
+K Liệt kê các lần đề nghị và câu trả lời: không, không, rồi có. Từ nối đánh dấu chỗ chuỗi ấy kết thúc.
+#SYN H
+N In 1839 Robert Cornelius, a young man from a family of lamp makers in Philadelphia, took a photograph of himself.
+N He set up his camera behind the family's store.
+N A photograph then needed several minutes of light.
+N On the back of the picture are the words "The first light picture ever taken."
+N In it his hair is untidy, and he stands a little to one side.
+N In 2013 "selfie" was chosen as the word of the year by Oxford Dictionaries.
+Q The student wants to persuade readers that a picture of oneself is not an invention of the age of the smartphone. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The word "selfie" was the word of the year in 2013, but the thing itself is nearly as old as photography: Robert Cornelius took a picture of himself in 1839.
+- The word "selfie" became so common in the age of the smartphone that in 2013 it was chosen as the word of the year by those who make the Oxford Dictionaries. || Ngược mục tiêu: nhấn vào thời nay, không nói gì về ngày xưa.
+- Robert Cornelius, who came from a family of lamp makers, set up his camera behind the store, and a photograph needed several minutes of light in those days. || Á quân: có chuyện năm xưa, nhưng không cho biết ông chụp CHÍNH MÌNH.
+- Robert Cornelius looks untidy in his picture, and he stands a little to one side, which shows that he had not taken many photographs before this one. || Đoán về tay nghề của ông, không chạm tới mục tiêu.
+E Cần: người xưa + chụp chính mình + năm cách rất xa điện thoại thông minh → 1839.
+K Muốn bác "đây là chuyện mới" thì phải có một bằng chứng CŨ của đúng việc ấy. Kiểm xem câu có chữ nói ông chụp chính mình không.
+#SYN X
+N The red phone boxes of Britain were designed by Giles Gilbert Scott.
+N The first design was made for a competition in 1924.
+N Scott suggested that the boxes be painted silver, with a blue-green inside.
+N The Post Office painted them red so that they could be seen easily.
+N Some towns complained about the color, and a number of boxes were painted gray.
+N People today protest when a red box is taken away.
+Q The student wants to argue that the public may come to love a thing that it did not like at first. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ When the boxes were new, some towns objected to the red so strongly that theirs were painted gray; now people protest when a red box disappears.
+- Although Giles Gilbert Scott had suggested silver, the Post Office painted the boxes red, and it is as red boxes that people all over Britain know them today. || Á quân: có sự đổi ý về màu, nhưng đó là ý của nhà thiết kế và bưu điện, không phải của công chúng.
+- The boxes, whose first design was made for a competition in 1924, were painted red so that they could be seen easily, and people protest when one is taken away. || Có tình yêu hôm nay, thiếu sự chê ban đầu.
+- Some towns complained about the color of the boxes, and a number of these were painted gray, although it was harder to see a gray box than a red one. || Có sự chê ban đầu, thiếu tình yêu hôm nay.
+E "May come to love... did not like at first": phải có hai mốc, lúc đầu bị chê và nay được bảo vệ.
+K Gạch "the public" trong mục tiêu: sự đổi ý phải là của công chúng. Rồi kiểm đủ hai mốc thời gian.

@@ -1,0 +1,97 @@
+@id inq-0
+@sk INQ
+@sec M
+@lv 1000
+@t Bất phương trình và chữ at least, at most
+@d Giải inequality, khi nào đổi chiều dấu và cách đổi chữ thành dấu.
+
+## More than one answer
+M $x > 3$
+G x=-1..9 y=-1..1 plain h=110 alt=Trục_số_với_x_lớn_hơn_3
+ln !ax k | -0.5,0 8.5,0
+ln s b bold | 3,0 8.5,0
+arc c b | 3,0 0.18 0 360
+tx !t3 k mid | 3,0 | 3 | 0,26
+tx !t6 k mid | 6,0 | 6 | 0,26
+tx !t0 k mid | 0,0 | 0 | 0,26
+
+V Equation thường có một đáp án. Inequality, tức là bất phương trình, thì có rất nhiều.
+> show c
+> show s
+V x lớn hơn ba nghĩa là mọi số bên phải số ba. Bốn được, mười được, ba phẩy một cũng được.
+E Is three included? No. Three is not greater than three. || Có lấy số 3 không? Không, 3 không lớn hơn 3.
+M $x \ge 3$
+V Nếu có thêm gạch ngang ở dưới thì lấy luôn cả số ba.
+R The line under the sign means "or equal to". || Gạch dưới dấu nghĩa là "hoặc bằng".
+
+## Solve it like an equation
+M $2x + 7 \le 19$
+M $2x \le 12$
+M[a] $x \le 6$
+V Giải inequality y như giải equation: trừ bảy, rồi chia hai.
+V Chỉ có một luật khác, và đề rất thích hỏi đúng chỗ đó.
+M[b] $-2x < 10$
+> hl b r
+E Divide by a negative number, and the sign turns around. || Chia cho số âm thì dấu đổi chiều.
+M $x > -5$
+V Chia cho âm hai, nên bé hơn đổi thành lớn hơn.
+V Vì sao vậy? Thử nhé: hai bé hơn năm, nhưng âm hai thì lớn hơn âm năm.
+? Solve $-3x \ge 12$.
+- $x \ge -4$ || Chia cho $-3$ thì phải đổi chiều dấu. || You divided by $-3$, so the sign must turn around.
++ $x \le -4$ || Đúng: chia $-3$ và đổi chiều. || Correct: divide by $-3$ and reverse the sign.
+- $x \le 4$ || $12 \div (-3) = -4$, không phải 4. || $12 \div (-3)$ is $-4$, not 4.
+
+?sat 1 E
+Q Which of the following is a solution to the inequality $5x - 8 > 22$?
+- $4$ || $5(4) - 8 = 12$, không lớn hơn 22. || $5(4) - 8 = 12$, which is not greater than 22.
+- $5$ || $5(5) - 8 = 17$, không lớn hơn 22. || $5(5) - 8 = 17$, which is not greater than 22.
+- $6$ || $5(6) - 8 = 22$, bằng 22 chứ không lớn hơn. || $5(6) - 8 = 22$, which equals 22 but is not greater.
++ $7$
+X $5x > 30$, nên $x > 6$. || $5x > 30$, so $x > 6$.
+X Trong bốn số, chỉ 7 lớn hơn 6. || Of the four numbers, only 7 is greater than 6.
+K Giải ra rồi xem số nào nằm trong khoảng đó.
+
+M $5x > 30$
+M $x > 6$
+> ch A B x
+> ch C x
+V Còn số sáu thì sao? Thay vào, mình được đúng hai mươi hai. Bằng nhau chứ không lớn hơn, nên không được.
+> ch D g
+E Seven is greater than six. || 7 lớn hơn 6.
+
+## At least and at most
+T
+Words | Sign
+at least 10 | $\ge 10$
+at most 10 | $\le 10$
+more than 10 | $> 10$
+less than 10 | $< 10$
+V Đây là chỗ bạn Việt Nam hay nhầm nhất. At least là ít nhất. Có ít nhất mười nghĩa là mười trở lên, nên dấu là lớn hơn hoặc bằng.
+V At most là nhiều nhất. Nhiều nhất mười nghĩa là mười trở xuống.
+E At least means that number or more. || At least: số đó trở lên.
+E At most means that number or less. || At most: số đó trở xuống.
+?sat 2 M
+Q Linh has ¤60 to spend at a book fair. She buys a bag for ¤12 and wants to buy notebooks that cost ¤5 each. Which inequality represents the number of notebooks, $n$, she can buy?
+- $12 + 5n \ge 60$ || Dấu này nghĩa là tiêu từ 60 đô trở lên, nhưng cô ấy chỉ có 60. || This says she spends at least ¤60, but ¤60 is all she has.
++ $12 + 5n \le 60$
+- $5 + 12n \le 60$ || Bạn đổi chỗ giá túi và giá vở. Vở mới nhân với $n$. || The prices are switched. The notebooks cost ¤5 each, so 5 goes with $n$.
+- $17n \le 60$ || Coi như mỗi quyển vở mua kèm một cái túi. || This buys a new bag with every notebook.
+X Tiền túi 12, tiền vở $5n$, tổng không quá 60: $12 + 5n \le 60$. || The bag costs 12 and the notebooks cost $5n$. The total is at most 60: $12 + 5n \le 60$.
+K Có 60 đô thì tổng tiền nhiều nhất là bao nhiêu?
+
+V Trong đề không có chữ at most, nhưng ý là vậy: có sáu mươi đô thì tiêu nhiều nhất sáu mươi.
+E The total cost is at most sixty dollars. || Tổng tiền nhiều nhất là 60 đô.
+> ch A x
+M $12 + 5n \le 60$
+V Túi mua một cái, mười hai đô. Vở thì mỗi quyển năm đô, nên năm đi với n.
+> ch C D x
+> ch B g
+
+## Recap in English
+N **1.** Solve it like an equation.
+E One. Solve it like an equation. || Giải như phương trình.
+N **2.** Divide by a negative: turn the sign around.
+E Two. When you divide by a negative number, turn the sign around. || Chia số âm thì đổi chiều dấu.
+N **3.** At least: $\ge$. At most: $\le$.
+E Three. At least means that number or more. At most means that number or less. || At least là trở lên, at most là trở xuống.
+V Không chắc dấu thì thử một con số vào câu chuyện, đúng sai hiện ra liền.

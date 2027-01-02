@@ -457,13 +457,13 @@ B Không có mốc thời gian nào ở trước để "by then" trỏ tới.
 D Việc bị cất đi không phải hậu quả của đám cưới trên gậy nhảy.
 M Sự đối lập đã được nói xong ở câu "The ordinary owner...". Câu sau chỉ minh họa nó, nên không cần từ đối lập nữa.
 
-@t72e.25 a20807
+@t72e.25 373e21
 S Lối nói cộc lốc, bỏ cả "please".
 S Sau một ca nguy hiểm lại có người chúc ngủ ngon.
 S Hai điều trái nhau → C.
 A Câu sau trông như kết quả, nhưng nó cho thấy một chút ấm áp TRÁI với lối nói lạnh lùng vừa tả. Đáp án á quân.
 B Lời chúc ngủ ngon không giống những câu lệnh khô khan ở trên.
-D Câu sau không khẳng định mạnh thêm điều vừa nói mà cho thấy một ngoại lệ.
+D Lời chúc ngủ ngon không phải một ví dụ về lối nói cộc lốc vừa tả.
 M Cả đoạn tạo một ấn tượng lạnh lùng, câu cuối phá ấn tượng ấy. Từ nối phải báo sự đổi chiều.
 
 @t72e.26 286a00

@@ -25,10 +25,10 @@ Q The equation $4(kx - 3) = 20x + c$ has infinitely many solutions. What is the 
 E Infinitely many solutions. So the two sides must be identical. || Vô số nghiệm, vậy hai vế phải giống hệt nhau.
 V Phá ngoặc trước đã. Nhớ nhân bốn vào cả hai term.
 M[a] $4kx - 12 = 20x + c$
-? Từ dòng này, $k$ và $c$ bằng bao nhiêu?
-+ $k = 5,\ c = -12$ || Đúng: $4k = 20$ và $c = -12$.
-- $k = 20,\ c = -12$ || Hệ số của $x$ ở vế trái là $4k$, không phải $k$.
-- $k = 5,\ c = 3$ || Hằng số bên trái là $4 \cdot (-3) = -12$.
+? From this line, what are $k$ and $c$?
++ $k = 5,\ c = -12$ || Đúng: $4k = 20$ và $c = -12$. || Correct: $4k = 20$ and $c = -12$.
+- $k = 20,\ c = -12$ || Hệ số của $x$ ở vế trái là $4k$, không phải $k$. || The coefficient of $x$ on the left is $4k$, not $k$.
+- $k = 5,\ c = 3$ || Hằng số bên trái là $4 \cdot (-3) = -12$. || The constant on the left is $4 \cdot (-3) = -12$.
 
 > hl a y
 V Bốn k bằng hai mươi nên k bằng năm. Còn c bằng âm mười hai.
@@ -37,13 +37,13 @@ V Cộng lại là âm bảy. Khỏi cần giải x, vì đề đâu có hỏi x
 V Giờ tới câu no solution. Cẩn thận, có một cái trap rất đẹp.
 ?sat 1 H
 Q The equation $a(2x - 5) = 14x - 20$, where $a$ is a constant, has no solution. What is the value of $a$?
-- $4$ || Bạn cho hằng số bằng nhau: $-5a = -20$. Khi đó phương trình có đúng một nghiệm.
+- $4$ || Bạn cho hằng số bằng nhau: $-5a = -20$. Khi đó phương trình có đúng một nghiệm. || You made the constants equal: $-5a = -20$. Then the equation has exactly one solution.
 + $7$
-- $14$ || Quên rằng hệ số của $x$ ở vế trái là $2a$.
-- $28$ || Bạn nhân 14 với 2 thay vì chia.
-X Phá ngoặc: $2ax - 5a = 14x - 20$.
-X Vô nghiệm thì hệ số của $x$ bằng nhau: $2a = 14$, nên $a = 7$.
-X Kiểm tra hằng số: $-5(7) = -35 \ne -20$. Đúng là vô nghiệm.
+- $14$ || Quên rằng hệ số của $x$ ở vế trái là $2a$. || The coefficient of $x$ on the left is $2a$, not $a$.
+- $28$ || Bạn nhân 14 với 2 thay vì chia. || You multiplied 14 by 2 instead of dividing.
+X Phá ngoặc: $2ax - 5a = 14x - 20$. || Expand the left side: $2ax - 5a = 14x - 20$.
+X Vô nghiệm thì hệ số của $x$ bằng nhau: $2a = 14$, nên $a = 7$. || For no solution, the coefficients of $x$ are equal: $2a = 14$, so $a = 7$.
+X Kiểm tra hằng số: $-5(7) = -35 \ne -20$. Đúng là vô nghiệm. || Check the constants: $-5(7) = -35 \ne -20$. There is no solution.
 K No solution: hệ số của x bằng nhau, hằng số khác nhau.
 
 M $2ax - 5a = 14x - 20$
@@ -63,11 +63,11 @@ M $8(\,x + 2\,) = 40 \;\Rightarrow\; x + 2 = 5$
 E See the repeated block, and treat it as one thing. || Thấy một cụm lặp lại thì coi nó là một khối.
 ?sat 2 X
 Q If $6(4x - 5) + 8 = 2(4x - 5) + 40$, what is the value of $12x - 15$?
-- $8$ || Đây là giá trị của $4x - 5$. Còn phải nhân 3.
-- $\dfrac{13}{4}$ || Đây là $x$, không phải thứ đề hỏi.
+- $8$ || Đây là giá trị của $4x - 5$. Còn phải nhân 3. || This is the value of $4x - 5$. Multiply it by 3.
+- $\dfrac{13}{4}$ || Đây là $x$, không phải thứ đề hỏi. || This is $x$, which is not what the question asks for.
 + $24$
-- $32$ || Đây là $4(4x - 5)$, bạn dừng sớm.
-X Đặt $u = 4x - 5$: $6u + 8 = 2u + 40$, nên $4u = 32$ và $u = 8$.
+- $32$ || Đây là $4(4x - 5)$, bạn dừng sớm. || This is $4(4x - 5)$. You stopped too early.
+X Đặt $u = 4x - 5$: $6u + 8 = 2u + 40$, nên $4u = 32$ và $u = 8$. || Let $u = 4x - 5$: $6u + 8 = 2u + 40$, so $4u = 32$ and $u = 8$.
 X $12x - 15 = 3(4x - 5) = 3u = 24$.
 K $12x - 15$ là 3 lần $4x - 5$. Không cần tìm $x$.
 

@@ -1,0 +1,82 @@
+@id cid-0
+@sk CID
+@sec R
+@lv 1000
+@t Ý chính khác chi tiết thế nào?
+@d Cách tìm main idea của một đoạn ngắn và cách trả lời câu hỏi chi tiết.
+
+## Topic và main idea
+V Đầu tiên phân biệt hai thứ. Topic là đoạn văn nói về cái gì. Main idea là nói gì về cái đó.
+N **Topic**: coffee
+N **Main idea**: Coffee plants grow best in the shade.
+E The topic is a word. The main idea is a sentence. || Đề tài là một từ. Ý chính là một câu.
+V Topic là cà phê, một từ thôi. Main idea phải là một câu đầy đủ: cây cà phê lớn tốt nhất trong bóng râm.
+P {a:Penguins stay warm in several ways.} {b:Their feathers keep out water.} {c:Under the skin they carry a thick layer of fat.} {d:In storms, they stand close together and share heat.}
+V Giờ thử với một đoạn ngắn nhé.
+? Which sentence gives the main idea of this text?
++ Sentence 1 || Đúng. Ba câu sau đều là ví dụ cho "several ways". || Correct. The next three sentences are all examples of the "several ways."
+- Sentence 2 || Lông không thấm nước chỉ là một trong ba cách. || The feathers are only one of the three ways.
+- Sentence 4 || Đứng sát nhau cũng chỉ là một trong ba cách. || Standing close together is also only one of the ways.
+
+> hl a y
+V Câu một nói: penguin, chim cánh cụt, giữ ấm bằng nhiều cách.
+> hl b c d b
+V Ba câu sau mỗi câu một cách: lông, lớp mỡ, và đứng sát nhau. Cả ba đều phục vụ cho câu một.
+R Details support the main idea. || Chi tiết làm rõ cho ý chính.
+
+## Câu hỏi main idea
+N **1.** Đọc hết đoạn
+N **2.** Tự nói ý chính bằng một câu tiếng Việt
+N **3.** Chọn đáp án giống câu của mình nhất
+V Cách làm là đọc hết, rồi che đáp án lại, tự nói ý chính bằng một câu tiếng Việt.
+?sat 1 E
+P For years, Lin Aoki drew her comics alone at night. {a:Then she began sharing unfinished pages with readers online.} {b:Their questions showed her which scenes were confusing, and she redrew them.} {c:Aoki now says that her readers have made her a better storyteller.}
+Q Which choice best states the main idea of the text?
+- Aoki prefers to draw her comics at night. || Chi tiết ở câu đầu, và chữ prefers cũng không có trong đoạn. || This detail comes from the first sentence, and the text never says she prefers it.
+- Aoki's readers often find her comics confusing. || Chỉ vài cảnh trong bản nháp bị khó hiểu. || Only a few scenes in the unfinished pages were confusing.
++ Sharing her work with readers has helped Aoki improve.
+- Aoki plans to teach others how to draw comics. || Đoạn văn không nhắc tới việc dạy. || The text never mentions teaching.
+X Cô chia sẻ trang nháp, người đọc góp ý, cô sửa lại và kể chuyện hay hơn. Ý chính: chia sẻ với người đọc giúp cô tiến bộ. || She shared unfinished pages, readers asked questions, and she became a better storyteller. The main idea is that sharing helped her improve.
+K Câu cuối thường gom cả đoạn lại.
+
+V Tự kể lại bằng tiếng Việt nhé: cô này cho người đọc xem bản nháp, họ góp ý, nhờ vậy cô vẽ truyện hay hơn.
+> hl c g
+E Her readers have made her a better storyteller. || Người đọc đã giúp cô kể chuyện hay hơn.
+> ch A B x
+V A với B mỗi câu chỉ chạm một chi tiết nhỏ, mà còn nói quá lên.
+> ch D x
+V D là tự thêm vào, trong đoạn không có.
+> ch C g
+
+## Câu hỏi chi tiết
+N **According to the text**, …
+V Gặp cụm according to the text, tức là theo như đoạn văn, thì đây là câu hỏi chi tiết. Câu trả lời nằm sẵn trong bài.
+E Find the line, then find the choice that says the same thing. || Tìm đúng dòng, rồi chọn đáp án nói cùng một ý.
+?sat 2 M
+P The first lighthouse at Cape Morrow stood for only six years. {a:Its builders had placed it on soft ground near the beach, and winter storms slowly washed the ground away.} When the tower began to lean, the lamp was moved to a new building on solid rock, where it still shines today.
+Q According to the text, why did the first lighthouse stand for only six years?
+- Its lamp was too weak to guide ships. || Không có chỗ nào nói đèn yếu. || The text never says that the lamp was weak.
+- A single storm knocked it down. || Đoạn văn nói bão cuốn đất đi từ từ (slowly), và tháp bị nghiêng, không phải đổ trong một trận bão. || The storms washed the ground away slowly and the tower leaned. No single storm knocked it down.
+- Its builders ran out of money. || Không nhắc tới tiền. || Money is never mentioned.
++ It was built on ground that did not stay firm.
+X Câu 2: xây trên nền đất mềm, bão mùa đông dần cuốn đất đi. Đáp án D nói lại ý đó bằng từ khác: nền đất không chắc. || The tower stood on soft ground that storms slowly washed away. Choice D says the same thing in other words: the ground did not stay firm.
+K Câu hỏi có chữ why: tìm câu cho biết nguyên nhân.
+
+> hl a y
+V Dòng cần tìm là câu hai: xây trên soft ground, đất mềm, rồi bão từ từ cuốn đất đi.
+> ch A C x
+> ch B x
+V Đáp án B dễ nhầm nhất, vì có chữ storm. Nhưng trong bài là nhiều cơn bão, làm từ từ, chứ không phải một trận là đổ.
+> ch D g
+E Soft ground became ground that did not stay firm. || "Đất mềm" được đổi thành "nền đất không chắc".
+V Đáp án đúng ít khi chép nguyên câu trong bài. Nó nói lại bằng từ khác.
+R The right answer says the same thing in different words. || Đáp án đúng nói cùng một ý bằng từ khác.
+
+## Recap in English
+N **1.** The main idea covers every sentence.
+E One. The main idea covers every sentence. || Ý chính bao được mọi câu.
+N **2.** Say it yourself first.
+E Two. Say it yourself before you look. || Tự nói trước khi nhìn đáp án.
+N **3.** For details, find the line.
+E Three. For a detail, find the line. || Hỏi chi tiết thì tìm đúng dòng.
+V Đọc chậm một lần cho hiểu vẫn nhanh hơn đọc lướt ba lần nhé.

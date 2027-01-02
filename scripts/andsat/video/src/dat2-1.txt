@@ -26,19 +26,19 @@ E The line gives the predicted value. || Đường thẳng cho giá trị dự �
 E The dot gives the actual value. || Dấu chấm cho giá trị thực tế.
 > show r
 V Khoảng cách theo chiều dọc giữa dot và line là phần sai lệch.
-? Một chấm nằm **dưới** đường thẳng. Điều đó nghĩa là gì?
-- Thực tế lớn hơn dự đoán || Nằm dưới nghĩa là tung độ nhỏ hơn.
-+ Thực tế nhỏ hơn dự đoán || Đúng: chấm thấp hơn đường.
+? A dot is **below** the line. What does that mean?
+- The actual value is greater than the predicted value. || Nằm dưới nghĩa là tung độ nhỏ hơn. || Below means a smaller y-value.
++ The actual value is less than the predicted value. || Đúng: chấm thấp hơn đường. || Correct: the dot is lower than the line.
 
 R Dot above the line: actual is greater. Dot below: actual is less. || Chấm trên đường: thực tế lớn hơn. Chấm dưới: nhỏ hơn.
 ?sat 1 H
 Q A line of best fit for a data set has equation $y = 2.4x + 15$, where $x$ is the number of weeks a plant has been growing and $y$ is its predicted height, in centimeters. A plant that has been growing for 10 weeks has an actual height that is 4 centimeters less than its predicted height. What is the plant's actual height, in centimeters?
-- $39$ || Đây là chiều cao dự đoán.
-- $43$ || Bạn cộng 4 thay vì trừ.
+- $39$ || Đây là chiều cao dự đoán. || This is the predicted height.
+- $43$ || Bạn cộng 4 thay vì trừ. || You added 4 instead of subtracting it.
 + $35$
-- $24$ || Bạn quên cộng 15.
-X Dự đoán: $2.4(10) + 15 = 39$.
-X Thực tế thấp hơn 4: $39 - 4 = 35$.
+- $24$ || Bạn quên cộng 15. || You forgot to add 15.
+X Dự đoán: $2.4(10) + 15 = 39$. || The predicted height is $2.4(10) + 15 = 39$.
+X Thực tế thấp hơn 4: $39 - 4 = 35$. || The actual height is 4 less: $39 - 4 = 35$.
 K Less than its predicted height: chấm nằm dưới đường.
 
 M $2.4(10) + 15 = 39$
@@ -76,13 +76,13 @@ T Values of x and y
 R x | 0 | 1 | 2 | 3
 R y | 160 | 200 | 250 | 312.5
 Q The table shows values from an exponential relationship between $x$ and $y$. By what percent does $y$ increase each time $x$ increases by 2?
-- $25\%$ || Đây là mức tăng khi $x$ tăng 1.
-- $50\%$ || Bạn nhân đôi 25%. Hai lần tăng có gốc khác nhau.
+- $25\%$ || Đây là mức tăng khi $x$ tăng 1. || This is the increase when $x$ goes up by 1.
+- $50\%$ || Bạn nhân đôi 25%. Hai lần tăng có gốc khác nhau. || You doubled 25%. The two increases have different bases.
 + $56.25\%$
-- $156.25\%$ || Đây là $y$ mới so với $y$ cũ, chưa trừ 100%.
-X Mỗi bước nhân với $1.25$. Hai bước nhân với $1.25^2 = 1.5625$.
-X $1.5625 = 1 + 0.5625$, nên tăng $56.25\%$.
-X Kiểm tra: $160 \to 250$, và $90 \div 160 = 0.5625$.
+- $156.25\%$ || Đây là $y$ mới so với $y$ cũ, chưa trừ 100%. || This compares the new $y$ with the old $y$. Subtract 100%.
+X Mỗi bước nhân với $1.25$. Hai bước nhân với $1.25^2 = 1.5625$. || Each step multiplies by $1.25$, so two steps multiply by $1.25^2 = 1.5625$.
+X $1.5625 = 1 + 0.5625$, nên tăng $56.25\%$. || $1.5625 = 1 + 0.5625$, so the increase is $56.25\%$.
+X Kiểm tra: $160 \to 250$, và $90 \div 160 = 0.5625$. || Check: $160 \to 250$, and $90 \div 160 = 0.5625$.
 K Hai lần tăng 25% không phải là 50%.
 
 E Two steps, so multiply twice. || Hai bước thì nhân hai lần.

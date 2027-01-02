@@ -1,7 +1,7 @@
 @id tsp-1
 @sk TSP
 @sec R
-@lv 1600
+@lv 1400
 @t Structure and Purpose: câu này để làm gì?
 @d Đọc vai trò thay vì đọc nội dung, và loại đáp án đúng một nửa.
 
@@ -20,10 +20,10 @@ V Câu thứ hai mở đầu bằng however. Nó phản bác bằng một observ
 N[o] **Giới hạn** điều đã biết
 V Sentence ba thừa nhận cái mình chưa biết. Nó đặt ra một cái limit.
 R Label each sentence with a verb. || Gắn cho mỗi câu một động từ: nêu, phản bác, ví dụ, giải thích, giới hạn.
-? Câu thứ hai làm việc gì trong đoạn?
-- Mô tả nơi octopus sinh sống || Đó là điều câu ấy nói, không phải việc nó làm.
-+ Đưa ra bằng chứng trái với quan niệm phổ biến || Đúng, đó là vai trò của câu.
-- Chứng minh octopus là loài sống bầy đàn || Quá mạnh. Một bãi vỏ sò chưa chứng minh được điều đó.
+? What does the second sentence do in the text?
+- It describes where octopuses live. || Đó là điều câu ấy nói, không phải việc nó làm. || That is what the sentence says, not what it does.
++ It gives evidence against a common belief. || Đúng, đó là vai trò của câu. || Correct. That is its job in the text.
+- It proves that octopuses live in groups. || Quá mạnh. Một bãi vỏ sò chưa chứng minh được điều đó. || Too strong. One site cannot prove that.
 
 ## The function question
 N câu trước → **câu gạch chân** → câu sau
@@ -35,10 +35,10 @@ V Rồi tự hỏi: nếu delete câu này đi, cái text mất gì?
 P {a:Urban planners often assume that adding lanes to a crowded road will shorten commutes.} {b:Yet when the lanes open, traffic tends to flow more freely only for a few months.} {c:Drivers who had been avoiding the road return to it, and new households settle nearby because the trip now seems easy.} {d:Within a few years, the road is as crowded as it was before.}
 Q Which choice best states the function of the third sentence ("Drivers who had been avoiding . . . seems easy") in the text as a whole?
 + It accounts for the pattern described in the sentences around it.
-- It offers evidence that challenges the claim made in the second sentence. || Câu ba không thách thức câu hai, mà cho biết vì sao điều đó xảy ra.
-- It describes a group of people whom planners have failed to consult. || Đoạn văn không hề nói tới việc hỏi ý kiến ai.
-- It presents the assumption that the rest of the text goes on to dispute. || Giả định bị phản bác nằm ở câu một.
-X Câu hai nói đường chỉ thông thoáng vài tháng, câu bốn nói đường lại đông. Câu ba nêu nguyên nhân: người cũ quay lại, người mới dọn đến.
+- It offers evidence that challenges the claim made in the second sentence. || Câu ba không thách thức câu hai, mà cho biết vì sao điều đó xảy ra. || The third sentence does not challenge the second. It explains why the second is true.
+- It describes a group of people whom planners have failed to consult. || Đoạn văn không hề nói tới việc hỏi ý kiến ai. || The text never mentions asking anyone for an opinion.
+- It presents the assumption that the rest of the text goes on to dispute. || Giả định bị phản bác nằm ở câu một. || The assumption under dispute is in the first sentence.
+X Câu hai nói đường chỉ thông thoáng vài tháng, câu bốn nói đường lại đông. Câu ba nêu nguyên nhân: người cũ quay lại, người mới dọn đến. || Sentence 2 says roads clear for a few months, and sentence 4 says they fill again. Sentence 3 gives the cause: old drivers return and new residents arrive.
 K Xóa câu ba đi thì đoạn văn mất lời giải thích.
 
 > hl b y
@@ -63,11 +63,11 @@ E Check each half on its own. || Kiểm tra riêng từng nửa.
 ?sat 2 X
 P {a:In 1911 the painter Ilse Brandt destroyed nearly all of her canvases, an act biographers have long blamed on despair over poor sales.} {b:Her account books, recently made public, show that sales that year were the best of her career.} {c:They also record large purchases of linen and pigment within a week of the fire.} {d:Brandt, it seems, was not giving up on painting; she may have been clearing room to start again.}
 Q Which choice best describes the overall structure of the text?
-- It describes an event, then compares several biographers' accounts of its causes. || Nửa sau sai: các tác giả tiểu sử chỉ có một lời giải thích, không có gì để so sánh.
-- It questions whether an event took place, then cites records that confirm it. || Nửa đầu sai: không ai nghi ngờ việc bà hủy tranh.
+- It describes an event, then compares several biographers' accounts of its causes. || Nửa sau sai: các tác giả tiểu sử chỉ có một lời giải thích, không có gì để so sánh. || The second half is wrong: the biographers share one explanation, so there is nothing to compare.
+- It questions whether an event took place, then cites records that confirm it. || Nửa đầu sai: không ai nghi ngờ việc bà hủy tranh. || The first half is wrong: no one doubts that she destroyed the paintings.
 + It presents a common explanation of an event, then uses records to suggest a different one.
-- It summarizes an artist's career, then argues that the career was more successful than is commonly thought. || Nửa đầu sai: đoạn văn nói về một sự kiện, không tóm tắt cả sự nghiệp.
-X Câu 1 nêu lời giải thích quen thuộc (tuyệt vọng). Câu 2 và 3 đưa sổ sách trái với nó. Câu 4 gợi ý cách hiểu khác.
+- It summarizes an artist's career, then argues that the career was more successful than is commonly thought. || Nửa đầu sai: đoạn văn nói về một sự kiện, không tóm tắt cả sự nghiệp. || The first half is wrong: the text is about one event, not a whole career.
+X Câu 1 nêu lời giải thích quen thuộc (tuyệt vọng). Câu 2 và 3 đưa sổ sách trái với nó. Câu 4 gợi ý cách hiểu khác. || Sentence 1 gives the usual explanation, despair. Sentences 2 and 3 offer records that do not fit it. Sentence 4 suggests another reading.
 K Ghép các động từ: nêu lời giải thích cũ, đưa bằng chứng, gợi ý lời giải thích mới.
 
 > hl a b

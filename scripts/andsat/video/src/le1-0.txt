@@ -1,0 +1,100 @@
+@id le1-0
+@sk LE1
+@sec M
+@lv 1000
+@t Giải linear equation từng bước
+@d Giữ hai vế cân bằng, phá ngoặc cho đúng và đổi một câu chữ thành phương trình.
+
+## Keep both sides equal
+M[a] $3x + 5 = 20$
+V Equation là phương trình: hai vế bằng nhau, nối bằng dấu bằng. Bạn cứ tưởng tượng một cái cân đang thăng bằng.
+E Whatever you do to one side, do to the other side. || Làm gì với vế này thì làm y vậy với vế kia.
+V Mình muốn x đứng một mình. Trước hết bỏ số năm đi: trừ năm ở cả hai vế.
+M $3x + 5 - 5 = 20 - 5$
+M[b] $3x = 15$
+V Giờ x đang bị nhân ba. Ngược lại của nhân là chia, nên chia cả hai vế cho ba.
+M[c] $x = 5$
+> hl c g
+V Xong thì thay lại để check: ba nhân năm là mười lăm, cộng năm là hai mươi. Đúng rồi.
+R Undo addition first, then undo multiplication. || Gỡ phép cộng trước, rồi gỡ phép nhân.
+? What is the solution to $4x - 7 = 13$?
+- $x = \dfrac{3}{2}$ || Bạn trừ 7 ở vế phải. Muốn bỏ $-7$ thì phải cộng 7. || You subtracted 7 on the right. To undo $-7$, add 7.
++ $x = 5$ || Đúng: cộng 7 được $4x = 20$, rồi chia 4. || Correct: add 7 to get $4x = 20$, then divide by 4.
+- $x = 20$ || Đây là $4x$. Còn phải chia cho 4. || This is $4x$. You still need to divide by 4.
+
+## Parentheses and x on both sides
+M $5(x - 2) = 2x + 8$
+V Câu này có thêm hai chuyện: có ngoặc, và x nằm ở cả hai vế.
+V Chuyện một, phá ngoặc. Số năm phải nhân với cả x lẫn âm hai.
+E Five times x, and five times negative two. || Năm nhân x, và năm nhân âm hai.
+M[a] $5x - 10 = 2x + 8$
+> hl a y
+V Rất nhiều bạn chỉ nhân năm với x rồi quên số hai. Nhớ nhân đủ nhé.
+V Chuyện hai, gom x về một bên. Trừ hai x ở cả hai vế.
+M $3x - 10 = 8$
+M $3x = 18$
+M[b] $x = 6$
+> hl b g
+V Cộng mười, được ba x bằng mười tám, nên x bằng sáu.
+?sat 1 E
+Q If $3(x + 4) = 27$, what is the value of $x$?
++ $5$
+- $9$ || Đây là $x + 4$. Còn phải trừ 4. || This is the value of $x + 4$. Subtract 4 to get $x$.
+- $\dfrac{23}{3}$ || Bạn chỉ nhân 3 với $x$, quên nhân với 4. || You multiplied only $x$ by 3 and forgot the 4.
+- $13$ || Bạn cộng 4 thay vì trừ 4. || You added 4 instead of subtracting it.
+X Chia cả hai vế cho 3: $x + 4 = 9$. || Divide both sides by 3: $x + 4 = 9$.
+X Trừ 4 ở cả hai vế: $x = 5$. || Subtract 4 from both sides: $x = 5$.
+K 27 chia hết cho 3, nên chia trước sẽ nhanh hơn phá ngoặc.
+
+V Có hai cách. Phá ngoặc cũng được, mà hai mươi bảy chia hết cho ba nên chia luôn cho nhanh.
+M $x + 4 = 9$
+> ch B y
+V Khoan, chín chưa phải đáp án. Chín là x cộng bốn.
+M $x = 5$
+> ch B C D x
+> ch A g
+E Check it. Five plus four is nine, and three times nine is twenty-seven. || Kiểm tra: 5 + 4 = 9, và 3 nhân 9 là 27.
+
+## From words to an equation
+Q A phone plan costs ¤12 per month plus ¤3 for each gigabyte of data. Last month the bill was ¤33.
+V SAT rất thích cho một câu chuyện. Việc của bạn là đổi từng cụm chữ thành toán.
+T
+Words | Math
+¤12 per month | $12$
+¤3 for each gigabyte | $3g$
+the bill was ¤33 | $= 33$
+V Mười hai đô là phần cố định, trả một lần. Ba đô cho mỗi gigabyte thì phải nhân với số gigabyte.
+E The word each tells you to multiply. || Chữ "each" báo hiệu phép nhân.
+M $12 + 3g = 33$
+?sat 2 M
+Q A carpenter charges a ¤45 visit fee plus ¤30 for each hour of work. For one job, the carpenter charged a total of ¤165. How many hours did the job take?
+- $5.5$ || Bạn lấy $165 \div 30$, quên phí tới nhà 45 đô. || You divided 165 by 30 and forgot the ¤45 fee.
+- $7$ || Bạn cộng 45 vào 165 thay vì trừ. || You added the fee to 165 instead of subtracting it.
++ $4$
+- $2.2$ || Bạn cộng $45 + 30 = 75$ rồi chia. Nhưng 45 đô chỉ trả một lần. || You divided by $45 + 30 = 75$, but the ¤45 fee is paid only once.
+X Gọi $h$ là số giờ: $45 + 30h = 165$. || Let $h$ be the number of hours: $45 + 30h = 165$.
+X Trừ 45: $30h = 120$. || Subtract 45: $30h = 120$.
+X Chia 30: $h = 4$. || Divide by 30: $h = 4$.
+K Số nào trả một lần, số nào trả theo từng giờ?
+
+V Bốn mươi lăm đô là visit fee, trả một lần. Ba mươi đô là cho mỗi hour.
+M $45 + 30h = 165$
+V Bỏ phần cố định ra trước.
+M $30h = 120$
+M $h = 4$
+> ch A x
+V Đáp án A quên trừ đi visit fee.
+> ch D x
+V D thì coi như giờ nào cũng trả visit fee.
+> ch B x
+> ch C g
+E Four hours. Forty-five plus one hundred twenty is one hundred sixty-five. || Bốn giờ: 45 + 120 = 165.
+
+## Recap in English
+N **1.** Do the same thing to both sides.
+E One. Do the same thing to both sides. || Làm y như nhau ở hai vế.
+N **2.** Multiply every term in the parentheses.
+E Two. Multiply every term in the parentheses. || Nhân với mọi số hạng trong ngoặc.
+N **3.** "Each" means multiply.
+E Three. Each means multiply. || "Each" là nhân.
+V Giải xong nhớ thay lại vào đề. Mất có năm giây mà cứu được bao nhiêu điểm.

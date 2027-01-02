@@ -17,12 +17,12 @@ R Grade 10 | 30 | 45 | 25 | 100
 R Grade 11 | 24 | 30 | 26 | 80
 R Total | 54 | 75 | 51 | 180
 Q The table shows how 180 students travel to school. One of the students who does not take the bus is selected at random. What is the probability that the selected student is in Grade 11?
-- $\dfrac{5}{18}$ || $50/180$: bạn chia cho toàn bộ học sinh, nhưng người đi xe buýt không được chọn.
-- $\dfrac{2}{5}$ || $30/75$: đây là xác suất trong nhóm có đi xe buýt.
+- $\dfrac{5}{18}$ || $50/180$: bạn chia cho toàn bộ học sinh, nhưng người đi xe buýt không được chọn. || $50/180$: you divided by all the students, but bus riders could not be chosen.
+- $\dfrac{2}{5}$ || $30/75$: đây là xác suất trong nhóm có đi xe buýt. || $30/75$: this is the probability within the bus riders.
 + $\dfrac{10}{21}$
-- $\dfrac{5}{8}$ || $50/80$: bạn chia cho số học sinh lớp 11, tức là đảo ngược điều kiện.
-X Không đi xe buýt: $54 + 51 = 105$ học sinh.
-X Trong đó lớp 11: $24 + 26 = 50$. Xác suất: $\dfrac{50}{105} = \dfrac{10}{21}$.
+- $\dfrac{5}{8}$ || $50/80$: bạn chia cho số học sinh lớp 11, tức là đảo ngược điều kiện. || $50/80$: you divided by the number of 11th graders, which reverses the condition.
+X Không đi xe buýt: $54 + 51 = 105$ học sinh. || Students who do not take the bus: $54 + 51 = 105$.
+X Trong đó lớp 11: $24 + 26 = 50$. Xác suất: $\dfrac{50}{105} = \dfrac{10}{21}$. || Of those, $24 + 26 = 50$ are in grade 11. The probability is $\dfrac{50}{105} = \dfrac{10}{21}$.
 K Gạch bỏ cột Bus trước khi tính.
 
 V Who does not take the bus, tức là bỏ hẳn cột xe buýt đi.
@@ -48,12 +48,12 @@ R | Driver | Not a driver
 R Morning | 12 | 20
 R Evening | x | y
 Q The table shows the shifts and roles of 80 volunteers, where $x$ and $y$ are unknown numbers of volunteers. If one of the drivers is selected at random, the probability that the driver works in the morning is $\dfrac{2}{5}$. What is the value of $y$?
-- $18$ || Đây là $x$, số tài xế buổi tối.
+- $18$ || Đây là $x$, số tài xế buổi tối. || This is $x$, the number of evening drivers.
 + $30$
-- $48$ || Đây là tổng số người buổi tối, $x + y$.
-- $50$ || Đây là tổng số người không phải tài xế, $20 + y$.
-X Xác suất tính trên các tài xế: $\dfrac{12}{12 + x} = \dfrac{2}{5}$, nên $12 + x = 30$ và $x = 18$.
-X Tổng 80 người: $y = 80 - 12 - 20 - 18 = 30$.
+- $48$ || Đây là tổng số người buổi tối, $x + y$. || This is everyone in the evening, $x + y$.
+- $50$ || Đây là tổng số người không phải tài xế, $20 + y$. || This is everyone who is not a driver, $20 + y$.
+X Xác suất tính trên các tài xế: $\dfrac{12}{12 + x} = \dfrac{2}{5}$, nên $12 + x = 30$ và $x = 18$. || The probability is among drivers: $\dfrac{12}{12 + x} = \dfrac{2}{5}$, so $12 + x = 30$ and $x = 18$.
+X Tổng 80 người: $y = 80 - 12 - 20 - 18 = 30$. || The total is 80: $y = 80 - 12 - 20 - 18 = 30$.
 K Mẫu số là tổng cột Driver.
 
 M $\dfrac{12}{12 + x} = \dfrac{2}{5}$
@@ -71,12 +71,12 @@ N **36%** tất cả viên gạch là xanh
 V Dạng cuối chỉ cho percent. Mình lại dùng mẹo một trăm viên gạch.
 ?sat 3 X
 Q In a box of tiles, 40% of the tiles are square, and 30% of the square tiles are blue. If a tile is selected at random from the box, the probability that it is blue is 0.36. If a tile that is not square is selected at random, what is the probability that it is blue?
-- $0.06$ || Bạn lấy $0.36 - 0.30$. Hai số này tính trên hai tổng khác nhau.
-- $0.24$ || Đây là tỉ lệ gạch xanh không vuông trên cả hộp, chưa chia cho nhóm không vuông.
+- $0.06$ || Bạn lấy $0.36 - 0.30$. Hai số này tính trên hai tổng khác nhau. || You found $0.36 - 0.30$. The two numbers have different totals.
+- $0.24$ || Đây là tỉ lệ gạch xanh không vuông trên cả hộp, chưa chia cho nhóm không vuông. || This is the fraction of the whole box. Divide by the tiles that are not square.
 + $0.40$
-- $0.67$ || Bạn lấy $0.24 \div 0.36$, tức là hỏi: trong gạch xanh, bao nhiêu phần không vuông.
-X Cho 100 viên: 40 vuông, trong đó $0.30 \times 40 = 12$ xanh. Tổng xanh: 36.
-X Xanh không vuông: $36 - 12 = 24$. Số viên không vuông: 60. Xác suất: $\dfrac{24}{60} = 0.40$.
+- $0.67$ || Bạn lấy $0.24 \div 0.36$, tức là hỏi: trong gạch xanh, bao nhiêu phần không vuông. || You found $0.24 \div 0.36$, which asks what part of the blue tiles are not square.
+X Cho 100 viên: 40 vuông, trong đó $0.30 \times 40 = 12$ xanh. Tổng xanh: 36. || Use 100 tiles: 40 are square, and $0.30 \times 40 = 12$ of them are blue. There are 36 blue tiles in all.
+X Xanh không vuông: $36 - 12 = 24$. Số viên không vuông: 60. Xác suất: $\dfrac{24}{60} = 0.40$. || Blue and not square: $36 - 12 = 24$. Not square: 60. The probability is $\dfrac{24}{60} = 0.40$.
 K Cho 100 viên rồi kẻ bảng.
 
 T 100 viên gạch
@@ -91,6 +91,31 @@ M $\dfrac{24}{60} = 0.40$
 > ch B D x
 > ch C g
 R Percents of different groups cannot be subtracted. || Phần trăm của hai nhóm khác nhau thì không trừ cho nhau được.
+
+## Two events, one table
+M $P(A\text{ or }B) = P(A) + P(B) - P(A\text{ and }B)$
+V Thêm chữ or. Cộng hai nhóm thì phần chung bị đếm hai lần, nên phải trừ bớt một lần.
+E Or means at least one of them. || Or nghĩa là có ít nhất một trong hai.
+?sat 4 X
+Q Of the 200 members of a gym, 120 take yoga, 90 take swimming, and 35 take neither. If a member who takes yoga is selected at random, what is the probability that the member also takes swimming?
+- $\dfrac{9}{40}$ || Đây là $\dfrac{45}{200}$: bạn chia cho tất cả thay vì cho nhóm yoga. || This is $\dfrac{45}{200}$: you divided by everyone instead of by the yoga group.
+- $\dfrac{1}{2}$ || Đây là $\dfrac{45}{90}$: bạn chia cho nhóm swimming. || This is $\dfrac{45}{90}$: you divided by the swimming group.
+- $\dfrac{3}{4}$ || Đây là $\dfrac{90}{120}$: không phải ai bơi cũng tập yoga. || This is $\dfrac{90}{120}$: not every swimmer takes yoga.
++ $\dfrac{3}{8}$
+X Có ít nhất một môn: $200 - 35 = 165$. || At least one class: $200 - 35 = 165$.
+X Cả hai môn: $120 + 90 - 165 = 45$. || Both classes: $120 + 90 - 165 = 45$.
+X Trong nhóm yoga: $\dfrac{45}{120} = \dfrac{3}{8}$. || Within the yoga group: $\dfrac{45}{120} = \dfrac{3}{8}$.
+K Bao nhiêu người có ít nhất một môn?
+
+V Ba mươi lăm người không tập gì. Vậy có một trăm sáu mươi lăm người tập ít nhất một môn.
+M $200 - 35 = 165$
+V Mà một trăm hai mươi cộng chín mươi là hai trăm mười. Dư ra bốn mươi lăm, chính là những người bị đếm hai lần.
+M $120 + 90 - 165 = 45$
+E Those forty-five take both. || 45 người tập cả hai.
+V Giờ tới mẫu số. Selected from who? Một member có tập yoga, nên mẫu số là một trăm hai mươi.
+M $\dfrac{45}{120} = \dfrac{3}{8}$
+> ch A B C x
+> ch D g
 
 ## Recap in English
 N **1.** Who can be selected? That is the denominator.

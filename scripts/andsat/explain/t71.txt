@@ -457,13 +457,13 @@ B Lá thư lạ không phải là kết quả của việc các thư ký gửi �
 D "Từ đó tới nay" cần một mốc thời gian, mà câu sau chỉ kể những lần hiếm hoi.
 M Câu trước tả lệ thường, câu sau tả một trường hợp hiếm. Chọn cụm nói về tần suất.
 
-@t71e.25 9a91d0
+@t71e.25 44d48f
 S Ông chú kéo túi kẹo lên khi các cậu khỏe vung gậy.
 S Tới lượt em bé nhất thì ông hạ xuống và chờ.
 S Việc này xảy ra tiếp theo → B.
 A Việc hạ túi kẹo xuống không phải kết quả của việc kéo lên với các cậu bé khỏe.
 C Câu sau kể một việc mới, không giải thích lại câu trước.
-D "Nếu không thì" cần một điều kiện ở câu trước, mà ở đây chỉ có các lượt chơi nối nhau. Đáp án á quân.
+D Với em bé nhất túi kẹo được hạ xuống, ngược với lượt của các cậu bé khỏe. Đáp án á quân.
 M Khi đoạn kể từng lượt chơi, từ nối đơn giản chỉ thứ tự thường đúng. Đừng tìm quan hệ phức tạp hơn mức cần.
 
 @t71e.26 fb1e3c

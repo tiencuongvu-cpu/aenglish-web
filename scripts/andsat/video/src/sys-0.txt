@@ -1,0 +1,105 @@
+@id sys-0
+@sk SYS
+@sec M
+@lv 1000
+@t Hai phương trình, hai ẩn
+@d Giải hệ bằng cách thế, cách cộng trừ, và lập hệ từ một câu chuyện.
+
+## Two equations, one meeting point
+G x=-1..7 y=-1..8 h=330 alt=Hai_đường_thẳng_cắt_nhau_tại_(2,_4)
+fn !a b | x+2
+fn !b r | 6-x
+pt p g | 2,4 | (2, 4) | 10,-8
+
+M $y = x + 2$
+M $y = -x + 6$
+V System of equations là hệ phương trình: hai phương trình cùng đúng một lúc.
+V Mỗi phương trình là một đường thẳng. Solution là điểm nằm trên cả hai đường.
+> show p
+E The solution is the point where the lines meet. || Nghiệm là điểm hai đường gặp nhau.
+V Ở đây là x bằng hai, y bằng bốn. Thay vào đường nào cũng đúng.
+R A solution must work in both equations. || Nghiệm phải đúng với cả hai phương trình.
+
+## Method one: substitution
+M[a] $y = 2x$
+M $x + y = 12$
+V Cách một là substitution, tức là thế. Dùng khi một ẩn đã đứng một mình.
+> hl a y
+V y bằng hai x, vậy chỗ nào có y thì mình viết hai x vào.
+M $x + 2x = 12$
+M $3x = 12 \Rightarrow x = 4$
+M[b] $y = 2(4) = 8$
+> hl b g
+V Tìm được x rồi đừng dừng vội. Xem đề hỏi x, hỏi y, hay hỏi cả hai.
+? If $y = 3x$ and $x + y = 20$, what is $y$?
+- $5$ || Đây là $x$. Đề hỏi $y$. || This is $x$. The question asks for $y$.
++ $15$ || Đúng: $4x = 20$, $x = 5$, $y = 15$. || Correct: $4x = 20$, so $x = 5$ and $y = 15$.
+- $20$ || Đây là tổng của $x$ và $y$. || This is $x + y$.
+
+## Method two: elimination
+M $3x + 2y = 16$
+M $x - 2y = 8$
+V Cách hai là elimination, tức là khử. Nhìn hai ẩn y nhé: một bên cộng hai y, một bên trừ hai y.
+V Cộng hai phương trình lại thì y biến mất.
+E Add the equations, and y is gone. || Cộng hai phương trình, y mất.
+M[a] $4x = 24 \Rightarrow x = 6$
+> hl a g
+M $6 - 2y = 8 \Rightarrow y = -1$
+V Thay x bằng sáu vào một trong hai phương trình, ra y bằng âm một.
+?sat 1 E
+Q $5x + y = 17$ \n$2x - y = 4$ \n\nThe solution to the given system of equations is $(x, y)$. What is the value of $x$?
+- $2$ || Đây là $y$. || This is the value of $y$.
++ $3$
+- $7$ || Đây là hệ số của $x$ sau khi cộng. || This is the coefficient of $x$ after adding, not $x$.
+- $\dfrac{13}{3}$ || Bạn trừ hai phương trình và quên rằng $y$ không mất: $y - (-y) = 2y$. || You subtracted the equations, but then $y$ does not cancel: $y - (-y) = 2y$.
+X Cộng hai phương trình: $7x = 21$. || Add the equations: $7x = 21$.
+X $x = 3$. || Divide by 7: $x = 3$.
+K Một bên +y, một bên −y: cộng hay trừ?
+
+V Một bên cộng y, một bên trừ y. Cộng lại là y mất.
+M $7x = 21$
+M $x = 3$
+> ch A x
+V Hai là giá trị của y. Đề có thể đặt y vào đáp án để gài bạn.
+> ch C D x
+> ch B g
+
+## Build a system from words
+Q A theater sold 50 tickets for a total of ¤420. Adult tickets cost ¤10 and child tickets cost ¤6.
+V Giờ là câu chuyện. Hai ẩn: a là số vé người lớn, c là số vé trẻ em.
+M[a] $a + c = 50$
+> hl a y
+V Phương trình một đếm số vé.
+M[b] $10a + 6c = 420$
+> hl b b
+V Phương trình hai đếm tiền. Mỗi vé nhân với giá của nó.
+E One equation counts tickets. The other counts dollars. || Một phương trình đếm vé, một phương trình đếm tiền.
+?sat 2 M
+Q A theater sold 50 tickets for a total of ¤420. Adult tickets cost ¤10 each and child tickets cost ¤6 each. How many adult tickets did the theater sell?
+- $20$ || Đây là số vé trẻ em. || This is the number of child tickets.
+- $42$ || Bạn lấy $420 \div 10$, coi như vé nào cũng là vé người lớn. || You divided 420 by 10, as if every ticket were an adult ticket.
++ $30$
+- $25$ || Bạn chia đôi 50, nhưng đề không nói hai loại bằng nhau. || Nothing says that the two kinds of tickets were equal in number.
+X $a + c = 50$ và $10a + 6c = 420$. Thay $c = 50 - a$. || $a + c = 50$ and $10a + 6c = 420$. Substitute $c = 50 - a$.
+X $10a + 6(50 - a) = 420$, nên $4a + 300 = 420$. || $10a + 6(50 - a) = 420$, so $4a + 300 = 420$.
+X $4a = 120$, $a = 30$. || $4a = 120$ and $a = 30$.
+K Từ phương trình một, c bằng năm mươi trừ a.
+
+M $c = 50 - a$
+M $10a + 6(50 - a) = 420$
+M $4a + 300 = 420$
+M $a = 30$
+> ch A x
+V Hai mươi là số vé trẻ em. Đề hỏi adult, người lớn.
+> ch B D x
+> ch C g
+E Thirty adult tickets and twenty child tickets. That is four hundred twenty dollars. || 30 vé người lớn và 20 vé trẻ em, tổng 420 đô.
+
+## Recap in English
+N **1.** The solution works in both equations.
+E One. The solution works in both equations. || Nghiệm đúng với cả hai.
+N **2.** Substitute, or add to eliminate.
+E Two. Substitute, or add to eliminate. || Thế, hoặc cộng để khử.
+N **3.** Answer the question they ask.
+E Three. Answer the question they ask. || Trả lời đúng thứ được hỏi.
+V Trước khi bấm đáp án, nhìn lại đề: hỏi x, y, hay hỏi vé nào?

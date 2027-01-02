@@ -14,11 +14,11 @@ N **Text 2**: same what, new why?
 P1 In the 1380s, raids became common in the countryside around the town of Ostrand. {a:By 1395 the town was surrounded by a stone wall.} Historian Edith Pell concludes that {b:the wall was built to keep raiders out.}
 P2 Archaeologist Rui Sato has studied what remains of the Ostrand wall. {c:It had no towers and no walkway for guards, and its gates were unusually wide.} Beside each gate stood a small office where merchants paid a fee to enter. {d:The wall, Sato suggests, did little to stop an attack, but it left no free way into the market.}
 Q Based on the texts, how would Sato (Text 2) most likely respond to Pell's conclusion (Text 1)?
-- By questioning whether raids really took place near Ostrand in the 1380s || Sato không hề bàn tới chuyện có hay không có các cuộc cướp phá.
-- By agreeing that the wall was mainly a defense but adding that it was poorly built || Sato không coi phòng thủ là mục đích chính. Đây là đáp án dễ nhầm nhất.
-- By pointing out that the wall was finished too late to stop the raids || Text 2 không nói gì về thời điểm hoàn thành.
+- By questioning whether raids really took place near Ostrand in the 1380s || Sato không hề bàn tới chuyện có hay không có các cuộc cướp phá. || Sato never questions whether the raids took place.
+- By agreeing that the wall was mainly a defense but adding that it was poorly built || Sato không coi phòng thủ là mục đích chính. Đây là đáp án dễ nhầm nhất. || Sato does not accept defense as the main purpose. This is the choice most easily mistaken for the answer.
+- By pointing out that the wall was finished too late to stop the raids || Text 2 không nói gì về thời điểm hoàn thành. || Text 2 says nothing about when the wall was finished.
 + By arguing that the design of the wall is better explained by a different purpose
-X Pell: tường xây để chống cướp. Sato: tường không có tháp, cổng lại rộng, cạnh cổng có chỗ thu phí, nên hợp với việc thu tiền thương nhân hơn.
+X Pell: tường xây để chống cướp. Sato: tường không có tháp, cổng lại rộng, cạnh cổng có chỗ thu phí, nên hợp với việc thu tiền thương nhân hơn. || Pell says the wall kept raiders out. Sato notes that it has no towers, a wide gate, and a toll house, which suit collecting money from merchants better.
 K Cùng một bức tường, hai lý do.
 
 > hl a b
@@ -45,11 +45,11 @@ E Look for the smallest claim that both texts need. || Tìm ý nhỏ nhất mà 
 P1 {a:Street trees cool city blocks mainly by casting shade.} City planners who want cooler summers should therefore choose the species with the widest crowns, since these cover the most pavement.
 P2 {b:No one doubts that shade lowers the temperature of a street.} {c:But a wide crown needs a great deal of water.} In dry cities the soil cannot supply it, and thirsty trees drop their leaves in the hottest weeks, just when shade is needed most.
 Q Based on the texts, with which statement would the authors of both texts most likely agree?
-- In dry cities, planners should avoid planting trees along streets. || Text 2 chỉ cảnh báo về cây tán rộng, không nói đừng trồng cây.
-- Trees with the widest crowns are the best choice for any city. || Chỉ Text 1 nghĩ vậy. Text 2 phản đối trường hợp thành phố khô.
+- In dry cities, planners should avoid planting trees along streets. || Text 2 chỉ cảnh báo về cây tán rộng, không nói đừng trồng cây. || Text 2 warns only about wide-crowned trees. It does not say to avoid planting.
+- Trees with the widest crowns are the best choice for any city. || Chỉ Text 1 nghĩ vậy. Text 2 phản đối trường hợp thành phố khô. || Only Text 1 thinks so. Text 2 objects in the case of dry cities.
 + The shade that trees provide can make city streets cooler.
-- Trees cool a city more by releasing water than by casting shade. || Không bài nào so sánh như vậy. Text 1 còn nói bóng râm là chính.
-X Text 1: cây làm mát chủ yếu nhờ bóng râm. Text 2: "No one doubts that shade lowers the temperature". Cả hai đồng ý bóng râm làm mát đường phố.
+- Trees cool a city more by releasing water than by casting shade. || Không bài nào so sánh như vậy. Text 1 còn nói bóng râm là chính. || Neither text makes this comparison, and Text 1 says that shade matters most.
+X Text 1: cây làm mát chủ yếu nhờ bóng râm. Text 2: "No one doubts that shade lowers the temperature". Cả hai đồng ý bóng râm làm mát đường phố. || Text 1 says trees cool mainly through shade. Text 2 says, "No one doubts that shade lowers the temperature." Both accept that shade cools streets.
 K Trong Text 2, tìm câu nhượng bộ trước chữ "But".
 
 > hl a g
@@ -63,6 +63,32 @@ V Đáp án B chỉ là ý của một bên. Đáp án A thì đẩy bài hai đ
 > ch C g
 E Choice C is modest, and both authors need it. || Đáp án C rất khiêm tốn, và cả hai tác giả đều cần nó.
 C Câu hỏi về sự đồng ý: đọc phần **trước chữ but**, rồi chọn đáp án **nhẹ nhất**.
+
+## Can both be right?
+V Kiểu thứ ba: Text 2 đưa ra dữ kiện mới, và đề hỏi người ở Text 1 có thể giữ quan điểm của mình bằng cách nào.
+E Ask, which part of the claim does the new fact really touch? || Hỏi xem dữ kiện mới thật sự chạm vào phần nào của luận điểm.
+V Nhiều khi nó chạm vào một thời điểm khác, hoặc một nhóm khác. Khi đó hai bên vẫn cùng đúng được.
+?sat 3 X
+P1 Historian Ruth Vance argues that {a:the market town of Ilmere grew because of its river port.} Boats brought grain and cloth, she notes, and {b:the town's population rose fastest in the decades when river traffic was heaviest.}
+P2 Tax lists studied by Omar Kettle show that {c:Ilmere kept growing for thirty years after the river filled with mud and boats could no longer reach the town.} Kettle credits this later growth to a new road that linked Ilmere to the coast.
+Q Based on the texts, which response to Kettle's findings would be most consistent with Vance's argument?
+- The tax lists must be inaccurate, because a town without a port cannot grow. || Vance không nói thị trấn nào cũng cần cảng mới lớn được. || Vance never says that every town needs a port in order to grow.
+- The new road mattered more to Ilmere than the river port ever did. || Câu này bỏ luôn luận điểm của Vance. || This would give up Vance's argument.
+- River traffic was heaviest in the thirty years after boats stopped reaching Ilmere. || Tự mâu thuẫn: thuyền không tới được thì làm sao đông nhất. || This contradicts itself: traffic cannot be heaviest when no boats arrive.
++ The river port can account for the town's earlier growth even if a road supported its growth later.
+X Vance nói về thời kỳ thuyền bè đông đúc. Kettle nói về ba mươi năm sau đó. Hai giai đoạn khác nhau, nên Vance vẫn giữ được luận điểm cho giai đoạn đầu. || Vance writes about the decades of heavy river traffic, and Kettle about the thirty years afterward. The periods differ, so her argument still holds for the earlier one.
+K Hai người đang nói về cùng một thời kỳ không?
+
+> hl b y
+V Vance nói về những thập niên river traffic đông nhất.
+> hl c b
+V Kettle nói về ba mươi năm sau khi thuyền hết tới được.
+E Two different periods. || Hai giai đoạn khác nhau.
+> ch A x
+V Đáp án A là cãi cùn. Dữ kiện không hợp ý mình thì bảo là dữ kiện sai. SAT hầu như không bao giờ chọn kiểu đó.
+> ch B C x
+> ch D g
+V Đáp án D thu luận điểm về đúng giai đoạn của nó. Giữ ý chính, mà vẫn nhận dữ kiện mới.
 
 ## Recap in English
 N **1.** Same fact, different reason.

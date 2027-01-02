@@ -1,0 +1,87 @@
+@id cir-0
+@sk CIR
+@sec M
+@lv 1000
+@t Phương trình đường tròn và một phần hình tròn
+@d Đọc tâm và bán kính, tính độ dài cung và diện tích hình quạt.
+
+## The equation of a circle
+G x=-3..9 y=-3..8 k=30 alt=Đường_tròn_tâm_(3,_2)_bán_kính_4
+arc !c b | 3,2 4 0 360
+pt !p r | 3,2 | (3, 2) | 8,-8
+ln r g | 3,2 7,2
+tx rt g mid | 5,2 | 4 | 0,20
+
+M $(x - 3)^2 + (y - 2)^2 = 16$
+V Phương trình này là một đường tròn. Nó cho biết hai điều: tâm ở đâu và bán kính bao nhiêu.
+E The center is three, two. || Tâm là (3, 2).
+V Để ý dấu nhé. Trong ngoặc viết trừ ba, mà tâm là cộng ba. Giống như vertex của parabola vậy.
+> show r rt
+E Sixteen is the radius squared. So the radius is four. || 16 là bán kính bình phương, nên bán kính là 4.
+M $(x - h)^2 + (y - k)^2 = r^2$
+R Center: change the signs. Radius: take the square root. || Tâm: đổi dấu. Bán kính: lấy căn.
+? What is the center of $(x + 1)^2 + (y - 6)^2 = 25$?
+- $(1, -6)$ || Dấu bị ngược. || Both signs are reversed.
++ $(-1, 6)$ || Đúng: đổi dấu cả hai. || Correct: change both signs.
+- $(-1, -6)$ || $y - 6$ cho tung độ là 6. || $y - 6$ gives a y-coordinate of 6.
+
+?sat 1 E
+Q The graph of $(x - 5)^2 + (y + 4)^2 = 36$ in the $xy$-plane is a circle. What is the length of the radius of the circle?
+- $36$ || Đây là $r^2$. || This is $r^2$.
+- $18$ || Phải lấy căn, không phải chia đôi. || Take the square root instead of dividing by 2.
+- $12$ || Đây là đường kính. || This is the diameter.
++ $6$
+X $r^2 = 36$, nên $r = 6$. || $r^2 = 36$, so $r = 6$.
+K Số bên phải là bán kính bình phương.
+
+M $r^2 = 36 \Rightarrow r = 6$
+> ch A x
+V A quên lấy căn. Đây là lỗi số một của dạng này.
+> ch B C x
+> ch D g
+
+## A slice of the circle
+G x=-5..5 y=-4.6..4.6 plain k=34 alt=Hình_quạt_90_độ
+arc !c k | 0,0 4 0 360
+ln !a b | 0,0 4,0
+ln !b b | 0,0 0,4
+arc s r bold | 0,0 4 0 90
+tx !d b | 0,0 | 90° | 12,-12
+
+V Giờ cắt hình tròn như cắt bánh pizza. Cả hình tròn là ba trăm sáu mươi độ.
+E Ninety degrees is one fourth of the circle. || 90 độ là một phần tư hình tròn.
+M $\dfrac{90}{360} = \dfrac{1}{4}$
+> show s
+V Phần viền màu đỏ gọi là arc, cung. Nó dài bằng một phần tư chu vi.
+M $\text{arc} = \dfrac{1}{4} \times 2\pi r$
+V Còn cả miếng bánh gọi là sector, hình quạt. Diện tích của nó bằng một phần tư diện tích hình tròn.
+M $\text{sector} = \dfrac{1}{4} \times \pi r^2$
+R Find what part of the circle it is, then multiply. || Tìm xem là mấy phần của hình tròn, rồi nhân.
+?sat 2 M
+Q A circle has a radius of 9. An arc of the circle has a central angle of $120^\circ$. What is the length of the arc?
+- $27\pi$ || Đây là diện tích hình quạt: $\dfrac{1}{3}(81\pi)$. || This is the area of the sector, $\dfrac{1}{3}(81\pi)$.
++ $6\pi$
+- $18\pi$ || Đây là chu vi cả hình tròn. || This is the full circumference.
+- $3\pi$ || Bạn dùng $\pi r$ thay vì $2\pi r$. || You used $\pi r$ instead of $2\pi r$.
+X $\dfrac{120}{360} = \dfrac{1}{3}$ hình tròn. || $\dfrac{120}{360} = \dfrac{1}{3}$ of the circle.
+X Chu vi: $2\pi(9) = 18\pi$. Một phần ba là $6\pi$. || The circumference is $2\pi(9) = 18\pi$, and one third of it is $6\pi$.
+K Hỏi độ dài thì dùng chu vi, hỏi diện tích thì dùng diện tích.
+
+M $\dfrac{120}{360} = \dfrac{1}{3}$
+E One third of the circle. || Một phần ba hình tròn.
+V Trong đề có chữ length, nghĩa là độ dài. Vậy mình dùng chu vi.
+M $2\pi(9) = 18\pi$
+M $\dfrac{1}{3} \times 18\pi = 6\pi$
+> ch A x
+V A là lấy diện tích. Nhầm length với area là mất điểm.
+> ch C D x
+> ch B g
+
+## Recap in English
+N **1.** Change the signs to get the center.
+E One. Change the signs to get the center. || Đổi dấu để có tâm.
+N **2.** Take the square root to get the radius.
+E Two. Take the square root to get the radius. || Lấy căn để có bán kính.
+N **3.** Angle over 360 gives the part.
+E Three. The angle over three hundred sixty gives the part. || Góc chia 360 cho biết phần của hình tròn.
+V Cứ nghĩ tới miếng pizza là nhớ ngay phần arc với sector thôi.

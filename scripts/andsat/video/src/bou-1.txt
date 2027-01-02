@@ -1,7 +1,7 @@
 @id bou-1
 @sk BOU
 @sec R
-@lv 1600
+@lv 1400
 @t Boundaries: ba phép thử cho mọi dấu câu
 @d Câu độc lập, phần chen giữa và cái bẫy however mà học sinh 700 vẫn dính.
 
@@ -24,10 +24,10 @@ E The telescope detected no signal for six weeks. That is a complete sentence. |
 > hl b g
 E Engineers had pointed it at the wrong star. That is complete too. || Vế phải cũng là câu hoàn chỉnh.
 V Vế nào đứng một mình được thì gọi là independent clause, mệnh đề độc lập.
-? Hai vế đều là independent clause. Dấu nào KHÔNG thể đứng một mình ở giữa?
-- Dấu hai chấm || Dấu hai chấm được phép, miễn là vế trái là câu hoàn chỉnh.
-+ Dấu phẩy || Dấu phẩy một mình quá yếu để nối hai câu. Lỗi này có tên tiếng Anh là comma splice.
-- Dấu chấm phẩy || Dấu chấm phẩy sinh ra để nối hai câu độc lập.
+? Both sides are independent clauses. Which mark CANNOT stand alone between them?
+- a colon || Dấu hai chấm được phép, miễn là vế trái là câu hoàn chỉnh. || A colon is allowed as long as the left side is a complete sentence.
++ a comma || Dấu phẩy một mình quá yếu để nối hai câu. Lỗi này có tên tiếng Anh là comma splice. || A comma alone is too weak to join two sentences. The mistake is called a comma splice.
+- a semicolon || Dấu chấm phẩy sinh ra để nối hai câu độc lập. || Joining two independent clauses is exactly what a semicolon does.
 
 V Chỉ một dấu phẩy thì quá yếu. Lỗi này tên là comma splice.
 R A comma alone cannot join two independent clauses. || Một dấu phẩy đứng một mình không nối được hai câu độc lập.
@@ -43,11 +43,11 @@ V Tới lượt bạn. Che cái punctuation đi, rồi check từng side trướ
 ?sat 1 H
 P Cartographers in the 1800s often drew what they saw from a distance, and errors could survive for decades. {a:Early maps of the region show a lake where none exists} ______ {b:the surveyors}, {c:modern geographers now believe}, {d:had mistaken a salt flat for open water.}
 Q Which choice completes the text so that it conforms to the conventions of Standard English?
-- today, || Hai vế đều là câu hoàn chỉnh, nên một dấu phẩy tạo ra comma splice.
+- today, || Hai vế đều là câu hoàn chỉnh, nên một dấu phẩy tạo ra comma splice. || Both sides are complete sentences, so a comma alone makes a comma splice.
 + today;
-- today || Không có dấu nào giữa hai câu hoàn chỉnh: đó là run-on sentence.
-- today, however || however không phải liên từ. Hai câu vẫn dính nhau bằng dấu phẩy, và nghĩa cũng không có gì trái ngược.
-X Vế trước là câu hoàn chỉnh. Vế sau có chủ ngữ the surveyors và động từ had mistaken, cũng là câu hoàn chỉnh. Hai câu độc lập cần dấu chấm phẩy.
+- today || Không có dấu nào giữa hai câu hoàn chỉnh: đó là run-on sentence. || With no mark between two complete sentences, this is a run-on sentence.
+- today, however || however không phải liên từ. Hai câu vẫn dính nhau bằng dấu phẩy, và nghĩa cũng không có gì trái ngược. || "However" is not a conjunction, so the sentences are still joined by a comma. The ideas are not opposite either.
+X Vế trước là câu hoàn chỉnh. Vế sau có chủ ngữ the surveyors và động từ had mistaken, cũng là câu hoàn chỉnh. Hai câu độc lập cần dấu chấm phẩy. || The first side is a complete sentence. The second has the subject "the surveyors" and the verb "had mistaken," so it is complete too. Two independent clauses take a semicolon.
 K Gạch tạm phần chen modern geographers now believe rồi mới thử vế sau.
 
 V Chỗ khó là vế sau bị chen ngang, nên nhìn không giống một sentence.
@@ -73,11 +73,11 @@ V Câu hard sẽ giấu cái opening mark ở rất xa, rồi rải thêm vài c
 ?sat 2 X
 P Many potters buy commercial glazes, which give the same color every time. The ceramicist Lucie Adeyemi{a:—}{b:whose studio, a converted boathouse, sits on the edge of a tidal} ______ {c:her glazes from seaweed ash.}
 Q Which choice completes the text so that it conforms to the conventions of Standard English?
-- river, makes || Phần chen mở bằng gạch ngang thì không thể đóng bằng dấu phẩy.
-- river makes || Phần chen đã mở mà không đóng, nên chủ ngữ bị tách khỏi động từ makes.
+- river, makes || Phần chen mở bằng gạch ngang thì không thể đóng bằng dấu phẩy. || An extra part that opens with a dash cannot close with a comma.
+- river makes || Phần chen đã mở mà không đóng, nên chủ ngữ bị tách khỏi động từ makes. || The extra part opens but never closes, so the subject is cut off from its verb, "makes."
 + river—makes
-- river; makes || Sau dấu chấm phẩy phải là câu hoàn chỉnh, còn makes her glazes thì không có chủ ngữ.
-X Phần chen bắt đầu bằng gạch ngang sau Adeyemi, nên phải kết thúc bằng gạch ngang trước động từ chính makes.
+- river; makes || Sau dấu chấm phẩy phải là câu hoàn chỉnh, còn makes her glazes thì không có chủ ngữ. || A semicolon needs a complete sentence after it, and "makes her glazes" has no subject.
+X Phần chen bắt đầu bằng gạch ngang sau Adeyemi, nên phải kết thúc bằng gạch ngang trước động từ chính makes. || The extra part opens with a dash after "Adeyemi," so it must close with a dash before the main verb, "makes."
 K Đi lùi từ chỗ trống về đầu câu để tìm dấu mở. Bỏ qua cặp dấu phẩy nhỏ bên trong.
 
 > hl a r
@@ -104,11 +104,11 @@ R Put "however" in the sentence that brings the contrast. || However nằm trong
 ?sat 3 X
 P First published in 1911, Harold Penn's long sea novel was out of print for sixty years. {a:Critics expected the reissued novel to sell poorly, given its length and its unfashionable} ______ {b:it went through nine printings in a single year.}
 Q Which choice completes the text so that it conforms to the conventions of Standard English?
-- subject, however; || However bị nhốt vào câu đầu, trong khi câu đầu không trái ngược với điều gì trước nó. Ý trái ngược nằm ở câu sau.
-- subject, however, || Hai câu độc lập chỉ được nối bằng dấu phẩy: comma splice.
+- subject, however; || However bị nhốt vào câu đầu, trong khi câu đầu không trái ngược với điều gì trước nó. Ý trái ngược nằm ở câu sau. || This puts "however" in the first sentence, which does not contrast with anything before it. The contrast comes in the second sentence.
+- subject, however, || Hai câu độc lập chỉ được nối bằng dấu phẩy: comma splice. || Two independent clauses joined only by commas: a comma splice.
 + subject; however,
-- subject however, || Không có dấu nào kết thúc câu đầu: run-on sentence.
-X Hai vế đều là câu hoàn chỉnh nên cần chấm phẩy. Ý trái ngược, sách bán rất chạy, nằm ở câu sau, nên however phải đứng ở câu sau.
+- subject however, || Không có dấu nào kết thúc câu đầu: run-on sentence. || Nothing ends the first sentence: a run-on.
+X Hai vế đều là câu hoàn chỉnh nên cần chấm phẩy. Ý trái ngược, sách bán rất chạy, nằm ở câu sau, nên however phải đứng ở câu sau. || Both sides are complete sentences, so a semicolon is needed. The contrast, that the book sold very well, is in the second sentence, so "however" belongs there.
 K Còn hai đáp án đúng ngữ pháp thì hỏi: câu nào mang ý trái ngược?
 
 > ch B D x

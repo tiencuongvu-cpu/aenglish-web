@@ -1,0 +1,89 @@
+@id rat-0
+@sk RAT
+@sec M
+@lv 1000
+@t Ratio, rate và đổi đơn vị
+@d Lập tỉ lệ thức cho đúng chỗ và đổi đơn vị từng bước một.
+
+## Compare by dividing
+N 2 cups of rice for every 3 cups of water
+M $\dfrac{2}{3}$
+V Ratio là tỉ lệ. Hai cốc gạo cho ba cốc nước, tỉ lệ gạo trên nước là hai phần ba.
+E The order matters. Rice to water is two to three. || Thứ tự quan trọng: gạo trên nước là 2 trên 3.
+V Nếu hỏi water to rice thì lật lại, ba phần hai.
+V Muốn nấu nhiều hơn mà vẫn giữ tỉ lệ, mình lập proportion, tức là hai tỉ số bằng nhau.
+T
+ | Small | Large
+Rice | 2 | 8
+Water | 3 | $w$
+M $\dfrac{2}{3} = \dfrac{8}{w}$
+V Gạo từ hai lên tám là nhân bốn. Vậy nước cũng nhân bốn, thành mười hai.
+M $w = 12$
+R Keep the same thing on top on both sides. || Ở hai phân số, cùng một thứ phải nằm trên.
+
+?sat 1 E
+Q A machine fills 45 bottles in 3 minutes. At this rate, how many bottles does the machine fill in 8 minutes?
+- $15$ || Đây là số chai trong 1 phút. || This is the number of bottles in 1 minute.
++ $120$
+- $135$ || Bạn nhân 45 với 3. || You multiplied 45 by 3.
+- $50$ || Bạn cộng thêm 5 vì thời gian thêm 5 phút. Tỉ lệ thì phải nhân. || You added 5 because the time went up by 5. Rates use multiplication.
+X Mỗi phút: $45 \div 3 = 15$ chai. || In 1 minute: $45 \div 3 = 15$ bottles.
+X 8 phút: $15 \times 8 = 120$ chai. || In 8 minutes: $15 \times 8 = 120$ bottles.
+K Tìm số chai trong một phút trước.
+
+V Cách dễ nhất là tìm một phút trước.
+M $45 \div 3 = 15$
+E Fifteen bottles in one minute. || Mỗi phút 15 chai.
+> ch A x
+V Mười lăm chưa phải đáp án nhé, mới là một phút.
+M $15 \times 8 = 120$
+> ch C D x
+> ch B g
+
+## Change the units
+M $1 \text{ hour} = 60 \text{ minutes}$
+M $1 \text{ foot} = 12 \text{ inches}$
+V SAT rất thích đổi đơn vị. Bí quyết là viết đơn vị ra và cho nó triệt tiêu như số.
+M $3 \text{ hours} \times \dfrac{60 \text{ minutes}}{1 \text{ hour}} = 180 \text{ minutes}$
+V Chữ hours ở trên và hour ở dưới gạch đi, còn lại minutes.
+E The unit you want stays. The unit you do not want cancels. || Đơn vị cần thì giữ, đơn vị không cần thì triệt tiêu.
+? How many inches are in 5 feet?
+- $17$ || Bạn cộng 12. Đổi đơn vị là nhân. || You added 12. Converting means multiplying.
++ $60$ || Đúng: $5 \times 12 = 60$. || Correct: $5 \times 12 = 60$.
+- $\dfrac{5}{12}$ || Inch nhỏ hơn foot nên phải cần nhiều inch hơn. || An inch is smaller than a foot, so you need more of them.
+
+V Mẹo kiểm tra: đổi sang đơn vị nhỏ hơn thì con số phải lớn hơn.
+
+## Two units at once
+M $\dfrac{\text{kilometers}}{\text{hour}} \;\rightarrow\; \dfrac{\text{meters}}{\text{minute}}$
+V Câu khó hơn một chút thì đổi cả hai đơn vị. Cứ làm từng cái một.
+L **1.** Change the top unit.
+L **2.** Change the bottom unit.
+?sat 2 M
+Q A train travels at a constant speed of 90 kilometers per hour. What is the speed of the train, in meters per minute? (1 kilometer = 1,000 meters)
++ $1{,}500$
+- $5{,}400$ || Bạn nhân 90 với 60. Một phút ngắn hơn một giờ nên phải chia 60. || You multiplied by 60. A minute is shorter than an hour, so divide by 60.
+- $1.5$ || Đây là km mỗi phút, chưa đổi sang mét. || This is kilometers per minute. You still need meters.
+- $90{,}000$ || Đây là mét mỗi giờ, chưa đổi sang phút. || This is meters per hour. You still need minutes.
+X $90$ km $= 90{,}000$ m, nên tốc độ là 90,000 mét mỗi giờ. || $90$ kilometers is $90{,}000$ meters, so the speed is 90,000 meters per hour.
+X Chia cho 60 phút: $90{,}000 \div 60 = 1{,}500$. || Divide by 60 minutes: $90{,}000 \div 60 = 1{,}500$.
+K Đổi km sang m trước, rồi đổi giờ sang phút.
+
+V Bước một là đổi kilometer sang meter, tức là nhân với một nghìn.
+M $90 \text{ km} = 90{,}000 \text{ m}$
+> ch D y
+V Mới xong một nửa. Đáp án D đợi bạn dừng ở đây.
+V Bước hai, một giờ là sáu mươi phút, nên mỗi phút đi được một phần sáu mươi.
+M $90{,}000 \div 60 = 1{,}500$
+> ch B C D x
+> ch A g
+E In one minute the train goes less far than in one hour. So we divide. || Một phút đi được ít hơn một giờ, nên chia.
+
+## Recap in English
+N **1.** Find the amount for one.
+E One. Find the amount for one. || Tìm lượng cho một đơn vị.
+N **2.** Write the units.
+E Two. Write the units, and let them cancel. || Viết đơn vị ra và cho triệt tiêu.
+N **3.** Smaller unit, bigger number.
+E Three. A smaller unit gives a bigger number. || Đơn vị nhỏ hơn thì số lớn hơn.
+V Trước khi bấm, nhìn lại đơn vị trong câu hỏi thêm một lần nhé.

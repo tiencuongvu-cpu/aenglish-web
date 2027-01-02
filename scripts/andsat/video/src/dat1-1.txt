@@ -12,21 +12,21 @@ E Turn every mean into a total. || Đổi mọi trung bình thành tổng.
 M[a] $\text{total} = \text{mean} \times n$
 > hl a y
 V Vì total thì cộng trừ được, còn mean thì không.
-? Lớp A có 10 bạn, trung bình 80. Lớp B có 30 bạn, trung bình 90. Trung bình chung là bao nhiêu?
-- $85$ || Bạn lấy trung bình của hai trung bình, nhưng lớp B đông hơn.
-+ $87.5$ || Đúng: $(800 + 2700) \div 40 = 87.5$.
-- $90$ || Lớp A kéo trung bình xuống dưới 90.
+? Class A has 10 students with a mean of 80. Class B has 30 students with a mean of 90. What is the mean for all 40?
+- $85$ || Bạn lấy trung bình của hai trung bình, nhưng lớp B đông hơn. || You averaged the two means, but class B is larger.
++ $87.5$ || Đúng: $(800 + 2700) \div 40 = 87.5$. || Correct: $(800 + 2700) \div 40 = 87.5$.
+- $90$ || Lớp A kéo trung bình xuống dưới 90. || Class A pulls the mean below 90.
 
 V Tám trăm cộng hai nghìn bảy trăm, chia bốn mươi. Lớp đông hơn thì kéo mạnh hơn.
 ?sat 1 H
 Q The mean of 9 numbers is 14. When one of the numbers is removed, the mean of the remaining 8 numbers is 12.5. What number was removed?
-- $1.5$ || Đây là hiệu của hai trung bình.
-- $12$ || Bạn nhân hiệu 1.5 với 8.
-- $13.5$ || Bạn nhân hiệu 1.5 với 9.
+- $1.5$ || Đây là hiệu của hai trung bình. || This is the difference of the two means.
+- $12$ || Bạn nhân hiệu 1.5 với 8. || You multiplied the difference, 1.5, by 8.
+- $13.5$ || Bạn nhân hiệu 1.5 với 9. || You multiplied the difference, 1.5, by 9.
 + $26$
-X Tổng ban đầu: $9 \times 14 = 126$.
-X Tổng còn lại: $8 \times 12.5 = 100$.
-X Số bị bỏ: $126 - 100 = 26$.
+X Tổng ban đầu: $9 \times 14 = 126$. || The original sum is $9 \times 14 = 126$.
+X Tổng còn lại: $8 \times 12.5 = 100$. || The remaining sum is $8 \times 12.5 = 100$.
+X Số bị bỏ: $126 - 100 = 26$. || The number removed is $126 - 100 = 26$.
 K Trung bình giảm sau khi bỏ, nên số bị bỏ phải lớn hơn 14. Chỉ có một đáp án lớn hơn 14.
 
 M $9 \times 14 = 126$
@@ -65,13 +65,13 @@ V Còn standard deviation thì đo spread, tức là độ trải ra. Bạn khô
 E Standard deviation asks: how far from the mean are the points? || Độ lệch chuẩn hỏi: các điểm cách trung bình bao xa?
 ?sat 2 X
 Q Data set $X$ consists of 21 different integers. Data set $Y$ is created by increasing the greatest integer in data set $X$ by 40 and leaving the other 20 integers unchanged. Which statement correctly compares the two data sets?
-- The mean, the median, and the standard deviation are all greater for data set $Y$. || Trung vị là số thứ 11 khi sắp xếp, nó không đổi.
+- The mean, the median, and the standard deviation are all greater for data set $Y$. || Trung vị là số thứ 11 khi sắp xếp, nó không đổi. || The median is the 11th number in order, and it does not change.
 + The mean and the standard deviation are greater for data set $Y$, and the medians are equal.
-- The mean is greater for data set $Y$, and the medians and the standard deviations are equal. || Số lớn nhất bị đẩy xa hơn nên độ trải rộng ra.
-- The means are equal, and the standard deviation is greater for data set $Y$. || Tổng tăng 40 nên trung bình phải tăng.
-X Tổng tăng 40, nên trung bình tăng.
-X Trung vị là số thứ 11. Số lớn nhất là số thứ 21, đổi nó không ảnh hưởng tới số thứ 11.
-X Số xa nhất lại càng xa hơn, nên độ lệch chuẩn tăng.
+- The mean is greater for data set $Y$, and the medians and the standard deviations are equal. || Số lớn nhất bị đẩy xa hơn nên độ trải rộng ra. || The greatest number moves farther away, so the spread increases.
+- The means are equal, and the standard deviation is greater for data set $Y$. || Tổng tăng 40 nên trung bình phải tăng. || The sum goes up by 40, so the mean must go up.
+X Tổng tăng 40, nên trung bình tăng. || The sum goes up by 40, so the mean increases.
+X Trung vị là số thứ 11. Số lớn nhất là số thứ 21, đổi nó không ảnh hưởng tới số thứ 11. || The median is the 11th number. The greatest number is the 21st, so changing it does not affect the 11th.
+X Số xa nhất lại càng xa hơn, nên độ lệch chuẩn tăng. || The farthest number moves even farther, so the standard deviation increases.
 K Hỏi từng đại lượng một: tổng có đổi không, số ở giữa có đổi không, độ trải có rộng ra không?
 
 E Ask about each measure, one at a time. || Hỏi từng đại lượng một.

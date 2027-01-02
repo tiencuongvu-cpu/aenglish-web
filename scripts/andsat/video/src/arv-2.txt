@@ -18,12 +18,12 @@ tx !h k | 6,8 | 3s | 8,0
 
 ?sat 1 H
 Q A right rectangular prism has a square base. The height of the prism is 3 times the side length of the base, and the surface area of the prism is 350 square inches. What is the volume of the prism, in cubic inches?
-- $5$ || Đây là cạnh đáy.
-- $75$ || Đây là diện tích một mặt bên, $5 \times 15$.
-- $125$ || Đây là $s^3$. Bạn quên chiều cao gấp 3 lần cạnh đáy.
+- $5$ || Đây là cạnh đáy. || This is the edge of the base.
+- $75$ || Đây là diện tích một mặt bên, $5 \times 15$. || This is the area of one side face, $5 \times 15$.
+- $125$ || Đây là $s^3$. Bạn quên chiều cao gấp 3 lần cạnh đáy. || This is $s^3$. You forgot that the height is 3 times the edge of the base.
 + $375$
-X Diện tích toàn phần: $2s^2 + 4(s)(3s) = 14s^2 = 350$, nên $s = 5$.
-X Thể tích: $s^2 \cdot 3s = 3s^3 = 375$.
+X Diện tích toàn phần: $2s^2 + 4(s)(3s) = 14s^2 = 350$, nên $s = 5$. || The surface area is $2s^2 + 4(s)(3s) = 14s^2 = 350$, so $s = 5$.
+X Thể tích: $s^2 \cdot 3s = 3s^3 = 375$. || The volume is $s^2 \cdot 3s = 3s^3 = 375$.
 K Hai mặt đáy, bốn mặt bên. Cộng đủ sáu mặt.
 
 G x=-1..8 y=-1..18 plain h=340 alt=Hình_hộp_đáy_vuông
@@ -56,12 +56,12 @@ E The water that rises has the same volume as the ball. || Phần nước dâng 
 V Phần nước dâng là một cylinder mỏng, có đáy bằng đáy bình.
 ?sat 2 X
 Q A cylindrical tank with a radius of 10 centimeters is partly filled with water. A solid metal ball with a radius of 6 centimeters is placed in the tank and is completely covered by the water. No water spills out. By how many centimeters does the water level rise?
-- $2.16$ || Bạn quên hệ số $\dfrac{4}{3}$ trong công thức thể tích hình cầu.
+- $2.16$ || Bạn quên hệ số $\dfrac{4}{3}$ trong công thức thể tích hình cầu. || You forgot the $\dfrac{4}{3}$ in the formula for the volume of a sphere.
 + $2.88$
-- $6$ || Mực nước không dâng bằng bán kính quả cầu. Nước trải ra khắp đáy bình.
-- $11.52$ || Bạn lấy 10 làm đường kính bình, nên bán kính thành 5.
-X Thể tích quả cầu: $\dfrac{4}{3}\pi (6)^3 = 288\pi$.
-X Nước dâng thêm chiều cao $h$: $\pi (10)^2 h = 288\pi$, nên $h = 2.88$.
+- $6$ || Mực nước không dâng bằng bán kính quả cầu. Nước trải ra khắp đáy bình. || The water does not rise by the radius of the ball. It spreads over the whole base.
+- $11.52$ || Bạn lấy 10 làm đường kính bình, nên bán kính thành 5. || You used 10 as the diameter, which made the radius 5.
+X Thể tích quả cầu: $\dfrac{4}{3}\pi (6)^3 = 288\pi$. || The volume of the ball is $\dfrac{4}{3}\pi (6)^3 = 288\pi$.
+X Nước dâng thêm chiều cao $h$: $\pi (10)^2 h = 288\pi$, nên $h = 2.88$. || Let the water rise by $h$: $\pi (10)^2 h = 288\pi$, so $h = 2.88$.
 K Nước dâng bằng thể tích vật chìm chia diện tích đáy bình.
 
 G x=-13..13 y=-2..16 plain alt=Quả_cầu_chìm_trong_bình_trụ
@@ -93,12 +93,12 @@ V Dạng cuối là hai hình lồng nhau. Hỏi: cái gì vừa thuộc hình n
 E The diagonal of the square is the diameter of the circle. || Đường chéo hình vuông chính là đường kính hình tròn.
 ?sat 3 X
 Q A square is inscribed in a circle, so that each vertex of the square lies on the circle. The area of the square is 72 square units. What is the area, in square units, of the region that is inside the circle but outside the square?
-- $18\pi$ || Đây là diện tích hình tròn nằm trong hình vuông, không phải phần giữa hai hình.
+- $18\pi$ || Đây là diện tích hình tròn nằm trong hình vuông, không phải phần giữa hai hình. || This is the area of a circle inside the square, not the region between the two figures.
 + $36\pi - 72$
-- $72\pi - 72$ || Bạn lấy cạnh hình vuông làm bán kính: $r^2 = 72$.
-- $144\pi - 72$ || Bạn lấy cả đường chéo 12 làm bán kính.
-X Cạnh hình vuông: $\sqrt{72}$. Đường chéo: $\sqrt{72 + 72} = 12$, nên $r = 6$.
-X Diện tích cần tìm: $36\pi - 72$.
+- $72\pi - 72$ || Bạn lấy cạnh hình vuông làm bán kính: $r^2 = 72$. || You used the side of the square as the radius: $r^2 = 72$.
+- $144\pi - 72$ || Bạn lấy cả đường chéo 12 làm bán kính. || You used the whole diagonal, 12, as the radius.
+X Cạnh hình vuông: $\sqrt{72}$. Đường chéo: $\sqrt{72 + 72} = 12$, nên $r = 6$. || The side is $\sqrt{72}$. The diagonal is $\sqrt{72 + 72} = 12$, so $r = 6$.
+X Diện tích cần tìm: $36\pi - 72$. || The area is $36\pi - 72$.
 K Hai hình lồng nhau luôn có một đoạn dùng chung.
 
 G x=-8..8 y=-7..7 plain alt=Hình_vuông_nội_tiếp_đường_tròn
@@ -115,6 +115,34 @@ M $36\pi - 72$
 > ch B g
 V Lấy hình tròn trừ hình vuông, được ba mươi sáu pi trừ bảy mươi hai.
 R Find the length that both shapes share. || Tìm đoạn mà cả hai hình cùng có.
+
+## Three faces, one volume
+M $V = lwh$
+V Dạng cuối: biết diện tích ba mặt của một hộp, tìm thể tích, mà không cần tìm từng cạnh.
+M $(lw)(wh)(lh) = l^2w^2h^2$
+M[a] $= V^2$
+> hl a y
+E Multiply the three faces, and you get the volume squared. || Nhân ba mặt lại được bình phương thể tích.
+V Mỗi cạnh xuất hiện đúng hai lần. Đẹp vậy đó.
+?sat 4 X
+Q The areas of three faces of a right rectangular prism that share a vertex are 12, 20, and 15 square inches. What is the volume of the prism, in cubic inches?
+- $3600$ || Đây là $V^2$. Còn phải lấy căn bậc hai. || This is $V^2$. Take the square root.
+- $47$ || Đây là tổng ba diện tích. || This is the sum of the three areas.
+- $94$ || Đây là diện tích toàn phần của hộp. || This is the surface area of the prism.
++ $60$
+X $(lw)(wh)(lh) = (lwh)^2 = 12 \cdot 20 \cdot 15 = 3600$. || $(lw)(wh)(lh) = (lwh)^2 = 12 \cdot 20 \cdot 15 = 3600$.
+X $V = \sqrt{3600} = 60$. || $V = \sqrt{3600} = 60$.
+K Nhân ba diện tích lại. Mỗi cạnh xuất hiện mấy lần?
+
+V Nhân ba diện tích với nhau.
+M $12 \cdot 20 \cdot 15 = 3600$
+> ch A y
+V Khoan đã. Đây là bình phương của thể tích.
+M $V = \sqrt{3600} = 60$
+> ch A B C x
+> ch D g
+E Sixty cubic inches. || 60 inch khối.
+V Thử lại bằng các cạnh: ba, bốn, năm. Ba nhân bốn là mười hai, bốn nhân năm là hai mươi, ba nhân năm là mười lăm. Khớp.
 
 ## Recap in English
 N **1.** One letter for every side.

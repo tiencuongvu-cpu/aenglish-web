@@ -12,9 +12,9 @@ E Write the units, and cancel them like numbers. || Viết đơn vị ra, rồi 
 V Miles ở trên gặp miles ở dưới, cancel. Hours cũng vậy. Còn lại feet per second.
 M $= 88\ \dfrac{\text{feet}}{\text{second}}$
 R If the units come out right, the operation was right. || Đơn vị ra đúng thì phép tính đúng.
-? Muốn đổi 45 phút sang giờ, nhân với phân số nào?
-- $\dfrac{60\ \text{min}}{1\ \text{hour}}$ || Phút ở trên gặp phút ở trên, không triệt tiêu được.
-+ $\dfrac{1\ \text{hour}}{60\ \text{min}}$ || Đúng: phút ở dưới triệt tiêu với phút ở trên.
+? To change 45 minutes to hours, which fraction do you multiply by?
+- $\dfrac{60\ \text{min}}{1\ \text{hour}}$ || Phút ở trên gặp phút ở trên, không triệt tiêu được. || Minutes on top with minutes on top do not cancel.
++ $\dfrac{1\ \text{hour}}{60\ \text{min}}$ || Đúng: phút ở dưới triệt tiêu với phút ở trên. || Correct: minutes on the bottom cancel minutes on the top.
 
 ## Square units
 G x=0..3 y=0..3 plain k=90 alt=Một_yard_vuông_gồm_9_foot_vuông
@@ -35,12 +35,12 @@ M $1\ \text{yd}^2 = 3^2\ \text{ft}^2 = 9\ \text{ft}^2$
 R Square units: square the factor. Cubic units: cube it. || Đơn vị diện tích thì bình phương hệ số. Thể tích thì lập phương.
 ?sat 1 H
 Q Carpet costs ¤27 per square yard. How much does it cost to carpet a rectangular room that is 12 feet by 15 feet? (1 yard = 3 feet)
-- ¤180 || Đây là diện tích tính bằng foot vuông, chưa đổi và chưa nhân giá.
+- ¤180 || Đây là diện tích tính bằng foot vuông, chưa đổi và chưa nhân giá. || This is the area in square feet, with no conversion and no price.
 + ¤540
-- ¤1,620 || Bạn chia diện tích cho 3 thay vì cho 9.
-- ¤4,860 || Bạn nhân thẳng 180 với 27 mà chưa đổi đơn vị.
-X Diện tích: $12 \times 15 = 180$ foot vuông.
-X $1$ yard vuông $= 9$ foot vuông, nên $180 \div 9 = 20$ yard vuông.
+- ¤1,620 || Bạn chia diện tích cho 3 thay vì cho 9. || You divided the area by 3 instead of by 9.
+- ¤4,860 || Bạn nhân thẳng 180 với 27 mà chưa đổi đơn vị. || You multiplied 180 by 27 without converting the units.
+X Diện tích: $12 \times 15 = 180$ foot vuông. || The area is $12 \times 15 = 180$ square feet.
+X $1$ yard vuông $= 9$ foot vuông, nên $180 \div 9 = 20$ yard vuông. || $1$ square yard is $9$ square feet, so $180 \div 9 = 20$ square yards.
 X $20 \times 27 = 540$.
 K Cách khác: đổi từng cạnh trước, 4 yard và 5 yard. Khi đó không thể quên bình phương.
 
@@ -60,13 +60,13 @@ M $\text{net rate} = \text{rate in} - \text{rate out}$
 E Same units first. Then add or subtract the rates. || Cùng đơn vị trước, rồi mới cộng trừ tốc độ.
 ?sat 2 X
 Q A 450-liter tank contains 90 liters of water. A pump adds water at a rate of 12 liters per minute while a drain removes water at a rate of 540 liters per hour. How many hours will it take to fill the tank?
-- $0.5$ || Bạn quên vòi xả: $360 \div 12 = 30$ phút.
-- $2.5$ || Bạn quên 90 lít có sẵn: $450 \div 3 = 150$ phút.
+- $0.5$ || Bạn quên vòi xả: $360 \div 12 = 30$ phút. || You forgot the drain: $360 \div 12 = 30$ minutes.
+- $2.5$ || Bạn quên 90 lít có sẵn: $450 \div 3 = 150$ phút. || You forgot the 90 liters already there: $450 \div 3 = 150$ minutes.
 + $2$
-- $120$ || Đây là số phút, đề hỏi số giờ.
-X Vòi xả: $540 \div 60 = 9$ lít mỗi phút. Tốc độ ròng: $12 - 9 = 3$ lít mỗi phút.
-X Cần thêm $450 - 90 = 360$ lít: $360 \div 3 = 120$ phút.
-X $120 \div 60 = 2$ giờ.
+- $120$ || Đây là số phút, đề hỏi số giờ. || This is in minutes. The question asks for hours.
+X Vòi xả: $540 \div 60 = 9$ lít mỗi phút. Tốc độ ròng: $12 - 9 = 3$ lít mỗi phút. || The drain removes $540 \div 60 = 9$ liters per minute. The net rate is $12 - 9 = 3$ liters per minute.
+X Cần thêm $450 - 90 = 360$ lít: $360 \div 3 = 120$ phút. || The tank needs $450 - 90 = 360$ more liters: $360 \div 3 = 120$ minutes.
+X $120 \div 60 = 2$ giờ. || $120 \div 60 = 2$ hours.
 K Ba chỗ dễ quên: 90 lít có sẵn, vòi xả, và đổi phút sang giờ.
 
 M $540 \div 60 = 9\ \text{liters per minute}$

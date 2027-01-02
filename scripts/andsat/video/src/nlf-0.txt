@@ -1,0 +1,89 @@
+@id nlf-0
+@sk NLF
+@sec M
+@lv 1000
+@t Parabola và exponential growth
+@d Đọc đỉnh, điểm cắt trục của parabol và hiểu tăng theo phần trăm.
+
+## The shape of a quadratic
+G x=-2..6 y=-6..8 h=340 alt=Parabol_có_đỉnh_(2,_-4)
+fn !p b | (x-2)*(x-2)-4
+pt v r | 2,-4 | (2, -4) | 10,10
+pt z g | 0,0 | 0 | -18,-8
+pt q g | 4,0 | 4 | 10,-8
+
+M $f(x) = (x - 2)^2 - 4$
+V Function có x bình phương thì đồ thị là một parabola, hình chữ U.
+> show v
+E The lowest point is called the vertex. || Điểm thấp nhất gọi là đỉnh.
+V Vertex ở đây là hai, âm bốn. Nhìn vào công thức là thấy luôn.
+V Nhưng để ý dấu: trong ngoặc viết trừ hai, mà vertex có x bằng cộng hai.
+> show z
+> show q
+V Hai chỗ cắt trục x là không và bốn. Chúng cách đều vertex.
+R The number in the parentheses changes sign. || Số trong ngoặc thì đổi dấu.
+? What is the vertex of the graph of $y = (x + 3)^2 + 5$?
+- $(3, 5)$ || Số trong ngoặc phải đổi dấu. || The number in the parentheses changes sign.
+- $(-3, -5)$ || Số ngoài ngoặc giữ nguyên dấu. || The number outside keeps its sign.
++ $(-3, 5)$ || Đúng: trong ngoặc đổi dấu, ngoài ngoặc giữ nguyên. || Correct: change the sign inside and keep the sign outside.
+
+?sat 1 E
+Q The function $h(t) = -5(t - 2)^2 + 23$ gives the height, in meters, of a ball $t$ seconds after it is thrown. What is the maximum height of the ball, in meters?
++ $23$
+- $2$ || Đây là thời điểm bóng lên cao nhất, tính bằng giây. || This is the time, in seconds, when the ball is highest.
+- $3$ || Đây là $h(0)$, độ cao lúc ném. || This is $h(0)$, the height when the ball is thrown.
+- $5$ || Số 5 cho biết parabol hẹp hay rộng. || The 5 affects how narrow the graph is, not the highest value.
+X Đỉnh của parabol là $(2, 23)$. || The vertex is $(2, 23)$.
+X Hệ số $-5$ âm nên parabol úp xuống, đỉnh là điểm cao nhất: 23 mét. || The coefficient $-5$ is negative, so the graph opens downward and the vertex is the highest point, 23 meters.
+K Đỉnh có hai tọa độ: một là giây, một là mét.
+
+V Dấu trừ đứng trước, nên parabola úp xuống, và vertex là điểm cao nhất.
+E The vertex is two, twenty-three. || Đỉnh là (2, 23).
+V Hai là số giây, hai mươi ba là số mét. Đề hỏi height, chiều cao.
+> ch B x
+> ch C D x
+> ch A g
+
+## Growing by a percent
+M $y = 200(1.10)^t$
+V Loại thứ hai là exponential: mỗi lần nhân với cùng một số.
+L[a] $200$: starting amount
+L[b] $1.10$: multiply by this each time
+> hl a y
+V Hai trăm là lúc đầu.
+> hl b g
+V Một phẩy một nghĩa là giữ nguyên một trăm phần trăm, cộng thêm mười phần trăm. Vậy mỗi lần tăng mười phần trăm.
+T
+Change | Multiply by
+up 10% | $1.10$
+up 4% | $1.04$
+down 10% | $0.90$
+E Down ten percent means ninety percent is left. || Giảm 10% nghĩa là còn lại 90%.
+V Cẩn thận tăng bốn phần trăm: là một phẩy không bốn, không phải một phẩy bốn.
+?sat 2 M
+Q A town had 3,000 residents in 2015. Since then, the number of residents has increased by 2% each year. Which function gives the number of residents $t$ years after 2015?
+- $P(t) = 3{,}000 + 0.02t$ || Cách này mỗi năm chỉ cộng thêm 0.02 người. || This adds only 0.02 of a person each year.
+- $P(t) = 3{,}000(1.2)^t$ || $1.2$ là tăng 20%. || Multiplying by 1.2 is an increase of 20%.
++ $P(t) = 3{,}000(1.02)^t$
+- $P(t) = 3{,}000(0.02)^t$ || Nhân với 0.02 là chỉ còn lại 2%. || Multiplying by 0.02 leaves only 2%.
+X Tăng 2% là nhân với $1 + 0.02 = 1.02$. || An increase of 2% means multiplying by $1 + 0.02 = 1.02$.
+X Sau $t$ năm nhân $t$ lần: $3{,}000(1.02)^t$. || After $t$ years you have multiplied $t$ times: $3{,}000(1.02)^t$.
+K Thử với một năm: 2% của 3.000 là 60, nên phải ra 3.060.
+
+V Thử một năm cho chắc: hai phần trăm của ba nghìn là sáu mươi, nên sau một năm phải là ba nghìn không trăm sáu mươi.
+> ch A x
+> ch B x
+V B ra ba nghìn sáu trăm, tức là tăng hai mươi phần trăm.
+> ch D x
+V D còn có sáu mươi người, cả làng dọn đi hết rồi.
+> ch C g
+E Three thousand times one point oh two is three thousand sixty. || 3000 nhân 1.02 là 3060.
+
+## Recap in English
+N **1.** The vertex is the highest or lowest point.
+E One. The vertex is the highest or the lowest point. || Đỉnh là điểm cao nhất hoặc thấp nhất.
+N **2.** Up 2%: multiply by 1.02.
+E Two. Up two percent means multiply by one point oh two. || Tăng 2% là nhân 1.02.
+N **3.** Test one year.
+E Three. Test one year. || Thử với một năm.
+V Hai hình này, parabola và exponential, bạn vẽ tay vài lần cho quen mắt nhé.

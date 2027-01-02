@@ -481,7 +481,7 @@ S Nơi ở: cao trên bờ, cả ngày không có nước. Hình vỏ: cao, GI�
 S Nơi khô cần vỏ giữ nước: đáp án A.
 B Có nơi ở và hình vỏ, nhưng không nói vỏ cao có ích gì. Đáp án á quân.
 C Không nhắc tới hình dạng vỏ.
-D Có vỏ và nước, nhưng "whether high OR low" lại xóa mất mối liên hệ với nơi ở.
+D Có vỏ và nước, nhưng "WHETHER it lives high on the shore OR low" lại xóa mất mối liên hệ với nơi ở.
 M Suited to = phù hợp với. Cần ba mảnh: nơi ở khó ở chỗ nào, cơ thể có gì, và cái đó giúp ra sao.
 
 @t30h.1 6aabe0

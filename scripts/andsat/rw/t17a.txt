@@ -155,12 +155,12 @@ P The honey in a jar is a record of the flowers that bees have visited. Each spo
 - have been || Số nhiều, không hợp với "a specialist".
 E Bỏ mệnh đề "who examines them under a microscope": "a specialist is often able".
 #FSS M
-P In 1912, the geologist Alfred Wegener proposed that the continents had once been joined. Most of his colleagues laughed at him. By the time new maps of the ocean floor proved him right in the 1960s, Wegener ______ for more than thirty years.
+P In 1895, a young clerk wrote in his diary that the new harbor wall had been built in the wrong place. Nobody at the port would listen to him. By the time a storm broke the wall in 1953, the clerk ______ for more than twenty years, and it was his granddaughter who found the diary.
 + had been dead
-- has been dead || Hiện tại hoàn thành không hợp với mốc quá khứ "By the time... proved".
-- is dead || Hiện tại không đi với "for more than thirty years".
-- would be dead || Giả định hoặc tương lai trong quá khứ; ở đây là việc đã xảy ra trước 1960s.
-E Việc xảy ra trước một mốc trong quá khứ và kéo dài tới mốc đó: quá khứ hoàn thành.
+- has been dead || Hiện tại hoàn thành đo tới BÂY GIỜ, nhưng mốc trong câu là lúc bão đánh sập tường, năm 1953.
+- is dead || Hiện tại đơn không đi với khoảng thời gian "for more than twenty years", và mốc của câu là năm 1953.
+- would be dead || "would be" kể điều sẽ xảy ra sau một mốc, hoặc điều giả định; ở đây ông đã mất TRƯỚC năm 1953.
+E "By the time a storm broke the wall in 1953" là mốc quá khứ. Việc bắt đầu trước mốc ấy và kéo dài tới mốc ấy: quá khứ hoàn thành.
 #FSS H
 P Woven from the grass of the high Andes and renewed every June, ______ The people of four villages twist the grass into cords, the cords into ropes, and the ropes into cables as thick as a man's leg, and the old bridge is cut loose and left to the river.
 + the bridge of Q'eswachaka is the last of its kind.

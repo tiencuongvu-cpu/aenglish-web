@@ -121,12 +121,12 @@ Q Which choice most logically completes the text?
 - have learned to call by listening to the males that the researchers removed. || Bắt đầu trong vài phút cho thấy đã biết kêu từ trước.
 E Bỏ con kêu đi thì con im lặng kêu ngay: chúng có khả năng nhưng chọn không tốn sức khi có con khác kêu hộ.
 #BOU M
-P Most spiders catch their prey by waiting in a web. The bolas spider of the Americas hunts in another ______ hanging from a single thread, it swings a drop of glue on a line at passing moths, which it attracts by imitating the scent of a female moth.
+P Most plants leave the spreading of their seeds to the wind, to water, or to hungry animals. The squirting cucumber does the work in another ______ filling with liquid until it can hold no more, it breaks from its stem and shoots its seeds several meters through the air.
 + way:
-- way, || Comma splice: "it swings a drop of glue" là câu độc lập.
-- way || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
-- way: by || "By hanging..., it swings" đọc được, nhưng "by" không hợp vì treo mình không phải cách để vung giọt keo; và cụm "by hanging" không giải thích "another way" một mình.
-E Câu đủ + hai chấm + câu giải thích cách săn ấy là gì.
+- way, || Trước và sau chỗ trống là hai câu đủ ("The squirting cucumber does..." và "it breaks..."); chỉ một dấu phẩy thì thành comma splice.
+- way || Không có dấu nào giữa hai câu đủ: hai câu dính liền.
+- way: by || "by filling with liquid..., it breaks" không ăn khớp: sau "by" ta chờ cách làm, nhưng câu lại có chủ ngữ mới "it breaks from its stem".
+E Vế đầu là câu đủ và hứa hẹn một lời giải thích ("in another way"); vế sau kể chính cách ấy. Câu đủ + lời giải thích: hai chấm.
 #BOU M
 P In 1903, inventor Mary Anderson received a patent for a device that would let the operator of a streetcar clear snow from the window without stepping outside. The ______ a swinging arm with a rubber blade, was moved by a lever inside the car. Manufacturers saw no value in it at the time, but similar devices were standard on automobiles within twenty years.
 + device,

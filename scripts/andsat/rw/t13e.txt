@@ -127,12 +127,12 @@ P Tea bags were invented by accident. In about 1908, a New York merchant sent sa
 - bags: and || Không đặt hai chấm trước "and".
 E "A merchant sent samples..." và "some customers dropped them..." đều là câu đủ: chấm phẩy.
 #BOU E
-P The violin maker Antonio Stradivari made more than a thousand instruments during his long ______ about six hundred of his violins, violas, and cellos survive, and many of them are still played in concerts. A few of them have been sold for more than ten million dollars.
+P The Danish writer Hans Christian Andersen published more than a hundred and fifty fairy tales during his long ______ children in almost every country know at least one of them. "The Little Mermaid" and "The Ugly Duckling" are two of the most famous. He also wrote novels, plays, and books about his travels.
 + career. Today,
-- career, today, || Comma splice: hai câu đủ nối bằng phẩy.
-- career today || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
-- career, today || Vẫn là hai câu đủ nối chỉ bằng phẩy.
-E Hai câu đủ, thời gian khác nhau (lúc sống, ngày nay): tách bằng dấu chấm.
+- career, today, || Hai câu đủ ("The Danish writer... published" và "children... know") chỉ nối bằng dấu phẩy: comma splice.
+- career today || Không có dấu giữa hai câu đủ: hai câu dính liền.
+- career, today || Vẫn là hai câu đủ nối chỉ bằng một dấu phẩy.
+E Câu đầu kể chuyện thời ông sống ("published"), câu sau kể chuyện bây giờ ("know"). Hai câu đủ: tách bằng dấu chấm, rồi "Today," mở câu mới.
 #BOU M
 P A good compost heap needs three ______ dead leaves, which supply carbon; kitchen scraps, which supply nitrogen; and air, which keeps the heap from smelling. Gardeners turn the heap every few weeks to let the air in. After several months the heap has turned into dark, soft soil that smells of the forest.
 + things:
@@ -197,7 +197,7 @@ N Some grape growers put up nest boxes for barn owls.
 N The boxes are cleaned once a year.
 Q The student wants to explain why some grape growers want barn owls near their vines. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Because mice damage grapevines, some growers put up nest boxes for barn owls, a family of which can eat more than 1,000 mice in a season.
-- Some grape growers put up nest boxes for barn owls, which hunt at night, and the boxes are cleaned once a year. || Không nói vì sao họ muốn có cú.
+- Some grape growers put up nest boxes for barn owls, which hunt at night and live in families, and the boxes are cleaned by the growers once a year. || Không nói vì sao họ muốn có cú.
 - Barn owls hunt at night, and a family of them can eat more than 1,000 mice in a single season. || Không nhắc tới vườn nho.
 - Mice damage the roots of grapevines, which are grown in many places where barn owls also live. || Không nói cú giúp được gì; vế sau không có trong ghi chú.
 E Lý do cần đủ chuỗi: chuột hại nho, cú ăn chuột.

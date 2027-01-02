@@ -72,7 +72,7 @@ Q Based on the text, what is true of the narrator?
 + She considers it significant that the child makes a strange impression even on someone as sensible as herself.
 - She considers that the child has an imagination that is too active for someone of her age. || "imagination" là nói về CHÍNH người kể (và cô phủ nhận mình có).
 - She fears that other people in the house will accuse her of having frightened the child. || "plead guiltless" là cách nói đùa: không mắc tật tưởng tượng, không phải bị buộc tội.
-- She has come to believe that the house was haunted before the child arrived to stay in it. || Căn phòng "seemed" có ma vì đứa trẻ ngồi đó, không phải từ trước.
+- She has come to believe that the house was already haunted when the child first arrived to stay in it. || Căn phòng "seemed" có ma vì đứa trẻ ngồi đó, không phải từ trước.
 E Cô nói trước rằng mình không hay tưởng tượng, "but" vẫn thấy căn phòng như có ma: ấn tượng ấy càng đáng kể.
 K Cấu trúc "I am not the kind of person who..., but...": câu rào trước làm tăng sức nặng cho điều nói sau.
 #CID X
@@ -112,7 +112,7 @@ P Sellers of used cars are often advised to say nothing about a car's faults unt
 Q Which choice most effectively uses data from the table to complete the text?
 + buyers who had been told of no fault paid less, at $5,100, than those who had been told of a small one, at $5,600, but more than those who had been told of a serious one, at $4,300.
 - cars for which a small fault was mentioned were sold after 19 days, sooner than cars for which no fault was mentioned, at 31 days, or a serious one, at 44. || Có đủ ba nhóm nhưng nói về số NGÀY; lập luận nói về việc mặc cả giá.
-- buyers who had been told of a small fault paid $5,600, only $400 less than was asked, while those who had been told of a serious one paid $4,300, or $1,700 less. || Thiếu nhóm quan trọng nhất: người không được cho biết gì.
+- buyers who had been told of a small fault paid $5,600, only $400 less than was asked, while those who had been told of a serious one paid $4,300, which was $1,700 less than was asked. || Thiếu nhóm quan trọng nhất: người không được cho biết gì.
 - buyers who had been told of no fault paid $5,100, or $900 less than was asked, which suggests that they supposed that something was wrong with the car. || Chỉ có một nhóm: chưa cho thấy họ nghĩ tới mức nào, tệ hơn lỗi nhỏ nhưng nhẹ hơn lỗi nặng.
 E Phần 1: im lặng bị nghi tệ hơn lỗi nhỏ (5.100 < 5.600). Phần 2: nhưng chưa tới mức tệ nhất (5.100 > 4.300).
 K "both parts" = đặt nhóm "không nói gì" vào GIỮA hai nhóm kia. Cần đủ ba con số cột Price paid.

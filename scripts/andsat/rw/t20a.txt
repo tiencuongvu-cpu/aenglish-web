@@ -102,7 +102,7 @@ Q Which choice most effectively uses data from the table to complete the argumen
 + in every age group, talking to a passenger slowed drivers by 40 milliseconds or less compared with a quiet road, but talking on a hands-free phone slowed them by more than 200.
 - drivers aged 60 and over reacted more slowly than drivers under 30 did, both when they were talking to a passenger and when they were talking on a hands-free phone. || Đúng nhưng so sánh tuổi, không so hai kiểu trò chuyện.
 - in every age group, drivers reacted more slowly when they were talking, whether to a passenger or on a hands-free phone, than they did on a quiet road. || Đúng nhưng ủng hộ ý "mọi cuộc trò chuyện đều gây xao nhãng", là ý bị bác.
-- drivers under 30 who were talking on a hands-free phone took 820 milliseconds to react, while those aged 60 and over took 815 when they were talking to a passenger. || Đúng số liệu nhưng so chéo hai nhóm tuổi nên không tách được tác động của điện thoại.
+- drivers under 30 who were talking on a hands-free phone took 820 milliseconds to react, which was about as long as the 815 that drivers aged 60 and over took when they were talking to a passenger. || Đúng số liệu nhưng so chéo hai nhóm tuổi nên không tách được tác động của điện thoại.
 E Cần cho thấy điện thoại tệ hơn hẳn người ngồi cùng: +40, +30, +25 so với +210, +210, +220.
 #INF H
 P An auction house wished to know whether its guests bid more in a warm room. It heated one of its two halls to 25 degrees, left the other at 19, and held sales in both every evening for a month. Prices in the warm hall were higher by a tenth. The manager was about to have the second hall heated when a clerk pointed out that the sales of jewelry, which always attract the richest guests, had been held in the warm hall, since its display cases had better locks. The month's figures, the clerk said, could not show that warmth raised prices, because ______
@@ -198,7 +198,7 @@ N Turkey banned the practice in 2009.
 N Lasers can produce the same worn look without dust, but the machines are costly.
 Q The student wants to recommend an alternative to sandblasting while acknowledging a drawback of that alternative. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Though the machines are costly, lasers should be used in place of sand, since they give jeans the same worn look without the dust that can cause silicosis.
-- Because sandblasting can cause silicosis in workers who breathe in the dust, other countries should ban the practice, as Turkey did in 2009. || Đề nghị cấm chứ không nêu cách thay thế.
+- Because sandblasting can cause silicosis, a disease of the lungs, in workers who breathe in the dust, other countries should ban the practice, as Turkey did in 2009. || Đề nghị cấm chứ không nêu cách thay thế.
 - Lasers, which produce no dust, can give jeans the same worn look that is produced by blasting the cloth with fine sand. || Có cách thay thế nhưng thiếu nhược điểm.
 - Though sandblasting gives jeans the worn look that buyers want, it produces a dust that can cause a disease of the lungs. || Nhược điểm của phun cát, không phải của cách thay thế.
 E Hai yêu cầu: khuyên dùng laser VÀ thừa nhận máy đắt.
@@ -211,7 +211,7 @@ N Those who had used the new word in 1985 now mostly used the old one.
 N The second linguist concluded that people in the town take up the old word as they grow older.
 Q The student wants to explain how the second study called the conclusion of the first into question. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Verás took a difference between old and young for a sign that a word was dying, but when the same people were recorded thirty years later, those who had once used the new word had mostly taken up the old one.
-- Verás concluded in 1985 that the old word for "net" would soon disappear, but a second linguist, who recorded people in the same town in 2015, came to a different conclusion. || Nói có bất đồng nhưng không cho biết bằng chứng nào làm lung lay kết luận đầu.
+- Verás concluded in 1985 that the old word for "net" would soon disappear, but a second linguist, who went back to the same town thirty years later and recorded the same people there, came to quite a different conclusion. || Nói có bất đồng nhưng không cho biết bằng chứng nào làm lung lay kết luận đầu.
 - In 1985, the older people in a fishing town used an old word for "net" and the younger people used a new one, and thirty years later both words were still in use. || Không nói chính những người trẻ đã đổi sang từ cũ, là mấu chốt.
 - A second linguist recorded the 40 people whom Verás had recorded in 1985 and found that the older people in the town still used the old word for "net." || Điều này hợp với cả hai kết luận.
 E Mấu chốt: khác biệt theo tuổi năm 1985 bị hiểu là từ đang chết; cùng những người ấy, 30 năm sau, đã chuyển sang từ cũ.

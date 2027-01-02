@@ -88,7 +88,7 @@ A Ủng hộ đúng giả thuyết mà Vega bác: đổi màu cho giống cát k
 C Có ít loài bò sát khác sống gần đó không cho biết vì sao thằn lằn đổi màu.
 D Cho biết tốc độ đổi màu theo tuổi, không cho biết đổi để làm gì.
 M Luận điểm dạng "A rather than B": đáp án mạnh nhất vừa cho thấy A vừa loại B trong cùng một câu.
-@t2a.12 7ce778
+@t2a.12 982ee2
 S Tách luận điểm: bên ngoài bình thản ("outward calm"), bên trong luôn để ý nguy hiểm ("a constant attention to danger"). Chữ hides đòi cả hai lớp.
 S Lớp ngoài trong câu trích: "She hummed as she steered", trông như "half asleep".
 S Lớp trong: mắt bà "never once left the black water ahead". Chữ until đánh dấu lúc người kể nhìn ra lớp thứ hai.
@@ -145,7 +145,7 @@ A Chấm phẩy cắt chủ ngữ khỏi động từ. Bên trái "The violinist
 B Dấu phẩy trước tên tách tên khỏi danh từ violinist, còn trước who lại không có dấu mở.
 C Không có dấu mở, nên dấu phẩy sau week đứng lẻ và chen vào giữa chủ ngữ với động từ.
 M Thấy một dấu phẩy ngay trước động từ chính thì đi ngược lại tìm dấu phẩy mở. Phần chen luôn cần cả cặp.
-@t2a.19 099d20
+@t2a.19 0470e3
 S Bên trái: "The survey revealed something the park rangers had not expected". Câu đủ, và chữ something khiến ta hỏi: điều gì?
 S Bên phải trả lời: phần lớn khách tới vì đồng cỏ yên tĩnh, không phải vì thác nước nổi tiếng.
 S Câu đủ + lời giải đáp: hai chấm. Sau hai chấm có thể là một câu đủ, không bắt buộc là danh sách.
@@ -306,7 +306,7 @@ A Thích đọc và muốn có thêm giờ đọc nghe rất hợp, nhưng khôn
 B Thư viện mua sách không cho biết học sinh đã đọc bao nhiêu, cũng không cho biết sách do ai chọn.
 C Chỉ kể học sinh chọn sách theo lời bạn. Không nói họ có đọc nhiều hơn không.
 M Luận điểm có chữ more: bằng chứng phải có hai bên để so. Đáp án chỉ nói về một nhóm gần như luôn sai.
-@t2e.12 3c1361
+@t2e.12 a665cf
 S Luận điểm: người nói gọi biển như một người bạn, và người bạn ấy không đáng tin.
 S Dấu hiệu gọi như bạn: "You promised", "You left". Dấu hiệu không đáng tin: hứa ở lại rồi bỏ đi, "You always leave".
 S Một câu trích có cả hai.
@@ -524,7 +524,7 @@ A Không thích một kiểu chữ là cảm xúc. Nó không cho thấy họ nh
 B Đáp án á quân. Nếu họ thật sự làm chậm hơn và sai nhiều hơn thì việc đó khó thật, không còn là nhầm lẫn.
 D Kinh nghiệm làm việc đó dễ hơn là chuyện bình thường, không liên quan tới kiểu chữ.
 M Khi giả thuyết nêu một CƠ CHẾ (because they mistake...), bằng chứng tốt nhất tác động đúng vào cơ chế đó, không chỉ lặp lại kết quả.
-@t2h.12 e330ad
+@t2h.12 babad3
 S Duarte nói: dân tăng vì người tới, "not because more children were born in the city".
 S Dân số đổi theo hai đường: sinh trừ tử, và người tới trừ người đi.
 S Số người chôn cất nhiều hơn số rửa tội: chết nhiều hơn sinh, dân phải giảm. Vậy mà số hộ vẫn tăng đều.
@@ -568,14 +568,15 @@ A Comma splice. Dấu phẩy trong "letters, diaries" còn làm người đọc 
 B Run-on: thành "ship logs of these", nghe như nhật ký của những thứ này.
 C Không đặt and ngay sau dấu hai chấm để nối hai câu. Muốn dùng and thì phải là ", and".
 M "Of these", "in addition", "by then" có thể mở đầu câu thứ hai. Đọc qua chúng để tìm chủ ngữ và động từ.
-@t2h.17 15acef
-S Chủ ngữ: "Mathematician Emmy Noether's most famous result". Động từ: shows.
-S Tân ngữ của shows là cả mệnh đề "that every symmetry... corresponds to a quantity".
-S Chủ ngữ, động từ, tân ngữ đi liền nhau. Không có dấu nào.
-A Dấu phẩy trước shows cắt chủ ngữ khỏi động từ. Chủ ngữ dài không phải lý do để ngắt.
-B Trước hai chấm phải là câu đủ. "Her result shows" còn thiếu: cho thấy điều gì?
-C Dấu phẩy trước that cắt động từ khỏi tân ngữ.
+@t2h.17 77d885
+S Gạch "Applied to weather" ra, nó chỉ là phần mở đầu và đã khép bằng dấu phẩy. Chủ ngữ là "their result", động từ là shows.
+S Kết quả ấy cho thấy điều gì? Cả mệnh đề "that if wind blows smoothly over an entire planet, there is always at least one point" là tân ngữ.
+S Chủ ngữ, động từ, tân ngữ đi liền nhau, nên không có dấu nào quanh shows.
+A Thêm dấu phẩy trước shows là cắt "their result" khỏi động từ của nó. Đáp án á quân, vì vừa gặp một dấu phẩy sau weather nên ta tưởng cần thêm dấu thứ hai để đóng cặp.
+B Trước hai chấm phải là câu đủ. "Their result shows" còn thiếu: cho thấy điều gì?
+C Dấu phẩy trước that cắt động từ khỏi tân ngữ. Dấu phẩy thật của câu nằm sau "planet", để đóng mệnh đề if.
 M Shows that, believes that, found that: không có dấu câu nào trước hay sau động từ. Thay chủ ngữ bằng It để thử: "It shows that".
+
 @t2h.18 1dc016
 S Bên trái: "The fungus spreads in one of two ways", câu đủ, hứa hai cách.
 S Bên phải: "either by releasing spores... or by sending threads...", chỉ là hai cụm giới từ, không phải câu.
@@ -608,7 +609,7 @@ A Is stored nói một sự thật đang đúng. Nhưng lúc khuyên thì ảnh 
 B Was stored biến lời khuyên thành việc đã xảy ra. Nghe quen tai vì recommended ở quá khứ, và đó là bẫy.
 C Being stored không phải động từ chính, nên mệnh đề sau that không có động từ.
 M Recommend, suggest, insist, require, demand + that + chủ ngữ + động từ nguyên thể: that he go, that it be stored.
-@t2h.22 a4c17e
+@t2h.22 acec9d
 S Chủ ngữ: "The influence". Gạch bỏ "of the two teachers" và "on her later work", đều là cụm giới từ.
 S Còn lại: "The influence ______ in every essay". Số ít.
 S Câu chưa có động từ, nên cần một động từ đã chia, số ít: is evident.

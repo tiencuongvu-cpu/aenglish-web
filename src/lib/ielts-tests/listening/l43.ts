@@ -777,10 +777,10 @@ export const L43: ListeningTest = {
                 "text": "What was the main reason the students chose to study great tits?",
                 "options": [
                   "They are easy to see.",
-                  "They were found at all of the sites.",
-                  "Their song is easy to recognise."
+                  "Their song is easy to recognise.",
+                  "They were found at all of the sites."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Great tits were the only species found at all eight sites, so the sites could be compared.",
                 "quote": "mainly because they were the only species we found at all eight sites",
                 "para": "\"main reason\" = \"mainly because\"",

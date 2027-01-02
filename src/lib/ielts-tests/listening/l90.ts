@@ -220,7 +220,7 @@ export const L90: ListeningTest = {
               {
                 n: 12,
                 text: "What did the trial in Little Haddon show?",
-                options: ["Crime increased slightly.", "Road accidents fell.", "Most residents did not notice the change."],
+                options: ["Crime increased slightly in the area.", "Road accidents fell.", "Most residents did not notice the change."],
                 answer: "C",
                 why: "Two thirds of the people surveyed had not noticed that the lights had been dimmed.",
                 quote: "Two thirds of the people we asked hadn't even noticed that the lights had been dimmed.",
@@ -242,7 +242,7 @@ export const L90: ListeningTest = {
               {
                 n: 14,
                 text: "Residents who think a street needs more light should",
-                options: ["phone the council.", "use a form on the council website.", "attend a public meeting."],
+                options: ["phone the council.", "use a form on the council website.", "attend the next public meeting."],
                 answer: "B",
                 why: "The officer says the best way to ask for more light is to fill in the form on the council website.",
                 quote: "the best way is to fill in the form on the council website",
@@ -406,7 +406,7 @@ export const L90: ListeningTest = {
               {
                 n: 23,
                 text: "What surprised the students about the people who applied to the scheme?",
-                options: ["Most of them were retired.", "Most of them lived in areas with small gardens.", "Few of them had children."],
+                options: ["Most of them were retired.", "Most of them lived in areas with small gardens.", "Very few of them had children living at home."],
                 answer: "B",
                 why: "Most applications came from the old terraced streets near the centre, where gardens are tiny.",
                 quote: "The real surprise was that most applications came from the old terraced streets near the centre, where the gardens are tiny.",

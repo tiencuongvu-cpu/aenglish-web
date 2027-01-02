@@ -2,7 +2,7 @@
  * The course homework plan for a class: the course's day-by-day schedule turned into dated class tasks.
  *
  * One task per unit (a Core unit runs over two weeks, an IELTS unit over one), plus the two reviews and the
- * end-of-course test (Grade 10 Entrance English: also the six mock exams, each its own task). Each task is the online unit itself, so it marks itself and is handed in automatically
+ * end-of-course test (Grade 10 Entrance English: also the six mock exams set in class weeks, each its own task). Each task is the online unit itself, so it marks itself and is handed in automatically
  * when the student checks the exercises (see handInLesson). Its instructions list every day with its date,
  * so students see what to do each day and the dashboard can show "today's homework".
  */

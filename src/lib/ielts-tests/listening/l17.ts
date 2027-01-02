@@ -356,10 +356,10 @@ export const L17: ListeningTest = {
                 "text": "According to the officer, what is the main problem with the current scheme?",
                 "options": [
                   "Collections are too infrequent.",
-                  "People put the wrong items in recycling bins.",
-                  "There are not enough recycling lorries."
+                  "There are not enough recycling lorries.",
+                  "People put the wrong items in recycling bins."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "The officer says one of the main problems is contamination, which means people putting the wrong things in their recycling bins.",
                 "quote": "people putting the wrong things in their recycling bins",
                 "para": "\"People put the wrong items in recycling bins\" = \"contamination: people putting the wrong things in their recycling bins\"",
@@ -401,14 +401,14 @@ export const L17: ListeningTest = {
                 "text": "Why can't yoghurt pots be recycled?",
                 "options": [
                   "They are usually dirty.",
-                  "There is no market for the plastic.",
-                  "They are too small to sort."
+                  "They are too small to sort.",
+                  "There is no market for the plastic."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Yoghurt pots cannot be recycled because at present there is no market for that type of plastic.",
                 "quote": "there isn't a market for that type of plastic at present",
                 "para": "\"There is no market for the plastic\" = \"there isn't a market for that type of plastic at present\"",
-                "trap": "Dirty or small items (A, C) are reasons you might guess from real life, but the officer gives only one reason: there is no market.",
+                "trap": "Dirty or small items (A, B) are reasons you might guess from real life, but the officer gives only one reason: there is no market.",
                 "tip": "Do not answer from general knowledge; choose only the reason the speaker actually gives."
               }
             ]
@@ -658,7 +658,7 @@ export const L17: ListeningTest = {
                 "options": [
                   "kept prices low.",
                   "communicated personally with customers.",
-                  "had a short supply chain."
+                  "had a short and simple supply chain."
                 ],
                 "answer": "B",
                 "why": "Mia believes the company succeeded because of social media, where it replied to every customer comment personally.",
@@ -687,10 +687,10 @@ export const L17: ListeningTest = {
                 "text": "According to Josh, what was the company's real mistake?",
                 "options": [
                   "hiring an advertising agency",
-                  "growing before it could produce enough",
-                  "choosing the wrong supermarkets"
+                  "choosing the wrong supermarkets",
+                  "growing before it could produce enough"
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Josh says the real mistake was expanding too fast, before the company had the right production capacity.",
                 "quote": "expanding too fast, before they had the right production capacity",
                 "para": "\"growing before it could produce enough\" = \"expanding too fast, before they had the right production capacity\"",
@@ -702,14 +702,14 @@ export const L17: ListeningTest = {
                 "text": "What does Mia add about the advertising agency?",
                 "options": [
                   "It was too expensive.",
-                  "It made the company's posts less personal.",
-                  "It ignored customer complaints."
+                  "It ignored many customer complaints.",
+                  "It made the company's posts less personal."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Mia says that after the agency was hired, the social media posts became very formal and corporate, so they lost their personal tone.",
                 "quote": "the social media posts became very formal and corporate",
                 "para": "\"made the company's posts less personal\" = \"they also lost their personal tone ... posts became very formal and corporate\"",
-                "trap": "Cost (A) is a typical complaint about agencies but is never mentioned. Customer complaints (C) are not linked to the agency at all.",
+                "trap": "Cost (A) is a typical complaint about agencies but is never mentioned. Customer complaints (B) are not linked to the agency at all.",
                 "tip": "Learn opposites for paraphrase: \"formal and corporate\" is another way of saying \"less personal\"."
               }
             ]

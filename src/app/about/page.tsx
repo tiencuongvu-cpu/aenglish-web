@@ -22,7 +22,7 @@ export const metadata = {
 
 const BELIEFS: [string, string, string][] = [
   ["Real English, from real life", "Every week starts with a true story from the news, rewritten for each level. You learn the words people actually use right now, not lists from an old textbook.", "bg-lime-100"],
-  ["A little every week", "Short, regular practice beats long, rare cramming. At least one story, five steps, every week: that is how small wins turn into big results by the end of the year.", "bg-sky-100"],
+  ["A little every week", "Short, regular practice beats long, rare cramming. Two stories, five steps, every week: that is how small wins turn into big results by the end of the year.", "bg-sky-100"],
   ["Feedback you can use", "A mark alone does not help you improve. Every piece of work gets a short, clear comment: one thing you did well and one thing to do next.", "bg-butter-100"],
   ["Everyone can see progress", "Your dashboard shows your streak, your scores and the lessons picked for you, each with the reason why, so you always know what to do next. Parents can follow along with a private link.", "bg-lilac-100"],
 ];
@@ -51,7 +51,7 @@ export default async function AboutPage() {
             <div>
               <p className="font-hand text-2xl text-lime-300">About Aenglish</p>
               <h1 className="mt-2 font-display text-[clamp(2.4rem,6vw,4.4rem)] leading-[1.04] font-bold tracking-tight">
-                We teach English with at least one true story a week.
+                We teach English with two new stories every week.
               </h1>
               <p className="mt-6 max-w-xl text-lg text-white/85">
                 Aenglish is a small online school from Vietnam for teenagers and adults: {COURSES_TEXT}. We believe the best way to learn a language is to use it for things that matter.

@@ -8,7 +8,7 @@
  */
 import { COURSE_FRAMEWORK, lastUnitOf, secondHalfOf, unitCountOf, type LevelPlan } from "./framework";
 import { IELTS_FRAMEWORK } from "./framework-ielts";
-import { EXAM10_FRAMEWORK, MOCK_WEEKS } from "./framework-exam10";
+import { EXAM10_FRAMEWORK, EXAM10_MOCKS, MOCK_WEEKS } from "./framework-exam10";
 import { languageOf, shortRefs } from "./ielts-language";
 
 /** Core English B2–C2 use the Cambridge English exam formats for all four skills. */
@@ -149,7 +149,7 @@ export function included(c: Course): string[] {
       `${c.classes} live classes of ${c.classMinutes} minutes (${hours} hours) in a small group, over ${c.weeks} weeks`,
       "A Starter unit on how the paper works, then 12 units on the 12 Grade 9 topics and grammar points, in the order of Tiếng Anh 9 Global Success (the book most Hà Nội schools use), each ending with exam practice in the exact question types of the paper",
       "Every unit online: reading, vocabulary, grammar, listening, pronunciation, speaking and writing, marked at once, with your progress saved",
-      "Six full mock exams in the format of the Hà Nội Grade 10 entrance paper (40 questions, 60 minutes, with a clock), each with the answers and why",
+      `${EXAM10_MOCKS} full mock exams in the format of the Hà Nội Grade 10 entrance paper (40 questions, 60 minutes, with a clock), each with every answer explained: six in the course weeks, the rest for extra practice up to exam day`,
       "Two reviews and an end-of-course test in the same 40-question format, with a written report",
       "Listening recordings in a natural voice, and short writing tasks marked by your teacher with AI help",
       "The course book to read online and as a PDF to download, the homework book, and a homework plan for every day",

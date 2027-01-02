@@ -561,15 +561,15 @@ export const R32: ReadingTest = {
                 "text": "According to the passage, public transport works better in dense cities because",
                 "options": [
                   "land near stations is cheaper.",
-                  "enough passengers live near each stop.",
+                  "buildings there are taller.",
                   "cars are not allowed in the centre.",
-                  "buildings there are taller."
+                  "enough passengers live near each stop."
                 ],
-                "answer": "B",
+                "answer": "D",
                 "why": "When people live close together, enough passengers live near each stop to justify a frequent service.",
                 "quote": "enough passengers live near each station or bus stop to justify a frequent service",
                 "para": "\"works better\" = \"becomes practical\"",
-                "trap": "Taller buildings (D) are one way to be dense, but the reason given is the number of passengers.",
+                "trap": "Taller buildings (B) are one way to be dense, but the reason given is the number of passengers.",
                 "tip": "Find the \"because\" idea in the passage: here it follows \"public transport becomes practical\"."
               },
               {
@@ -577,7 +577,7 @@ export const R32: ReadingTest = {
                 "text": "What do the studies of US households show?",
                 "options": [
                   "People in city centres produce less carbon from transport.",
-                  "Suburbs have better public transport than cities.",
+                  "Suburbs have better public transport than most city centres.",
                   "All households produce similar amounts of carbon.",
                   "People in tall buildings produce the least carbon."
                 ],
@@ -593,11 +593,11 @@ export const R32: ReadingTest = {
                 "text": "What is the writer's main criticism of many suburbs?",
                 "options": [
                   "They are more expensive than city flats.",
-                  "They were planned only for cars.",
+                  "They have taken over farmland.",
                   "They have too few gardens.",
-                  "They have taken over farmland."
+                  "They were planned only for cars."
                 ],
-                "answer": "B",
+                "answer": "D",
                 "why": "The writer says the problem is that many suburbs were designed only for cars.",
                 "quote": "many were designed only for cars",
                 "para": "\"planned only for cars\" = \"designed only for cars\"",
@@ -609,15 +609,15 @@ export const R32: ReadingTest = {
                 "text": "What is the writer's main conclusion?",
                 "options": [
                   "Cities should stop growing outwards.",
-                  "Skyscrapers are the best way to house more people.",
-                  "Growth matters less than whether people can manage without a car.",
-                  "Local residents should choose where new buildings go."
+                  "Skyscrapers are the best way to house more people in a growing city.",
+                  "Local residents should choose where new buildings go.",
+                  "Growth matters less than whether people can manage without a car."
                 ],
-                "answer": "C",
+                "answer": "D",
                 "why": "The writer concludes that the real question is whether cities grow in a way that lets people reach what they need without a car.",
                 "quote": "whether they grow in a way that lets people reach what they need without depending on a car",
                 "para": "\"manage without a car\" = \"reach what they need without depending on a car\"",
-                "trap": "Residents' opposition (D) is mentioned as a difficulty, not as the conclusion.",
+                "trap": "Residents' opposition (C) is mentioned as a difficulty, not as the conclusion.",
                 "tip": "The last sentence of an argument passage often states the writer's conclusion."
               }
             ]

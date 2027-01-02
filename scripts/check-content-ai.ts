@@ -26,6 +26,7 @@ async function main() {
   const ai = await import("../src/lib/content-ai");
   const story = await import("../src/lib/story-email");
   const fmt = await import("../src/lib/story-email-format");
+  const { isRealEmail } = await import("../src/lib/contact-email");
   const { parseLesson } = await import("../src/lib/lesson");
 
   // ---------------------------------------------------------------- pure helpers
@@ -74,9 +75,9 @@ async function main() {
   ok(!fb.ai && fb.body.startsWith("Hi {name},") && fb.body.includes(`/library/${front.slug}`) && fb.body.includes("/word-game") && fb.body.includes("**pollinator**"), "no key: ready-made story email has name, words and both links");
   const html = fmt.storyEmailHtml("Subject <b>", fb.body, "Minh Anh", `https://aenglish.online/library/${front.slug}`);
   ok(html.includes("Hi Minh Anh,") && html.includes("Subject &lt;b&gt;") && html.includes("<b>pollinator</b>") && html.includes("<li") && html.includes('href="https://aenglish.online/word-game"'), "email html: name filled, escaped, bold, list, links");
-  ok(html.includes("/student#weekly-email") && fmt.storyEmailText(fb.body, "Lan").includes("switch it off"), "email: unsubscribe line in HTML and text");
+  ok(html.includes("/student?tab=work#weekly-email") && fmt.storyEmailText(fb.body, "Lan").includes("switch it off"), "email: unsubscribe line in HTML and text");
   ok(!fmt.storyEmailHtml("s", "<script>alert(1)</script>", "x").includes("<script>"), "email html: no raw HTML from the text");
-  ok(story.isRealEmail("a@gmail.com") && !story.isRealEmail("minhanh@students.aenglish.online") && !story.isRealEmail(""), "real email check");
+  ok(isRealEmail("a@gmail.com") && !isRealEmail("minhanh@students.aenglish.online") && !isRealEmail(""), "real email check");
 
   // ---------------------------------------------------------------- a fake AI
   process.env.GROK = "fake-key";

@@ -404,11 +404,11 @@ export const L41: ListeningTest = {
                 "n": 11,
                 "text": "What was the main reason for starting the ferry service?",
                 "options": [
-                  "to attract more tourists",
                   "to reduce traffic on the lake road",
+                  "to attract more tourists to the lake",
                   "to replace a bus route"
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "The council paid for the ferry because the narrow road around the lake gets blocked every summer.",
                 "quote": "the real reason the council agreed to pay for it was the traffic",
                 "para": "\"main reason\" = \"the real reason\"",
@@ -863,7 +863,7 @@ export const L41: ListeningTest = {
                 "n": 23,
                 "text": "What is Hannah's main concern about the study's method?",
                 "options": [
-                  "The sample was too small.",
+                  "The sample was too small to be useful.",
                   "It relied on what students reported themselves.",
                   "Some of the questions were unclear."
                 ],
@@ -894,10 +894,10 @@ export const L41: ListeningTest = {
                 "text": "What will the students focus on in the seminar?",
                 "options": [
                   "differences between boys and girls",
-                  "the influence of parents",
-                  "reading on screens"
+                  "reading on screens",
+                  "the influence of parents"
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "They decide to focus on the finding about parents, which few people talk about.",
                 "quote": "OK, let's make parents our focus.",
                 "para": "\"focus on\" = \"make ... our focus\"",

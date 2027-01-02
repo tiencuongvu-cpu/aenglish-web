@@ -429,7 +429,7 @@ export const L10: ListeningTest = {
                 "options": [
                   "The light is too poor.",
                   "Some books belong to someone else.",
-                  "The room is too small."
+                  "The room is too small for it."
                 ],
                 "answer": "B",
                 "why": "Photography is not allowed in the library because some of the books are borrowed from a private collection.",
@@ -459,7 +459,7 @@ export const L10: ListeningTest = {
                 "options": [
                   "new grass has been put down.",
                   "the roses are rare.",
-                  "the ground is uneven."
+                  "the ground is wet and uneven."
                 ],
                 "answer": "A",
                 "why": "Visitors must keep to the paths because the grass in the rose garden has just been re-laid.",
@@ -725,7 +725,7 @@ export const L10: ListeningTest = {
                 "options": [
                   "It is a new business.",
                   "Lucy can get real data from the owner.",
-                  "It has many competitors."
+                  "It has many competitors nearby."
                 ],
                 "answer": "B",
                 "why": "Dr Chen says the bakery is a good choice because access to the owner gives Lucy real data on sales and customers.",
@@ -740,7 +740,7 @@ export const L10: ListeningTest = {
                 "options": [
                   "The supermarket's bread is much cheaper.",
                   "Local flour is expensive.",
-                  "The bakery is too small."
+                  "The bakery is too small to make much."
                 ],
                 "answer": "A",
                 "why": "Lucy explains that the supermarket is much cheaper, so her aunt cannot compete with it on price.",
@@ -754,7 +754,7 @@ export const L10: ListeningTest = {
                 "text": "What is the bakery's unique selling point?",
                 "options": [
                   "its location",
-                  "its low prices",
+                  "its low prices every day",
                   "its quality and special cakes"
                 ],
                 "answer": "C",

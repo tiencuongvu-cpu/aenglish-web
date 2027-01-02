@@ -64,7 +64,7 @@ export default async function LevelChecks() {
                     <li key={p}>{p}</li>
                   ))}
                 </ul>
-                <span className="btn btn-accent mt-6 self-start">Start the {c.title.toLowerCase()}</span>
+                <span className="btn btn-accent mt-6 self-start">Start the {c.title}</span>
               </Link>
             ))}
           </div>

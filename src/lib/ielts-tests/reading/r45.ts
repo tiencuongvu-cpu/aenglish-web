@@ -398,7 +398,7 @@ export const R45: ReadingTest = {
                 text: "What is the writer's main point in the second paragraph?",
                 options: [
                   "Space budgets were far too large in the 1960s.",
-                  "European countries should spend more on space.",
+                  "European countries should spend more on space than they do at present.",
                   "Ending space programmes would make little difference to public services.",
                   "Spending on space should not be questioned.",
                 ],

@@ -241,8 +241,8 @@ export const L84: ListeningTest = {
               {
                 n: 14,
                 text: "What are visitors asked not to do?",
-                options: ["pick fruit from the bushes", "take bricks away from the site", "bring dogs into the reserve"],
-                answer: "B",
+                options: ["pick fruit from the bushes", "bring dogs into the reserve", "take bricks away from the site"],
+                answer: "C",
                 why: "So many stamped bricks have been taken home that few are left, so visitors must leave them.",
                 quote: "But please don't take any bricks away with you.",
                 para: "\"asked not to\" = \"please don't\"; \"take bricks away from the site\" = \"take any bricks away with you\"",
@@ -430,7 +430,7 @@ export const L84: ListeningTest = {
               {
                 n: 23,
                 text: "Why did the students measure to where each plane first touched the floor?",
-                options: ["The planes slid different distances after landing.", "The landing point was easier to see.", "Their tutor told them to do this."],
+                options: ["The planes slid different distances after landing.", "The landing point was easier to see from the line.", "Their tutor told them to do this."],
                 answer: "A",
                 why: "On the polished floor some planes slid two or three metres and others stopped dead, so the stopping point said nothing about the flight.",
                 quote: "Some of the planes slid for another two or three metres after they landed",
@@ -452,8 +452,8 @@ export const L84: ListeningTest = {
               {
                 n: 25,
                 text: "What do the students decide to add to their report?",
-                options: ["photographs of each design", "a graph of all the flights", "a section on real aircraft"],
-                answer: "B",
+                options: ["a graph of all the flights", "photographs of each design", "a section on real aircraft"],
+                answer: "A",
                 why: "A graph of every flight will show how much each design varied, and both students agree to add it.",
                 quote: "a graph showing every single flight, not just the averages",
                 para: "\"a graph of all the flights\" = \"a graph showing every single flight\"",

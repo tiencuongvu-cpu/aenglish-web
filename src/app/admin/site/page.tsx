@@ -15,7 +15,7 @@ const SECTIONS: [keyof Settings, string, string, string][] = [
   ["home", "Home page", "The announcement bar, headline and moving ticker at the top of the home page.", "/"],
   ["word", "Word of the week", "The green card next to this week's story on the home page.", "/#this-week"],
   ["faq", "Questions and answers", "The “Good to know” questions at the bottom of the home page.", "/#faq"],
-  ["levels", "Courses", "The four levels on the home page and the Courses page.", "/courses"],
+  ["levels", "Courses", "The six levels on the home page and the Courses page.", "/courses"],
   ["loop", "How a week works", "The five steps on the dark band of the home page.", "/"],
   ["levelTest", "Level check questions", "The quick level guess (the English and IELTS level checks use the course reviews). The result depends on the share of right answers.", "/level-test/quick"],
   ["tv", "Aenglish TV", "The floating screen on the home page: the 60-second intro and your YouTube videos.", "/"],

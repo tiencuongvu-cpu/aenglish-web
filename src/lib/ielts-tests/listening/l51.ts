@@ -408,10 +408,10 @@ export const L51: ListeningTest = {
                 "text": "What was the windmill mainly used for?",
                 "options": [
                   "pumping water off the fields",
-                  "producing flour for local bakers",
-                  "grinding food for farm animals"
+                  "grinding food for farm animals",
+                  "producing flour for local bakers"
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "The mill always ground wheat into flour, which was sold to bakers in the town.",
                 "quote": "this one was always a corn mill",
                 "para": "\"local bakers\" = \"the bakers in the town\"",
@@ -422,11 +422,11 @@ export const L51: ListeningTest = {
                 "n": 12,
                 "text": "Why did the mill stop working?",
                 "options": [
-                  "A storm destroyed the sails.",
                   "A cheaper steam mill took its customers.",
+                  "A storm destroyed the sails one winter.",
                   "The miller decided to retire."
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "The steam mill at the docks produced flour more cheaply, and the miller lost nearly all his customers.",
                 "quote": "What really finished the mill was the big steam mill",
                 "para": "\"took its customers\" = \"had lost nearly all his customers\"",

@@ -403,10 +403,10 @@ export const L34: ListeningTest = {
                 "text": "How often are the gates tested?",
                 "options": [
                   "once a week",
-                  "once a month",
-                  "once a year"
+                  "once a year",
+                  "once a month"
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "The gates are tested once a month, usually on a Sunday.",
                 "quote": "The gates are tested once a month",
                 "para": "\"How often ... tested\" = \"tested once a month\"",

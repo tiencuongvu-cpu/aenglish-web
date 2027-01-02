@@ -429,15 +429,15 @@ export const L24: ListeningTest = {
                 "n": 13,
                 "text": "Why must visitors wear a hat?",
                 "options": [
-                  "to protect their heads",
                   "to keep the sweets clean",
+                  "to protect their heads",
                   "to show they are visitors"
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "The paper hats are for hygiene, so that no hair falls into the sweets.",
                 "quote": "but it's really about hygiene",
                 "para": "\"to keep the sweets clean\" = \"it's really about hygiene ... We don't want any hair falling into the sweets\"",
-                "trap": "Protecting heads from machines (A) is what \"people often think\", but Clare corrects it.",
+                "trap": "Protecting heads from machines (B) is what \"people often think\", but Clare corrects it.",
                 "tip": "\"People often think\" introduces a wrong idea; the word \"really\" after \"but\" gives the right one."
               },
               {
@@ -460,14 +460,14 @@ export const L24: ListeningTest = {
                 "text": "Why is the factory closed in August?",
                 "options": [
                   "The staff are on holiday.",
-                  "The machines are cleaned and repaired.",
-                  "It is too hot to make sweets."
+                  "It is too hot then to make sweets.",
+                  "The machines are cleaned and repaired."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Clare says August is not for staff holidays: it is when all the machines are cleaned and repaired.",
                 "quote": "that's when we clean and repair all the machines",
                 "para": "\"The machines are cleaned and repaired\" = \"we clean and repair all the machines\"",
-                "trap": "Staff holidays (A) is what \"most people assume\", but the words \"in fact\" correct it. Heat (C) is never mentioned.",
+                "trap": "Staff holidays (A) is what \"most people assume\", but the words \"in fact\" correct it. Heat (B) is never mentioned.",
                 "tip": "\"In fact\" usually corrects what came just before it, so the answer follows it."
               }
             ]
@@ -780,7 +780,7 @@ export const L24: ListeningTest = {
                 "n": 28,
                 "text": "What does the tutor say is the most important equipment?",
                 "options": [
-                  "a good camera",
+                  "a good waterproof camera",
                   "a location app on a phone",
                   "a paper map"
                 ],
@@ -810,11 +810,11 @@ export const L24: ListeningTest = {
                 "n": 30,
                 "text": "When will Amy send her plan?",
                 "options": [
-                  "on Friday",
                   "on Monday",
+                  "on Friday",
                   "on Wednesday"
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "Amy offers Friday, but the tutor tells her to take the weekend and send the plan on Monday morning.",
                 "quote": "Send it to me on Monday morning",
                 "para": "\"When will Amy send her plan?\" = \"Send it to me on Monday morning\"",

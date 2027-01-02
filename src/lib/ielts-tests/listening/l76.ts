@@ -226,8 +226,8 @@ export const L76: ListeningTest = {
               {
                 n: 13,
                 text: "What is special about the north wall?",
-                options: ["It is built of stone from the estate.", "It could be heated from inside.", "It is higher than it was originally."],
-                answer: "B",
+                options: ["It could be heated from inside.", "It is built of stone from the estate.", "It is higher than it was originally."],
+                answer: "A",
                 why: "The wall is hollow, and hot air from small furnaces passed through it to protect the peaches from frost.",
                 quote: "the hot air travelled through passages inside the wall to warm it",
                 para: "\"heated from inside\" = \"hot air travelled through passages inside the wall to warm it\"",
@@ -237,8 +237,8 @@ export const L76: ListeningTest = {
               {
                 n: 14,
                 text: "Volunteers are most needed to help with",
-                options: ["leading tours.", "weeding.", "working in the shop."],
-                answer: "B",
+                options: ["leading tours.", "working in the shop.", "weeding."],
+                answer: "C",
                 why: "The weeds grow faster than the volunteers can pull them up, so help with weeding is needed most.",
                 quote: "Where we really need help is with weeding.",
                 para: "\"most needed\" = \"Where we really need help\"",
@@ -248,7 +248,7 @@ export const L76: ListeningTest = {
               {
                 n: 15,
                 text: "Visitors are asked not to",
-                options: ["take photographs.", "walk on the lawns.", "touch the trees on the walls."],
+                options: ["take photographs.", "walk on any of the lawns.", "touch the trees on the walls."],
                 answer: "C",
                 why: "The old trees trained against the walls are fragile, and the young fruit is easily knocked off.",
                 quote: "But please don't touch the fruit trees that are trained flat against the walls.",

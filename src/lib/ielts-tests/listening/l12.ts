@@ -426,10 +426,10 @@ export const L12: ListeningTest = {
                 "text": "Where can visitors eat their own food?",
                 "options": [
                   "on the terrace",
-                  "in the picnic room",
-                  "in the main hall"
+                  "in the main hall",
+                  "in the picnic room"
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Food may be eaten only in the café or in the picnic room in the basement, and the picnic room is where people eat food they bring.",
                 "quote": "the picnic room in the basement",
                 "para": "\"Where can visitors eat their own food?\" = \"food can only be eaten in the café or in the picnic room in the basement\"",
@@ -455,7 +455,7 @@ export const L12: ListeningTest = {
                 "n": 14,
                 "text": "If visitors lose their group, they should go to",
                 "options": [
-                  "the information desk.",
+                  "the main information desk.",
                   "the cloakroom.",
                   "the model of the solar system."
                 ],
@@ -754,7 +754,7 @@ export const L12: ListeningTest = {
                 "options": [
                   "They can interview someone who worked there.",
                   "Their lecturer suggested it.",
-                  "It has the most tourists."
+                  "It has the most tourists in the whole region."
                 ],
                 "answer": "A",
                 "why": "They choose Hallstein because Tom's cousin worked there last summer and they can interview her.",

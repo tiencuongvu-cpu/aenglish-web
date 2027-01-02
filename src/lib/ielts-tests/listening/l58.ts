@@ -384,10 +384,10 @@ export const L58: ListeningTest = {
                 "text": "What is the main reason for the park-and-ride scheme?",
                 "options": [
                   "to reduce traffic jams",
-                  "to improve air quality in the old town",
-                  "to raise money for the council"
+                  "to raise money for the council",
+                  "to improve air quality in the old town"
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Pollution readings in the old town have been above the legal limit, and the scheme aims to bring them down.",
                 "quote": "But the main reason is the air.",
                 "para": "\"main reason\" is the same in the recording; \"air quality\" = \"the air\" and \"pollution readings\"",
@@ -400,7 +400,7 @@ export const L58: ListeningTest = {
                 "options": [
                   "bus travel for everyone in the car",
                   "a free drink at the café",
-                  "parking overnight"
+                  "parking overnight at the site"
                 ],
                 "answer": "A",
                 "why": "The four-pound charge includes a return bus journey for everyone in the car, up to five people.",

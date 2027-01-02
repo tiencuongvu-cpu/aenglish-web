@@ -589,12 +589,12 @@ export const R27: ReadingTest = {
                 "n": 37,
                 "text": "The writer mentions climbing trees and building dens to show",
                 "options": [
-                  "how dangerous play used to be.",
                   "how children's freedom to play has changed.",
+                  "how dangerous play used to be.",
                   "what grandparents think of children today.",
                   "which activities children enjoy most."
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "Grandparents remember climbing trees far from home, while many children today rarely play outside without an adult.",
                 "quote": "many of today's children rarely play outside without an adult close by",
                 "para": "\"how children's freedom ... has changed\" = the contrast between grandparents and today's children",
@@ -622,15 +622,15 @@ export const R27: ReadingTest = {
                 "text": "What does the writer say about 'loose parts'?",
                 "options": [
                   "They are expensive to provide.",
-                  "They are used only in New Zealand.",
-                  "They are an inexpensive way to encourage creative play.",
-                  "They have caused more injuries."
+                  "They are used only in schools in New Zealand and Australia.",
+                  "They have caused more injuries.",
+                  "They are an inexpensive way to encourage creative play."
                 ],
-                "answer": "C",
+                "answer": "D",
                 "why": "Loose parts make children busier and more creative, and the equipment costs very little.",
                 "quote": "The cost of such equipment is also very low",
                 "para": "\"inexpensive\" = \"very low\" cost; \"creative play\" = \"busier and more creative\"",
-                "trap": "They are used in New Zealand AND the UK (B). Injuries are not mentioned (D).",
+                "trap": "They are used in New Zealand AND the UK (B). Injuries are not mentioned (C).",
                 "tip": "Eliminate options with \"only\" when the text gives more than one example."
               },
               {
@@ -638,7 +638,7 @@ export const R27: ReadingTest = {
                 "text": "What is the writer's main purpose in the passage?",
                 "options": [
                   "to argue for a better balance between safety and challenge",
-                  "to criticise parents for being overprotective",
+                  "to criticise modern parents for being overprotective",
                   "to describe how playgrounds are built",
                   "to show that risky play is always beneficial"
                 ],

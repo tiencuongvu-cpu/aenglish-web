@@ -510,7 +510,7 @@ export const R76: ReadingTest = {
                 text: "What point does the writer make in the first paragraph about the changes in Austria, Brazil and Scotland?",
                 options: [
                   "They were all introduced in the same decade.",
-                  "They apply to every kind of election in those places.",
+                  "They apply to every kind of election that is held in those three places.",
                   "They show that the debate is now about whether the change is sensible.",
                   "They have been widely copied by other democracies.",
                 ],
@@ -526,7 +526,7 @@ export const R76: ReadingTest = {
                 text: "The writer describes voting as an example of 'cold' cognition because",
                 options: [
                   "it can be thought about over a long period and is done in private.",
-                  "it requires a good knowledge of politics.",
+                  "it requires a good knowledge of politics and of how governments work.",
                   "it involves no emotion of any kind.",
                   "it is usually discussed with friends first.",
                 ],

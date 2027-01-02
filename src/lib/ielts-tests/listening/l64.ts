@@ -401,10 +401,10 @@ export const L64: ListeningTest = {
                 "text": "What does the manager say about checking in?",
                 "options": [
                   "Patients must queue at the main desk.",
-                  "Patients can use touch screens.",
-                  "Patients receive a text message when the doctor is ready."
+                  "Patients receive a text message when the doctor is ready.",
+                  "Patients can use touch screens."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Touch screens inside the entrance now let patients check in themselves with their date of birth.",
                 "quote": "Now there are touch screens just inside the entrance, where patients check in themselves",
                 "para": "\"can use touch screens\" = \"check in themselves\" at the touch screens",
@@ -416,7 +416,7 @@ export const L64: ListeningTest = {
                 "text": "How will patients find their clinic?",
                 "options": [
                   "by following a coloured line on the floor",
-                  "by using a map on their phone",
+                  "by using a map of the hospital on their phone",
                   "by asking at the help point"
                 ],
                 "answer": "A",
@@ -877,11 +877,11 @@ export const L64: ListeningTest = {
                 "n": 26,
                 "text": "What do the students agree is the main weakness of the case study?",
                 "options": [
-                  "It covers too short a period.",
                   "Its productivity figures rely on what staff reported.",
+                  "It covers too short a period to be useful.",
                   "It only looks at one company."
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "The productivity figures come from a staff survey, not measurements, and Leo agrees this is the weakest part.",
                 "quote": "They're based on what staff said about themselves in a survey.",
                 "para": "\"rely on what staff reported\" = \"based on what staff said about themselves\"",

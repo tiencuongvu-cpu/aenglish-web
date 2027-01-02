@@ -649,7 +649,7 @@ export const L02: ListeningTest = {
                 "n": 21,
                 "text": "How will the students begin the presentation?",
                 "options": [
-                  "with statistics about waste",
+                  "with some statistics about clothing waste",
                   "by asking the audience to look at their clothes",
                   "by showing a short video"
                 ],

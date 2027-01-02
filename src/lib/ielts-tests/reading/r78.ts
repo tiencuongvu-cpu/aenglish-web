@@ -524,7 +524,7 @@ export const R78: ReadingTest = {
                 n: 34,
                 text: "The writer uses the example of Stockholm to show that",
                 options: [
-                  "a public vote should take place before any trial.",
+                  "a public vote should always take place before any trial.",
                   "the charge had little effect on journey times.",
                   "most residents remained opposed to the charge.",
                   "people's opinions can change once they experience a charge.",

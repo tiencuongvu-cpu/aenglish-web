@@ -510,7 +510,7 @@ export const L07: ListeningTest = {
                 "n": 15,
                 "text": "Where can visitors eat food?",
                 "options": [
-                  "anywhere in the building",
+                  "anywhere they like in the building",
                   "in the café and on the roof terrace",
                   "only in the café"
                 ],
@@ -562,16 +562,6 @@ export const L07: ListeningTest = {
             "items": [
               {
                 "n": 16,
-                "text": "free computers",
-                "answer": "C",
-                "why": "The first floor has adult books and computers that anyone can use for free.",
-                "quote": "as well as computers that anyone can use for free",
-                "para": "\"free computers\" = \"computers that anyone can use for free\"",
-                "trap": "The ground floor is described first, with the café and newspapers. Joining is also \"free\", but that is not a floor feature.",
-                "tip": "For floor or map matching, note each floor's features in order as the speaker moves through the building."
-              },
-              {
-                "n": 17,
                 "text": "a separate entrance from the garden",
                 "answer": "A",
                 "why": "The children's library on the lower ground floor has its own entrance from the garden.",
@@ -581,17 +571,17 @@ export const L07: ListeningTest = {
                 "tip": "Words like \"below us\" or \"above\" tell you which floor; track the speaker's position as they talk."
               },
               {
-                "n": 18,
-                "text": "equipment for recording music",
-                "answer": "E",
-                "why": "The third-floor maker space has recording equipment for music and podcasts.",
-                "quote": "recording equipment for music and podcasts",
-                "para": "\"equipment for recording music\" = \"recording equipment for music and podcasts\"",
-                "trap": "3D printers and sewing machines are listed first, and the Saturday safety sessions after. Both are on the same floor, so do not jump ahead.",
-                "tip": "Wait until the end of a list: the feature you need may be the last item."
+                "n": 17,
+                "text": "free computers",
+                "answer": "C",
+                "why": "The first floor has adult books and computers that anyone can use for free.",
+                "quote": "as well as computers that anyone can use for free",
+                "para": "\"free computers\" = \"computers that anyone can use for free\"",
+                "trap": "The ground floor is described first, with the café and newspapers. Joining is also \"free\", but that is not a floor feature.",
+                "tip": "For floor or map matching, note each floor's features in order as the speaker moves through the building."
               },
               {
-                "n": 19,
+                "n": 18,
                 "text": "a silent study area",
                 "answer": "D",
                 "why": "The second floor is the quiet study area, where no talking is allowed at all.",
@@ -599,6 +589,16 @@ export const L07: ListeningTest = {
                 "para": "\"a silent study area\" = \"our quiet study area. There's no talking at all\"",
                 "trap": "Students are mentioned on this floor, but research also happens on the fourth floor. \"Silent\" matches \"no talking\", not \"research\".",
                 "tip": "Collect synonyms for common features: silent = quiet = no talking; free = at no cost."
+              },
+              {
+                "n": 19,
+                "text": "equipment for recording music",
+                "answer": "E",
+                "why": "The third-floor maker space has recording equipment for music and podcasts.",
+                "quote": "recording equipment for music and podcasts",
+                "para": "\"equipment for recording music\" = \"recording equipment for music and podcasts\"",
+                "trap": "3D printers and sewing machines are listed first, and the Saturday safety sessions after. Both are on the same floor, so do not jump ahead.",
+                "tip": "Wait until the end of a list: the feature you need may be the last item."
               },
               {
                 "n": 20,
@@ -813,7 +813,7 @@ export const L07: ListeningTest = {
                 "options": [
                   "modern history books.",
                   "sources from the eighteenth century.",
-                  "information from websites."
+                  "information from reliable websites."
                 ],
                 "answer": "B",
                 "why": "He wants more primary sources: newspapers, letters and diaries written in the eighteenth century itself.",
@@ -827,7 +827,7 @@ export const L07: ListeningTest = {
                 "text": "How can Priya get help finding these sources?",
                 "options": [
                   "by booking a session with a librarian",
-                  "by emailing Dr Morgan",
+                  "by sending an email to Dr Morgan",
                   "by joining a research group"
                 ],
                 "answer": "A",

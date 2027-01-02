@@ -37,7 +37,7 @@ const DAY_NAME = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
 
 const pct = (r?: Row) => (r && r.total ? Math.round((r.score / r.total) * 100) : null);
 const weeksText = (w: number[]) => (!w.length ? "" : w.length === 1 ? `Week ${w[0]}` : `Weeks ${w[0]}–${w[w.length - 1]}`);
-const shortName = (s: RoadStop) => (s.kind === "unit" ? String(s.no).padStart(2, "0") : s.kind === "test" ? "Test" : s.kind === "mock" ? s.code.slice(-2) : s.code.endsWith("R1") ? "R1" : "R2");
+const shortName = (s: RoadStop) => (s.kind === "unit" ? String(s.no).padStart(2, "0") : s.kind === "test" ? "Test" : s.kind === "mock" ? s.code.split("-")[1] : s.code.endsWith("R1") ? "R1" : "R2");
 
 function stateOf(s: RoadStop, rows: Map<string, Row> | null): State {
   const r = rows?.get(s.slug);
@@ -112,7 +112,7 @@ export default function CourseRoadmap({ map, accent, pass, title = "Your course 
           <p className="eyebrow">Course map</p>
           <h2 className="section-title mt-1">{title}</h2>
           <p className="mt-1 text-sm text-mute">
-            {weeks} weeks · {ielts || map.exam ? "Starter unit · " : ""}{unitCountOf(map.level)} units · 2 reviews · {map.exam ? "6 mock exams · " : ""}final test · certificate. Tap a stop to see what it teaches, its plan and its links.
+            {weeks} weeks · {ielts || map.exam ? "Starter unit · " : ""}{unitCountOf(map.level)} units · 2 reviews · {map.exam ? "20 mock exams · " : ""}final test · certificate. Tap a stop to see what it teaches, its plan and its links.
           </p>
         </div>
         <div className="flex rounded-full border-2 border-ink p-1 text-sm font-bold" role="tablist" aria-label="Map view">

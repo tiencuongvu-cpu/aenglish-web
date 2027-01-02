@@ -516,7 +516,7 @@ export const R96: ReadingTest = {
                 options: [
                   "Deposit schemes succeed only in wealthy regions.",
                   "The value of the deposit affects how many containers are returned.",
-                  "Ten cents is the most effective level for a deposit.",
+                  "Ten cents is the most effective level for any deposit scheme.",
                   "Deposit laws are very difficult to change once passed.",
                 ],
                 answer: "B",

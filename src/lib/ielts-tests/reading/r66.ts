@@ -565,7 +565,7 @@ export const R66: ReadingTest = {
                   "It can help shoppers, but most of them do not understand the arrangement.",
                   "It is mainly of value to food manufacturers.",
                   "It is used only to decide which vouchers to send.",
-                  "It is protected by rules that most shoppers have read.",
+                  "It is protected by privacy rules that most regular shoppers have already read.",
                 ],
                 answer: "A",
                 why: "The writer says some uses genuinely benefit shoppers, but few customers understand the bargain they have made.",
@@ -578,7 +578,7 @@ export const R66: ReadingTest = {
                 n: 36,
                 text: "What is the writer's view of the pleasure people get from collecting points?",
                 options: [
-                  "It comes from a mistaken belief about how much points are worth.",
+                  "It comes from a mistaken belief about how much the points they collect are really worth.",
                   "It soon disappears once a reward has been received.",
                   "It may be used to influence shoppers, but it is still a reason not to ban the schemes.",
                   "It has been exaggerated in research by psychologists.",

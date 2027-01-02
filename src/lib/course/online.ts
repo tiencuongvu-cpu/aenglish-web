@@ -9,6 +9,7 @@ import { extraExercises, prepBody, SHEET_NAME, sheetSlug, type Sheet } from "./p
 import fs from "node:fs";
 import path from "node:path";
 import type { Post } from "@/lib/posts";
+import { EXAM10_MOCKS } from "./framework-exam10";
 import { lastUnitOf, planOf, secondHalfOf } from "./framework";
 import { languageOf, refList } from "./ielts-language";
 import { isExamLevel, numberedThrough, numberedTitle, startsOf } from "./numbering";
@@ -36,7 +37,7 @@ export const levelLabel = (lv: string) => {
 
 export { unitLabel };
 export const unitSlug = (code: string) => `course-${code.toLowerCase()}`;
-export const isCourseSlug = (slug: string) => /^course-([abc][12]|i[578])-(\d\d(-(prep|extra))?|r[12]|t)$/.test(slug) || /^course-g9-(\d\d(-(prep|extra))?|r[12]|t|m[1-6])$/.test(slug);
+export const isCourseSlug = (slug: string) => /^course-([abc][12]|i[578])-(\d\d(-(prep|extra))?|r[12]|t)$/.test(slug) || /^course-g9-(\d\d(-(prep|extra))?|r[12]|t|m([1-9]|1\d|20))$/.test(slug);
 /** "course-b1-03-prep" -> the unit code and the sheet ("Before class" or "Extra practice"), or null for a unit, review or test. */
 export const sheetOf = (slugOrCode: string): { code: string; sheet: Sheet } | null => {
   const m = /((?:[abc][12]|i[578]|g9)-\d\d)-(prep|extra)$/i.exec(slugOrCode);
@@ -47,7 +48,7 @@ export const coursePath = (code: string) => `/course/${code.slice(0, 2).toLowerC
 export const isLevel = (s: string): s is Level => (ALL_LEVELS as string[]).includes(s);
 
 /** Everything in one level's book, in book order: (IELTS and Grade 10: the Starter unit,) units 1–6, Review 1, units 7–12 (C2: 7–14), Review 2, the test
- *  (Grade 10 Entrance: then the six mock exams). */
+ *  (Grade 10 Entrance: then the 20 mock exams). */
 export type BookItem = { code: string; kind: "unit" | "review" | "test" | "mock"; no?: number; title: string; theme: string; grammar?: string; ielts?: string; ready: boolean };
 
 export function levelItems(level: Level): BookItem[] {
@@ -69,7 +70,7 @@ export function levelItems(level: Level): BookItem[] {
     ...secondHalfOf(level).map(unit),
     check(`${level}-R2`, "review", `Review 2: Units 7–${lastUnitOf(level)}`, `Units 7–${lastUnitOf(level)}`),
     check(`${level}-T`, "test", isIeltsLevel(level) || isExamLevel(level) ? "End-of-course test" : "End-of-level test", `Units 1–${lastUnitOf(level)}`),
-    ...(isExamLevel(level) ? [1, 2, 3, 4, 5, 6].map((n) => check(`${level}-M${n}`, "mock", `Mock exam ${n}`, "The whole paper")) : []),
+    ...(isExamLevel(level) ? Array.from({ length: EXAM10_MOCKS }, (_, i) => i + 1).map((n) => check(`${level}-M${n}`, "mock", `Mock exam ${n}`, "The whole paper")) : []),
   ];
 }
 

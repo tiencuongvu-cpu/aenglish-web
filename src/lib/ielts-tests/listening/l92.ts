@@ -206,8 +206,8 @@ export const L92: ListeningTest = {
               {
                 n: 11,
                 text: "Most of the buildings in the museum were",
-                options: ["moved to the site in one piece.", "taken apart and rebuilt on the site.", "built as copies of the originals."],
-                answer: "B",
+                options: ["taken apart and rebuilt on the site.", "moved to the site in one piece.", "built as copies of the originals."],
+                answer: "A",
                 why: "Almost every building was taken down brick by brick, numbered and put back together at the museum.",
                 quote: "almost everything else was taken down brick by brick",
                 para: "\"taken apart and rebuilt\" = \"taken down brick by brick ... put back together here\"",

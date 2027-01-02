@@ -391,11 +391,11 @@ export const L78: ListeningTest = {
                 n: 24,
                 text: "What did the students find out about spending on food?",
                 options: [
-                  "Students who cook spend much less than other students.",
                   "Students who share meals spend less than others.",
+                  "Students who cook spend much less than other students.",
                   "Students in halls spend more than those in flats.",
                 ],
-                answer: "B",
+                answer: "A",
                 why: "Students who cooked and ate together with flatmates spent about a third less than everyone else.",
                 quote: "The students who really saved money were the ones who cooked and ate together with their flatmates.",
                 para: "\"share meals\" = \"cooked and ate together\"; \"spend less\" = \"saved money\" and \"spent about a third less\"",

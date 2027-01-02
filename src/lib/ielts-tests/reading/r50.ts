@@ -500,12 +500,12 @@ export const R50: ReadingTest = {
                 n: 32,
                 text: "The writer mentions the estimate from the Food and Agriculture Organization in order to",
                 options: [
-                  "show that insect farming has become a profitable business.",
                   "point out that eating insects is already normal for many people.",
+                  "show that insect farming has become a profitable business.",
                   "argue that more species of insect should be farmed.",
                   "explain why Europeans find insects unappealing.",
                 ],
-                answer: "B",
+                answer: "A",
                 why: "The estimate follows the claim that insects are nothing new for a large part of humanity.",
                 quote: "around two billion people already eat insects as part of their normal diet",
                 para: "\"already normal for many people\" = \"two billion people already eat insects as part of their normal diet\"",
@@ -517,7 +517,7 @@ export const R50: ReadingTest = {
                 text: "What does the writer say about the efficiency figures for farmed insects?",
                 options: [
                   "They are based on insects collected from the wild.",
-                  "They ignore the land needed to raise insects.",
+                  "They ignore the land and buildings that are needed to raise insects.",
                   "They usually assume the insects eat food that people could also eat.",
                   "They apply only to farms in warm countries.",
                 ],
@@ -532,7 +532,7 @@ export const R50: ReadingTest = {
                 n: 34,
                 text: "What does the writer find ironic?",
                 options: [
-                  "Insect farms are growing at the same time as wild insects are disappearing.",
+                  "Insect farms are growing quickly at the same time as the number of wild insects is falling.",
                   "Some young people in insect-eating countries are giving them up just as Europeans are told to start.",
                   "Countries that farm the most insects eat the fewest.",
                   "Processed food in Europe already contains insects without people knowing.",

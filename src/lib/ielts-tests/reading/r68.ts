@@ -522,7 +522,7 @@ export const R68: ReadingTest = {
                 options: [
                   "It raises more money for governments.",
                   "It can reduce sugar intake even when shoppers ignore prices.",
-                  "It is easier for governments to collect.",
+                  "It is simpler for governments to introduce and collect.",
                   "It stops companies from using special offers.",
                 ],
                 answer: "B",
@@ -537,11 +537,11 @@ export const R68: ReadingTest = {
                 text: "What is the writer's view of the claim that sugar taxes are unfair to poorer people?",
                 options: [
                   "It is completely mistaken and can be ignored.",
-                  "It is the main reason why such taxes have failed.",
-                  "It is a serious point, although poorer households may benefit most.",
+                  "It is the main reason why such taxes have failed in most countries.",
                   "It applies only to taxes paid directly by shoppers.",
+                  "It is a serious point, although poorer households may benefit most.",
                 ],
-                answer: "C",
+                answer: "D",
                 why: "The writer says this criticism troubles them most and should not be dismissed, but adds that poorer households stand to gain most if consumption falls.",
                 quote: "Nevertheless, the objection should not simply be dismissed.",
                 para: "\"a serious point\" = \"The criticism that troubles me most\", \"should not simply be dismissed\"; \"poorer households may benefit most\" = \"they stand to gain most\"",

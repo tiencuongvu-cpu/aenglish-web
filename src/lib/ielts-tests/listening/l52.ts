@@ -397,10 +397,10 @@ export const L52: ListeningTest = {
                 "text": "What is the main reason the council introduced the scheme?",
                 "options": [
                   "to reduce traffic in the city centre",
-                  "to encourage people to be more active",
-                  "to raise money for road repairs"
+                  "to raise money for road repairs",
+                  "to encourage people to be more active"
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "The officer says the real reason is health: getting people who don't cycle to build activity into their day.",
                 "quote": "The real reason the council approved the scheme is health.",
                 "para": "\"main reason\" = \"The real reason\"; \"be more active\" = \"build a bit of activity into their day\"",
@@ -428,7 +428,7 @@ export const L52: ListeningTest = {
                 "options": [
                   "the first half hour of each ride",
                   "a cycle helmet",
-                  "a day pass each month"
+                  "a day pass once every month"
                 ],
                 "answer": "A",
                 "why": "Whatever type of membership, the first thirty minutes of every ride are free.",
@@ -442,10 +442,10 @@ export const L52: ListeningTest = {
                 "text": "What does the speaker say about electric bikes?",
                 "options": [
                   "They will only be at a few docking stations.",
-                  "They cost slightly more to hire.",
-                  "Riders must be over eighteen."
+                  "Riders must be over eighteen.",
+                  "They cost slightly more to hire."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "He corrects himself: because of charging costs, each electric bike ride costs an extra fifty pence.",
                 "quote": "there's now an extra fifty pence per ride for an electric bike",
                 "para": "\"cost slightly more\" = \"an extra fifty pence per ride\"",

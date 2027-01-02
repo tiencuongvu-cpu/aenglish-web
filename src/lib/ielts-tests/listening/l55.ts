@@ -435,10 +435,10 @@ export const L55: ListeningTest = {
                 "text": "What does the guide say about the paper made at the mill today?",
                 "options": [
                   "It is made from old rags.",
-                  "It is mainly bought by artists.",
-                  "It is used for wedding invitations."
+                  "It is used for wedding invitations.",
+                  "It is mainly bought by artists."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Nowadays nearly all the paper goes to artists, especially watercolour painters.",
                 "quote": "nowadays nearly all of it goes to artists",
                 "para": "\"mainly bought by\" = \"nearly all of it goes to\"",
@@ -450,7 +450,7 @@ export const L55: ListeningTest = {
                 "text": "What are visitors asked not to do?",
                 "options": [
                   "use flash photography",
-                  "touch the paper",
+                  "touch the paper in the workshop",
                   "go to the top floor without a guide"
                 ],
                 "answer": "C",

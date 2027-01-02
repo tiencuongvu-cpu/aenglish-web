@@ -469,7 +469,7 @@ export const R82: ReadingTest = {
                 n: 32,
                 text: "What did the experiments in American cities show?",
                 options: [
-                  "Rewards for grades led to small improvements in results.",
+                  "Rewards for grades led to small but lasting improvements in results.",
                   "Paying pupils to read had a positive effect on their test scores.",
                   "Most children were not interested in earning money.",
                   "Any improvements disappeared once the payments stopped.",
@@ -488,7 +488,7 @@ export const R82: ReadingTest = {
                   "children need to know how to improve before a reward can help.",
                   "competition between pupils can be harmful.",
                   "rewards must be large enough to interest children.",
-                  "sport motivates children more than school work does.",
+                  "sport motivates most children far more than school work does.",
                 ],
                 answer: "A",
                 why: "The comparison follows the finding that many children wanted the money but did not know how to raise their marks, like a runner never taught to run.",
@@ -518,7 +518,7 @@ export const R82: ReadingTest = {
                 text: "What is the writer's opinion of the argument about fairness?",
                 options: [
                   "It is the most convincing argument against payment.",
-                  "It applies only to families with more than one child.",
+                  "It applies only to families that have more than one child at school.",
                   "It is not the strongest argument but deserves some attention.",
                   "It is weakened by the results of the experiments.",
                 ],

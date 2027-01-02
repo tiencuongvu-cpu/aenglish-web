@@ -238,8 +238,8 @@ export const L94: ListeningTest = {
               {
                 n: 13,
                 text: "What does the guide ask visitors to do in the hides?",
-                options: ["speak quietly", "close the shutters when they leave", "write down what they see"],
-                answer: "B",
+                options: ["close the shutters when they leave", "speak quietly", "write down the birds they see"],
+                answer: "A",
                 why: "Movement at the windows disturbs the birds, so visitors should close the shutters when they leave.",
                 quote: "when you leave a hide, you close the window shutters behind you",
                 para: "\"close the shutters\" = \"close the window shutters behind you\"",
@@ -461,10 +461,10 @@ export const L94: ListeningTest = {
                 text: "Josh thinks the walk group's higher scores may partly be explained by",
                 options: [
                   "the time of day when the test was taken.",
-                  "the participants guessing the aim of the study.",
                   "noise in the room used by the indoor group.",
+                  "the participants guessing the aim of the study.",
                 ],
-                answer: "B",
+                answer: "C",
                 why: "Josh worries that the walkers guessed what was being tested and simply tried harder.",
                 quote: "the people who went on the walk might have guessed what we were testing",
                 para: "\"guessing the aim of the study\" = \"guessed what we were testing\"",

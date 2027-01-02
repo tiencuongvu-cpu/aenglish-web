@@ -420,11 +420,11 @@ export const L19: ListeningTest = {
                 "n": 11,
                 "text": "Where will the East Line end?",
                 "options": [
-                  "at the university",
                   "at the new hospital",
+                  "at the university",
                   "at the central station"
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "The line runs from the central station to the university and then on to the new hospital, so it ends at the hospital.",
                 "quote": "and then on to the new hospital",
                 "para": "\"Where will the East Line end?\" = \"and then on to the new hospital\"",
@@ -719,10 +719,10 @@ export const L19: ListeningTest = {
                 "text": "What statistic does Hannah suggest using at the start?",
                 "options": [
                   "the water used to make jeans",
-                  "the fall in how often clothes are worn",
-                  "the number of clothes sold online"
+                  "the number of clothes sold online",
+                  "the fall in how often clothes are worn"
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Hannah suggests opening with the fact that clothes are worn about a third fewer times than fifteen years ago.",
                 "quote": "has fallen by about a third in fifteen years",
                 "para": "\"at the start\" = \"a strong opening statistic\"; \"the fall in how often clothes are worn\" = \"the average number of times a piece of clothing is worn has fallen\"",
@@ -733,7 +733,7 @@ export const L19: ListeningTest = {
                 "n": 22,
                 "text": "Why does Hannah not want to focus on environmental problems?",
                 "options": [
-                  "There is too little research.",
+                  "There is too little research on them.",
                   "The audience probably knows about them.",
                   "They are too complicated."
                 ],

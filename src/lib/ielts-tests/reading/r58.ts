@@ -475,11 +475,11 @@ export const R58: ReadingTest = {
                 text: "According to the writer, a young child who practises a method wrongly at home may",
                 options: [
                   "forget the method completely.",
-                  "become more skilled at repeating the error.",
-                  "ask the teacher for help the next day.",
                   "lose interest in mathematics.",
+                  "ask the teacher for help the next day.",
+                  "become more skilled at repeating the error.",
                 ],
-                answer: "B",
+                answer: "D",
                 why: "The writer says such a child may simply become better at making the same mistake.",
                 quote: "may simply become better at making the same mistake",
                 para: "\"more skilled at repeating the error\" = \"better at making the same mistake\"",
@@ -492,7 +492,7 @@ export const R58: ReadingTest = {
                 options: [
                   "It reduces the time children have for play.",
                   "It increases the differences between children from different homes.",
-                  "It causes disagreements between parents and teachers.",
+                  "It causes serious disagreements between parents and teachers.",
                   "It makes teachers' working days longer.",
                 ],
                 answer: "B",

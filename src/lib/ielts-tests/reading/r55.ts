@@ -431,11 +431,11 @@ export const R55: ReadingTest = {
                 "text": "According to paragraph G, scientists believe international agreements are needed because",
                 "options": [
                   "bright lights at sea are controlled by several governments.",
-                  "one species may use places in many different countries.",
+                  "climate change affects every country in the same way.",
                   "tracking devices are too expensive for one country.",
-                  "climate change affects every country in the same way."
+                  "one species may use places in many different countries."
                 ],
-                "answer": "B",
+                "answer": "D",
                 "why": "Scientists argue for international agreements because a single species may depend on sites in a dozen countries.",
                 "quote": "Because a single migrating species may depend on sites in a dozen countries",
                 "para": "\"one species uses places in many countries\" = \"a single migrating species may depend on sites in a dozen countries\"",
@@ -647,12 +647,12 @@ export const R55: ReadingTest = {
                 "n": 38,
                 "text": "What does the writer say about Dunkirk?",
                 "options": [
-                  "Car traffic fell sharply after fares were removed.",
-                  "Bus use rose a lot, but the effect on car traffic was limited.",
+                  "Car traffic fell sharply in the months after fares were removed.",
+                  "No new passengers had previously used a car.",
                   "Free travel was only for people who lived there.",
-                  "No new passengers had previously used a car."
+                  "Bus use rose a lot, but the effect on car traffic was limited."
                 ],
-                "answer": "B",
+                "answer": "D",
                 "why": "Bus passengers rose sharply in Dunkirk, but the overall effect on car traffic in the city appears to have been modest.",
                 "quote": "the overall effect on car traffic in the city appears to have been modest",
                 "para": "\"bus use rose a lot\" = \"the number of bus passengers rose sharply\"; \"the effect on car traffic was limited\" = \"the overall effect on car traffic ... modest\"",
@@ -664,7 +664,7 @@ export const R55: ReadingTest = {
                 "text": "The writer uses the example of a commuter waiting for a crowded bus to show that",
                 "options": [
                   "fares are too high for most commuters.",
-                  "buses are always more crowded than trains.",
+                  "buses are always more crowded than trains at busy times.",
                   "convenience affects travel choices more than price.",
                   "commuters would rather walk than wait."
                 ],
@@ -680,7 +680,7 @@ export const R55: ReadingTest = {
                 "text": "What is the writer's main conclusion?",
                 "options": [
                   "Free fares should be introduced in every city.",
-                  "Luxembourg's national scheme has been a failure.",
+                  "Luxembourg's national scheme has been an expensive failure.",
                   "Fares should be raised to pay for new lines.",
                   "Free fares will do little to reduce car use unless services improve."
                 ],

@@ -1,0 +1,96 @@
+#TRA X
+P The painter's rivals said that she had no imagination and could only copy what was in front of her. She took the remark as a compliment and had it printed on her cards. Imagination, she told her pupils, is what we call it when we have not looked long enough. ______ the one picture that she painted entirely from memory, a view of her childhood street, is the one that no museum has ever been able to pry from its owner.
++ Even so,
+- Accordingly, || "Vì vậy" đòi câu sau là hệ quả của niềm tin vào quan sát. Nhưng bức vẽ theo TRÍ NHỚ lại quý nhất, trái với niềm tin đó.
+- In other words, || Câu sau không diễn đạt lại lời dạy; nó đưa một sự kiện làm khó lời dạy ấy.
+- For example, || Một bức vẽ từ trí nhớ không thể là ví dụ cho việc phải nhìn thật lâu.
+K Tóm hai bên: trước = nhìn quan trọng hơn tưởng tượng; sau = bức không hề nhìn lại được quý nhất. Trái chiều, nhưng không phủ định hẳn: "dù vậy".
+E "Even so" = dù điều vừa nói là thế. Sự kiện cuối đi ngược lời bà dạy học trò, nên cần từ nhượng bộ.
+#TRA X
+P It is often said that the medieval peasant never traveled more than a day's walk from home. Parish registers give some support to this, since most people were buried where they had been baptized. But registers record where lives began and ended, and nothing that happened between. ______ a peasant who walked to Rome and back would appear in them exactly as one who had never left the village.
++ Thus
+- Nevertheless || Câu sau đi CÙNG chiều với điểm vừa nêu (sổ chỉ ghi đầu và cuối), không trái chiều.
+- Likewise || Không có trường hợp thứ hai song song; người đi Rome là hệ quả suy ra từ giới hạn của sổ.
+- By contrast || Không đối lập hai thứ; câu sau minh họa bằng suy luận đúng điều vừa nói.
+K Câu trước là nguyên tắc (sổ không ghi khoảng giữa). Câu sau là điều tất yếu rút ra (người đi xa và người ở nhà trông như nhau). Nguyên tắc → hệ quả.
+E Vì sổ chỉ ghi nơi sinh và nơi chết, người đi Rome rồi về sẽ không để lại dấu vết khác biệt. Đó là hệ quả logic: thus. Bẫy là chữ "But" ở câu trước làm ta tưởng đoạn còn đổi chiều.
+#TRA X
+P The new drug did everything that had been asked of it in the laboratory. It reached the tumor, entered the cells, and shut down the enzyme on which they depend. In patients it did all of these things again, as the scans and blood tests showed. ______ the patients who received it lived no longer than those who did not, and the company, which had already ordered the bottles, was left to wonder what the cells had been doing instead.
++ For all that,
+- To that end, || "Nhằm mục đích đó" cần câu sau nói một hành động có chủ đích; ở đây là một kết quả thất vọng.
+- As a result, || Thuốc hoạt động đúng thì không thể là nguyên nhân khiến bệnh nhân KHÔNG sống lâu hơn.
+- By extension, || "Suy rộng ra" đòi câu sau mở rộng cùng một ý; ở đây thành công trong phòng thí nghiệm KHÔNG mở rộng được thành lợi ích cho bệnh nhân.
+K Đừng dịch "for all that" là "vì tất cả điều đó". Nó nghĩa là "mặc dù vậy". Kiểm tra chiều: thuốc làm được hết ↔ bệnh nhân không được lợi.
+E Mọi bước trung gian thành công, kết quả cuối thì không. "For all that" = dù đã có tất cả những điều đó.
+#TRA X
+P To say that a text is anonymous may mean either of two things. The author's name may have been lost, as the names of most ancient authors have been. ______ the author may have taken care that it should never be known, and in that case the absence of a name is not a gap in the record but a part of it. Scholars who search for a name in the second case should at least ask themselves whether they have been invited.
++ Alternatively,
+- Consequently, || Trường hợp hai không phải hậu quả của trường hợp một.
+- Specifically, || Câu sau không làm rõ câu trước; nó nêu khả năng khác hẳn.
+- Nonetheless, || Hai khả năng không mâu thuẫn theo kiểu nhượng bộ; chúng là hai lựa chọn đã được báo trước bằng "either of two things".
+K "Either of two things" ở câu đầu báo có hai khả năng. Câu hai = khả năng một ("may have been lost"). Câu ba = khả năng hai ("may have taken care").
+E Từ nối phải mở khả năng thứ hai trong hai khả năng loại trừ nhau: alternatively.
+#TRA X
+P Visitors often ask the beekeeper whether she is not afraid of being stung. She tells them that she has been stung several hundred times. They take this as an answer, and so it is, though seldom to the question that they meant. ______ it tells them how little a sting matters to someone who expects it; they had wanted to hear how one might avoid it.
++ That is,
+- However, || Câu trước đã nói câu trả lời lệch với câu hỏi; câu sau giải thích lệch thế nào, không quay ngược lại.
+- Moreover, || Không thêm điểm mới; nội dung "đáp cái khác" đã nói ở câu trước.
+- Therefore, || Câu sau không phải kết quả; nó diễn giải cụ thể câu vừa rồi.
+K "An answer... seldom to the question that they meant" là câu hơi bí ẩn. Câu sau tháo nó ra: trả lời điều A, họ hỏi điều B. Bí ẩn → tháo ra = that is.
+E Câu cuối nói rõ hơn vì sao đó là câu trả lời cho một câu hỏi khác. Quan hệ diễn giải lại nên dùng "That is".
+#TRA X
+P The general had read every account of the earlier campaign, and he was determined not to repeat its errors. He avoided the marshes in which one army had sunk and the pass in which another had been trapped. He carried twice the food and half the cannon. ______ when disaster came, it came by a road that nobody had thought to warn against, because nobody had ever been foolish enough to take it.
++ Inevitably, perhaps,
+- In the same way, || Thảm họa này đến theo con đường KHÁC, không giống các lần trước.
+- In particular, || Câu sau không thu hẹp một ý chung vừa nêu.
+- To be sure, || "Đúng là" dùng để nhượng bộ trước khi phản bác; ở đây không có lời phản bác theo sau và thảm họa không phải điều được thừa nhận.
+K Giọng mỉa nhẹ: người tránh hết lỗi cũ thì chỉ còn lỗi mới để mắc. Vậy thảm họa đến từ hướng chưa ai cảnh báo là điều gần như tất yếu.
+E Tránh mọi sai lầm đã biết để lại đúng một loại: sai lầm chưa ai từng mắc. "Inevitably, perhaps" bắt được lý lẽ hài hước đó. Ba đáp án kia đều báo quan hệ không có trong đoạn.
+#TRA X
+P Economists expected that automatic teller machines would do away with bank tellers. In the United States, the number of tellers per branch did fall, from about twenty to about thirteen. But branches had now become cheaper to run, and banks opened a great many more of them. ______ the number of tellers in the country as a whole did not fall in those years; it rose.
++ On balance,
+- For instance, || Câu cuối không phải ví dụ; nó là tổng của hai xu hướng ngược nhau.
+- Likewise, || Số người trong mỗi chi nhánh GIẢM, còn tổng số TĂNG: hai điều không giống nhau.
+- Beforehand, || Sai thời gian: đây là kết quả của các thay đổi, không phải điều xảy ra trước.
+K Hai lực: mỗi chi nhánh ít người hơn (−), nhiều chi nhánh hơn (+). Câu cuối cho kết quả tính gộp: "in the country as a whole".
+E "On balance" = tính cả hai mặt thì. Câu trước nêu mặt trừ và mặt cộng, câu này nêu tổng. Chữ "But" ở giữa đoạn đã báo lực thứ hai kéo ngược lại; câu cuối cho biết lực nào thắng.
+#TRA X
+P Some birds line their nests with the shed skins of snakes. Naturalists once supposed that they did it for comfort, as a snakeskin is soft. A simple test was devised: researchers put eggs into nests with and without skins and waited to see which would be robbed. Squirrels, which are eaten by snakes, left the nests with skins almost entirely alone. ______ the softness of the skins may be a matter of indifference to the birds.
++ It would seem, then, that
+- It is equally possible that || Đặt hai cách giải thích ngang nhau, nhưng thí nghiệm vừa nghiêng hẳn về thuyết dọa sóc.
+- It had been assumed that || Giả định cũ là độ mềm QUAN TRỌNG với chim, ngược với câu này.
+- It does not follow that || Sẽ thành phủ nhận kết luận, trong khi kết quả thí nghiệm dẫn tới đúng kết luận ấy.
+K Thí nghiệm ủng hộ điều gì? Da rắn xua sóc. Vậy lời giải thích "cho êm" không còn cần nữa. Câu cuối là kết luận thận trọng ("may be").
+E Kết quả cho thấy da rắn có ích vì làm kẻ trộm trứng sợ, nên độ mềm có lẽ không đáng kể. Cụm nối phải báo kết luận rút ra: "It would seem, then, that".
+#TRA X
+P Two theories compete to explain why the town was abandoned. If the river moved, as some geologists believe, the wells would have failed within a few years. If the trade route shifted, as historians prefer to think, decline would have been slow. The houses tell a clear story: no roof was repaired after 1410, and by 1415 doors and beams had been carried away for use elsewhere. ______ the geologists appear to have the better of the argument.
++ On this evidence,
+- Despite this, || Bằng chứng (bỏ hoang trong năm năm) ỦNG HỘ các nhà địa chất, không chống họ.
+- In the meantime, || Câu cuối không kể việc xảy ra cùng lúc.
+- By the same token, || "Cũng theo lẽ đó" cần một lập luận song song thứ hai; ở đây chỉ có bằng chứng và kết luận.
+K Gán dự đoán: sông đổi dòng → bỏ đi nhanh; đường buôn đổi → suy tàn chậm. Nhà cửa: 1410 tới 1415 = nhanh. Vậy thuyết nào thắng, và câu cuối có cùng chiều không?
+E Năm năm là nhanh, khớp với thuyết giếng cạn. Câu cuối là kết luận từ bằng chứng nhà cửa: "On this evidence".
+#TRA X
+P The manual instructs new guards to treat all visitors alike. It is an admirable rule, and no one has ever followed it. A guard who spoke to a child of five as she would to a professor of five-and-fifty would be thought unkind to one of them and mad by the other. What the authors of the manual meant, ______ was that all visitors should be treated with the same respect, which is a different thing and a harder one.
++ presumably,
+- similarly, || Không có hai thứ được so là giống nhau; câu này sửa lại nghĩa của quy định.
+- meanwhile, || Không nói về hai việc cùng thời gian.
+- additionally, || Tác giả thay cách hiểu này cho cách hiểu kia, không cộng thêm một ý.
+K Tác giả không biết chắc người viết sổ tay nghĩ gì, chỉ đoán. Câu trước cho thấy hiểu theo mặt chữ thì vô lý, nên đoán rằng họ có ý khác.
+E "What the authors meant, presumably, was...": hẳn là. Từ này báo một suy đoán hợp lý về ý định. Ba từ kia báo quan hệ giống, cùng lúc, thêm, đều không có ở đây.
+#TRA X
+P The island's fishermen can predict a storm a day before the instruments do. They are reluctant to say how. Pressed, they mention the color of the evening, the behavior of gulls, and an ache in the knee, and they add that none of these is reliable. A meteorologist who spent a winter with them came to believe the last remark as well as the predictions. No single sign, he found, did better than chance. ______ the signs were right nine times out of ten.
++ Taken together,
+- As a consequence, || Từng dấu hiệu kém không thể là nguyên nhân khiến cả bộ đúng 90%.
+- In the first place, || Mở một danh sách lý do; phía sau không có lý do thứ hai.
+- To illustrate, || Câu cuối không minh họa việc từng dấu hiệu kém; nó nêu điều trái hẳn khi gộp lại.
+K Cặp đối xứng: "No single sign... did better than chance" ↔ "______ the signs were right nine times out of ten". Single ↔ gì? Together.
+E Từng dấu hiệu riêng lẻ không hơn may rủi, gộp lại thì đúng 9/10. Cụm nối phải mang nghĩa "gộp lại": taken together. Nó cũng giải thích vì sao ông tin cả lời chê lẫn lời đoán.
+#TRA X
+P When the novel was translated into French, its most famous joke, a pun on the English words for "sun" and "son," had to go. The translator put nothing in its place. Forty pages later, however, where the English text has no joke of any kind, she inserted a pun of her own that works only in French. Purists have protested. ______ her reckoning was simple: the author had written a book with one pun in it, and so had she.
++ By her own account,
+- On the contrary, || Câu sau không bác lời phản đối bằng điều ngược lại; nó đưa ra lý lẽ của dịch giả.
+- As they point out, || "They" là những người theo thuần túy; câu sau là lý lẽ của BÀ, không phải của họ.
+- For this reason, || Lời phản đối đến sau việc dịch nên không thể là lý do cho cách tính của bà.
+K Câu cuối là quan điểm của ai? "Her reckoning". Từ nối phải gán lời này cho đúng người. Đừng chọn theo thói quen "phản đối → ngược lại".
+E Sau lời chê của nhóm thuần túy, đoạn chuyển sang cách bà tự giải thích: cân bằng một trò chơi chữ bị mất bằng một trò khác. "By her own account" = theo lời chính bà.

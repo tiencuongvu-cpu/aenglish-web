@@ -251,7 +251,7 @@ export const L36: ListeningTest = {
                 "text": "Which material does Leah choose?",
                 "options": [
                   "cotton",
-                  "polyester",
+                  "polyester on its own",
                   "a cotton and polyester mix"
                 ],
                 "answer": "C",
@@ -265,11 +265,11 @@ export const L36: ListeningTest = {
                 "n": 8,
                 "text": "Why does Leah decide not to have names on the shirts?",
                 "options": [
-                  "It would cost too much.",
                   "The players in the team change often.",
+                  "It would cost the club too much.",
                   "It would delay the order."
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "New players join and others leave each season, so the names would soon be wrong.",
                 "quote": "we get quite a few new players every season, and people leave too",
                 "para": "\"players change often\" = \"new players every season, and people leave\"",
@@ -282,7 +282,7 @@ export const L36: ListeningTest = {
                 "options": [
                   "free delivery",
                   "ten per cent off the price",
-                  "a free extra shirt"
+                  "one free extra shirt"
                 ],
                 "answer": "B",
                 "why": "Orders of more than twenty shirts get ten per cent off.",
@@ -418,11 +418,11 @@ export const L36: ListeningTest = {
                 "n": 13,
                 "text": "What is special about the path near Hallow village?",
                 "options": [
-                  "It is lit at night.",
                   "It is suitable for wheelchairs.",
+                  "It is lit at night.",
                   "It is made from recycled materials."
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "The last kilometre has a smooth surface with no steps, so it is suitable for wheelchairs and pushchairs.",
                 "quote": "so it's suitable for wheelchairs and pushchairs",
                 "para": "\"suitable for wheelchairs\" is the same in the recording",

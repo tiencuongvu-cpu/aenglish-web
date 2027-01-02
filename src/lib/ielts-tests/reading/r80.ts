@@ -477,7 +477,7 @@ export const R80: ReadingTest = {
                 n: 32,
                 text: "In the first paragraph, what does the writer say about the researchers who want school timetables changed?",
                 options: [
-                  "The writer was persuaded by them after teaching tired pupils.",
+                  "The writer was persuaded by them after many years of teaching tired pupils.",
                   "The writer believes they have ignored the problem of laziness.",
                   "The writer thinks their research is too recent to be trusted.",
                   "The writer agrees with their conclusion but not with every argument they use.",
@@ -493,12 +493,12 @@ export const R80: ReadingTest = {
                 n: 33,
                 text: "The writer mentions a pupil who must get up at half past six in order to show that",
                 options: [
-                  "school buses usually leave too early in the morning.",
                   "many teenagers start the school day without enough sleep.",
+                  "school buses usually leave too early in the morning.",
                   "teenagers should be encouraged to go to bed earlier.",
                   "parents do not understand their children's sleep needs.",
                 ],
-                answer: "B",
+                answer: "A",
                 why: "The example shows a pupil who is short of sleep before the day begins, with the loss building up over the week.",
                 quote: "is therefore short of sleep before the day has even begun",
                 para: "\"without enough sleep\" = \"short of sleep\"; \"start the school day\" = \"before the day has even begun\"",
@@ -509,7 +509,7 @@ export const R80: ReadingTest = {
                 n: 34,
                 text: "What does the writer say about the fear that teenagers will stay up later?",
                 options: [
-                  "It is the most serious objection to later start times.",
+                  "It is the most serious of all the objections to later start times.",
                   "It is supported by the results of most studies.",
                   "It would be justified if late bedtimes were simply a matter of choice.",
                   "It has not yet been examined by researchers.",

@@ -1,0 +1,168 @@
+#COQ X
+T Average Exam Scores at Two Tutoring Centers
+R Group|Center A: students|Center A: average|Center B: students|Center B: average
+R First-time test takers|20|70|80|68
+R Repeat test takers|80|84|20|82
+P A family comparing two tutoring centers was told by Center A that its students' overall average, 81.2, is far above Center B's, 70.8. A brochure sets the two numbers side by side in large type. The family's daughter, who has never taken the exam, looked at the table on the back and remarked that for someone like her the choice matters much less than the brochure implies, since ______
+Q Which choice most effectively uses data from the table to complete the text?
++ first-time test takers at Center A averaged only 2 points more than those at Center B.
+- repeat test takers at Center A averaged only 2 points more than those at Center B. || Số liệu đúng (84 và 82), nhưng cô bé chưa thi bao giờ: sai nhóm.
+- first-time test takers at Center A averaged 14 points less than repeat test takers there. || Đúng (70 và 84), nhưng so hai nhóm trong cùng trung tâm A, không so hai trung tâm.
+- Center B taught four times as many first-time test takers as Center A taught in all. || Sai phép so: B có 80 người thi lần đầu, A có 20 người thi lần đầu nhưng tổng của A là 100.
+K "For someone like her" = first-time. "The choice matters" = so A với B. Vậy cần đúng một hàng, hai cột trung bình. Khoảng cách 81.2 và 70.8 lớn chủ yếu vì A có nhiều người thi lại.
+E Với người thi lần đầu: 70 so với 68, hơn 2 điểm. Chênh lệch tổng (hơn 10 điểm) đến từ việc A dạy 80 người thi lại còn B chỉ 20. Đáp án về repeat test takers cũng ra 2 điểm nên rất dễ chọn nhầm nếu không đọc "someone like her".
+#COQ X
+T Water Used by Two Kinds of Irrigation on Test Farms
+R Season|Method|Water per hectare (m³)|Hectares irrigated|Total water (m³)
+R Before|Flood|9,000|100|900,000
+R After|Drip|6,000|160|960,000
+P When a dry province paid its farmers to replace flood irrigation with drip lines, it expected to save water, because drip lines deliver water to the roots and lose little to the air. On a group of test farms the new equipment worked exactly as its makers had promised. Hydrologist Nadia Karam nevertheless considers the program a caution to other provinces. Farmers who needed less water for each field, she found, planted more fields, with the result that ______
+Q Which choice most effectively uses data from the table to complete the text?
++ total water use rose by 60,000 cubic meters even though use per hectare fell by a third.
+- total water use rose by 60 percent even though use per hectare fell by 3,000 cubic meters. || Diện tích mới tăng 60% (100 lên 160 ha); tổng nước chỉ tăng 60.000 m³, khoảng 6,7%.
+- use per hectare fell by 3,000 cubic meters, as the makers of the drip lines had promised. || Đúng số liệu nhưng là tin tốt, không phải "a caution", và không dùng tới việc trồng thêm ruộng.
+- the number of irrigated hectares rose by 60, while use per hectare remained about the same. || Nước mỗi ha giảm từ 9.000 xuống 6.000, không giữ nguyên.
+K "With the result that" nối với "planted more fields", và cả câu phải giải thích chữ "caution". Kiểm tra cả số lẫn đơn vị: 60,000 m³ khác 60%.
+E 900.000 lên 960.000: tổng tăng 60.000 m³. Trên mỗi ha: 9.000 xuống 6.000 là giảm một phần ba. Đó chính là nghịch lý khiến Karam coi chương trình là lời cảnh báo.
+#COQ X
+T Survival of Seedlings after One Year (%)
+R Treatment|Sunny plots|Shaded plots
+R No treatment|40|42
+R Fungus added to soil|41|68
+R Fertilizer added to soil|61|63
+R Both added|62|65
+P Ecologist Bram de Wit suspected that a soil fungus helps young oaks, not by feeding them in general, but by making up for what they lose when they grow in the shade. If so, adding the fungus should matter in shaded plots and hardly matter in sunny ones, whereas an ordinary fertilizer should help about equally in both. His results, he reports, are consistent with this view: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ the fungus raised survival by 26 points in shade but by 1 in sun, while fertilizer raised it by 21 in each.
+- the fungus raised survival to 68 percent in shade, which was higher than fertilizer or both together did there. || Số đúng nhưng chỉ nói về bóng râm; giả thuyết cần sự TƯƠNG PHẢN giữa nắng và bóng.
+- fertilizer raised survival by 21 points in sun and in shade, which is more than the fungus did in sunny plots. || Chỉ nói phần phân bón và phần nấm ở nơi có nắng; thiếu hiệu quả của nấm trong bóng râm, phần quan trọng nhất.
+- the two treatments together raised survival by 22 points in sun and by 23 in shade, more than either did alone. || Trong bóng râm, riêng nấm (68) cao hơn cả hai (65), nên "more than either did alone" là sai.
+K Dự đoán có ba phần: nấm/bóng = nhiều, nấm/nắng = ít, phân bón = đều nhau. Đáp án phải kiểm tra được cả ba. Tính hiệu với hàng No treatment.
+E Nấm: bóng 68 − 42 = 26, nắng 41 − 40 = 1. Phân bón: nắng 61 − 40 = 21, bóng 63 − 42 = 21. Khớp trọn vẹn ba phần của dự đoán.
+#COQ X
+T Books Borrowed and Visits at Four Branch Libraries in One Year
+R Branch|Visits (thousands)|Books borrowed (thousands)|Books per visit
+R Harbor|200|60|0.3
+R Hill|50|50|1.0
+R Market|120|60|0.5
+R Station|80|40|0.5
+P The city council has proposed to close whichever branch library is least used, and has identified the Hill branch, which has the fewest visits. Librarian Joan Adeleke does not dispute the figure. She objects that a visit to sit in the warm is not the same as a visit to borrow, and that the council's measure would protect the one branch where borrowing is least common among those who come in. To support this objection, she could point out that ______
+Q Which choice most effectively uses data from the table to complete the text?
++ the Harbor branch, which has the most visits, lends only 0.3 books per visit, while Hill lends 1.0.
+- the Hill branch lends 50 thousand books a year, which is 10 thousand more than the Station branch lends. || Số đúng và có lợi cho Hill, nhưng lời phản đối nói về mức mượn TRÊN MỖI LƯỢT và về chi nhánh được bảo vệ.
+- the Market branch and the Station branch each lend 0.5 books per visit, though Market has more visits. || Đúng nhưng không liên quan đến Hill hay chi nhánh có tỉ lệ thấp nhất.
+- the Harbor branch lends 60 thousand books a year, which is as many as the Market branch lends in that time. || Đúng, nhưng làm Harbor trông tốt và không nói về tỉ lệ.
+K "The one branch where borrowing is least common among those who come in": tìm số nhỏ nhất ở cột cuối (0.3, Harbor). "The council's measure would protect" = đông lượt đến nhất. Đáp án phải nối hai điều đó.
+E Harbor đông nhất nên an toàn theo thước đo của hội đồng, nhưng người đến ít mượn nhất (0.3). Hill vắng nhất mà mỗi lượt mượn 1 cuốn. Đáp án đúng đặt hai chi nhánh cạnh nhau đúng theo lời phản đối.
+#COQ X
+T Accuracy of Three Weather Services, January to June (%)
+R Service|All days: correct|Rainy days: correct|Dry days: correct
+R Alder|80|0|100
+R Birch|78|70|80
+R Cedar|74|85|71
+P In a region where it rains on one day in five, a newspaper ranked three weather services by the share of days on which each correctly predicted rain or no rain, and declared Alder the best. Statistician Mateo Silva wrote to say that the ranking would mislead anyone who owned an umbrella. A service, he noted, could come first on such a list without being of any use, and ______
+Q Which choice most effectively uses data from the table to complete Silva's argument?
++ Alder had evidently done so, being right on 100 percent of dry days and on none of the rainy ones.
+- Cedar had evidently done so, being right on 85 percent of rainy days but on only 74 percent of all days. || Cedar xếp CUỐI danh sách, và là dịch vụ có ích nhất cho người cần ô.
+- Birch had evidently done so, being right on 78 percent of all days, only slightly fewer than Alder was. || Birch đứng thứ hai và đoán đúng 70% ngày mưa: không phải vô dụng.
+- Alder had evidently done so, being right on 80 percent of all days, more than either Birch or Cedar was. || Chỉ nhắc lại việc đứng đầu; không cho thấy vì sao nó vô dụng.
+K "Done so" = đứng đầu mà vô dụng. Vậy cần dịch vụ đứng đầu (Alder) và số liệu chứng minh vô dụng (0% ngày mưa). Kiểm lại: 80% ngày khô đoán đúng hết = 80% tổng.
+E Alder chỉ cần ngày nào cũng báo "không mưa" là đúng 80%. Nó không báo trúng một ngày mưa nào. Đáp án "80 percent of all days" đúng số nhưng chỉ lặp lại lý do tờ báo khen Alder.
+#COQ X
+T Share of Visitors Who Could Recall a Painting One Day Later (%)
+R Time spent looking|No label|Short label|Long label
+R Under 10 seconds|12|25|13
+R 10 to 30 seconds|31|44|33
+R Over 30 seconds|52|53|71
+P Curators at one museum disagree about the labels beside its paintings. Some want long ones, which explain; others want short ones, which do not compete with the picture. Researcher Aiko Mori tested both, along with paintings that had no label, and found reason to think that the question had been badly put. Whether a long or a short label serves memory better, her results suggest, depends on the visitor: ______
+Q Which choice most effectively uses data from the table to complete the text?
++ those who looked under 10 seconds recalled more with a short label, those who looked over 30 with a long one.
+- those who looked over 30 seconds recalled more than those who looked under 10, whichever label was used. || Đúng, nhưng nói rằng nhìn lâu thì nhớ hơn, không nói nhãn nào tốt cho ai.
+- those who looked 10 to 30 seconds recalled more with a short label than with a long one or with no label. || Đúng với một nhóm; "depends on the visitor" cần ít nhất hai nhóm cho kết quả ngược nhau.
+- those who looked over 30 seconds recalled more with a short label, those who looked under 10 with a long one. || Đảo ngược bảng: trên 30 giây thì nhãn dài 71, nhãn ngắn 53.
+K "Depends on" = hiệu ứng đổi chiều giữa các nhóm. Tìm nhóm ngắn > dài (25 > 13) và nhóm dài > ngắn (71 > 53). Phải có cả hai.
+E Nhìn nhanh: nhãn ngắn 25, nhãn dài 13. Nhìn lâu: nhãn dài 71, nhãn ngắn 53. Chiều đổi, nên câu hỏi "dài hay ngắn" không có một đáp án chung. Đúng ý "badly put".
+#COQ X
+T Ship Arrivals and Cargo at the Port of Vessen
+R Year|Ships|Cargo (thousand tons)|Tons per ship
+R 1870|4,000|800|200
+R 1890|3,000|1,500|500
+R 1910|2,000|2,400|1,200
+P Nineteenth-century residents of Vessen left many accounts of their port's decline. They wrote of empty berths and idle pilots, and one of them counted the masts from his window every New Year's Day. Historian Sofie Laurent believes these witnesses entirely and thinks that they were mistaken. What they saw was real, she explains, but it was not a decline, for ______
+Q Which choice most effectively uses data from the table to complete the text?
++ while the number of ships was halved between 1870 and 1910, the cargo that they carried tripled.
+- while the number of ships fell by a quarter between 1870 and 1890, it fell by a third by 1910. || Đúng số (4.000→3.000→2.000) nhưng chỉ cho thấy suy giảm nhanh hơn: củng cố cái nhìn của người dân.
+- while the cargo that each ship carried rose by 1910 to 1,200 tons, only 2,000 ships arrived that year. || Đúng số, nhưng chưa cho biết TỔNG hàng tăng hay giảm: ít tàu hơn mà mỗi tàu chở nhiều hơn thì tổng vẫn có thể giảm. Thiếu đúng con số quyết định.
+- while each ship carried six times as much cargo by 1910, half as much cargo reached the port. || Hàng hóa tăng từ 800 lên 2.400, không giảm một nửa.
+K Đoạn có hai vế: "what they saw was real" (ít tàu hơn) + "it was not a decline" (hàng nhiều hơn). Đáp án phải có cả hai và trải suốt giai đoạn.
+E Tàu: 4.000 xuống 2.000, còn một nửa: đó là điều người dân đếm được. Hàng: 800 lên 2.400, gấp ba: cảng không suy. Tàu lớn hơn nên cần ít tàu hơn. Muốn bác chữ "decline" phải có tổng lượng hàng, không chỉ hàng trên mỗi tàu.
+#COQ X
+T Effect of a Reading Program on Test Scores
+R Starting level|Pupils|Average gain in program|Average gain outside program
+R Low|30|9|8
+R Middle|30|12|5
+R High|30|4|4
+P A school district must decide which pupils should get the sixty places in a new reading program next year. One board member, noticing that pupils who began at the low level gained 9 points in the program, wants those pupils to be given half of the places. Researcher Ken Ota advises against choosing by that number alone. Pupils make progress whether or not they are in a program, he points out, and the places will do the most good where ______
+Q Which choice most effectively uses data from the table to complete the text?
++ the gain beyond that made outside the program is largest: 7 points for the middle group, 1 for the low.
+- the gain made outside the program is smallest: 4 points for the high group, compared with 8 for the low. || Nhóm cao cũng chỉ tăng 4 khi có chương trình: chương trình không thêm gì cho các em.
+- the gain made in the program is largest: 12 points for the middle group, compared with 9 for the low. || Chọn đúng nhóm nhưng sai lý do: vẫn nhìn vào "that number alone", điều Ota khuyên đừng làm.
+- the gain beyond that made outside the program is smallest: 1 point for the low group, 0 for the high. || Ngược mục tiêu: nơi chương trình giúp ít nhất.
+K Điều Ota muốn đo là HIỆU: trong chương trình trừ ngoài chương trình. Tính cả ba: 1, 7, 0. Rồi loại đáp án vô tình vẫn dùng con số thô.
+E 12 − 5 = 7 cho nhóm giữa; 9 − 8 = 1 cho nhóm thấp; 4 − 4 = 0 cho nhóm cao. Chỗ học có ích nhất ở nhóm giữa vì phần THÊM lớn nhất. Đáp án "12 compared with 9" dẫn tới cùng nhóm nhưng trái lời khuyên trong đoạn.
+#COQ X
+T Nests and Young of a Shorebird on Two Beaches
+R Beach|Nests|Eggs per nest|Eggs hatched (%)|Young surviving to fly, per nest
+R North|120|3.9|80|0.4
+R South|45|3.1|55|1.1
+P For years the North beach has been fenced and praised as the region's nursery for a threatened shorebird. Biologist Pia Norell, whose field assistants counted the nests, has come to think that it may be closer to a trap. Birds crowd there because it looks ideal, and by the measures that are easiest to take, it is. But she asks what becomes of the young after the counting stops, and observes that ______
+Q Which choice most effectively uses data from the table to support Norell's view?
++ a nest on the North beach, despite its greater hatching rate, yields fewer than half as many flying young.
+- a nest on the North beach contains more eggs, on average, and a larger share of those eggs hatch there. || Đây là các số đo dễ thấy khiến nơi này "looks ideal", ngược với ý "a trap".
+- the North beach has more than twice as many nests as the South, and therefore produces more flying young. || 120 × 0,4 = 48; 45 × 1,1 = 49,5: kết luận "therefore" sai, và ý cũng không ủng hộ Norell.
+- a nest on the South beach, despite its lower hatching rate, contains more eggs than a nest on the North. || Tổ ở South có ít trứng hơn (3.1 so với 3.9).
+K "After the counting stops" chỉ tới cột cuối: con non sống tới lúc bay. "Trap" = trông tốt mà kết quả xấu, nên đáp án cần cả vẻ tốt (despite...) và kết quả xấu.
+E 0,4 so với 1,1: chưa bằng một nửa (một nửa của 1,1 là 0,55). Trứng nở nhiều hơn nhưng con non ít sống tới lúc bay. Đó là hình ảnh của cái bẫy.
+#COQ X
+T Commuters' Main Reason for Not Cycling (%)
+R Reason|All who do not cycle|Those living under 5 km from work|Those living over 15 km from work
+R Distance|48|9|81
+R Fear of traffic|27|58|8
+R Weather|15|19|7
+R Other|10|14|4
+P A city with money for one project must choose between covered bicycle parking, which answers complaints about weather, and a protected lane, which answers fear of traffic. An official who read only the first column of a survey argued that neither was worth building, since nearly half of those who do not cycle say that the distance is too great. Planner Ravi Menon replied that no project can move a person's house, and that the city should attend to those whom a project could actually persuade, among whom ______
+Q Which choice most effectively uses data from the table to complete the text?
++ fear of traffic is the most common reason, named by 58 percent of those who live under 5 kilometers away.
+- distance is the most common reason, named by 81 percent of those who live over 15 kilometers away. || Đây đúng là nhóm không dự án nào thuyết phục được.
+- fear of traffic is the second most common reason, named by 27 percent of all those who do not cycle. || Dùng lại cột đầu mà vị quan chức đã đọc; Menon muốn xét riêng nhóm ở gần.
+- weather is named by 19 percent, a larger share than among those who live over 15 kilometers away. || Đúng số nhưng ủng hộ dự án yếu hơn: sợ xe cộ cao gấp ba.
+K "Those whom a project could actually persuade" = người ở gần (khoảng cách không phải lý do). Chọn cột trước, rồi mới tìm số lớn nhất trong cột.
+E Trong nhóm dưới 5 km, sợ xe cộ 58%, thời tiết 19%, khoảng cách chỉ 9%. Con số này trả lời vị quan chức và còn cho biết nên làm làn đường riêng. Đáp án 27% đúng lý do nhưng sai nhóm.
+#COQ X
+T Sales of One Poet's Books in the Ten Years before and after a Prize
+R Title|Copies before|Copies after
+R First Light|2,000|3,000
+R The Ferry|500|4,000
+R Collected Poems|12,000|12,600
+P Publishers say that a major prize "sells an author." Scholar Ines Roth, who studied the sales of one prizewinning poet, thinks that the phrase hides what actually happens. Readers who already knew the poet, she argues, had bought the book they wanted long before; what the prize changed was the standing of work that hardly anyone had noticed. Her claim is best illustrated by the fact that ______
+Q Which choice most effectively uses data from the table to complete the text?
++ sales of The Ferry, the least bought before the prize, grew eightfold, while those of Collected Poems barely rose.
+- sales of First Light, the poet's earliest book, grew by half, while those of Collected Poems rose by 600 copies. || Số đúng, nhưng First Light không phải cuốn ít người biết nhất, và mức tăng không nổi bật bằng The Ferry.
+- Collected Poems remained the poet's best-selling book after the prize, with sales of more than 12,000 copies. || Cho thấy điều không đổi, trong khi lập luận nói về điều giải thưởng đã ĐỔI.
+- each of the three books sold more copies in the ten years after the prize than in the ten years before it. || Chính là ý "a prize sells an author" mà bà cho là che mất điều thật sự xảy ra.
+K Lập luận có hai vế: sách đã nổi thì gần như không đổi; sách bị bỏ quên thì đổi mạnh. Tìm cuốn ít nhất trước giải (500) và cuốn nhiều nhất (12.000).
+E The Ferry: 500 lên 4.000 = gấp tám. Collected Poems: 12.000 lên 12.600 = tăng 5%. Hai con số này là hai vế của lập luận. Đáp án "each of the three" đúng nhưng ủng hộ câu nói mà Roth phê bình.
+#COQ X
+T Mean Time to Solve Two Kinds of Puzzle after a Week (Minutes)
+R Practice during the week|Familiar kind|Unfamiliar kind
+R Same kind every day|6|18
+R Mixed kinds|11|10
+R None|19|19
+P Asked which of two training schedules is better, psychologist Hye-jin Seo answers with another question: better for what? Volunteers who practiced one kind of puzzle every day were delighted with their progress, and those who were given a different kind each day complained that they were getting nowhere. At the end of the week both groups were tested on the kind they knew and on a kind that neither had met. Repetition, Seo concludes, had taught the first group a puzzle and not a skill, for ______
+Q Which choice most effectively uses data from the table to complete the text?
++ they solved the unfamiliar kind in 18 minutes, hardly faster than volunteers who had not practiced at all.
+- they solved the familiar kind in 6 minutes, far faster than volunteers who had practiced mixed kinds. || Đúng số, nhưng chỉ chứng minh vế "had taught... a puzzle", thiếu vế "and not a skill".
+- the volunteers who had practiced mixed kinds solved the unfamiliar kind a minute faster than the familiar one. || Đúng (10 và 11), nhưng nói về nhóm thứ hai, không nói nhóm thứ nhất thiếu kỹ năng.
+- the volunteers who had not practiced at all took the same time, 19 minutes, to solve either kind of puzzle. || Đúng, nhưng chỉ là mốc so sánh; không nói gì về nhóm lặp lại.
+K Kết luận cần chứng minh là "NOT a skill". Kỹ năng phải dùng được với dạng lạ. Vậy nhìn cột Unfamiliar, hàng thứ nhất, và so với người không luyện.
+E Luyện một dạng cả tuần mà gặp dạng lạ vẫn mất 18 phút, trong khi không luyện là 19: gần như không mang được gì sang. Đó là "a puzzle and not a skill". Con số 6 phút gây ấn tượng mạnh nhất trong bảng nên là bẫy lớn nhất.

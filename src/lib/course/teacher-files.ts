@@ -27,7 +27,7 @@ export const TEACHER_FILES: TeacherFile[] = [
     key: "teachers-book-g9",
     course: "g9",
     title: "Grade 10 Entrance English: Teacher's book",
-    about: "Course programme, a lesson plan for every unit with timings, the six mock exams with explanations, assessment forms and all answer keys.",
+    about: "Course programme, a lesson plan for every unit with timings, the 20 mock exams with explanations, assessment forms and all answer keys.",
     file: "aenglish-grade-10-entrance-teachers-book-g9.pdf",
   },
   {

@@ -231,8 +231,8 @@ export const L82: ListeningTest = {
               {
                 n: 13,
                 text: "What happens to most of the fruit?",
-                options: ["It is sold at a farmers' market.", "It is made into juice.", "It is given to a food bank."],
-                answer: "B",
+                options: ["It is made into juice.", "It is sold at a farmers' market.", "It is given to a food bank."],
+                answer: "A",
                 why: "Most of the crop goes to the pressing day in October and is turned into apple juice.",
                 quote: "Most of it is taken to our pressing day in October, when we turn it into apple juice.",
                 para: "\"most of the fruit\" = \"Most of it\"; \"made into juice\" = \"turn it into apple juice\"",
@@ -242,7 +242,7 @@ export const L82: ListeningTest = {
               {
                 n: 14,
                 text: "Visitors are asked not to",
-                options: ["bring dogs into the orchard.", "walk on the grass.", "take fruit that is still growing on the trees."],
+                options: ["bring dogs into the orchard.", "walk on the long grass between the trees.", "take fruit that is still growing on the trees."],
                 answer: "C",
                 why: "The one request is not to pick fruit from the trees, as each apple is needed to check the variety.",
                 quote: "The one thing we do ask is that you don't pick fruit from the trees.",

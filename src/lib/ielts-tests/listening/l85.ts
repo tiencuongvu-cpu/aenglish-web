@@ -210,8 +210,8 @@ export const L85: ListeningTest = {
               {
                 n: 11,
                 text: "What was the main reason for setting up the community fridge?",
-                options: ["to help families with the cost of food", "to reduce the amount of food that shops threw away", "to bring people in the area together"],
-                answer: "B",
+                options: ["to reduce the amount of food that shops threw away", "to help local families with the rising cost of their food", "to bring people in the area together"],
+                answer: "A",
                 why: "The idea came from shopkeepers who disliked throwing away good food, and cutting that waste was the starting point.",
                 quote: "Cutting that waste was the starting point.",
                 para: "\"main reason for setting up\" = \"the starting point\"; \"food that shops threw away\" = \"throwing away perfectly good food\"",

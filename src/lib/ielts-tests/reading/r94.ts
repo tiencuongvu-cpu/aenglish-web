@@ -461,7 +461,7 @@ export const R94: ReadingTest = {
                 options: [
                   "Learning needs mistakes to be cheap, but certification needs everyone judged under similar conditions.",
                   "Universities and employers do not trust grades awarded by teachers.",
-                  "Pupils find feedback on their work less useful than a grade.",
+                  "Pupils and their parents usually find written feedback on school work less useful than a final grade.",
                   "Certification takes up more classroom time than helping pupils learn.",
                 ],
                 answer: "A",
@@ -477,7 +477,7 @@ export const R94: ReadingTest = {
                 options: [
                   "Teachers are able to give more detailed feedback than before.",
                   "Pupils become more concerned with gaining marks than with improving their work.",
-                  "Pupils are allowed to hand in a larger number of drafts.",
+                  "Pupils are allowed to hand in a much larger number of drafts than they need.",
                   "Examiners publish lists of the features that they reward.",
                 ],
                 answer: "B",
@@ -492,7 +492,7 @@ export const R94: ReadingTest = {
                 text: "What point does the writer make about teachers who mark high-stakes work?",
                 options: [
                   "They should be checked by inspectors more often.",
-                  "They usually give higher marks than outside examiners.",
+                  "They usually give their own pupils higher marks than outside examiners do.",
                   "Their role is similar to that of a judge whose decisions can be questioned.",
                   "They find it easier to coach pupils they know well.",
                 ],

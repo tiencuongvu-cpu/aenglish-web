@@ -414,10 +414,10 @@ export const L23: ListeningTest = {
                 "text": "How long does the walk usually take?",
                 "options": [
                   "one hour",
-                  "an hour and a half",
-                  "two hours"
+                  "a little over two hours",
+                  "an hour and a half"
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Robert says the leaflet's hour is only the walking time; with stops and stories it usually takes about an hour and a half.",
                 "quote": "it usually takes about an hour and a half",
                 "para": "\"usually take\" = \"it usually takes\"",
@@ -868,15 +868,15 @@ export const L23: ListeningTest = {
                 "n": 21,
                 "text": "What surprised Hannah most about the case study?",
                 "options": [
-                  "how quickly the chain grew",
                   "that the founder had no business training",
+                  "how quickly the chain grew",
                   "that the first shop was in an ordinary street"
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "Hannah says fast growth is common; what really surprised her was that the founder had no business training and had been a nurse.",
                 "quote": "What really surprised me was that the founder, Ellen Barton, had no business training at all.",
                 "para": "\"surprised Hannah most\" = \"What really surprised me\"",
-                "trap": "Option A is Marcus's idea for the main point, and Hannah answers \"lots of chains grow fast\". The ordinary street is mentioned later, as a question.",
+                "trap": "Option B is Marcus's idea for the main point, and Hannah answers \"lots of chains grow fast\". The ordinary street is mentioned later, as a question.",
                 "tip": "In a discussion, check WHO holds an opinion; the question names one speaker, and the other speaker's view is often a distractor."
               },
               {
@@ -884,14 +884,14 @@ export const L23: ListeningTest = {
                 "text": "According to Marcus, why was the first shop successful?",
                 "options": [
                   "It was close to a hospital.",
-                  "It opened earlier than other cafés.",
-                  "Its prices were lower than a supermarket's."
+                  "Its prices were lower than a supermarket's.",
+                  "It opened earlier than other cafés."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Marcus says the key thing was opening at six, an hour before any other café, so commuters could buy breakfast on the way to work.",
                 "quote": "The key thing was that she opened at six in the morning, an hour before any other café in the area",
                 "para": "\"opened earlier than other cafés\" = \"an hour before any other café in the area\"",
-                "trap": "The hospital (A) is what \"you'd think\", but Marcus rejects it with \"But\". Her prices were higher, not lower (C).",
+                "trap": "The hospital (A) is what \"you'd think\", but Marcus rejects it with \"But\". Her prices were higher, not lower (B).",
                 "tip": "Phrases like \"the key thing\" or \"the main reason\" usually come just before the answer to a \"why\" question."
               },
               {
@@ -929,14 +929,14 @@ export const L23: ListeningTest = {
                 "text": "What do they decide to do for their presentation?",
                 "options": [
                   "compare Barton's with another chain",
-                  "interview a local bakery owner",
-                  "make a timeline of the company's growth"
+                  "make a timeline of the company's growth",
+                  "interview a local bakery owner"
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "With only two weeks, Marcus suggests interviewing someone who runs a local bakery, and Hannah agrees it is more practical.",
                 "quote": "What about interviewing someone who runs a local bakery instead?",
                 "para": "\"interview a local bakery owner\" = \"interviewing someone who runs a local bakery\"",
-                "trap": "Comparing chains (A) is Hannah's idea, but there is not enough time. The timeline (C) is only \"if we have time\", so it is not decided.",
+                "trap": "Comparing chains (A) is Hannah's idea, but there is not enough time. The timeline (B) is only \"if we have time\", so it is not decided.",
                 "tip": "A decision is only final when both speakers accept it; an idea with \"if we have time\" is not yet a decision."
               }
             ]

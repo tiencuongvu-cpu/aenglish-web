@@ -1,0 +1,96 @@
+#FSS X
+P The correspondence between the two mathematicians, which began as a dispute about a single line of a proof and continued, through two wars and several changes of address, for more than forty years, ______ less about mathematics than about the difficulty of admitting to a friend that he has been right all along.
++ reveals
+- reveal || Chủ ngữ là "The correspondence" (số ít), không phải "years", "addresses" hay "mathematicians".
+- revealing || Phân từ không làm động từ chính được: câu sẽ không có vị ngữ.
+- having revealed || Cũng là phân từ; câu thiếu động từ chính.
+K Bỏ mệnh đề which (từ "which began" tới "forty years"). Còn: "The correspondence... ______ less about mathematics". Số ít, cần động từ chia.
+E Chủ ngữ số ít "correspondence" bị tách khỏi động từ bằng một mệnh đề which rất dài, chứa nhiều danh từ số nhiều. Động từ chính phải chia ở ngôi ba số ít: reveals.
+#FSS X
+P Long admired for its simplicity, ______ The apparent ease of the opening page alone, as the drafts now show, was the product of thirty-one revisions, in each of which something that a less patient writer would have been proud of was taken out.
++ the novella in fact cost its author nine years of work.
+- nine years of work in fact went into the novella. || Cụm "Long admired for its simplicity" sẽ bổ nghĩa cho "nine years of work": chín năm không được khen vì giản dị.
+- the author in fact spent nine years of work on the novella. || "Its" và "admired for its simplicity" nói về tác phẩm; ở đây chủ ngữ lại là tác giả.
+- the novella's author in fact gave it nine years of work. || Bẫy khó nhất: từ đứng đầu là "novella's", nhưng chủ ngữ thật là "author".
+K Cụm phân từ đầu câu bám vào CHỦ NGỮ ngay sau dấu phẩy. Sở hữu cách ('s) không phải là chủ ngữ. Hỏi: cái gì được khen vì giản dị? Cuốn truyện.
+E Chỉ có một đáp án lấy "the novella" làm chủ ngữ. Ba đáp án kia đều nói cùng ý nhưng để sai từ đứng ở chỗ cụm mở đầu bám vào.
+#FSS X
+P Neither the curator, who had examined the vase twice, nor the two chemists, whose instruments had cost more than the building, ______ willing to say in writing what each of them had been saying freely in the corridor: that the vase, the pride of the collection since 1922, had been made in about 1921.
++ were
+- was || Với "neither A nor B", động từ hợp với danh từ gần nhất, là "the two chemists" (số nhiều).
+- being || Phân từ không thể làm động từ chính.
+- has been || Số ít, sai với "chemists"; thì cũng lệch với mạch kể quá khứ.
+K "Neither... nor": nhìn danh từ ngay sau "nor", bỏ mệnh đề whose. "Nor the two chemists... were".
+E Quy tắc gần nhất (proximity): danh từ sau "nor" quyết định số của động từ. "The two chemists" số nhiều, nên dùng were.
+#FSS X
+P By the time the last surviving speaker of the language agreed to be recorded, three of the four linguists who had asked her over the years ______, and the fourth, who was eighty, could no longer hear well enough to transcribe what she said. The tapes were sent to a graduate student, who had never met any of them.
++ had died
+- have died || Hiện tại hoàn thành nối với bây giờ; mốc ở đây là một thời điểm trong quá khứ ("By the time... agreed").
+- would die || "Would die" đặt cái chết SAU mốc quá khứ, trong khi "by the time" đòi việc đã xong trước mốc.
+- were dying || Diễn tả đang hấp hối lúc ấy, không khớp với "by the time" và với việc chỉ còn người thứ tư.
+K "By the time + quá khứ đơn" → việc hoàn tất TRƯỚC mốc đó → quá khứ hoàn thành.
+E Ba nhà ngôn ngữ đã mất trước khi bà đồng ý cho ghi âm. Hai việc trong quá khứ, việc xảy ra trước dùng had + V3.
+#FSS X
+P The committee recommended that the painting be cleaned, that its frame be replaced, and that the small figure in the lower corner, which generations of visitors had been told was the artist's dog, ______ no longer described in this way, since it had proved under the microscope to be a stain.
++ be
+- is || Hai mệnh đề trước dùng "be" (thể giả định sau "recommended that"); mệnh đề thứ ba phải song song.
+- was || Cũng phá thể giả định, và biến lời đề nghị thành một sự thật đã xảy ra.
+- being || Phân từ không làm vị ngữ cho mệnh đề "that the small figure...".
+K Động từ đề nghị (recommend, insist, demand, suggest) + that + S + động từ nguyên mẫu. Hai vế trước đã làm mẫu: "be cleaned", "be replaced".
+E Ba mệnh đề that cùng là nội dung của lời đề nghị, nên đều dùng nguyên mẫu: be cleaned, be replaced, be described.
+#FSS X
+P Among the many things that the museum's new director, a former circus manager with no training in art, is said to have changed during his first year ______ the lighting, the opening hours, and, if one believes the older guards, the order of the centuries. Attendance doubled, and the guards were given hats.
++ are
+- is || Chủ ngữ là danh sách đứng SAU động từ: lighting, hours, and order: số nhiều. "Director" hay "year" chỉ nằm trong cụm mở đầu.
+- being || Phân từ: câu sẽ không có động từ chính.
+- to be || Nguyên mẫu không chia nên không thể là động từ chính của câu.
+K Câu đảo ngữ: "Among the many things... ______ A, B, and C". Lật lại: "A, B, and C are among the many things". Cụm "is said to have changed" đã có động từ riêng trong mệnh đề that.
+E Chủ ngữ thật là ba mục nối bằng "and", đứng sau động từ. Số nhiều nên dùng are. Chữ "year" đứng sát chỗ trống là bẫy.
+#FSS X
+P What distinguishes the sculptor's late figures from ______ is not their size, which hardly varies, but their weight: the early ones are solid bronze and take four men to lift, whereas the late ones, hammered from sheets as thin as a coin, have twice been carried off by the wind.
++ those of her youth
+- her youth || So tượng với tuổi trẻ: hai thứ không cùng loại.
+- that of her youth || "That" số ít, trong khi thay cho "figures" số nhiều.
+- when she was young || So tượng với một mệnh đề chỉ thời gian: hai vế không cùng loại.
+K Phép so sánh "distinguishes X from Y": X và Y phải cùng loại. X = figures (số nhiều), vậy Y = those.
+E "Those of her youth" = "the figures of her youth". Đại từ số nhiều thay cho "figures", giữ hai vế so sánh cùng loại.
+#FSS X
+P The explorer's own account of the crossing makes no mention of the guide, without whom, as at least three other members of the party later testified, not one of them ______ the far shore. It does mention the explorer's boots, in some detail, and recommends the maker.
++ would have reached
+- had reached || Nghĩa là không ai tới bờ; nhưng họ đã tới và còn kể lại. Câu cần nghĩa giả định.
+- will have reached || Tương lai hoàn thành không khớp với chuyện đã qua.
+- reaches || Hiện tại đơn không khớp với lời khai về quá khứ.
+K "Without whom" = "nếu không có người ấy": điều kiện không có thật trong quá khứ. Điều kiện ngầm này đòi would have + V3.
+E Thật ra họ có người dẫn đường và đã tới nơi. Câu nói điều sẽ không xảy ra nếu thiếu người đó: "not one of them would have reached the far shore".
+#FSS X
+P Having been told all her life that the scar on her chin came from a fall, ______ It was only when her brother, at his retirement party, proposed a toast to "the worst shot in the family" that she began, glass in hand, to put certain facts together.
++ Helen had never thought to ask who had been throwing what.
+- it had never occurred to Helen to ask who had been throwing what. || "It" giả không phải người "having been told": cụm phân từ treo.
+- the question of who had been throwing what had never occurred to Helen. || Chủ ngữ là "the question": câu hỏi không được ai kể cho nghe điều gì.
+- who had been throwing what was a thing Helen had never thought to ask. || Chủ ngữ là mệnh đề "who had been throwing what": cũng không phải người được kể.
+K "Having been told" cần chủ ngữ là người được kể. Nhìn đúng một từ: từ đứng ngay sau phẩy. Ba đáp án kia nghe trôi chảy vì nghĩa đều hiểu được.
+E Helen là người được kể suốt đời, nên "Helen" phải là chủ ngữ của mệnh đề chính. Cách nói "it had never occurred to her" rất tự nhiên nhưng để cụm phân từ bám nhầm vào "it".
+#FSS X
+P The number of letters that the two poets exchanged is thought to have exceeded a thousand, but a number of them, including, by all accounts, the best, ______ burned by the younger poet's landlady, who had been asked to keep the room warm and who kept it, that winter, very warm indeed.
++ were
+- was || "A number of them" = nhiều lá thư: số nhiều. Chỉ "the number of" mới số ít.
+- has been || Số ít, và hiện tại hoàn thành không hợp với sự việc gắn với "that winter".
+- being || Phân từ không làm động từ chính.
+K Cùng câu có cả hai: "The number of letters... is" (số ít) và "a number of them... ______" (số nhiều). Người ra đề đặt cái thứ nhất để dụ bạn làm theo.
+E "A number of" nghĩa là "một số, nhiều", động từ theo danh từ số nhiều "them": were burned.
+#FSS X
+P The theory holds that a language's grammar grows simpler as the number of adults learning it increases, since adults, unlike children, seldom master irregular forms and ______ them to one another, generation after generation, until only the commonest survive. Whether this is a loss depends on whether one has had to learn Icelandic.
++ fail to pass
+- failing to pass || Phải song song với "master": động từ chia ở hiện tại, không phải phân từ.
+- failed to pass || Quá khứ đơn phá mạch hiện tại của cả lý thuyết ("holds", "grows", "master").
+- to fail to pass || Nguyên mẫu không song song với "master" và không có động từ nào đòi nó.
+K "Adults seldom master... and ______ them": hai động từ chung chủ ngữ "adults". Bỏ cụm "unlike children". Dạng thứ hai theo dạng thứ nhất.
+E Vị ngữ kép: adults "seldom master... and fail to pass". Cùng thì hiện tại, cùng số nhiều.
+#FSS X
+P Each of the seven bells, cast in a foundry that no longer exists by brothers who are said to have quarreled over every one, ______ inscribed with a line of verse, and the lines, read in the order in which the bells are rung, make up a poem in which one brother apologizes to the other. Nobody noticed this until 1958.
++ is
+- are || Chủ ngữ là "Each", số ít; "bells" và "brothers" chỉ là danh từ xen giữa.
+- being || Phân từ: mệnh đề đầu sẽ thiếu động từ chính, và "and the lines... make up" không có gì để nối.
+- were || Số nhiều, sai với "Each".
+K "Each of the + danh từ số nhiều" luôn số ít. Cụm "cast in a foundry... every one" là phần chen, bỏ đi: "Each of the seven bells is inscribed".
+E "Each" là chủ ngữ số ít. Thì hiện tại hợp với "are rung" và "make up" phía sau.

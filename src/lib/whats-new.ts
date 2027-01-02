@@ -10,6 +10,7 @@ const ALL = [...CORE, "G9", ...IELTS];
 export type WhatsNew = { date: string; levels: string[]; text: string };
 
 export const WHATS_NEW: WhatsNew[] = [
+  { date: "2027-01-02", levels: ["G9"], text: "14 new mock exams: there are now 20 full papers in the 2026 Hà Nội format, and every answer has a clear explanation. Mocks 17 to 20 are a little harder than the real paper." },
   { date: "2026-12-25", levels: ["G9"], text: "The 12 units now follow the topics and grammar of Tiếng Anh 9 (Global Success), and the starter, reviews, test and six mock exams follow the 2026 Hà Nội paper part by part, with new recordings and books." },
   { date: "2026-12-24", levels: ALL, text: "Course recordings now play only for the students and teachers of a class on this course." },
   { date: "2026-12-24", levels: CORE, text: "Every unit now practises the Cambridge exam task types for its level, with exam labels in the unit tables." },

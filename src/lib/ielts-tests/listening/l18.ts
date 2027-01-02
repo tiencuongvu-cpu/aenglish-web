@@ -449,16 +449,6 @@ export const L18: ListeningTest = {
             "items": [
               {
                 "n": 15,
-                "text": "the best place to see wading birds",
-                "answer": "D",
-                "why": "The second hide looks over the shallow pools, and that is where you are most likely to see wading birds.",
-                "quote": "That's where you're most likely to see wading birds",
-                "para": "\"the best place to see wading birds\" = \"That's where you're most likely to see wading birds\"",
-                "trap": "The first hide (B) is also a place for watching birds, but it shows ducks and herons on the lake, not wading birds.",
-                "tip": "With two similar places (first hide, second hide), note the order they come in and what each one offers."
-              },
-              {
-                "n": 16,
                 "text": "where visitors can see ducks and herons on the lake",
                 "answer": "B",
                 "why": "From the first hide, visitors can usually see ducks and herons on the main lake.",
@@ -468,7 +458,7 @@ export const L18: ListeningTest = {
                 "tip": "Don't use your own knowledge of birds or places; match only what the guide says about each spot."
               },
               {
-                "n": 17,
+                "n": 16,
                 "text": "where butterflies can be seen on sunny days",
                 "answer": "C",
                 "why": "In the wildflower meadow you should see butterflies on a sunny day, even though it is best in June and July.",
@@ -476,6 +466,16 @@ export const L18: ListeningTest = {
                 "para": "\"where butterflies can be seen on sunny days\" = \"you should see butterflies on a sunny day\"",
                 "trap": "The second hide is \"at the far end of the meadow\", so D is mentioned straight after. The butterflies belong to the meadow itself.",
                 "tip": "Location phrases like \"at the far end of\" introduce a new place, so keep the two places separate in your notes."
+              },
+              {
+                "n": 17,
+                "text": "the best place to see wading birds",
+                "answer": "D",
+                "why": "The second hide looks over the shallow pools, and that is where you are most likely to see wading birds.",
+                "quote": "That's where you're most likely to see wading birds",
+                "para": "\"the best place to see wading birds\" = \"That's where you're most likely to see wading birds\"",
+                "trap": "The first hide (B) is also a place for watching birds, but it shows ducks and herons on the lake, not wading birds.",
+                "tip": "With two similar places (first hide, second hide), note the order they come in and what each one offers."
               },
               {
                 "n": 18,

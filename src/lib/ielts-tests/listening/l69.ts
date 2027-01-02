@@ -203,8 +203,8 @@ export const L69: ListeningTest = {
               {
                 n: 11,
                 text: "For nearly two hundred years, the site of the park was",
-                options: ["the gardens of a large house.", "a quarry.", "land for grazing sheep."],
-                answer: "B",
+                options: ["the gardens of a large house.", "land for grazing sheep.", "a quarry."],
+                answer: "C",
                 why: "The guide says the site was a limestone quarry, where stone was cut for nearly two hundred years.",
                 quote: "This site was a limestone quarry.",
                 para: "\"for nearly two hundred years\" = \"Stone was cut here for nearly two hundred years\"",
@@ -214,8 +214,8 @@ export const L69: ListeningTest = {
               {
                 n: 12,
                 text: "What does the guide say about touching the sculptures?",
-                options: ["It is not allowed anywhere in the park.", "It is allowed for sculptures with a special label.", "It is only allowed on a guided tour."],
-                answer: "B",
+                options: ["It is allowed for sculptures with a special label.", "It is not allowed anywhere in the park.", "It is only allowed on a guided tour."],
+                answer: "A",
                 why: "Visitors may touch any sculpture whose label shows a small green hand.",
                 quote: "If a sculpture's label has a small green hand printed on it, you're welcome to touch it",
                 para: "\"a special label\" = \"a small green hand printed on it\"",
@@ -225,7 +225,7 @@ export const L69: ListeningTest = {
               {
                 n: 13,
                 text: "Why is the Lookout closed today?",
-                options: ["The wind is too strong.", "It has been damaged.", "It is being checked for safety."],
+                options: ["The wind is too strong today.", "It has been damaged.", "It is being checked for safety."],
                 answer: "C",
                 why: "The tower is closed for its yearly safety inspection, with engineers checking every bolt.",
                 quote: "It's simply having its yearly safety inspection",
@@ -435,8 +435,8 @@ export const L69: ListeningTest = {
               {
                 n: 24,
                 text: "How did the students make sure the drinks started at the same temperature?",
-                options: ["by keeping them all on the same shelf of a fridge", "by measuring each one before it was wrapped", "by standing them in a bowl of iced water"],
-                answer: "B",
+                options: ["by keeping them all on the same shelf of a fridge", "by standing them in a bowl of iced water", "by measuring each one before it was wrapped"],
+                answer: "C",
                 why: "They measured each can with its probe before wrapping it and started when all were at four degrees.",
                 quote: "we measured each can with its probe before we wrapped it",
                 para: "\"measuring each one before it was wrapped\" = \"measured each can ... before we wrapped it\"",

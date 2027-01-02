@@ -656,11 +656,11 @@ export const R41: ReadingTest = {
                 "text": "What is the writer's main purpose in the first paragraph?",
                 "options": [
                   "to explain how Dolly the sheep was produced",
-                  "to show the problems of an early attempt at de-extinction",
+                  "to describe how and why the Pyrenean ibex became extinct",
                   "to argue that cloning should be banned",
-                  "to describe how the Pyrenean ibex became extinct"
+                  "to show the problems of an early attempt at de-extinction"
                 ],
-                "answer": "B",
+                "answer": "D",
                 "why": "The paragraph describes the first de-extinction attempt and its failure, ending with the bucardo going extinct twice.",
                 "quote": "The bucardo had become, briefly, the first animal to go extinct twice.",
                 "para": "\"problems of an early attempt\" = only one birth, the newborn \"died within minutes\"",
@@ -672,7 +672,7 @@ export const R41: ReadingTest = {
                 "text": "In the second paragraph, the aurochs is given as an example of",
                 "options": [
                   "an animal brought back by cloning.",
-                  "an animal recreated through genetic engineering.",
+                  "an animal recreated in a laboratory through the use of genetic engineering.",
                   "an extinct animal whose appearance is being recreated by selective breeding.",
                   "the closest living relative of an extinct species."
                 ],

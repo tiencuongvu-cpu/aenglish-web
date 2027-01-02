@@ -49,7 +49,7 @@ export const R30: ReadingTest = {
                 "text": "What does the writer say about the dishwasher in the first paragraph?",
                 "options": [
                   "People often have the wrong idea about who invented it.",
-                  "It was first developed in a company laboratory.",
+                  "It was first developed in the laboratory of a large company.",
                   "Its history has been studied in great detail.",
                   "It was invented in the twentieth century."
                 ],
@@ -65,15 +65,15 @@ export const R30: ReadingTest = {
                 "text": "What first made Cochrane think about a machine for washing dishes?",
                 "options": [
                   "her father's work as an engineer",
-                  "damage to her valuable plates and cups",
+                  "the need to earn money",
                   "a shortage of servants in her town",
-                  "the need to earn money"
+                  "damage to her valuable plates and cups"
                 ],
-                "answer": "B",
+                "answer": "D",
                 "why": "She was frustrated by the number of valuable plates and cups chipped by servants.",
                 "quote": "frustrated by the number of valuable plates and cups that were chipped",
                 "para": "\"damage to her valuable plates and cups\" = \"valuable plates and cups that were chipped\"",
-                "trap": "Earning money (D) became important only after her husband died, which came later.",
+                "trap": "Earning money (B) became important only after her husband died, which came later.",
                 "tip": "When a question asks what happened \"first\", check the order of events in the passage."
               },
               {
@@ -113,7 +113,7 @@ export const R30: ReadingTest = {
                 "text": "How did her husband's death affect Cochrane's work on the machine?",
                 "options": [
                   "It made her give up the project for several years.",
-                  "It meant she had to find a mechanic to help her.",
+                  "It meant she had to find a mechanic who could help her finish it.",
                   "It turned the machine into a possible way of earning money.",
                   "It allowed her to spend his money on the project."
                 ],
@@ -129,11 +129,11 @@ export const R30: ReadingTest = {
                 "text": "What is the writer's main point in the final paragraph?",
                 "options": [
                   "Cochrane's story is mostly a myth.",
-                  "An invention needs the right conditions to succeed.",
+                  "Inventors should work alone rather than in teams.",
                   "Cochrane's machine was better than modern dishwashers.",
-                  "Inventors should work alone rather than in teams."
+                  "An invention needs the right conditions to succeed."
                 ],
-                "answer": "B",
+                "answer": "D",
                 "why": "A good idea needs the surrounding technology and people's habits to be ready.",
                 "quote": "it must arrive when the surrounding technology, and the habits of the people who might use it, are ready to receive it",
                 "para": "\"the right conditions\" = \"the surrounding technology, and the habits ... are ready\"",
@@ -398,12 +398,12 @@ export const R30: ReadingTest = {
                 "n": 21,
                 "text": "The study published at the end of the 1990s found that meerkats on guard",
                 "options": [
-                  "were usually the youngest in the group.",
                   "had often eaten well before guarding.",
+                  "were usually the youngest in the group.",
                   "were killed more often than the others.",
                   "stood far away from their burrows."
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "The study found meerkats took up guard duty when they had already eaten well.",
                 "quote": "meerkats tended to take up guard duty when they had already eaten well",
                 "para": "\"had often eaten well before guarding\" = \"when they had already eaten well\"",
@@ -464,7 +464,7 @@ export const R30: ReadingTest = {
                 "options": [
                   "The calls frightened the foragers.",
                   "Meerkats could recognise individual voices.",
-                  "The recordings had no effect without a real guard.",
+                  "The recordings had no effect at all without a real guard nearby.",
                   "The calls alone were enough to change the foragers' behaviour."
                 ],
                 "answer": "D",
@@ -478,7 +478,7 @@ export const R30: ReadingTest = {
                 "n": 26,
                 "text": "Why are some researchers cautious about comparing meerkat calls with human language?",
                 "options": [
-                  "Meerkats use too few different calls.",
+                  "Meerkats use too few different calls to be worth studying.",
                   "Meerkats cannot link sounds to objects.",
                   "Meerkats do not combine calls to make new messages.",
                   "The research has only been done in zoos."
@@ -548,11 +548,11 @@ export const R30: ReadingTest = {
                 "text": "In the experiments, children who were praised for being clever were more likely to",
                 "options": [
                   "choose the harder set of puzzles.",
-                  "ask for more praise.",
-                  "choose a task they knew they could do well.",
-                  "finish the puzzles more quickly."
+                  "ask the researchers for more praise afterwards.",
+                  "finish the puzzles more quickly.",
+                  "choose a task they knew they could do well."
                 ],
-                "answer": "C",
+                "answer": "D",
                 "why": "Most children praised for intelligence chose the easier set on which they were sure to do well.",
                 "quote": "an easier set on which they were sure to do well",
                 "para": "\"a task they knew they could do well\" = \"an easier set on which they were sure to do well\"",
@@ -565,7 +565,7 @@ export const R30: ReadingTest = {
                 "options": [
                   "They solved the difficult problems faster.",
                   "They gave a false picture of how well they had done.",
-                  "They asked for help more often.",
+                  "They asked for help more often than the other children did.",
                   "They enjoyed the difficult problems more."
                 ],
                 "answer": "B",
@@ -596,11 +596,11 @@ export const R30: ReadingTest = {
                 "text": "What does the writer say about large studies of growth mindset programmes?",
                 "options": [
                   "They proved the original experiments were wrong.",
-                  "They showed no effect on any pupils.",
-                  "They found small effects overall, with some pupils gaining more.",
-                  "They were carried out only in the United States."
+                  "They showed that the programmes had no effect on any of the pupils.",
+                  "They were carried out only in the United States.",
+                  "They found small effects overall, with some pupils gaining more."
                 ],
-                "answer": "C",
+                "answer": "D",
                 "why": "The average effect was very small, but some groups, especially lower-achieving pupils, appeared to benefit more.",
                 "quote": "the average effect on pupils' achievement was very small, although some groups",
                 "para": "\"small effects overall\" = \"the average effect ... was very small\"; \"some pupils gaining more\" = \"some groups ... appeared to benefit more\"",

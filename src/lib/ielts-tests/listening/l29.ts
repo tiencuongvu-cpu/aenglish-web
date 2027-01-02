@@ -369,11 +369,11 @@ export const L29: ListeningTest = {
                 "n": 11,
                 "text": "Today's event is mainly for",
                 "options": [
-                  "experienced runners.",
                   "families and beginners.",
+                  "experienced runners.",
                   "school teams."
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "Greg says today's event is designed for families and beginners.",
                 "quote": "Today's event is designed for families and beginners",
                 "para": "\"mainly for\" = \"designed for\"",
@@ -384,7 +384,7 @@ export const L29: ListeningTest = {
                 "n": 12,
                 "text": "Where should people collect their maps?",
                 "options": [
-                  "in the car park",
+                  "in the main car park",
                   "in the café",
                   "in a tent by the lake"
                 ],
@@ -430,10 +430,10 @@ export const L29: ListeningTest = {
                 "text": "How does the timing system work?",
                 "options": [
                   "Each person has a chip.",
-                  "Each team has a chip.",
-                  "People use an app on their phone."
+                  "People use an app on their phone.",
+                  "Each team has a chip."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Families kept losing chips, so now there is one chip for each team.",
                 "quote": "so now there's one chip for each team",
                 "para": "\"Each team has a chip\" = \"one chip for each team\"",

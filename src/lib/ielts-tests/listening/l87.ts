@@ -242,8 +242,8 @@ export const L87: ListeningTest = {
               {
                 n: 14,
                 text: "What does the manager say about the lights?",
-                options: ["They are solar-powered.", "They turn off at a fixed time.", "They stay on later in summer."],
-                answer: "B",
+                options: ["They turn off at a fixed time.", "They are solar-powered.", "They stay on later in summer."],
+                answer: "A",
                 why: "The lights switch off automatically at nine every evening, so the park closes at the same time all year.",
                 quote: "they switch off automatically at nine o'clock every evening",
                 para: "\"turn off at a fixed time\" = \"switch off automatically at nine o'clock every evening\"",
@@ -432,8 +432,8 @@ export const L87: ListeningTest = {
               {
                 n: 23,
                 text: "The students decide that the nap should last",
-                options: ["ten minutes.", "twenty minutes.", "thirty minutes."],
-                answer: "B",
+                options: ["twenty minutes.", "ten minutes.", "thirty minutes."],
+                answer: "A",
                 why: "Thirty minutes risks grogginess and ten is too short to fall asleep, so they choose twenty.",
                 quote: "Twenty it is.",
                 para: "\"decide\" = \"Twenty it is\"; \"a good balance\"",

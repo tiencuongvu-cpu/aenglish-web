@@ -156,7 +156,7 @@ export const R14: ReadingTest = {
               {
                 n: 28,
                 text: "What does the writer say a photograph of a sculpture cannot show?",
-                options: ["its colour", "its age", "how big it is compared with the viewer", "who made it"],
+                options: ["its colour", "its age and the material used to make it", "how big it is compared with the viewer", "who made it"],
                 answer: "C",
                 why: "A photograph cannot show a sculpture's size in relation to your own body, its texture or how it changes as you move.",
                 quote: "cannot show its size in relation to your own body",
@@ -167,8 +167,8 @@ export const R14: ReadingTest = {
               {
                 n: 29,
                 text: "What evidence does the writer give that people still want to visit museums?",
-                options: ["Online visitor numbers fell after 2020.", "Visitor numbers recovered within two years of reopening.", "Museums opened new galleries.", "Ticket prices were reduced."],
-                answer: "B",
+                options: ["Online visitor numbers fell after 2020.", "Ticket prices were reduced.", "Museums opened new galleries to attract younger people.", "Visitor numbers recovered within two years of reopening."],
+                answer: "D",
                 why: "To show people still want real visits, the writer says visitor numbers returned to previous levels within two years.",
                 quote: "visitor numbers in many museums returned to their previous levels within two years of reopening",
                 para: "\"Visitor numbers recovered within two years of reopening\" = \"visitor numbers ... returned to their previous levels within two years of reopening\"",
@@ -178,7 +178,7 @@ export const R14: ReadingTest = {
               {
                 n: 30,
                 text: "Which museums does the writer think do digital work well?",
-                options: ["those that upload the largest number of images", "those that write catalogue entries for specialists", "those that create online exhibitions and learning materials", "those that charge for access to their websites"],
+                options: ["those that upload the largest possible number of images", "those that write catalogue entries for specialists", "those that create online exhibitions and learning materials", "those that charge for access to their websites"],
                 answer: "C",
                 why: "The writer praises museums that build online exhibitions and learning materials around their images instead of just uploading them.",
                 quote: "build online exhibitions and learning materials around their images",

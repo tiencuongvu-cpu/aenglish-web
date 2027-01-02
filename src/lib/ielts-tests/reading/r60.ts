@@ -503,11 +503,11 @@ export const R60: ReadingTest = {
                 "text": "What does the writer say about the 1990s study involving Mozart?",
                 "options": [
                   "It found a large improvement in general intelligence.",
-                  "It found a small, short-lived improvement in one type of task.",
+                  "It was paid for by companies that made products for babies.",
                   "Its results were confirmed by many later studies.",
-                  "It was paid for by companies that made products for babies."
+                  "It found a small, short-lived improvement in one type of task."
                 ],
-                "answer": "B",
+                "answer": "D",
                 "why": "Students did slightly better on a spatial reasoning task, and the effect disappeared within a quarter of an hour.",
                 "quote": "performed slightly better on a spatial reasoning task",
                 "para": "\"small\" = \"slightly better\"; \"short-lived\" = \"disappeared within a quarter of an hour\"; \"one type of task\" = \"a spatial reasoning task\"",

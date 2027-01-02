@@ -456,10 +456,10 @@ export const L47: ListeningTest = {
                 "text": "The daily release of new butterflies now takes place",
                 "options": [
                   "at opening time.",
-                  "at midday.",
-                  "at three o'clock."
+                  "at three o'clock.",
+                  "at midday."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "The release was moved from three o'clock and now takes place at twelve noon.",
                 "quote": "It now takes place at twelve noon",
                 "para": "\"midday\" = \"twelve noon\"; \"now\" is the same in the recording",

@@ -382,7 +382,7 @@ export const L22: ListeningTest = {
                 "options": [
                   "A school asked for one.",
                   "Neighbours noticed how many broken things they had.",
-                  "The council offered funding."
+                  "The council offered some funding for one."
                 ],
                 "answer": "B",
                 "why": "The café started after a group of neighbours realised how many broken lamps, toasters and bicycles they had.",
@@ -410,7 +410,7 @@ export const L22: ListeningTest = {
                 "n": 13,
                 "text": "Why can the café not repair phones or laptops?",
                 "options": [
-                  "They are too dangerous.",
+                  "They are too dangerous to open.",
                   "It lacks the special tools and parts.",
                   "Shops would complain."
                 ],
@@ -426,14 +426,14 @@ export const L22: ListeningTest = {
                 "text": "What does Dana think is the most valuable part of the café?",
                 "options": [
                   "saving money",
-                  "learning to repair things yourself",
-                  "meeting neighbours"
+                  "meeting other people who live nearby",
+                  "learning to repair things yourself"
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Dana says the most valuable part is that visitors learn how to do the repair themselves next time.",
                 "quote": "so that you learn how to do the repair yourself next time. We think that's the most valuable part of the whole thing.",
                 "para": "\"learning to repair things yourself\" = \"you learn how to do the repair yourself\"",
-                "trap": "Repairs are free, which suggests \"saving money\" (option A), and neighbours are mentioned earlier (option C), but Dana links \"most valuable\" only to learning.",
+                "trap": "Repairs are free, which suggests \"saving money\" (option A), and neighbours are mentioned earlier (option B), but Dana links \"most valuable\" only to learning.",
                 "tip": "\"That\" in \"that's the most valuable part\" points back to the sentence before; the answer is there."
               }
             ]
@@ -686,7 +686,7 @@ export const L22: ListeningTest = {
                 "text": "Why might the visit need a second date?",
                 "options": [
                   "The turbines might be stopped in strong wind.",
-                  "The staff might be busy.",
+                  "The staff might be busy with another group.",
                   "The road might be closed."
                 ],
                 "answer": "A",
@@ -701,14 +701,14 @@ export const L22: ListeningTest = {
                 "text": "Why does Nadia want to focus on local opinion?",
                 "options": [
                   "It is the most important issue.",
-                  "It is not easily available online.",
-                  "Their tutor suggested it."
+                  "Their tutor suggested it.",
+                  "It is not easily available online."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Nadia says the technical side is easy to find online, but local opinion is not.",
                 "quote": "The technical side is easy to find online, but local opinion isn't.",
                 "para": "\"It is not easily available online\" = \"easy to find online, but local opinion isn't\"",
-                "trap": "The tutor (option C) is mentioned later, by Sam, and about original data, not as Nadia's reason. Nadia never says local opinion is the most important issue.",
+                "trap": "The tutor (option B) is mentioned later, by Sam, and about original data, not as Nadia's reason. Nadia never says local opinion is the most important issue.",
                 "tip": "Check who gives the reason: a question about Nadia needs Nadia's words, not the partner's reply."
               },
               {
@@ -745,11 +745,11 @@ export const L22: ListeningTest = {
                 "n": 25,
                 "text": "Why does Nadia mention the village café?",
                 "options": [
-                  "It is a good place for interviews.",
-                  "It has more customers since the visitor centre opened.",
-                  "Its owner opposes the wind farm."
+                  "It is a good quiet place for their interviews.",
+                  "Its owner opposes the wind farm.",
+                  "It has more customers since the visitor centre opened."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Nadia mentions the café to show that residents are not the only people affected: it gets more customers since the visitor centre opened.",
                 "quote": "The village café says it gets more customers since the visitor centre opened.",
                 "para": "\"It has more customers\" = \"it gets more customers\"",

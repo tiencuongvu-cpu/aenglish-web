@@ -420,7 +420,7 @@ export const L08: ListeningTest = {
                 "text": "Why will new volunteers not handle animals at first?",
                 "options": [
                   "Contact with people upsets wild animals.",
-                  "The animals may bite.",
+                  "The animals may bite new people.",
                   "Insurance does not allow it."
                 ],
                 "answer": "A",
@@ -742,7 +742,7 @@ export const L08: ListeningTest = {
                 "options": [
                   "in the deepest layer of sand.",
                   "in a layer that forms on top over time.",
-                  "when the water flows slowly."
+                  "when the water flows slowly at night."
                 ],
                 "answer": "B",
                 "why": "The tutor says much cleaning happens in a thin biological layer that forms on the surface after weeks.",
@@ -757,7 +757,7 @@ export const L08: ListeningTest = {
                 "options": [
                   "test the filter for a longer period.",
                   "use finer sand.",
-                  "build a third prototype."
+                  "build a third and larger prototype."
                 ],
                 "answer": "A",
                 "why": "The tutor suggests running the second prototype for at least three weeks before drawing conclusions.",

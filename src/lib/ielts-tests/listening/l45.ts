@@ -426,11 +426,11 @@ export const L45: ListeningTest = {
                 "n": 14,
                 "text": "What should volunteers do if they find a dangerous object?",
                 "options": [
-                  "take it to the first-aid tent",
-                  "mark its position and tell a team leader",
-                  "put it in a separate bucket"
+                  "take it straight to the first-aid tent",
+                  "put it in a separate bucket",
+                  "mark its position and tell a team leader"
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Volunteers push a red flag into the sand next to the object and tell their team leader.",
                 "quote": "Push one into the sand next to the object, and then let your team leader know",
                 "para": "\"mark its position\" = \"Push one [a flag] into the sand next to the object\"; \"tell\" = \"let ... know\"",
@@ -831,10 +831,10 @@ export const L45: ListeningTest = {
                 "text": "How does Zoe feel about her mark?",
                 "options": [
                   "disappointed that it is lower than she hoped",
-                  "surprised that it is higher than her last mark",
-                  "pleased that it is the best in the group"
+                  "pleased that it is the best in the group",
+                  "surprised that it is higher than her last mark"
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "Her last essay got 58, so she expected about the same; 64 was better than she thought.",
                 "quote": "My last essay got fifty-eight, so to be honest, I was expecting about the same again.",
                 "para": "\"surprised\" = \"I was expecting about the same\" (but got more)",

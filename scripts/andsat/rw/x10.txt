@@ -65,7 +65,7 @@ K So với "not A but rather B" (B là cụm từ, dùng phẩy). Ở đây sau 
 #BOU X
 P To those who asked how a woman who had been deaf since childhood could compose for an orchestra of ninety, she had an answer ______ in its patience, given how often she was made to repeat it: "I hear everything. It is only the outside that is quiet."
 + remarkable
-- , remarkable || Phẩy lẻ, và cụm tính từ ở đây gắn chặt với answer.
+- remarkable; || Chấm phẩy cần câu đầy đủ ở cả hai bên; "in its patience..." không phải là câu.
 - : remarkable || Hai chấm thứ hai trong câu, và chưa tới lời đáp.
 - ; remarkable || Chấm phẩy cần câu đầy đủ ở bên phải.
 E "an answer remarkable in its patience" là cụm danh từ có tính từ đứng sau, liền khối.

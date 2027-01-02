@@ -43,7 +43,7 @@ E Câu trước đã nêu hai ưu điểm của tre (mọc nhanh, ít nước); 
 #TRA E
 P The old map showed a bridge across the river. ______ when the travelers arrived, they found only a rope and a small boat. The bridge, a farmer told them, had been washed away long before he was born.
 + However,
-- In fact, || Không xác nhận hay nhấn mạnh thêm việc bản đồ có cầu.
+- Similarly, || Báo hiệu hai điều giống nhau, trong khi cái họ thấy khác hẳn tấm bản đồ.
 - Accordingly, || Việc chỉ thấy dây thừng và thuyền không phải hệ quả của tấm bản đồ.
 - In particular, || Không phải chi tiết của câu trước.
 E Bản đồ vẽ một cây cầu, nhưng tới nơi chỉ có dây thừng và chiếc thuyền. Thực tế trái với bản đồ: However.
@@ -268,7 +268,7 @@ E Cùng một phim, hai đánh giá: suy ra cái thay đổi là quan niệm. Ev
 #TRA H
 P Granite looks permanent, but water, given time, can turn it to sand. Marble is weaker still. ______ the oldest carved inscriptions that we can read were cut in neither: they were pressed into clay. Clay is soft, cheap, and easily broken, and no king would have chosen it for a monument. But it has one advantage over stone. When a city burns, its marble crumbles, and its clay is baked hard.
 + Curiously,
-- Therefore, || Đá yếu không dẫn tới kết luận đất sét bền.
+- For example, || Chữ viết trên đất sét không phải là ví dụ về đá bị mòn; câu này còn nói rõ chúng được khắc trên thứ không phải đá.
 - In the same vein, || Không cùng mạch: đây là chuyện bất ngờ.
 - In brief, || Chi tiết về đất sét là điều mới và bất ngờ, không tóm tắt phần nói về đá.
 E Đá cứng còn mòn, mà thứ còn đọc được lại viết trên đất sét mềm: điều lạ.

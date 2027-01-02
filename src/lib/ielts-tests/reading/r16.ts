@@ -180,8 +180,8 @@ export const R16: ReadingTest = {
               {
                 n: 29,
                 text: "According to supporters, why can people do the same work in four days?",
-                options: ["They work longer hours each day.", "They spend less time on unproductive activities.", "They are paid more.", "They use new computer software."],
-                answer: "B",
+                options: ["They work longer hours each day.", "They use new computer software to save some time.", "They are paid more.", "They spend less time on unproductive activities."],
+                answer: "D",
                 why: "Supporters say people with only four days cut out unnecessary tasks such as long meetings and constant emails.",
                 quote: "they tend to cut out unnecessary tasks and concentrate on what matters",
                 para: "\"spend less time on unproductive activities\" = \"cut out unnecessary tasks\"; \"unproductive\" = \"not productive\"",

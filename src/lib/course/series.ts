@@ -26,7 +26,7 @@ export type SeriesInfo = {
   priceName: string;
   /** Follows the name in bold: "trains you for the exam in three steps…" */
   lead: string;
-  /** For the news ticker when this is the newest series: "with 6 full mock exams" */
+  /** For the news ticker when this is the newest series: "with 20 full mock exams" */
   news?: string;
   /** Exam practice it gives, for "What you can count on" on the About page. */
   exam: string;
@@ -48,7 +48,7 @@ export type SeriesInfo = {
     /** Under the big name on its card: "Hà Nội entrance exam" */
     cover: string;
     aim: string;
-    /** After weeks and classes on the card: "6 full mock exams" */
+    /** After weeks and classes on the card: "20 full mock exams" */
     extra: string;
     /** The exam in a few words: "40 questions · 60 minutes" */
     facts: string;
@@ -108,7 +108,7 @@ export const SERIES = [
     detail: "Grade 10 Entrance English for Grade 9 students who sit the Hà Nội entrance exam",
     priceName: "Grade 10 Entrance English",
     lead: "prepares Grade 9 students for the Hà Nội Grade 10 entrance exam.",
-    news: "with 6 full mock exams",
+    news: "with 20 full mock exams",
     exam: "the Hà Nội Grade 10 entrance exam",
     books: "the Grade 10 Entrance English book",
     booksVi: "sách luyện thi vào lớp 10 (Grade 10 Entrance English)",
@@ -121,13 +121,13 @@ export const SERIES = [
     page: {
       cover: "Hà Nội entrance exam",
       aim: "Aim: 9 points or more",
-      extra: "6 full mock exams",
+      extra: "20 full mock exams",
       facts: "40 questions · 60 minutes",
       about:
-        "16 weeks for Grade 9 students: a Starter week on how the paper works, 12 units on the Grade 6–9 topics, each ending with exam practice in the exact question types of the Hà Nội paper, two review weeks and a test week. Six full mock exams of 40 questions in 60 minutes, with every answer explained.",
+        "16 weeks for Grade 9 students: a Starter week on how the paper works, 12 units on the Grade 6–9 topics, each ending with exam practice in the exact question types of the Hà Nội paper, two review weeks and a test week. 20 full mock exams of 40 questions in 60 minutes, with every answer explained.",
       online:
-        "For Grade 9 students who sit the Hà Nội Grade 10 entrance exam: a Starter unit on how the paper works, 12 units on the Grade 6–9 topics that end with exam practice, two reviews, a final test and six full mock exams of 40 questions in 60 minutes.",
-      book: "a Starter unit on the Hà Nội paper, 12 units with exam practice, two reviews, an end-of-course test and six full mock exams of 40 questions, with answers and explanations, and a homework book.",
+        "For Grade 9 students who sit the Hà Nội Grade 10 entrance exam: a Starter unit on how the paper works, 12 units on the Grade 6–9 topics that end with exam practice, two reviews, a final test and 20 full mock exams of 40 questions in 60 minutes.",
+      book: "a Starter unit on the Hà Nội paper, 12 units with exam practice, two reviews, an end-of-course test and 20 full mock exams of 40 questions, with answers and explanations, and a homework book.",
       colour: { solid: "bg-tang-600", soft: "bg-butter-100", text: "text-tang-600" },
     },
   },
@@ -151,7 +151,7 @@ export const COURSES_TITLE = andList(ALL.map((s) => (s.id === "core" ? s.tag : s
 export const COURSES_TAGS = ALL.map((s) => s.tag).join(" · ");
 /** One longer line for each series, joined by semicolons. */
 export const COURSES_DETAIL = `${ALL.slice(0, -1).map((s) => s.detail).join("; ")}; and ${ALL.at(-1)!.detail}`;
-/** "Grade 10 Entrance English, with 6 full mock exams": the series added last. */
+/** "Grade 10 Entrance English, with 20 full mock exams": the series added last. */
 export const NEWEST_COURSE = [ALL.at(-1)!.name, ALL.at(-1)!.news].filter(Boolean).join(", ");
 
 const WORDS = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty"];

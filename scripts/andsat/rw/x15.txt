@@ -1,0 +1,108 @@
+#TSP X
+P A recipe is a strange sort of document. It is written in commands, yet no one who disobeys it is punished; it describes a meal that does not exist, in the hope that describing it will bring it about. Lawyers would recognize the grammar and blueprint makers the ambition. **What neither would recognize is the tolerance: a cook who swaps lemon for vinegar has still followed the recipe, and may even have followed it better.** That a text can be obeyed by being departed from is a thing that no statute and no blueprint could survive.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It identifies the respect in which two comparisons fall short.
+- It supplies an example that makes two comparisons more exact. || Ví dụ chanh và giấm cho thấy công thức KHÁC luật và bản vẽ, nên nó phá phép so sánh chứ không làm phép so sánh khít hơn.
+- It concedes that the author's two comparisons were misleading. || Tác giả vẫn giữ hai điểm giống (ngữ pháp mệnh lệnh, tham vọng tạo ra vật chưa có); không có chỗ nào nhận là đã so sai.
+- It introduces a third comparison that replaces the earlier two. || Không có vật so sánh thứ ba; "neither" vẫn chỉ luật sư và người vẽ thiết kế.
+K Nhìn từ nối giữa hai câu: "would recognize the grammar... the ambition" rồi "What neither would recognize is". Hai câu đối nhau: giống ở đâu, khác ở đâu. Câu in đậm giữ phần "khác ở đâu".
+E Câu trước nói công thức nấu ăn giống văn bản luật ở câu mệnh lệnh và giống bản thiết kế ở tham vọng. Câu in đậm chỉ ra điểm mà cả hai phép so sánh không với tới: công thức cho phép người dùng đổi. Câu cuối nhấn lại điểm khác đó. "Fall short" ở đây là so sánh chỉ đúng tới một mức, không phải sai.
+#TSP X
+P The following text is adapted from a novel. My uncle Theo had been meaning to repair the gate since before I was born. He spoke of it with real affection. In spring he would say that the ground was too soft for the posts, and in summer that it was too hard; in autumn he bought hinges. By the time I was ten he owned eleven pairs, each better than the last, and he would lay them out on the kitchen table and explain their merits to visitors, who had been obliged to climb over the gate to reach him.
+Q Which choice best describes the main purpose of the text?
++ To portray a man for whom preparing for a task has come to replace doing it
+- To portray a man whose careful preparation is at last about to be rewarded || Không có dấu hiệu nào cho thấy cổng sắp được sửa; đến lúc người kể mười tuổi khách vẫn phải trèo.
+- To explain why a simple repair turned out to be harder than a man had expected || Lý do đất mềm, đất cứng là cớ luân phiên theo mùa, tác giả kể để cười chứ không để giải thích khó khăn thật.
+- To suggest that a man's visitors resented the time that he spent on a repair || Khách phải trèo cổng, nhưng đoạn không kể họ bực; và ông cũng chưa hề sửa.
+K Văn hài kiểu này cài ý ở chi tiết cuối. Mười một đôi bản lề đẹp, khách vẫn trèo cổng: việc chuẩn bị tốt lên từng năm, việc thật thì đứng yên.
+E Mùa nào cũng có cớ, bản lề mua ngày càng tốt, được bày ra và thuyết trình, còn cổng vẫn hỏng. Ông yêu việc CHUẨN BỊ ("real affection") tới mức nó thế chỗ cho việc sửa.
+#TSP X
+P Translators are often asked whether a poem can survive translation, and they usually answer, politely, that something is always lost. Mei Tanaka's answer is ruder. She asks which reader of the original ever had the whole of it. The poet's neighbors missed the classical allusions; the scholars who catch the allusions have never smelled the river; the poet herself, at seventy, could not say what she had meant by the third line. A translation, in Tanaka's view, loses something in the way that every reading does, and is merely the only reading that is asked to apologize.
+Q Which choice best describes how the text develops Tanaka's view?
++ By showing that what is called a defect of one thing belongs to a whole class of things
+- By showing that what is called a defect of translation is in truth one of its main strengths || Bà không nói mất mát là điểm mạnh; bà nói mọi cách đọc đều mất mát như nhau.
+- By listing the ways in which translators can recover what readers of the original have missed || Ba ví dụ (hàng xóm, học giả, chính nhà thơ) đều về người đọc bản gốc, không về cách dịch giả bù lại.
+- By distinguishing readers who understand the original fully from readers who do so only in part || Ngược hẳn: bà hỏi có ai từng nắm trọn bản gốc không, và cả ba ví dụ trả lời là không.
+K Tóm từng phần: (1) câu trả lời thường: dịch thì mất. (2) Tanaka: ai đọc bản gốc cũng mất. (3) vậy dịch chỉ là một kiểu đọc. Rồi tìm đáp án diễn đạt trừu tượng cho bước từ "một thứ" sang "cả loại".
+E "One thing" = translation, "a whole class" = mọi lần đọc. Lập luận của bà không chối rằng dịch làm mất; bà mở rộng sự mất mát đó cho mọi người đọc, nên trách riêng bản dịch là vô lý ("the only reading that is asked to apologize").
+#TSP X
+P Engineers who study failures speak of the "normalization of deviance." A seal leaks slightly; nothing happens; the leak is written down as acceptable, and the next, slightly larger leak is compared not with the original design but with the last leak that did no harm. At no point does anyone decide to be reckless. **Indeed, each decision, taken by itself, could be defended before any board of inquiry, and in several cases has been.** It is only when the decisions are laid end to end that one sees how far they have traveled.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It strengthens the point that a dangerous course can lack any plainly faulty step.
+- It weakens the point that small leaks are dangerous by noting that inquiries excused them. || Câu cuối khẳng định các quyết định cộng lại đã đi quá xa; tác giả không hề giảm nhẹ mức nguy hiểm.
+- It criticizes boards of inquiry for having defended decisions that were in fact reckless. || Câu trước nói không ai quyết định liều lĩnh cả; tác giả không trách hội đồng.
+- It explains why engineers stopped comparing later leaks with the seal's original design. || Việc so với lần rò trước được tả ở câu hai; câu in đậm không đưa nguyên nhân cho việc đó.
+K "Indeed" = nói mạnh hơn điều vừa nói. Điều vừa nói: không ai liều. Mạnh hơn: từng quyết định còn bảo vệ được trước hội đồng. Câu cuối lật lại: cộng lại thì sai.
+E Câu in đậm đẩy ý "At no point does anyone decide to be reckless" lên một bậc: từng bước riêng lẻ đều hợp lý. Nhờ vậy câu cuối mới có sức: nguy hiểm nằm ở cả chuỗi chứ không ở bước nào.
+#TSP X
+P The following text is adapted from a memoir. The piano teacher never praised us. She would say "again," or "from the top," or, when things had gone unusually badly, nothing. I hated her steadily for six years. Then one evening, waiting in the hall for my brother's lesson to end, I heard her play. She played the piece I had been butchering since autumn, and at the ninth bar she stopped, said "again," and went back to the top. I stood with my coat half on. Nobody else was in the room.
+Q Which choice best describes the function of the last sentence in the text as a whole?
++ It makes clear that the teacher held herself to the demand she made of pupils.
+- It makes clear that the teacher had been avoiding the narrator's younger brother. || Chi tiết em trai chỉ để giải thích vì sao người kể đứng ở hành lang.
+- It reveals that the narrator had at last come to enjoy hearing the piece played. || Người kể sững lại ("coat half on") vì chữ "again", không phải vì thấy bản nhạc hay.
+- It reveals that the teacher had known all along that the narrator was listening. || Ngược lại: không có ai trong phòng nên bà không nói cho ai nghe cả.
+K Câu kết ngắn kiểu này thường đổi nghĩa của chi tiết ngay trước nó. Hỏi: nếu có học trò trong phòng thì chữ "again" nghĩa là gì? Không có ai thì chữ đó dành cho ai?
+E Trong phòng không có ai, nên "again" là bà nói với chính mình. Chữ từng làm người kể ghét bà hóa ra là yêu cầu bà đặt ra cho cả bản thân. Đó là lý do đoạn dừng ở câu này.
+#TSP X
+P We are told that the city's pigeons are a nuisance, and the figures on statues and window ledges are not to be denied. But it is worth asking how they came to be here. Pigeons were carried to cities by people, who ate them, raced them, and trusted them with messages in wartime. When the telephone arrived and chickens grew cheap, the birds were not returned to the cliffs they came from; they were simply no longer fed. To complain of them now is a little like complaining of the guests at a party to which one sent the invitations.
+Q Which choice best states the main purpose of the text?
++ To shift some responsibility for a problem onto those who complain of it
+- To deny that a problem commonly attributed to pigeons exists in most cities || "Not to be denied" thừa nhận thẳng rằng bồ câu gây bẩn.
+- To trace the steps by which a useful animal lost the ability to live in the wild || Đoạn nói chim không được trả về vách đá, không nói chúng mất khả năng sống ở đó.
+- To propose that cities feed their pigeons again, as they did before the telephone || Không có đề nghị nào; "no longer fed" chỉ kể chuyện đã xảy ra.
+K Mục đích thường lộ ở câu cuối và ở chữ "But". Hình ảnh khách dự tiệc do chính mình mời: ai là người có phần lỗi?
+E Tác giả nhận là có phiền toái, rồi kể rằng chính con người mang bồ câu vào thành phố, dùng chúng rồi bỏ mặc. So sánh với khách được mời kết lại: người than phiền cũng góp phần gây ra.
+#TSP X
+P Most guides to clear writing advise short sentences. Linguist Paul Adeyemi timed readers on two versions of the same legal notice, one with its long sentences cut into pieces, the other with its long sentences kept but its clauses put in the order in which the events occurred. Readers finished the first version sooner. They were, however, markedly better at saying what the second had told them to do. **Adeyemi is careful not to conclude that long sentences are clearer.** What readers needed, he suggests, was to know how one thing led to another, and cutting a sentence often cuts exactly that.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It rules out a conclusion that the results might seem to invite, clearing the way for another.
+- It admits a flaw in the experiment, which explains why the two versions gave opposite results. || Không có lỗi thí nghiệm nào được nêu; ông chỉ cẩn thận về cách diễn giải.
+- It repeats the advice of most guides, which the experiment had been designed to put to the test. || Lời khuyên của sách là dùng câu NGẮN; câu này nói ông không khẳng định câu DÀI rõ hơn, hai ý khác nhau.
+- It signals that Adeyemi doubts that readers understood the second version better than the first. || Ông tin kết quả đó ("markedly better"); ông chỉ không muốn quy nó cho độ dài câu.
+K Kết quả dễ khiến người ta vội kết luận gì? "Vậy câu dài tốt hơn." Câu in đậm chặn đúng kết luận đó, rồi câu sau đưa lời giải thích khác: thứ tự và quan hệ giữa các sự việc.
+E Hai bước: chặn kết luận vội ("not to conclude that long sentences are clearer"), rồi đưa kết luận chính xác hơn ("What readers needed... was to know how one thing led to another"). Đó là "rules out... clearing the way for another".
+#TSP X
+P The following text is adapted from a novel. It was agreed in the family that Cousin Adela had no memory. She forgot birthdays, appointments, and once, for an entire afternoon, a baby. It was therefore thought charming, and not at all alarming, when she remarked at dinner that my father had worn the same gray tie on the day he told my mother that the money was safe. My father laughed. My mother, who had been passing the salt, went on holding it. "Was it gray?" said Adela. "I daresay I have it wrong. I am always getting things wrong."
+Q Which choice best describes the overall structure of the text?
++ It presents a settled opinion of a character and then lets a small incident call it into question.
+- It presents a settled opinion of a character and then offers a striking incident to account for it. || Sự việc ở bàn ăn không giải thích vì sao Adela hay quên; nó gợi rằng cô nhớ rất rõ.
+- It describes a family's affection for a character and then shows how the affection came to be lost. || Không ai thôi quý Adela; người lo lắng là mẹ, và lo vì chuyện tiền.
+- It describes a quarrel between two characters and then shows a third attempting to settle it. || Cha cười, mẹ sững lại; không có cãi nhau, và lời của Adela khơi chuyện ra chứ không dàn xếp.
+K Câu đầu: "It was agreed... had no memory". Rồi cô nhớ cả màu cà vạt của một ngày quan trọng. Chi tiết người mẹ cầm lọ muối đứng yên cho biết lời đó trúng chỗ. Câu cuối của Adela có thể là khéo léo chứ không phải đãng trí.
+E Ý kiến chung: Adela không nhớ gì. Một sự việc nhỏ: cô nhớ chính xác một chi tiết mà cha mẹ người kể không muốn nhắc. Đoạn không tuyên bố gia đình sai, chỉ để chi tiết làm lung lay ý kiến ấy: "call it into question".
+#TSP X
+P It is sometimes objected that museums of everyday life collect rubbish: bus tickets, cereal boxes, a plumber's broken torch. The objection has more force than curators like to admit, for no one can keep everything, and most bus tickets have nothing to say. But consider how the grander museums got their treasures. The clay tablets that now sit behind glass were the receipts of grain sellers; the painted shards were thrown down a well because the jug had cracked. Time did not change what they were. It only made them scarce.
+Q Which choice best describes the function of the discussion of clay tablets and painted shards in the text as a whole?
++ It suggests that objects now prized were once as ordinary as those being mocked.
+- It suggests that ancient people valued everyday objects more than people do today. || Mảnh gốm bị ném xuống giếng vì bình nứt: người xưa cũng vứt đi, không quý hơn.
+- It shows that the grander museums have failed to recognize what their objects are. || Tác giả không trách bảo tàng lớn nhầm lẫn; ông dùng hiện vật của họ làm ví dụ.
+- It shows why curators are right to keep every ordinary object that is offered to them. || Đoạn nói thẳng "no one can keep everything"; tác giả không ủng hộ việc giữ tất cả.
+K "But consider..." mở phần đáp lại lời chê. Lời chê: toàn rác. Lời đáp: báu vật của bảo tàng lớn cũng từng là biên lai và mảnh vỡ. Cẩn thận với đáp án nói quá: "every".
+E Phiến đất sét là biên lai bán thóc, mảnh sứ là đồ vứt đi. Chúng từng tầm thường như vé xe buýt, chỉ khác là nay hiếm. Chi tiết ấy dùng để làm yếu lời chê các bảo tàng đời thường.
+#TSP X
+P Ecologist Nora Lindqvist once remarked that her field has no villains, only budgets. The beaver that floods a road is not being spiteful; it is spending the energy it has in the place where a pond will save it most. The remark is useful, and I have repeated it to students for years. Lately I have begun to add a caution. **A budget, after all, is drawn up by someone, and no beaver ever sat down to draw up hers.** She builds where water sounds loud, and the sums that make this thrifty were done, if "done" is the word, by the deaths of beavers who built elsewhere.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It points out where a helpful metaphor may lead those who use it astray.
+- It points out why a popular metaphor should no longer be used in teaching. || Tác giả vẫn dùng câu nói đó ("have repeated it"), chỉ THÊM một lời dặn.
+- It extends a metaphor to show that beavers plan more carefully than is supposed. || Ngược lại: hải ly không hề ngồi tính toán.
+- It contrasts a metaphor used by one scientist with a more accurate one used by another. || Không có nhà khoa học thứ hai với phép ẩn dụ khác; chỉ có tác giả nói thêm về phép của Lindqvist.
+K Từ báo hiệu: "useful" (khen), "add a caution" (thêm cảnh báo). Câu in đậm chính là lời cảnh báo ấy. Loại ngay đáp án bác bỏ hoàn toàn.
+E "Budget" hữu ích vì xóa ý ác ý, nhưng nó gợi ý có người lập ngân sách. Câu in đậm chỉ ra chỗ gợi ý sai đó; câu cuối giải thích cơ chế thật là chọn lọc tự nhiên.
+#TSP X
+P When the bridge reopened, the mayor thanked the engineers, the workers, and the patient public, in that order. The engineers wrote to the newspaper to say that the public should have come first. A reader replied that she had not been patient at all; she had been furious for two years and had said so at every meeting, and it was at one of those meetings that the cracked pier was mentioned to somebody who knew what it meant. She did not wish to be thanked, she wrote, for the one thing she had taken care not to be.
+Q Which choice best describes the function of the reader's reply in the text as a whole?
++ It recasts as useful the very behavior that the official thanks had overlooked.
+- It recasts as selfish the very behavior that the official thanks had praised. || Thư không trách ai ích kỷ; điều được khen (kiên nhẫn) bị chối là không có thật.
+- It agrees with the engineers that the public deserved to be thanked before them. || Bà không bàn thứ tự cảm ơn; bà không muốn được cảm ơn vì lý do sai.
+- It argues that the bridge should have been closed earlier than it was. || Đoạn không nói về thời điểm đóng cầu.
+K Hai lớp: bà chối lời khen "patient", và bà kể điều mà sự giận dữ của bà đã làm được (nhờ họp mà trụ nứt được chú ý). Đáp án phải giữ cả hai: bị bỏ sót + có ích.
+E Thị trưởng cảm ơn sự kiên nhẫn; người đọc nói chính sự tức giận và những buổi họp mới dẫn tới việc phát hiện trụ cầu nứt. Vậy bức thư cho thấy điều có ích là hành vi mà lời cảm ơn chính thức đã lờ đi.
+#TSP X
+P A good deal of scientific prose is written in the passive: samples were taken, errors were made. Teachers of writing deplore it, and editors have begun to forbid it. The usual defense is that the passive is modest. I think that the defense concedes too much. When I write that the samples were taken at dawn, I am not hiding myself out of modesty; I am telling you that it does not matter who I am, and that if you go at dawn you may take them too. **It is the least modest thing that a scientist can say.**
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It sets the author's defense of a practice against the one that is usually given.
+- It gives the author's reason for joining those who would forbid a common practice. || Tác giả BÊNH thể bị động; chỉ không đồng ý với lý lẽ bênh thông thường.
+- It concedes that the usual defense of a practice is stronger than it first appears. || "Concedes too much" là tác giả chê lời bênh thường gặp, không phải thừa nhận nó mạnh.
+- It warns that a practice which seems modest can keep readers from checking a result. || Ngược: câu bị động mời người đọc tự làm lại ("you may take them too").
+K Có ba bên: người chê bị động, người bênh vì "khiêm tốn", và tác giả bênh vì lý do KHÁC. Câu in đậm phủ định đúng chữ "modest" của bên thứ hai.
+E Lời bênh thông thường: bị động là khiêm tốn. Tác giả: nó khẳng định ai làm cũng ra kết quả ấy, một lời khẳng định rất mạnh, tức "the least modest". Câu này đặt lý lẽ của tác giả đối lập với lý lẽ quen thuộc, dù cả hai cùng bênh thể bị động.

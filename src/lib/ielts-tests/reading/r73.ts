@@ -525,7 +525,7 @@ export const R73: ReadingTest = {
                 text: "What is the writer's view of digital currencies developed by central banks?",
                 options: [
                   "They will soon make cash unnecessary.",
-                  "They will remove the need for networks and devices.",
+                  "They will remove the need for working networks and devices.",
                   "They are unlikely ever to be widely used.",
                   "It is too early to depend on them as a replacement for cash.",
                 ],

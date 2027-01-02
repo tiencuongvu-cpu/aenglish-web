@@ -121,7 +121,7 @@ E Giọng đổi khi người đọc đổi (từ chính mình sang các con gá
 P Composer Florence Price's First Symphony was performed by the Chicago Symphony Orchestra in ______ then, for decades after her death, it was almost never heard. Several of her other works were found in an empty house in 2009. Since then, orchestras in several countries have begun to play them again.
 + 1933;
 - 1933, || "Then" là trạng từ, không nối hai mệnh đề độc lập bằng phẩy được.
-- 1933 || Hai câu dính liền.
+- 1933 || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - 1933, and, || Dấu phẩy sau and không đóng mở đúng cụm chèn "for decades...".
 E Hai mệnh đề độc lập, "then" không phải liên từ: chấm phẩy.
 #BOU H

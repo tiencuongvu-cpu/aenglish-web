@@ -131,7 +131,7 @@ E Tên riêng "New York" + mệnh đề "where" bổ sung → dấu phẩy.
 P Joseph-Marie Jacquard built a loom that read its patterns from cards with holes in ______ a century and a half later, the first large computers were fed in the same way. The weavers of his own day were afraid that it would take away their work.
 + them;
 - them, || Dấu phẩy không nối được hai câu độc lập.
-- them || Hai câu dính liền.
+- them || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - them, and, || Không có dấu phẩy sau "and".
 E Hai câu độc lập → dấu chấm phẩy.
 #BOU M
@@ -145,7 +145,7 @@ E "who... sway" nằm giữa hai dấu phẩy; "John Muir... wrote".
 P The rules of hide-and-seek are the same everywhere, but the number to which the seeker must count is ______ children in some villages in the mountains count only to ten, since there is nowhere to hide that is farther away than that.
 + not:
 - not, || Dấu phẩy không nối được hai câu độc lập.
-- not || Hai câu dính liền.
+- not || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - not, since, || "since" mở mệnh đề phụ, phá ý; dấu phẩy sau "since" cũng sai.
 E "but the number... is not [the same]" là mệnh đề đủ; câu sau nêu ví dụ → dấu hai chấm.
 #FSS M

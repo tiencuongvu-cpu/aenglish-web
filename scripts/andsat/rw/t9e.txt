@@ -129,8 +129,8 @@ E Hai mệnh đề độc lập + but: phẩy trước but.
 #BOU E
 P The Eiffel Tower was supposed to stand for only twenty ______ was saved because it turned out to be useful as a radio antenna. Today it is one of the most visited monuments in the world. Millions of people climb it every year, and it is painted by hand about every seven years.
 + years. It
-- years, it || Comma splice.
-- years it || Hai câu dính liền.
+- years, it || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- years it || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - years. Because it || Tạo mệnh đề phụ, hỏng cấu trúc "it was saved because".
 E Hai câu độc lập: dấu chấm.
 #BOU M

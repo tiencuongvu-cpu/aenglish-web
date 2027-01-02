@@ -152,7 +152,7 @@ K Hỏi: ai "notes"? "The ship's carpenter". Mọi thứ ở giữa là phần c
 P Tardigrades, animals smaller than a grain of sand, have been frozen, boiled, and sent into space without a ______ of these trials, though, prepares them for being stepped on by a snail. Scientists who admire them tend to leave this out.
 + suit; none
 - suit, none || Dấu phẩy không nối được hai câu độc lập.
-- suit none || Hai câu dính liền.
+- suit none || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - suit; none, || Dấu phẩy sau "none" cắt nó khỏi cụm "of these trials".
 E Hai câu độc lập đối ý ("though"): dấu chấm phẩy.
 #BOU X

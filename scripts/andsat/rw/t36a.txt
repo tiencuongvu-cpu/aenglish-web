@@ -151,14 +151,14 @@ P The two sisters agreed about almost nothing: the elder thought that the house 
 + fool;
 - fool, || Nối thêm câu độc lập mới bằng dấu phẩy là sai; danh sách đã khép bằng "and that...".
 - fool: || Dấu hai chấm thứ hai sai: câu sau không giải thích cho "fool", và trong câu đã có một dấu hai chấm.
-- fool || Hai câu dính liền.
+- fool || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E Sau dấu hai chấm là hai vế cân nhau: "the elder thought...; the younger had already moved back in".
 K Phần sau dấu hai chấm có thể gồm nhiều câu độc lập; giữa chúng dùng dấu chấm phẩy, nhất là khi vế đầu đã có dấu phẩy bên trong.
 #BOU H
 P Foraminifera, single-celled creatures whose shells cover much of the ocean floor, are useful to archaeologists as well as to ______ shells found in the walls of a pot can show from which beach the sand in its clay was taken.
 + geologists, for the
 - geologists, the || Chỉ dấu phẩy giữa hai câu độc lập là sai.
-- geologists the || Hai câu dính liền.
+- geologists the || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - geologists for, the || Dấu phẩy đứng sai chỗ: phải đứng trước liên từ "for".
 E "for" (= vì) là liên từ nối hai câu độc lập: dấu phẩy đứng trước nó.
 #FSS H

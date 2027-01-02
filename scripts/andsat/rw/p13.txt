@@ -3,34 +3,34 @@ P Our building faces south, and by noon the balcony is very hot. The flowers on 
 + need
 - needs || Số ít; chủ ngữ là flowers, số nhiều.
 - needing || V-ing đứng một mình không làm động từ chính.
-- has needed || Has là số ít.
+- has needed || Has đi với chủ ngữ số ít, còn chủ ngữ ở đây là flowers.
 E Bỏ "on the balcony": The flowers need. Danh từ gần chỗ trống (balcony) là bẫy.
 #FSS E
 P Last winter, the lake ______ for the first time in thirty years, and people skated across it. An old man sold hot chestnuts from a cart in the middle of it, just as his father had once done.
 + froze
 - freezes || Hiện tại, trái với Last winter và skated.
 - has frozen || Hiện tại hoàn thành không đi với mốc đã kết thúc Last winter.
-- will freeze || Tương lai.
-E Last winter + skated: quá khứ đơn.
+- will freeze || Will freeze là tương lai, trái với "Last winter".
+E "Last winter" là mốc đã qua và động từ song song skated cũng ở quá khứ đơn, nên dùng froze.
 #FSS E
 P Mia and her cousins built the boat ______ without help from any adult. The work took them two summers, and the first time they put it in the water, it floated perfectly.
 + themselves
 - herself || Số ít, trong khi có nhiều người đóng thuyền.
 - theirselves || Không phải từ chuẩn trong tiếng Anh.
 - themself || Không khớp với số nhiều.
-E Chủ ngữ "Mia and her cousins" là số nhiều: themselves.
+E Người đóng thuyền là "Mia and her cousins", số nhiều. Đại từ phản thân số nhiều đúng là themselves; theirselves và themself không dùng ở đây.
 #FSS E
 P The new library has a garden on ______ roof, where visitors can read in the sun. Rainwater runs from the garden into a tank in the basement, where it is stored for use in dry weeks.
 + its
 - it's || It's = it is.
-- their || Số nhiều; library là số ít.
-- its' || Không có từ này.
+- their || It's = it is: "on it is roof" không có nghĩa.
+- its' || Its' không tồn tại trong tiếng Anh; its đã là từ sở hữu rồi.
 E Sở hữu của the library (số ít): its, không có dấu phẩy trên.
 #FSS E
 P The first match of the season was played on the hottest day of the year. The coach asked the players to arrive early, warm up slowly, and ______ plenty of water.
 + drink
 - drinking || Lệch với arrive và warm.
-- to drinking || Sai dạng sau to.
+- to drinking || Chuỗi này theo sau một chữ to duy nhất: to arrive, warm up, drink. "To drinking" vừa thừa to vừa sai dạng.
 - they should drink || Cả mệnh đề, phá cấu trúc song song.
 E Chuỗi ba động từ nguyên mẫu sau to: arrive, warm up, drink.
 #FSS E
@@ -45,7 +45,7 @@ P By the time we reached the station, the train ______, and the platform was emp
 + had left
 - leaves || Hiện tại, lệch với reached.
 - has left || Hiện tại hoàn thành không đi với mốc quá khứ.
-- will have left || Tương lai.
+- will have left || Will have left nói về tương lai, còn cả câu chuyện ở quá khứ (reached, was).
 E Tàu đi TRƯỚC lúc ta tới (quá khứ): quá khứ hoàn thành.
 #FSS E
 P Male bowerbirds build small structures of sticks in order to attract a mate. The ______ nests are easy to spot because the birds decorate them with blue feathers and bits of glass.
@@ -53,11 +53,11 @@ P Male bowerbirds build small structures of sticks in order to attract a mate. T
 - bird's || Sở hữu số ít, nhưng sau đó nói "the birds" và "nests".
 - birds || Thiếu dấu sở hữu trước nests.
 - birds's || Dạng này sai: số nhiều có s chỉ thêm dấu '.
-E Nhiều con chim sở hữu tổ: birds'.
+E Tổ thuộc về nhiều con chim trống ("Male bowerbirds"), mà danh từ số nhiều đã có s thì chỉ thêm dấu phẩy trên: birds'.
 #FSS E
 P My grandmother always makes her fish soup a day before the guests arrive. The soup tastes better today than ______ yesterday. The flavors, she says, need a night to get to know one another.
 + it did
-- they did || Soup là số ít.
+- they did || They là số nhiều, còn thứ được so sánh là the soup, số ít.
 - it does || Hiện tại, trái với yesterday.
 - it was tasting it || Thừa it, sai cấu trúc.
 E So sánh vị hôm nay với hôm qua: it (the soup) did (tasted).
@@ -65,7 +65,7 @@ E So sánh vị hôm nay với hôm qua: it (the soup) did (tasted).
 P A collection of letters written by the two sisters during the war ______ recently discovered in the wall of a farmhouse. The house had changed owners four times, and none of the owners had noticed that one of the boards was loose.
 + was
 - were || Số nhiều; chủ ngữ là a collection.
-- have been || Số nhiều.
+- have been || Have been là số nhiều. Nó hợp với letters hoặc sisters, nhưng chủ ngữ là a collection.
 - being || Không phải động từ chia.
 E Chủ ngữ là "A collection". Letters, sisters đều nằm trong cụm giới từ.
 #FSS M
@@ -73,34 +73,34 @@ P Scientists have studied the glacier since 1950, and in that time it ______ by 
 + has shrunk
 - shrinks || Hiện tại đơn không diễn tả quá trình từ 1950 tới nay.
 - shrank || Quá khứ đơn cắt đứt với hiện tại, trong khi "in that time" kéo tới nay.
-- will shrink || Tương lai.
+- will shrink || Will shrink là tương lai, trong khi "in that time" nói về quãng từ 1950 tới nay.
 E Since 1950 + have studied: khoảng thời gian tới nay, dùng hiện tại hoàn thành.
 #FSS M
 P Neither the coach nor her assistants ______ aware that the final had been moved to another field. They waited beside an empty goal for half an hour before a boy on a bicycle came to tell them.
 + were
 - was || Số ít; với neither... nor, động từ theo danh từ gần hơn: assistants.
 - is || Số ít và sai thì.
-- has been || Số ít.
+- has been || Has been là số ít; với neither... nor, động từ theo vế gần là assistants, số nhiều.
 E Neither A nor B: chia theo B. Assistants là số nhiều, quá khứ: were.
 #FSS M
 P When a company promises to "do its part," customers should ask exactly what ______ has agreed to do. A promise that cannot be measured is one that cannot be broken.
 + it
 - they || Company là số ít, và has cũng số ít.
 - one || One chỉ người nói chung, không chỉ công ty.
-- those || Số nhiều.
+- those || Those là số nhiều, không đi với has và không thay cho a company.
 E Đại từ thay cho a company (số ít), đi với has: it.
 #FSS M
 P The Eiffel Tower was not always loved, and it was not meant to last. Built in 1889 as a temporary attraction, ______ Its value as a radio antenna helped to save it.
 + the tower was nearly taken down in 1909.
 - Parisians nearly took down the tower in 1909. || Người Paris không được "xây năm 1889".
-- plans were made to take down the tower in 1909. || "Plans" không được xây.
+- plans were made to take down the tower in 1909. || Chủ ngữ là "plans", mà các kế hoạch thì không được "built in 1889".
 - it was 1909 when the tower was nearly taken down. || "It" ở đây không phải tháp.
 E Cụm mở đầu "Built in 1889" phải tả danh từ ngay sau dấu phẩy: the tower.
 #FSS M
 P The guide explained that the cave, together with the tunnels that lead to it, ______ formed by an underground river. The river itself disappeared thousands of years ago, but its marks can still be seen on the walls.
 + was
 - were || "Together with..." không làm chủ ngữ thành số nhiều.
-- have been || Số nhiều.
+- have been || Have been là số nhiều. Tunnels nằm trong phần chen giữa, không tính vào chủ ngữ.
 - are || Số nhiều và sai thì.
 E Chủ ngữ là the cave. "Together with the tunnels" nằm giữa hai phẩy, bỏ đi khi chia động từ.
 #FSS M
@@ -108,7 +108,7 @@ P The chef prefers vegetables that are grown nearby to ______ shipped from other
 + those
 - that || Số ít; vegetables là số nhiều.
 - them || Them không nhận bổ ngữ "shipped from..." phía sau.
-- it || Số ít.
+- it || It là số ít, còn thứ được thay thế là vegetables, số nhiều.
 E Those = the vegetables, tránh lặp và nhận được phần "shipped from other countries".
 #FSS M
 P The director asked that every actor ______ present for the first reading of the play. Even those with only one line to speak, she said, should hear the whole story from beginning to end.
@@ -123,34 +123,34 @@ P The archaeologist ______ discovered the buried city had been looking for a los
 - whom || Whom là tân ngữ, nhưng ở đây cần chủ ngữ cho discovered.
 - which || Which không dùng cho người.
 - whose || Whose cần danh từ theo sau.
-E Người làm chủ ngữ của discovered: who.
+E Chỗ trống chỉ người (the archaeologist) và làm chủ ngữ cho động từ discovered. Người + chủ ngữ: who.
 #FSS M
 P The city has more bicycles than cars, yet its streets ______ almost entirely for drivers. At some crossings, a cyclist must wait three times as long as a car for the light to change.
 + are still designed
 - is still designed || Số ít; streets là số nhiều.
 - still designing || Không có động từ chia.
 - still designs || Số ít, và đường không tự thiết kế.
-E Chủ ngữ streets số nhiều, bị thiết kế: are designed.
+E Chủ ngữ là streets, số nhiều, và đường phố được người khác thiết kế nên cần bị động: are still designed.
 #FSS M
 P Trained as a chemist, Rachel Fuller Brown spent years ______ for a safe cure for fungal infections before she and Elizabeth Hazen found one in soil. They named it nystatin, after the New York State laboratories where Brown worked.
 + searching
 - to search || Spend + thời gian + V-ing, không dùng to V.
 - searched || Hai động từ chia trong một mệnh đề mà không có liên từ.
-- search || Sai dạng sau spend.
-E Cấu trúc spend time doing something.
+- search || Sau "spend + thời gian" động từ phải thêm -ing; search nguyên mẫu không dùng được.
+E Cấu trúc cố định: spend + thời gian + V-ing. "Spent years searching for a safe cure".
 #FSS M
 P The instructions were written so ______ that three of the four teams built the shelf upside down. The company printed a new version with larger drawings and sent it to everyone who had bought the set.
 + confusingly
 - confusing || Tính từ không bổ nghĩa cho động từ were written.
 - confused || Tính từ, và chỉ người bị rối.
-- confusion || Danh từ.
-E Bổ nghĩa cho động từ "written" cần trạng từ: confusingly.
+- confusion || Confusion là danh từ, không bổ nghĩa cho động từ written được.
+E Từ cần điền cho biết các hướng dẫn được viết như thế nào, tức là bổ nghĩa cho động từ written. Việc đó cần trạng từ: confusingly.
 #FSS M
 P Among the museum's treasures ______ a wooden comb that is more than six thousand years old. It was found in the mud beneath a lake, where the lack of air had kept the wood from rotting.
 + is
 - are || Bẫy: treasures không phải chủ ngữ.
-- were || Số nhiều.
-- have been || Số nhiều.
+- were || Were là số nhiều và hợp với treasures, nhưng treasures nằm sau among nên không phải chủ ngữ.
+- have been || Have been là số nhiều; chủ ngữ thật "a wooden comb" là số ít.
 E Câu đảo: "A wooden comb is among the museum's treasures." Chủ ngữ đứng sau động từ.
 #FSS M
 P The novel is less about the crime than about ______ the crime changes a small town. Neighbors who once left their doors open begin to lock them, and the baker stops asking strangers where they are from.
@@ -185,21 +185,21 @@ P The house had belonged to an instrument maker who died in 1962. Hanging from t
 + dozens of violins waited to be repaired.
 - the owner showed us dozens of violins. || Ông chủ không treo trên trần nhà.
 - we saw dozens of violins that waited to be repaired. || Chúng tôi không treo trên trần.
-- repairs were needed by dozens of violins. || "Repairs" không treo được.
+- repairs were needed by dozens of violins. || Chủ ngữ là "repairs": câu thành ra việc sửa chữa treo trên trần nhà.
 E Thứ treo trên trần phải đứng ngay sau dấu phẩy: dozens of violins.
 #FSS H
 P The two recordings were made by the same pianist, in the same room, forty years apart. What makes them so different, according to museum guides who have listened to them every day for a decade, ______ not the notes, the speeds, or even the pianos but the lengths of the silences. At twenty-nine, he seems in a hurry to reach the next phrase. At sixty-nine, he waits so long before the final chord that visitors have been known to begin putting on their coats.
 + is
 - are || Bẫy: recordings, guides, notes, lengths đều số nhiều, nhưng chủ ngữ là cả mệnh đề What...
-- have been || Số nhiều.
+- have been || Have been là số nhiều, còn mệnh đề "What makes them so different" là số ít.
 - being || Không phải động từ chia.
-E Mệnh đề "What makes..." là chủ ngữ số ít: is.
+E Cả mệnh đề "What makes them so different" là chủ ngữ, tính là số ít. Bỏ phần "according to... decade" giữa hai phẩy: What makes them so different is not...
 K Thay "What makes them so different" bằng "This": This is not the notes but... Danh từ số nhiều ở hai bên đều là nhiễu.
 #FSS H
 P The report found that the reliability of the city's older buses, some of which had been in service for thirty years and most of which had been repaired with parts taken from others, ______ higher than that of the electric buses bought last spring. The council, which had already promised to sell the older vehicles by the end of the year, asked for the figures to be checked, and they were checked, twice, with the same result.
 + was
 - were || Chủ ngữ là the reliability, không phải buses.
-- are || Số nhiều.
+- are || Are là số nhiều, hợp với buses. Chủ ngữ thật là the reliability, số ít.
 - having been || Không phải động từ chia.
 E Bỏ "of the city's older buses" và phần giữa hai phẩy: the reliability was higher.
 K Chữ "that of" ở cuối là manh mối: that thay cho một danh từ số ít, chính là reliability.
@@ -216,7 +216,7 @@ P The conductor, who was herself known for rehearsing until midnight, surprised 
 + be
 - was || Request that (yêu cầu) dùng động từ nguyên mẫu, không chia quá khứ.
 - were || Sai dạng trong cấu trúc này.
-- is || Sai như was.
+- is || Is cũng sai như was: sau "request that" động từ giữ nguyên mẫu, không chia theo thì.
 E Request that + chủ ngữ + nguyên mẫu: requesting that the soloist be given. Phần whose... giữa hai phẩy chỉ để che chỗ nối.
 K Nhóm động từ yêu cầu (request, demand, insist, recommend) + that: động từ sau giữ nguyên mẫu dù cả câu ở quá khứ.
 #FSS H
@@ -239,16 +239,16 @@ K Gạch cụm having evolved... afraid. Chủ ngữ birds chưa có động t�
 P Each of the eleven poems that the critics of the day had dismissed as childish, and that the poet's own publisher had advised her to leave out of the book, ______ later set to music, some of them by composers who had never agreed about anything else. The poet, who lived to hear nine of the settings performed, kept the publisher's letter in a frame above her piano and is said to have pointed it out to guests.
 + was
 - were || Chủ ngữ là each, số ít.
-- have been || Số nhiều.
+- have been || Have been là số nhiều, hợp với poems hoặc critics, nhưng chủ ngữ là each.
 - being || Không phải động từ chia.
-E Each... was. Poems và critics nằm trong phần bổ nghĩa.
+E Chủ ngữ là each, số ít. Poems và critics nằm trong phần bổ nghĩa dài ở giữa; bỏ đi còn lại: Each was later set to music.
 K Hai mệnh đề that đều bổ nghĩa cho poems. Gạch cả hai, còn "Each ___ later set to music".
 #FSS H
 P The physicist's notebooks, which her family released last year, suggest that she ______ the equation months before her rivals announced their solution in 1931, but a line in the margin, "not yet certain," may explain why she told no one at the time. Historians who have studied the page disagree about what troubled her. The mathematics is complete, and the only thing missing is a test that no laboratory of the period could have carried out.
 + had solved
 - has solved || Hiện tại hoàn thành không đặt trước một mốc quá khứ.
-- solves || Hiện tại.
-- will have solved || Tương lai.
+- solves || Solves là hiện tại, trong khi việc giải xảy ra trước năm 1931.
+- will have solved || Will have solved là tương lai, trái với mốc năm 1931 đã qua.
 E Việc giải xong trước lúc announced (quá khứ): quá khứ hoàn thành.
 K Suggest ở hiện tại chỉ là lời người viết. Việc giải xong xảy ra trước một mốc quá khứ khác (announced in 1931).
 #FSS H
@@ -257,13 +257,13 @@ P The editors chose the photograph less for its beauty, which none of them defen
 - that || "For that it revealed" sai: revealed thiếu tân ngữ.
 - how || How không làm tân ngữ cho revealed.
 - which || Thiếu danh từ để which thay thế.
-E Revealed cần tân ngữ; what = the thing that.
+E Revealed cần một tân ngữ và giới từ for cần một cụm danh từ. What = "điều mà" làm được cả hai: for what it revealed.
 K Revealed thiếu tân ngữ. Chỉ what vừa làm tân ngữ cho for, vừa làm tân ngữ cho revealed.
 #FSS H
 P Neither of the proposals that the architects submitted in May, after a series of public meetings at which residents spoke of little else, ______ into account the noise from the railway, whose trains pass within sixty meters of the site every eight minutes. When a resident raised the matter, both teams replied that it could be dealt with later, by means of thicker glass. The resident, a retired engineer, asked who would be opening the windows in July.
 + takes
-- take || Neither là số ít.
-- are taking || Số nhiều.
+- take || Take là số nhiều, còn neither luôn là số ít.
+- are taking || Are taking là số nhiều, hợp với proposals, nhưng chủ ngữ là neither.
 - having taken || Không phải động từ chia.
 E Chủ ngữ là neither (không cái nào trong hai): số ít.
 K Gạch hai mệnh đề và cụm "of the proposals". Còn "Neither ___ into account": neither là số ít.
@@ -272,7 +272,7 @@ P The town's founders, farmers and shopkeepers from the interior, few of ______ 
 + whom
 - who || Sau giới từ of cần dạng tân ngữ.
 - them || "Few of them had..." là câu độc lập, tạo comma splice.
-- which || Which không chỉ người.
+- which || Which không dùng cho người, mà founders, farmers và shopkeepers đều là người.
 E Mệnh đề quan hệ sau giới từ, chỉ người: few of whom.
 K Động từ chính là named. Vậy "few of ___ had ever seen the sea" phải là mệnh đề phụ, them sẽ biến nó thành câu độc lập.
 #FSS H
@@ -289,7 +289,7 @@ P Of the dozens of drafts that the poet burned, nothing is known, but two drafts
 - shortest || So sánh nhất cần từ ba thứ trở lên.
 - more short || Tính từ ngắn thêm -er.
 - most short || Sai cả dạng lẫn cấp so sánh.
-E Chỉ có hai bản nháp: so sánh hơn, the shorter.
+E "Of these two" cho biết chỉ so hai bản, nên dùng so sánh hơn. Short là tính từ ngắn: the shorter, không phải more short hay shortest.
 K "Dozens of drafts" là mồi nhử kéo về so sánh nhất. Phạm vi so sánh thật là "of these two".
 #FSS H
 P Marine biologists report that the recovery of the reefs, which a survey of the damage had predicted would take at least a century, ______ after only fifteen years, a result that they credit to a ban on fishing and an unusual run of cool summers. The biologists add a warning. The corals that returned first are the fast-growing kinds, which are also the first to die when the water warms, and the slower ones may need the full century after all.
@@ -297,7 +297,7 @@ P Marine biologists report that the recovery of the reefs, which a survey of the
 - were nearly complete || Chủ ngữ là recovery, số ít.
 - nearly completing || Không có động từ chia.
 - nearly complete || Thiếu động từ to be.
-E Khung: the recovery of the reefs was nearly complete.
+E Bỏ phần "which... a century" giữa hai phẩy, câu còn: the recovery of the reefs ___ after only fifteen years. Recovery số ít và cần động từ chia: was nearly complete.
 K Động từ chia trong câu đều thuộc mệnh đề khác. Chủ ngữ chưa có động từ là the recovery, không phải the reefs.
 #FSS H
 P The bridge had carried traffic for only four months when, on a windy but not extraordinary morning, it twisted itself apart. To understand why a structure that had met every standard of its day had failed, ______ They placed it in a tunnel and slowly increased the speed of the air. At a certain point, the model began to sway, gently at first, and then, although the wind was now held steady, more and more violently, until it tore itself loose.
@@ -311,15 +311,15 @@ K Bỏ hết phần why..., chỉ hỏi: ai muốn understand? Phải là ngư�
 P The organizers of the Lantern Festival, which has grown so popular that visitors can hardly move between its stalls, have announced that ______ considering a move to a larger park, though not, they added, before next year.
 + they're
 - their || Their = của họ, cần danh từ theo sau.
-- there || There = ở đó.
+- there || There nghĩa là "ở đó", không làm chủ ngữ cho considering.
 - theirs || Theirs = cái của họ.
-E They're = they are: they are considering.
+E Sau "announced that" phải là một câu có chủ ngữ và động từ. They're = they are, ghép thành "they are considering a move".
 K Thử thay bằng they are: "they are considering a move" đọc được, vậy là they're.
 #FSS H
 P The spread of coffeehouses in the late seventeenth century, along with cheaper printing, faster mail, and the habit of reading newspapers aloud, ______ to have changed how merchants shared news: prices that had once taken weeks to travel between ports were soon being discussed over breakfast.
 + seems
 - seem || Chủ ngữ là the spread; "along with..." không cộng vào chủ ngữ.
 - seeming || Không phải động từ chia.
-- have seemed || Số nhiều.
+- have seemed || Have seemed là số nhiều; chủ ngữ the spread là số ít.
 E Bỏ mọi cụm giới từ và phần giữa hai phẩy: The spread seems.
 K Along with, as well as, together with không cộng vào chủ ngữ như and. Danh sách dài phía sau chỉ là nhiễu.

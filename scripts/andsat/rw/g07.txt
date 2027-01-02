@@ -11,13 +11,13 @@ P The team's analysis of pollen trapped in the lake ______ the valley had been f
 - bed suggests, that || Không đặt dấu phẩy giữa động từ và mệnh đề that làm tân ngữ.
 - bed suggests: that || Không đặt dấu hai chấm giữa động từ và tân ngữ.
 - bed, suggests that || Dấu phẩy chen giữa chủ ngữ "analysis" và động từ.
-E Động từ + that + mệnh đề: nối liền.
+E "Suggests that the valley had been farmed" là một khối: động từ + that + mệnh đề. Không đặt dấu câu nào vào giữa khối đó.
 #BOU M
 P Visitors to the archive may consult the diaries of a lighthouse keeper from ______ a schoolteacher from Cork; and a ship's doctor whose name has been lost.
 + Galway;
 - Galway, || Các mục khác được ngăn bằng chấm phẩy (sau "Cork"), nên mục này cũng vậy.
 - Galway: || Hai chấm không ngăn các mục của danh sách.
-- Galway || Thiếu dấu ngăn mục.
+- Galway || Không có dấu nào ngăn người gác hải đăng với cô giáo làng.
 E Danh sách đã dùng chấm phẩy ở chỗ khác thì phải dùng chấm phẩy ở mọi chỗ ngăn.
 #BOU H
 P To learn whether the new water filter would work at different altitudes and temperatures, the engineers decided against testing it only in their own laboratory and looked for cities that differed in both respects. The three sites chosen for the experiment were Lima, Peru; ______ and Nairobi, Kenya. Volunteers in each city used the filter daily for six months.

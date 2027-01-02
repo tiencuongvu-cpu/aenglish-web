@@ -11,14 +11,14 @@ P She is one of those rare teachers who, in a profession that rewards the quick 
 + use
 - uses || Bẫy: who thay cho teachers, không thay cho one.
 - using || Không phải động từ chia.
-- has used || Số ít.
+- has used || Has used là số ít, hợp với one, nhưng who thay cho "those rare teachers", số nhiều.
 E Who = those rare teachers (số nhiều): those teachers who use.
 K Hỏi: có bao nhiêu giáo viên dùng sự im lặng khéo như vậy? Cả nhóm "those teachers", và cô là một trong số đó. Vậy động từ số nhiều. (So với "the only one of the teachers who uses": số ít.)
 #FSS X
 P Had the letter, which was carried on foot across two mountain passes by a messenger who could not read it, not been addressed to the wrong one of two towns with the same name, the treaty ______ signed a year earlier, and a great many people on both sides would have been spared. The messenger, when the mistake was explained to him, is reported to have asked only which of the two towns would be paying for his boots.
 + would have been
 - had been || Vế chính của điều kiện trái quá khứ cần would have.
-- will have been || Tương lai hoàn thành.
+- will have been || Will have been là tương lai hoàn thành, không dùng cho giả định trái với quá khứ.
 - was || Khẳng định sự thật, trong khi câu nói điều không xảy ra.
 E Had the letter not been = If the letter had not been. Mệnh đề which... chen giữa letter và not. Vế chính: would have been.
 K Had đứng đầu câu mà không có dấu hỏi: đảo ngữ của If. Vế thứ hai "would have been spared" cho sẵn mẫu phải theo.
@@ -35,7 +35,7 @@ P Behind the success of the two expeditions, for which the leaders were given me
 + lie
 - lies || Bẫy: success và "a street" đều số ít, nhưng cả hai nằm trong phần mở đầu, không phải chủ ngữ.
 - lying || Không phải động từ chia.
-- has lain || Số ít.
+- has lain || Has lain là số ít, hợp với success, nhưng chủ ngữ thật đứng sau là years of planning.
 E Câu đảo: "Years of planning lie behind the success." Chủ ngữ là years.
 K Câu mở bằng giới từ: chủ ngữ chưa xuất hiện. Đảo lại câu, tìm danh từ sau động từ: years of planning, số nhiều.
 #FSS X
@@ -50,9 +50,9 @@ K Cả bốn câu đều đúng ngữ pháp nếu đứng một mình. Lỗi n�
 P The hospital's design committee, whose members, drawn from four departments that compete for the same money, rarely agree on anything, ______ unanimous in its praise of the plan: not one of the seven asked for a change, and the chair wondered aloud whether they were all feeling well.
 + was
 - were || Its cho biết committee được coi là số ít.
-- have been || Số nhiều.
+- have been || Have been là số nhiều, hợp với members; chủ ngữ là the committee, và its xác nhận số ít.
 - being || Không phải động từ chia.
-E Danh từ tập hợp + its: số ít, was.
+E Bỏ mệnh đề whose, khung câu là "The hospital's design committee ___ unanimous in its praise". Its cho biết committee được tính là số ít: was.
 K Members nằm trong mệnh đề whose, đừng chia theo nó. Từ "its" ở phía sau là bằng chứng chắc chắn rằng câu coi committee là số ít.
 #FSS X
 P In 1911, using nothing but a pencil and the records of earlier visits, the astronomer calculated that the comet, which had just faded from view, ______ in 1986, a year that she knew she would not live to see, and she left a sealed note for whoever would be watching.
@@ -60,7 +60,7 @@ P In 1911, using nothing but a pencil and the records of earlier visits, the ast
 - will return || Người tính ở quá khứ (calculated), nên will phải lùi thành would.
 - returns || Hiện tại, lệch với cả câu.
 - has returned || Hiện tại hoàn thành không đi với mốc 1986.
-E Tương lai nhìn từ quá khứ: would + V.
+E Năm 1911 bà tính rằng sao chổi trở lại vào năm 1986: tương lai nhìn từ một mốc quá khứ. Calculated that... would return.
 K Đặt mình vào lúc "calculated": 1986 còn ở phía trước, nên là tương lai; nhưng kể bằng quá khứ, nên will thành would.
 #FSS X
 P The rules that the founder wrote for the archive, and that no director since has dared to change, forbid anyone but the two senior archivists and ______ to open the case, which is why, on the only two occasions when it has been opened, she was the one who held the key.
@@ -83,14 +83,14 @@ P The critics' complaint, that the play has no plot, and the audience's, that it
 + appear
 - appears || Có hai lời than nên chủ ngữ số nhiều.
 - appearing || Không phải động từ chia.
-- has appeared || Số ít.
+- has appeared || Has appeared là số ít, trong khi có hai lời phàn nàn: của giới phê bình và của khán giả.
 E Chủ ngữ ghép: "The critics' complaint and the audience's (complaint) appear".
 K Gạch hai mệnh đề that... nằm giữa phẩy. Còn lại: "The critics' complaint and the audience's ___". Audience's = audience's complaint, tức là hai lời than.
 #FSS X
 P Although the posters printed their names in larger letters than hers, it was the violinist, not the composers whose works she played, ______ to be remembered: her recordings still sell in every country where there are shops to sell them, while most of their names have to be looked up.
 + who was
 - who were || Bẫy: composers số nhiều nằm trong phần "not...", bị loại khỏi chủ ngữ.
-- which was || Which không chỉ người.
-- that were || Số nhiều.
+- which was || Which không dùng cho người, mà the violinist là người.
+- that were || Were là số nhiều, hợp với composers, nhưng composers nằm trong phần "not..." nên không tính.
 E Câu chẻ: It was the violinist who was to be remembered. Phần not... chỉ là tương phản.
 K Bỏ cả phần giữa hai phẩy "not the composers whose works she played". Đọc lại: "It was the violinist ___ to be remembered".

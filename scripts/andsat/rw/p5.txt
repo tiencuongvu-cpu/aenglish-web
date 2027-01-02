@@ -322,7 +322,7 @@ Q As used in the text, what does the bolded word most nearly mean?
 - amuse || Nghĩa quen "giải trí", không đi với "the idea".
 - welcome || Bẫy: entertain guests = đón khách. Ở đây chỉ là xem xét một giả thuyết.
 - prove || Họ không chứng minh được; ý tưởng còn sai một phần.
-E Entertain an idea = cân nhắc một ý tưởng. Consider.
+E Các bác sĩ có cơ sở để nghĩ tới giả thuyết đó ("a reasonable suspicion"), dù nó chưa đúng hẳn. Entertain an idea = cân nhắc một ý tưởng: consider.
 #WIC H
 P It would be unfair to call the restoration of the palace a forgery, but it is certainly a conjecture. With only two walls and a doorway surviving, the architects had to ______ the rest from the ruins of similar buildings elsewhere.
 + extrapolate

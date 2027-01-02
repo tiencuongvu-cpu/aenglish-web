@@ -131,7 +131,7 @@ E Chỉ MÀU thay đổi → mắt thấy "đỏ" trước nên mũi tìm mùi c
 P Blaise Pascal apologized to a friend for the length of a ______ he had not had the time, he said, to make it shorter. Writers have been repeating the joke ever since, and several of them have been given credit for it. It is funny because it is true. Anyone can go on; it takes work to stop.
 + letter:
 - letter, || Dấu phẩy không nối được hai câu độc lập.
-- letter || Hai câu dính liền.
+- letter || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - letter, for, || Không có dấu phẩy sau "for" ở đây.
 E Câu sau giải thích vì sao ông xin lỗi → dấu hai chấm.
 #BOU X
@@ -146,7 +146,7 @@ K Bỏ phần chen: "travelers on the road above... wrote in their letters that.
 P Hieronymus Bosch painted a fish with legs, a bird that swallows people, and a man whose body is an ______ he meant by them, nobody has been able to say. Each century has explained him in its own way and found itself in the corner of the picture.
 + eggshell. What
 - eggshell, what || Hai câu độc lập nối bằng dấu phẩy.
-- eggshell what || Hai câu dính liền.
+- eggshell what || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - eggshell, and, what || Dấu phẩy sau "and" sai chỗ.
 E "What he meant by them, nobody has been able to say" là câu độc lập (tân ngữ đảo lên đầu) → dấu chấm.
 #BOU H

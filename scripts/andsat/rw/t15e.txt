@@ -125,14 +125,14 @@ E Che mắt mà vẫn bán được: không phải nhờ nhìn thấy. Thứ cò
 P Europa, a moon of Jupiter, is covered with ice that is many kilometers ______ the ice there may be an ocean that holds more water than all the oceans of Earth. Scientists have sent a spacecraft to look at this moon more closely, because liquid water is one of the things that life needs.
 + thick. Beneath
 - thick, beneath || Hai câu đủ nối bằng phẩy: comma splice.
-- thick beneath || Hai câu dính liền.
+- thick beneath || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - thick and, beneath || Phẩy sau "and" đặt sai chỗ và thiếu phẩy trước "and".
 E "Europa... is covered with ice" và "there may be an ocean" là hai câu đủ: chấm rồi viết hoa.
 #BOU E
 P The first chewing gum sold in the United States was made from the sap of spruce trees. Later makers used chicle, a natural gum from ______ today most chewing gum is made from materials produced in factories. The flavor is added at the end, and it is usually gone long before the gum is.
 + Mexico;
-- Mexico, || Comma splice.
-- Mexico || Hai câu dính liền.
+- Mexico, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- Mexico || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - Mexico: and || Không đặt hai chấm trước "and".
 E Hai câu đủ nói về hai thời kỳ: chấm phẩy.
 #BOU M
@@ -145,9 +145,9 @@ E Bỏ phần chêm: "Her best-known work was made for the World's Fair". Phần
 #BOU M
 P Visitors to the aquarium often ask the keepers how an eel can live in both fresh water and the ______ answer, the keepers admit, is still not fully understood, although it is known that the eel's kidneys change as it travels.
 + sea. The
-- sea, the || Comma splice.
+- sea, the || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - sea? The || Đây là câu hỏi gián tiếp ("ask how an eel can live"), không dùng dấu hỏi.
-- sea the || Hai câu dính liền.
+- sea the || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E Câu hỏi gián tiếp kết thúc bằng dấu chấm, sau đó là câu mới "The answer... is still not fully understood".
 #FSS E
 P Each of the eleven lighthouses along this part of the coast ______ painted with a different pattern of stripes, so that sailors who saw one in daylight would know exactly where they were. At night, each tower also flashed its light in a different pattern of its own.

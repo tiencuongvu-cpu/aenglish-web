@@ -142,7 +142,7 @@ E Mệnh đề "Because..." mở đầu câu, kết ở "heated": dấu phẩy r
 P Wagashi, the small sweets that are served with tea in Japan, are made to suggest the ______ a pink one shaped like a cherry blossom belongs to spring, and a red one shaped like a maple leaf belongs to autumn.
 + season:
 - season, || Chỉ dấu phẩy giữa hai câu độc lập là sai.
-- season || Hai câu dính liền.
+- season || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - season, such as || "such as" không đi trước một mệnh đề đầy đủ.
 E Câu đầu đầy đủ; câu sau nêu ví dụ cụ thể cho "suggest the season": dấu hai chấm.
 #BOU M

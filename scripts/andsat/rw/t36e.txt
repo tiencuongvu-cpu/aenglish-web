@@ -126,7 +126,7 @@ P The library of Alexandria is supposed to have been destroyed in a single _____
 + fire, but
 - fire but, || Dấu phẩy phải đứng TRƯỚC "but", không phải sau.
 - fire, || Chỉ dấu phẩy giữa hai câu độc lập là sai.
-- fire || Hai câu dính liền.
+- fire || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E Hai câu độc lập, ý trái nhau: dấu phẩy + but.
 #BOU H
 P Ragtime, which was written down and sold as sheet ______ to be played exactly as it was printed; jazz, which grew out of it, left much of the music to the player. A few of its composers complained when pianists added notes or played too fast.
@@ -140,13 +140,13 @@ P Visitors who try to draw it from memory nearly always fail. Saint Basil's Cath
 + domes, and
 - domes, || Chỉ dấu phẩy giữa hai câu độc lập là sai.
 - domes and, || Dấu phẩy phải đứng trước "and".
-- domes || Hai câu dính liền.
+- domes || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E Hai câu độc lập nối bằng "and": dấu phẩy + and.
 #BOU M
 P Before maps of the wind were drawn, pilots who flew east across the Pacific in the 1940s were sometimes surprised to arrive hours ______ had been carried along by the jet stream, a narrow river of very fast air. Airlines now plan their flights to make use of it.
 + early. They
 - early, they || Chỉ dấu phẩy giữa hai câu độc lập là sai.
-- early they || Hai câu dính liền.
+- early they || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - early and, they || Dấu phẩy phải đứng trước "and".
 E Hai câu độc lập: "...arrive hours early" và "They had been carried along...": tách bằng dấu chấm.
 #FSS M

@@ -45,3 +45,9 @@ export function freeBank(): unknown[] {
   free = (Eng.RW as (Q & { v?: number })[]).map((q) => (open.has(q.id) ? q : { id: q.id, sec: q.sec, skill: q.skill, d: q.d, ...(q.v ? { v: q.v } : {}), lock: 1 }));
   return free;
 }
+
+/** Full explanations of one set for visitors: only those of the questions they can open. */
+export function freeFull(set: string, all: Record<string, unknown>) {
+  const open = new Set((freeBank() as { id: string; lock?: 1 }[]).filter((q) => !q.lock).map((q) => q.id));
+  return Object.fromEntries(Object.entries(all).filter(([n]) => open.has(`r.${set}.${n}`)));
+}

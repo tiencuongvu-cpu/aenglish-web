@@ -35,7 +35,7 @@ P In 1973 the city of Porto Vell set out to count its street dogs. Volunteers wa
 Q Which choice best describes the overall structure of the text?
 + It reports two conflicting results and then accounts for the difference between them.
 - It describes a problem and then evaluates two proposed solutions to that problem. || Hai lần đếm không phải hai giải pháp.
-- It presents a prediction and then explains why the prediction turned out to be false. || Không có dự đoán.
+- It presents a prediction and then explains why the prediction turned out to be false. || Đoạn văn không đưa ra dự đoán nào, chỉ có hai lần đếm.
 - It introduces a common belief and then provides data that seem to support that belief. || Không có quan niệm phổ biến nào.
 E 4.100 so với 2.600 (mâu thuẫn), rồi lời giải thích: lần đầu là ngày chợ.
 #CTC M
@@ -210,7 +210,7 @@ P Copper pots heat quickly and evenly, which is why pastry cooks prize them. ___
 - Similarly, || Một câu khen, một câu nêu hạn chế: không tương tự.
 - As a result, || Phản ứng với axit không phải kết quả của việc nóng nhanh.
 - In other words, || Câu sau không diễn đạt lại câu trước.
-E Ưu điểm, rồi nhược điểm: hai mặt đối lập.
+E Câu đầu khen chảo đồng nóng nhanh, đều; câu sau nêu điểm yếu là phản ứng với đồ chua. Hai mặt của cùng một thứ: On the other hand.
 #TRA H
 P The philosopher did not claim that machines would never think. ______ he argued that we would have no way of knowing if they did, since the only thinking we can observe directly is our own.
 + Rather,
@@ -265,7 +265,7 @@ N Both plants swell visibly after rain.
 Q The student wants to emphasize a similarity between the two plants to an audience already familiar with both. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Like the baobab's trunk, the saguaro's stem swells visibly after rain as the plant takes on water.
 - The baobab, a tree found in Africa, Madagascar, and Australia, stores water, as does the saguaro, a cactus of the Sonoran Desert. || Có điểm chung nhưng giới thiệu lại hai loài, thừa với người đã biết.
-- The baobab grows on two continents and one large island, whereas the saguaro grows only in the Sonoran Desert. || Nêu khác biệt.
+- The baobab grows on two continents and one large island, whereas the saguaro grows only in the Sonoran Desert. || Chữ whereas nêu sự khác nhau về nơi mọc, trong khi mục tiêu là điểm giống.
 - After rain, the saguaro swells visibly because the plant stores water in its stem rather than in its roots. || Chỉ nói một loài; chi tiết "roots" không có trong ghi chú.
 E Hai điều kiện: similarity + audience familiar (không định nghĩa lại). 
 #SYN H

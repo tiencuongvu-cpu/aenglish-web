@@ -122,8 +122,8 @@ E Vạch dày dần tạo cảm giác xe đang tăng tốc, nên tài xế giả
 #BOU E
 P Very little light reaches the deep sea, where the squid lives. The giant squid has the largest eyes of any ______ each one is about the size of a dinner plate. With eyes like these, it may be able to see the faint glow of a large whale that is swimming toward it.
 + animal;
-- animal, || Comma splice.
-- animal || Hai câu dính liền.
+- animal, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- animal || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - animal, because, || Dấu phẩy sau because thừa.
 E Hai mệnh đề độc lập: chấm phẩy.
 #BOU E

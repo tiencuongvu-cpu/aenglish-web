@@ -2,7 +2,7 @@
 P Early maps of the coast show a large bay just north of the river's ______ no such bay exists today, and geologists doubt that one ever did.
 + mouth. However,
 - mouth, however, || Hai dấu phẩy quanh however chỉ dùng khi nó chen giữa MỘT câu. Ở đây nó đứng giữa hai câu: comma splice.
-- mouth, however || Vẫn là comma splice.
+- mouth, however || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - mouth however; || Thiếu dấu phẩy trước however, và ý tương phản bị gán cho câu một.
 E "No such bay exists today" là câu đủ, nên phải có dấu chấm hoặc chấm phẩy trước However.
 #BOU H
@@ -10,13 +10,13 @@ P Most visitors assume that the garden's stone lanterns are ancient. The largest
 + them, however,
 - them; however, || Bên trái "The largest of them" chưa phải câu, không dùng chấm phẩy.
 - them, however || However chen giữa câu cần dấu ở cả hai đầu.
-- them however, || Cũng thiếu một đầu.
+- them however, || However chen giữa câu cần phẩy ở cả hai đầu; ở đây thiếu phẩy trước nó.
 E Câu hai chỉ là MỘT câu: "The largest of them was carved in 1974". However chen vào giữa nên có phẩy hai bên.
 #BOU H
 P The symphony is notorious among musicians for its sudden changes of tempo, and most ensembles set aside several weeks to prepare it. A flood at the concert hall had made that impossible. The orchestra had rehearsed the symphony for only two ______ the critics who attended the premiere praised its precision. One of them called the final movement flawless.
 + days; nevertheless,
 - days, nevertheless, || Nevertheless là trạng từ, không nối hai câu bằng dấu phẩy được.
-- days nevertheless, || Run-on.
+- days nevertheless, || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - days, nevertheless; || Gán nevertheless cho mệnh đề trước. "Tuy vậy" phải nói về lời khen ở mệnh đề sau.
 E Câu + ; + trạng từ nối + , + câu.
 #BOU H

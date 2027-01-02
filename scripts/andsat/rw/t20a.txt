@@ -123,7 +123,7 @@ E Nhìn và ngửi mà không chạm: hầu như không đổi. Chỉ chạm (b�
 #BOU H
 P In 1936, Alan Turing described a machine that could carry out any calculation for which there are exact ______ the machine did not exist, and it was not meant to be built, for its purpose was to show that there are questions that no such machine can answer.
 + instructions;
-- instructions, || Lỗi comma splice.
+- instructions, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - instructions || Thiếu dấu giữa hai mệnh đề độc lập.
 - instructions, and, || Dấu phẩy sau "and" cắt sai khi không có phần chèn đóng lại.
 E Hai mệnh đề độc lập: chấm phẩy.
@@ -137,7 +137,7 @@ E Danh sách mục có dấu phẩy bên trong: "the ink, which...; the signatur
 #BOU H
 P The blue of denim comes from indigo, a dye that does not soak into cotton but only coats ______ jeans grow pale at the knees, where the coat is rubbed away, and stay dark in the seams, where it is not.
 + it; that is why
-- it, that is why || Lỗi comma splice.
+- it, that is why || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - it that is why || Thiếu dấu giữa hai mệnh đề độc lập.
 - it; that is why, || Dấu phẩy sau "why" cắt đôi mệnh đề "why jeans grow pale".
 E "that is why jeans grow pale..." là mệnh đề độc lập: chấm phẩy, không có phẩy sau "why".

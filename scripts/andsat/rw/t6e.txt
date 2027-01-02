@@ -122,8 +122,8 @@ E Tổng thời gian như nhau, chỉ khác cách chia: học rải ra nhớ t�
 #BOU E
 P The village has only one ______ it sells bread, stamps, fishing line, and the best peach ice cream in the county. The owner knows every customer by name. If you ask for something that she does not have, she will find out who does and send a boy to fetch it.
 + store. It
-- store, it || Comma splice.
-- store it || Hai câu dính liền.
+- store, it || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- store it || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - store and, it || Dấu phẩy đặt sai chỗ, phải là ", and it".
 E Hai câu đầy đủ: tách bằng dấu chấm.
 #BOU E

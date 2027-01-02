@@ -120,7 +120,7 @@ E Nếu bản gốc của B ghi "slept" thì chỉ cần nhầm l thành w là r
 P In her thesis of 1925, astronomer Cecilia Payne concluded that the stars are made mostly of hydrogen and helium. An older colleague persuaded her to describe the result as almost certainly not ______ four years later, having reached the same conclusion by another method, he published it himself, with a brief acknowledgment of her earlier work.
 + real;
 - real, || Comma splice: hai mệnh đề độc lập nối bằng phẩy.
-- real || Hai câu dính liền.
+- real || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - real: and || Không đặt hai chấm trước "and".
 E Câu một: "An older colleague persuaded her...". Câu hai: "four years later... he published it himself". Hai câu đủ, chấm phẩy.
 #BOU X

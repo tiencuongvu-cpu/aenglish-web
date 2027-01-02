@@ -122,14 +122,14 @@ E Tranh có đồng hồ lắp năm 1874 thì phải vẽ từ 1874 trở đi, t
 #BOU E
 P Starfish do not have ______ push seawater through hundreds of tiny tubes in their arms, and the water does the work that blood does in other animals. The same tubes end in tiny feet, and the animal uses them to walk slowly along the bottom of the sea.
 + blood. They
-- blood, they || Lỗi comma splice.
+- blood, they || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - blood they || Thiếu dấu giữa hai câu.
 - blood and, they || Dấu phẩy phải đứng trước "and".
 E Hai câu độc lập: "Starfish do not have blood" và "They push seawater".
 #BOU E
 P The ukulele came from a small guitar that sailors from Portugal brought to Hawaii in ______ people there liked the way the players' fingers jumped on the strings, and the name is often said to mean "jumping flea." The king himself learned to play it, and soon it was heard all over the islands.
 + 1879; the
-- 1879, the || Lỗi comma splice.
+- 1879, the || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - 1879 the || Thiếu dấu giữa hai mệnh đề độc lập.
 - 1879; and, the || Dấu phẩy sau "and" sai chỗ.
 E Hai mệnh đề độc lập: chấm phẩy.
@@ -144,7 +144,7 @@ E "a lamp of paper and bamboo that costs little" là một cụm danh từ liề
 P If you hold a shell to your ear, you seem to hear the ______ what you really hear is the noise of the room, which the shell makes louder. The sound changes when you walk outside or move the shell a little away from your ear, and a cup will make it too.
 + sea, but
 - sea but || Hai mệnh đề độc lập nối bằng "but" cần dấu phẩy.
-- sea, || Lỗi comma splice.
+- sea, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - sea but, || Dấu phẩy phải đứng trước "but".
 E "you seem to hear the sea" và "what you really hear is...": phẩy + but.
 #FSS E

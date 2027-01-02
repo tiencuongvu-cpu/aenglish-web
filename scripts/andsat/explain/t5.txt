@@ -139,14 +139,14 @@ A Chấm phẩy để lại "The quipu, a set of..." bên trái, chưa có độ
 C Hai chấm cũng đòi câu đủ ở bên trái, mà ở đây chưa đủ.
 D Có phẩy mở mà không có phẩy đóng. Bẫy vì chỗ trống đứng ngay trước động từ could, nơi ta quen không đặt dấu.
 M "Không đặt phẩy trước động từ chính" có một ngoại lệ: khi dấu phẩy đó đang đóng một phần chen.
-@t5a.18 a3b5e2
-S Bên trái: "certain earthquake waves appeared where none should have been". Câu đủ, kết thúc ở been.
-S Bên phải: "in 1936 she proposed that...", câu đủ, mở bằng mốc thời gian.
-S Không có liên từ ở giữa: chấm phẩy.
-A Run-on: đọc dính thành "should have been in 1936", nghĩa bị hiểu sai hẳn.
-B Comma splice, hai câu đủ mà chỉ có dấu phẩy.
-D Which đòi một mệnh đề thiếu chủ ngữ hoặc tân ngữ. "She proposed that..." đã đủ cả nên which thừa.
-M Trạng ngữ thời gian như "in 1936" có thể thuộc câu trước hoặc câu sau. Thử ghép vào cả hai bên rồi mới đặt dấu.
+@t5a.18 245a21
+S Bên trái: "there was a window where none should have been". Câu đủ, kết thúc ở been.
+S Bên phải: "when they broke through the wall beside it, they found a classroom". Cũng là câu đủ, chỉ mở bằng mệnh đề when.
+S Giữa hai câu đủ không có and, but hay so: dùng chấm phẩy.
+A Run-on. Đọc dính thành "should have been when they broke through the wall", mệnh đề when bị gắn nhầm vào câu trước.
+B Comma splice. Phía sau đã có một dấu phẩy khác nên câu càng khó thấy chỗ tách.
+D Which phải làm chủ ngữ hoặc tân ngữ trong mệnh đề của nó. "They found a classroom" đã đủ cả hai nên which thừa.
+M Mệnh đề when nằm giữa hai câu có thể thuộc câu trước hoặc câu sau. Nếu sau nó là dấu phẩy rồi tới chủ ngữ mới (they found) thì nó mở câu sau.
 @t5a.19 248362
 S Bên trái: "The translator faced a choice familiar to anyone who has carried a poem from one language into another", câu đủ.
 S Bên phải: "keep the rhyme and lose... or keep the plainness and lose...", chính là hai phương án của "a choice".
@@ -520,7 +520,7 @@ A Họ tranh luận vì sao giống. Việc có giống nhau thì đã được 
 B Đúng một phần, nhưng đó là kết quả thí nghiệm, không phải điều cả đoạn hướng tới.
 C Trái với "do not conclude that lullabies share an ancestor".
 M Đoạn mở bằng một câu hỏi why thì ý chính là câu trả lời, thường ở cuối. Kết quả thí nghiệm ở giữa là bẫy.
-@t5h.11 0e760d
+@t5h.11 ea5edc
 S Farouk: các vòng đá là CHUỒNG gia súc.
 S Bằng chứng trực tiếp phải là dấu vết của gia súc ở trong vòng.
 S Đất bên trong có nhiều phốt pho từ phân hơn hẳn đất ngay bên ngoài. Gia súc đã bị nhốt trong đó.

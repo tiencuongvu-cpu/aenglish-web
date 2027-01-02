@@ -79,7 +79,7 @@ K Chữ "too" lặp lại hai lần là chìa khóa: không xin lỗi, không c�
 P When a scientific paper is withdrawn because its results were wrong, one might expect other scientists to stop citing it. Mostly they do not. A librarian who studied several hundred withdrawn papers found that they went on being cited for years, nearly always with approval. She does not think that the authors who cited them were careless about truth. Most had read the paper before it was withdrawn and had a copy of their own. The journal had corrected its page. It had no way of correcting their desks, and it had not thought of telling them.
 Q Which choice best states the main idea of the text?
 + Withdrawn papers continue to be cited largely because the news of their withdrawal does not reach those who already have them.
-- Withdrawn papers continue to be cited because many scientists do not agree that the results in them were wrong. || Họ không biết bài đã bị rút, không phải họ bất đồng.
+- Withdrawn papers continue to be cited with approval because many scientists do not agree that the results in them were wrong. || Họ không biết bài đã bị rút, không phải họ bất đồng.
 - Scientists who cite withdrawn papers with approval show that they seldom read the papers that they cite. || "Most had read the paper before it was withdrawn".
 - Journals that withdraw papers should be blamed for having published results that turned out to be wrong. || Đoạn bàn về việc sau khi rút bài, không trách việc đăng.
 E Các tác giả có bản riêng từ trước; tạp chí sửa trang của mình mà không báo cho họ.
@@ -223,7 +223,7 @@ Q The student wants to caution readers against concluding that the wildflowers c
 + Although volunteers counted 21 kinds of butterflies in 2023 and only 9 in 2020, the earlier count was made on one day in April, before many kinds in the region can be seen.
 - Volunteers counted 9 kinds of butterflies in 2020 and 21 kinds in 2023, two years after the town had replaced the grass beside its roads with wildflowers. || Câu này khiến người đọc càng TIN rằng hoa là nguyên nhân.
 - Many kinds of butterflies in the region cannot be seen before June, so volunteers in 2023 made their count on six days between May and August. || Nêu khác biệt cách đếm nhưng không nối nó với con số tăng; và "so" là lý do tự thêm.
-- Although the town replaced the grass beside its roads with wildflowers, the number of kinds of butterflies there did not increase until 2023. || Ghi chú không có số liệu 2021, 2022, nên không thể nói "did not increase until".
+- Although the town replaced the grass beside its roads with wildflowers in 2021, the number of kinds of butterflies that volunteers counted there did not increase until 2023. || Ghi chú không có số liệu 2021, 2022, nên không thể nói "did not increase until".
 E Muốn cảnh báo thì phải đưa một lời giải thích KHÁC cho con số tăng: lần đếm trước chỉ một ngày, vào tháng bướm chưa ra.
 K "caution against concluding that X caused Y": cần (1) nêu Y, (2) nêu nguyên nhân cạnh tranh. Đáp án nào chỉ có một phần thì loại.
 #SYN H

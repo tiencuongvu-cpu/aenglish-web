@@ -84,7 +84,7 @@ Q Which finding, if true, would most directly support Castell's argument?
 E Cần phân biệt hai cách giải thích. Cùng những con chim (đeo vòng), tiếng ồn mất đi, cao độ hạ xuống: từng cá thể có điều chỉnh.
 K Khi đề cho hai cách giải thích cạnh tranh, tìm đáp án mà CHỈ một bên tiên đoán được. Đáp án chỉ lặp lại hiện tượng ban đầu luôn là bẫy.
 #COT H
-P For most of the 1840s, people who read the newspapers in one port learned almost every morning of some new robbery or fight beside the docks. In a study of a nineteenth-century port, historian Leila Mansour contends that the city's newspapers exaggerated the danger of its waterfront in order to win support for a new police force.
+P For most of the 1840s, people who read the newspapers in one port learned almost every morning of some new robbery or fight beside the docks. Historian Leila Mansour contends that the city's newspapers exaggerated the danger of its waterfront in order to win support for a new police force.
 Q Which finding, if true, would most seriously weaken Mansour's claim?
 + Hospital and court records from the same years show rates of waterfront violence at least as high as those the newspapers reported.
 - The newspapers printed more stories about the waterfront in the year before the police force was created than in the year after. || Ủng hộ hoặc trung tính với luận điểm.

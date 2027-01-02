@@ -213,5 +213,5 @@ Q The student wants to use the comparison between the islands to make a recommen
 + Those who plan to remove rats should first clear any foreign plants that the rats have kept in check, as was done on the second island but not on the first, where such a grass spread widely.
 - Those who plan to remove rats should expect seabird numbers to double within ten years, as they did on both of the islands that Duarte studied. || Đây là dự đoán dựa trên điểm giống, không dùng sự khác nhau.
 - On the first island, a foreign grass spread over half of the land after the rats were gone, whereas on the second island it had been cleared beforehand. || Có so sánh nhưng không khuyên gì.
-- Those who plan to remove rats should reconsider, since a foreign grass that the rats had eaten spread over half of the first island that Duarte studied. || Có lời khuyên nhưng bỏ hòn đảo thứ hai, nơi vấn đề đã được tránh.
+- Those who plan to remove rats should reconsider, since a foreign grass whose seeds the rats had eaten spread over half of the first island that Duarte studied, even though seabird numbers doubled there. || Có lời khuyên nhưng bỏ hòn đảo thứ hai, nơi vấn đề đã được tránh.
 E Cần so sánh hai đảo VÀ một lời khuyên rút ra từ chỗ khác nhau.

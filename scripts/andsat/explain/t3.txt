@@ -90,7 +90,7 @@ A Chim vẫn săn dù đốm có hiện ra hay không. Điều này làm yếu g
 B Bướm có đốm nhiều ở rừng nhiều chim có thể vì nhiều lý do. Không thấy con chim nào giật mình.
 D So bướm cái với bướm đực, và còn cho thấy đốm sáng hơn không giúp bị ăn ít hơn.
 M Sơn che, cắt bỏ, tắt đi chỉ một thứ rồi so kết quả: đó là thí nghiệm mạnh nhất. Ưu tiên đáp án có thiết kế này.
-@t3a.12 e13e8b
+@t3a.12 5a082c
 S Luận điểm: chăm chú vào công việc khiến ông không để ý đời mình đang trôi qua.
 S Phần công việc: "set ten thousand hands to tell the hour", chỉnh mười nghìn chiếc kim đồng hồ.
 S Phần không để ý: "never once looked up to see it go". It là thời gian, và ông không nhìn nó trôi.
@@ -98,7 +98,7 @@ B Nói về bánh răng đồng đối xử như nhau với ăn mày và vua. Kh
 C Lên dây cho trẻ con miễn phí cho thấy ông tốt bụng, một nét khác của nhân vật.
 D Tả cửa tiệm hẹp và cửa sổ tối. Đây là bối cảnh, không phải con người.
 M Đáp án sai hay cùng nhân vật, cùng đồ vật (đồng hồ, chim cúc cu) nhưng cho thấy một nét tính cách khác. Bám vào đúng nét trong luận điểm.
-@t3a.13 8fece0
+@t3a.13 473f6f
 S Kết luận có hai phần: từng thay đổi riêng lẻ đều giúp, và làm cả hai thì giúp nhiều nhất.
 S Nhìn tuần 4: không đổi gì 30, mỗi nhóm đổi một thứ 21 và 24, nhóm đổi cả hai 15.
 S Đáp án phải đặt 15 cạnh 21 và 24 để thấy cả hai tốt hơn một.
@@ -342,8 +342,8 @@ B Hàng không nhanh hơn, vì cả hai nhóm đều chờ đúng mười phút.
 C Không ai được hỏi đoán xem phải chờ bao lâu.
 D Nghiên cứu không có người chờ một mình nào.
 M "Exactly the same" trong bài là để loại một cách giải thích. Đáp án nào dựa vào đúng thứ đã được giữ bằng nhau thì sai.
-@t3e.16 d87e73
-S Bên trái: "The hikers reached the cabin just before dark", câu đủ.
+@t3e.16 6a40ce
+S Bên trái: "They reached it just before dark", câu đủ.
 S Bên phải: "snow had already covered the path behind them", cũng câu đủ.
 S Giữa hai câu không có and, but hay so, nên cần chấm phẩy.
 A Run-on: thành "just before dark snow had already covered", người đọc hiểu nhầm là tuyết tối màu.
@@ -382,13 +382,13 @@ A Sing hợp với branches, từ số nhiều đứng sát chỗ trống. Nhưn
 B Singing một mình không làm động từ chính được.
 C Have sung là số nhiều, không hợp với một con chim.
 M Chủ ngữ số ít + hiện tại đơn thì động từ có s: the bird sings. Danh từ có s (branches) không kéo động từ theo nó.
-@t3e.21 20f777
+@t3e.21 14713f
 S Chủ ngữ là "Neither of my sisters". Neither là số ít: không người nào trong hai người.
 S Trước danh từ passport cần một tính từ sở hữu.
 S Số ít, chỉ phụ nữ, đứng trước danh từ: her.
 A They're = they are. "Find they are passport" không có nghĩa.
 C Hers dùng một mình, thay cho cả "her passport". Nó không đứng trước danh từ.
-D Their là số nhiều. Nghe quen tai vì có hai chị em, nhưng trong văn viết chuẩn neither đi với đại từ số ít.
+D Its dùng cho đồ vật hay con vật. Ở đây là hộ chiếu của một người.
 M Neither, either, each, one of + danh từ số nhiều: cả động từ lẫn đại từ theo sau đều số ít.
 @t3e.22 6e846e
 S "______ history": lịch sử của thị trấn, nên cần dạng sở hữu.
@@ -530,7 +530,7 @@ B Lặp lại điều đã biết: nơi ồn hơn thì giọng cao hơn. Cả ha
 C Cho thấy giọng cao có lợi cho việc sinh con, tức là chọn lọc qua nhiều đời, không phải một con tự điều chỉnh.
 D Nói về việc chọn chỗ ở, gần với cách giải thích mà Castell bác.
 M Khi có hai cách giải thích, hỏi với từng đáp án: "cách kia có giải thích được điều này không?" Nếu được thì đáp án chưa đủ mạnh.
-@t3h.12 f38384
+@t3h.12 1754c8
 S Đề hỏi WEAKEN. Luận điểm của Mansour: báo "exaggerated the danger", phóng đại mức nguy hiểm.
 S Phóng đại nghĩa là báo viết nhiều hơn thực tế. Cần biết thực tế là bao nhiêu từ một nguồn khác.
 S Hồ sơ bệnh viện và tòa án cho thấy bạo lực "at least as high as" báo đăng. Vậy báo không phóng đại.

@@ -149,9 +149,9 @@ P The second edition corrects the errors of the ______ adds, in a spirit of gene
 - first and, || Dấu phẩy sau "and" cắt "and" khỏi động từ mà nó nối.
 E "The second edition corrects... and adds...": một chủ ngữ, hai động từ, không dấu.
 #FSS X
-P Not one of the instruments that were sent to the two poles that winter, nor any of those that were kept at home for comparison, ______ found to agree with the others by the end of the year. The makers blamed the cold, and the scientists blamed the makers.
+P Not one of the instruments that were sent to the two poles that winter, nor even the one that was kept at home for comparison, ______ found to agree with the others by the end of the year. The makers blamed the cold, and the scientists blamed the makers.
 + was
-- were || Chủ ngữ là "Not one", số ít; phần "nor any of those..." nằm giữa hai dấu phẩy.
+- were || Chủ ngữ là "Not one", số ít; phần "nor even the one..." nằm giữa hai dấu phẩy và cũng là số ít. "instruments" chỉ đứng gần đó.
 - have been || Số nhiều.
 - being || Không phải động từ chính.
 E "Not one of the instruments... was found to agree".

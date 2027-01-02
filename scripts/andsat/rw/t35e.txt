@@ -46,7 +46,7 @@ P Libraries used to keep track of their books with small paper cards. There was 
 Q Which choice best states the main purpose of the text?
 + To tell what has happened to an old tool now that libraries no longer need it
 - To argue that libraries should go back to using paper cards || Đoạn không đưa ra lời khuyên nào.
-- To explain how to find a book in a library that uses a computer || Không hướng dẫn tìm sách.
+- To explain how a visitor can find a book in a library that uses a computer || Không hướng dẫn tìm sách.
 - To compare the cost of paper cards with the cost of computers || Không nhắc chi phí.
 E Thẻ từng dùng làm gì, rồi nay: vứt đi, làm giấy nháp, làm tranh: SỐ PHẬN của một công cụ cũ.
 #CTC M
@@ -198,7 +198,7 @@ N Children begin to understand other people's feelings better at about four.
 Q The student wants to present evidence that catching a yawn is related to understanding how others feel. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Children hardly ever catch a yawn before they are about four, the age at which they begin to understand other people's feelings better.
 - People often yawn when they see someone else yawn, and some scientists have tried to learn why this happens. || Nêu hiện tượng, không có bằng chứng.
-- Dogs sometimes yawn when their owners do, and children sometimes yawn when they see other children yawn. || Không nhắc tới việc hiểu cảm xúc.
+- Dogs sometimes yawn when their owners do, and people of many ages often yawn when they see someone else yawn. || Không nhắc tới việc hiểu cảm xúc.
 - Some scientists think that catching a yawn is related to understanding how others feel, and others do not. || Chỉ nêu ý kiến; "others do not" không có trong ghi chú.
 E Bằng chứng: hai khả năng xuất hiện CÙNG MỘT TUỔI (khoảng bốn).
 #SYN M

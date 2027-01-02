@@ -14,7 +14,7 @@ B Silent = im lặng. Họ chặn người mua ngay ở cổng, không hề im.
 C Hesitant = do dự. "Whatever price was offered" cho thấy họ chắc chắn.
 D Mistaken = nhầm. Người kể không chê quyết định của họ.
 M "Disagreed about almost everything, but on one point" chỉ cho một chỗ để lật: từ disagree sang đồng ý.
-@t7a.3 bf9a30
+@t7a.3 7d9fda
 S Chủ quán đón "with a warmth that quite disarmed me".
 S Hậu quả: "I forgot the sharp words that I had been preparing". Người kể thôi không gay gắt nữa.
 S Làm cho dịu lại: softened.
@@ -307,7 +307,7 @@ A So kích thước rùa đi xa với rùa ở gần bờ. Không nói tìm đư
 B Bơi theo nhóm vào mùa hè là chuyện tập tính, không liên quan từ trường.
 D Nước lạnh thì bơi chậm. Yếu tố bị đổi là nhiệt độ.
 M Luận điểm "A dùng X để làm Y": tìm thí nghiệm đổi X và thấy Y đổi. Chữ magnets ở đây là X.
-@t7e.12 8d51b7
+@t7e.12 3addcf
 S Luận điểm: bà thể hiện tình thương bằng VIỆC LÀM, không bằng LỜI NÓI.
 S Lời thì ít: "She said only that I looked thin".
 S Việc làm thì nhiều: nấu ba tiếng, ngồi đối diện tới khi mọi đĩa sạch. Đủ cả hai vế.
@@ -315,7 +315,7 @@ B Bà nói yêu cháu mỗi tối. Là lời nói, trái với luận điểm.
 C Kể chuyện bà mang cái bàn sang nước mới. Không cho thấy tình thương với ai.
 D Bà cãi nhau với radio. Vui, nhưng không liên quan tới cháu.
 M "Through A and not B": câu trích tốt nhất cho thấy CẢ A nhiều lẫn B ít. Chữ only thường đánh dấu phần ít.
-@t7e.13 0e5a83
+@t7e.13 9823d1
 S Trường làm nhà để xe đạp có mái và sửa xe miễn phí.
 S Thay đổi đó phải hiện ra ở số học sinh đi XE ĐẠP, so trước và sau.
 S Năm 2015 là 40, năm 2025 là 150.

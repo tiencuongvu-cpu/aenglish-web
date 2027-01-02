@@ -82,7 +82,7 @@ A Bài nói chúng VÀO trạng thái đó, không nói cả đời phần lớn
 B Chúng đi lại trên rêu ướt bình thường. Thứ giết chúng là nước ấm như nước tắm, không phải rêu ướt.
 D Không so với loài vật nhỏ nào khác.
 M "Often called X... But only when...": ý chính là lời khen có điều kiện. Tìm đáp án có but only.
-@t6a.11 61c328
+@t6a.11 7de95e
 S Ý của Boateng: tài xế sơn khẩu hiệu để HÚT KHÁCH QUEN, không phải để nói niềm tin riêng.
 S Nếu để hút khách thì khách đổi, khẩu hiệu phải đổi theo.
 S Tài xế chuyển tuyến sơn lại cho hợp "the tastes of the riders there". Đúng như vậy.
@@ -303,7 +303,7 @@ B Bà ước được như Anne, tức là quý khả năng ấy chứ không ch
 C Bà ước "she need never let her go", không hề vui khi Anne đi.
 D Anne vỗ vai Matthew, nhưng Marilla không ghen hay so sánh gì.
 M "Would have given much to have X" = rất muốn có X mà không có. Đây là chìa khóa của câu hỏi.
-@t6e.11 4ccf6e
+@t6e.11 7b9bef
 S Nhận định: làn xe đạp làm đạp xe AN TOÀN hơn.
 S Cần số liệu về tai nạn, so trước và sau khi có làn.
 S Số ca bị thương trên mỗi nghìn chuyến giảm một nửa. Tính theo nghìn chuyến nên không bị nhiễu khi số người đi tăng.
@@ -319,7 +319,7 @@ A Nhớ chỗ giấu nhiều tuần là trí nhớ.
 B Chia thức ăn với bạn lớn cùng là quan hệ bạn bè.
 D Mùa thu nhiều thức ăn nên giấu nhiều. Không liên quan tới ánh mắt con khác.
 M Cả bốn đáp án đều về quạ và phần lớn có chữ hid. Chữ cần tìm là thứ trong luận điểm: see, watch, view.
-@t6e.13 55e20a
+@t6e.13 630c81
 S Câu dẫn: cô không thích thời tiết thay đổi nhiều, nên chọn City B.
 S Cần cho thấy nhiệt độ City B gần như không đổi trong năm.
 S City B: 24, 25, 26, 25. Chỉ dao động từ 24 tới 26.
@@ -524,7 +524,7 @@ A Không có loài hót bẩm sinh nào được đem ra so.
 B Dạy bằng băng ghi âm là giải pháp người đọc có thể nghĩ ra, nhưng bài không nhắc.
 C Chim non không CHỌN bài của loài khác. Chúng không có ai cùng loài để bắt chước.
 M Câu cuối có "the second hastens the first": đổi the first và the second thành tên thật (số lượng, bài hót) rồi tìm đáp án nói cả hai chiều.
-@t6h.11 e0d340
+@t6h.11 fcdb3b
 S Kowalczyk: khách tới quán cà phê vì được đọc BÁO, không vì cà phê.
 S Cách thử tốt nhất: bỏ báo thì sao, đổi đồ uống thì sao?
 S Quán ngừng đặt báo mất gần hết khách. Quán đổi đồ uống rẻ hơn mà giữ báo thì không mất.

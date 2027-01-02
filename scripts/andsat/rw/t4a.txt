@@ -84,8 +84,8 @@ Q Which finding, if true, would most directly support both parts of Mbeki's clai
 - Wallets with keys in them were returned more often than wallets without keys, whatever the amount of cash that they contained. || Nói về chìa khóa, không nói về tiền hay cảm giác.
 E Hai vế: (1) nhiều tiền thì trả nhiều hơn, (2) vì thấy như ăn cắp. Phải đủ cả hai.
 #COT H
-P "The Winter Market" is a short story by an imagined writer. A student argues that the story presents the narrator's generosity as a way of avoiding an uncomfortable feeling. In the story, the narrator meets a poor woman who sells candles in the snow on the last evening before a holiday.
-Q Which quotation from "The Winter Market" most effectively illustrates the student's claim?
+P "The Winter Market" is a short story from a student magazine. A reviewer argues that the story presents the narrator's generosity as a way of avoiding an uncomfortable feeling. In the story, the narrator meets a poor woman who sells candles in the snow on the last evening before a holiday.
+Q Which quotation from "The Winter Market" most effectively illustrates the reviewer's claim?
 + "I bought all of her candles, though I had no use for them, so that I would not have to see her standing there when I walked home."
 - "I bought two of her candles, one for my mother and one for the window, and she wrapped them in newspaper as if they were made of glass." || Mua vì có ích, không né cảm giác nào.
 - "She asked for less than the candles were worth, and I, who had once sold things in that market, told her that she ought to ask for more." || Lời khuyên tử tế, không phải né tránh.
@@ -119,7 +119,7 @@ P Letters from the 1700s show that residents of one coastal town complained cons
 - visitors from inland had persuaded the town to move the market farther away. || Không có bằng chứng, và khách vẫn nhắc tới mùi.
 E Mùi còn nguyên (khách vẫn chê), chợ lớn hơn, chỉ người dân ngừng than: họ đã quen mùi.
 #BOU E
-P She begins work every morning at seven, before the neighbors leave for their offices, and does not stop until lunch. The pianist practices the hardest passages ______ then she plays the whole piece slowly from beginning to end. After lunch she answers letters and teaches, and she never plays in the evening.
+P The pianist begins work every morning at seven, before the neighbors leave for their offices, and does not stop until lunch. She practices the hardest passages ______ then she plays the whole piece slowly from beginning to end. After lunch she answers letters and teaches, and she never plays in the evening.
 + first;
 - first, || Hai mệnh đề độc lập; "then" không phải liên từ kết hợp nên phẩy là comma splice.
 - first || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.

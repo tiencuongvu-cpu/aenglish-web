@@ -38,7 +38,7 @@ P The following text is from the preface to Harriet Jacobs's 1861 autobiography,
 Q Which choice best states the main purpose of the text?
 + To anticipate readers' disbelief and insist that the account understates rather than overstates what happened
 - To apologize to readers for having left out events that they would have found hard to believe || Bà không xin lỗi, và không nói mình bỏ sự việc vì khó tin.
-- To persuade readers that the most incredible events in the account were not harmful || Bà nói về "the wrongs inflicted by Slavery".
+- To persuade readers that the most incredible events in the account did less harm to her than they may suppose || Bà nói về "the wrongs inflicted by Slavery".
 - To explain to readers why the author has chosen to present true events in the form of fiction || "this narrative is no fiction".
 E "may seem incredible; but... strictly true" (đón trước nghi ngờ) và "fall far short of the facts" (còn nhẹ hơn sự thật).
 #TSP H
@@ -70,7 +70,7 @@ E "duly flatter the niece... without unduly discounting the aunt": khen cháu m�
 P Tapa, the bark cloth of the Pacific, is beaten rather than woven, and the sound of the beaters used to carry across the water from one village to the next. Outsiders wrote about the finished cloth and seldom about the noise. In Tonga, however, women who work together at one long log keep a common rhythm, and older women can tell from it who is tired and who is new. When cotton arrived and tapa was needed less for clothing, the cloth did not disappear. It went on being made for weddings and funerals, in lengths that no one could wear, by groups that could have bought cotton in an hour.
 Q Which choice best states the main idea of the text?
 + The making of tapa has outlasted its everyday use because it matters as something that women do together as well as for the cloth that it produces.
-- The making of tapa declined after cotton arrived, since groups of women could buy in an hour what had once taken them weeks to beat. || Đoạn nói nó "did not disappear"; việc mua được cotton càng cho thấy họ làm vì lý do khác.
+- The making of tapa declined and then came to an end after cotton arrived, since groups of women could buy in an hour what had once taken them weeks to beat. || Đoạn nói nó "did not disappear"; việc mua được cotton càng cho thấy họ làm vì lý do khác.
 - The noise of the beaters was so important to villages in the Pacific that outsiders were wrong to admire the finished cloth. || Đoạn nói người ngoài ít nhắc tới tiếng gõ, không nói khen vải là sai.
 - The rhythm of the beaters allows older women in Tonga to teach those who are new how to make cloth for weddings and funerals. || Nhịp gõ cho biết ai mệt, ai mới; không nói là cách dạy, và chỉ là một chi tiết.
 E Nhịp chung, làm theo nhóm, vẫn làm dù mua cotton rất dễ: giá trị nằm ở cả việc cùng làm.
@@ -198,7 +198,7 @@ N Trucks could then carry fresh food over long distances.
 Q The student wants to explain what made Jones's machine succeed where others had failed. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Unlike earlier cooling machines, which had broken down because of the shaking of the road, the one that Jones designed for trucks was built to withstand it.
 - Frederick McKinley Jones, who was born in Ohio in 1893, received a patent in 1940 for a cooling machine that could be fixed to a truck. || Không nói vì sao máy thành công.
-- Because of the cooling machine that Jones designed, trucks could carry fresh food over long distances, which earlier trucks had failed to do. || Nêu kết quả, không nêu điều làm máy khác các máy trước.
+- Because of the cooling machine that Jones designed for trucks and patented in 1940, fresh food could be carried over long distances, which earlier trucks had failed to do. || Nêu kết quả, không nêu điều làm máy khác các máy trước.
 - Earlier cooling machines had broken down because of the shaking of the road, and Jones received a patent for a new one in 1940. || Nêu lý do máy cũ hỏng nhưng không nói máy của Jones khác thế nào.
 E Cần đối chiếu: máy cũ hỏng vì rung, máy của Jones chịu được rung.
 #SYN X
@@ -210,6 +210,6 @@ N In the second team's test, the two groups did equally well.
 Q The student wants to suggest how the second team's result changes the interpretation of the first team's. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + The first team's result may have been due to rest rather than sleep, since people who simply rested in the second team's test did as well as those who napped.
 - The first team found that people who had napped did better on a second test, but the second team found that the two groups did equally well. || Nêu hai kết quả, không nói cách hiểu thay đổi ra sao.
-- The second team's result shows that the first team must have made a mistake, since a nap does not help people to do better on a test. || Quá mức: không nói đội một sai; người ngủ vẫn có thể được lợi như người nghỉ.
+- The second team's result shows that the first team must have made a mistake in its measurements, since a nap does not help people to do better on a memory test. || Quá mức: không nói đội một sai; người ngủ vẫn có thể được lợi như người nghỉ.
 - Both teams tested people at noon and again at two o'clock, so the difference between their results cannot be explained by the time of day. || Loại trừ một yếu tố nhưng không cho cách hiểu mới.
 E Khác biệt duy nhất: nhóm không ngủ được nghỉ yên. Nghỉ cũng tốt bằng ngủ, nên lợi ích có thể đến từ sự nghỉ ngơi.

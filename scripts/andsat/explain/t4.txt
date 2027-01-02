@@ -87,7 +87,7 @@ A Ngược cả hai phần: ví ít tiền được trả nhiều hơn, và ngư
 B Chìa khóa là một yếu tố khác. Chữ "whatever the amount" còn cho thấy số tiền không quan trọng.
 C Đáp án á quân: phần một đúng, nhưng lý do là mong được thưởng. Điều đó trái với phần hai.
 M Hai đáp án giống nhau tới nửa câu thì chỉ cần so nửa còn lại. Đánh dấu chỗ chúng bắt đầu khác.
-@t4a.12 3a2ed9
+@t4a.12 110d0d
 S Luận điểm: lòng tốt của người kể là "a way of avoiding an uncomfortable feeling".
 S Cần thấy động cơ, không chỉ thấy việc tốt.
 S "So that I would not have to see her standing there": mua hết nến để khỏi phải nhìn bà cụ. Ông còn nói không cần tới nến.
@@ -119,8 +119,8 @@ B Khách "from inland" là người khác. Bài không nói dân đã dọn đi.
 C Nếu cá tươi hơn và bớt hôi thì khách cũng phải bớt chê.
 D Khách vẫn ghi lại mùi hôi, nên chợ chưa dời đi.
 M Hai nhóm phản ứng khác nhau với cùng một thứ: kết luận nằm ở điểm khác nhau giữa hai nhóm, không nằm ở thứ đó.
-@t4a.16 87cd40
-S Bên trái: "The pianist practices the hardest passages first", câu đủ.
+@t4a.16 ebaaaf
+S Bên trái: "She practices the hardest passages first", câu đủ.
 S Bên phải: "then she plays the whole piece slowly", có chủ ngữ she và động từ plays, cũng câu đủ.
 S Then là trạng từ, không có sức nối hai câu. Cần chấm phẩy trước nó.
 A Run-on: hai câu đủ liền nhau không có dấu gì.
@@ -352,11 +352,11 @@ A Dấu chấm dùng cho câu kể. Ở đây did đã đảo lên trước.
 B Dấu chấm than không thay được dấu hỏi cho một câu hỏi.
 C Dấu phẩy không kết thúc câu được, mà Its đã mở một câu mới.
 M Trợ động từ trước chủ ngữ (did you, is it, can they): dấu hỏi. Chủ ngữ trước (asked whether it was): dấu chấm.
-@t4e.18 cfdf4c
-S Khung câu: "The author's newest novel... took her nine years to write".
+@t4e.18 2aac8e
+S Khung câu: "Her newest novel... took her nine years to write".
 S "The Salt Road" là tên cuốn sách đó, và sau Road đã có dấu phẩy.
 S Dấu phẩy đó là dấu đóng, nên trước tên sách cần dấu mở: "novel, The Salt Road, took".
-A Trước hai chấm phải là câu đủ. "The author's newest novel" mới là chủ ngữ.
+A Trước hai chấm phải là câu đủ. "Her newest novel" mới là chủ ngữ.
 B Mở không có mà đóng có, nên dấu phẩy sau Road đứng lẻ trước động từ took.
 D Chấm phẩy cắt chủ ngữ khỏi took.
 M Newest, only, first, latest chỉ đúng một thứ, nên tên đi sau là thông tin thêm, cần cặp phẩy. "The novel Emma" thì không cần vì chưa rõ cuốn nào.

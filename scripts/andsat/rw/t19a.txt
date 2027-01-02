@@ -200,7 +200,7 @@ Q The student wants to explain the origins of tap dance. Which choice most effec
 + Tap dance developed in the United States in the nineteenth century from a combination of African rhythms and Irish and English step dances.
 - Tap dancers fixed metal plates to their shoes in the 1920s in order to make their steps louder. || Đây là thay đổi về sau, không phải nguồn gốc.
 - National Tap Dance Day is held on May 25, which is the birthday of the dancer Bill Robinson. || Nói về ngày kỷ niệm.
-- Tap dance, which became louder in the 1920s, has had a national day of its own since 1989. || Không cho biết điệu nhảy từ đâu mà ra.
+- Tap dance, which became louder in the 1920s when metal plates were fixed to the dancers' shoes, has had a national day of its own since 1989. || Không cho biết điệu nhảy từ đâu mà ra.
 E "origins" cần thời điểm, nơi chốn và các nguồn hợp thành.
 #SYN H
 N Architect I. M. Pei designed a glass pyramid for the courtyard of the Louvre, a museum in Paris.

@@ -210,7 +210,7 @@ N Objects of different ages can fall into a well and lie together.
 N The well was in use for at least three hundred years.
 Q The student wants to caution against using the tablet to date the comb. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Although the comb lay in the same layer as a tablet that names a queen who ruled from 1390 to 1370 BCE, objects of different ages can lie together in a well, and a laboratory found the comb to be later.
-- The comb, which was found in the same layer of a well as a tablet that names a queen who ruled from 1390 to 1370 BCE, was probably made while she was ruling. || Mắc đúng lỗi mà học sinh muốn cảnh báo.
+- The comb, which was found in the same layer of a well as a tablet that names a queen who ruled from 1390 to 1370 BCE, was probably made while she was ruling, since the two objects lay together. || Mắc đúng lỗi mà học sinh muốn cảnh báo.
 - The well was in use for at least three hundred years, during which a clay tablet that names a queen and a wooden comb both fell into it. || Có gợi ý nhưng không nói vì sao không nên dùng tấm đất sét để định tuổi chiếc lược.
 - Because a laboratory dated the comb to between 1300 and 1200 BCE, the tablet that lay in the same layer must have been written later than 1370 BCE. || Lại dùng vật này để định tuổi vật kia, chỉ đổi chiều.
 E Lời cảnh báo cần lý do chung (vật khác tuổi nằm chung) VÀ bằng chứng riêng (phòng thí nghiệm cho ra niên đại muộn hơn).

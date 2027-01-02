@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support the teacher's claim?
 - Some students chose books that their friends had recommended. || Không nói về lượng đọc.
 E Cần so sánh nhóm tự chọn với nhóm được giao, theo LƯỢNG đọc.
 #COT M
-P "Letter to the Tide" is a poem by an imagined writer, Oren Blake. The speaker of the poem addresses the sea as if it were an unreliable friend. The sea comes close, goes away, and never explains itself, and the speaker takes each of these movements personally.
+P "Letter to the Tide" is a poem from a student magazine. The speaker of the poem addresses the sea as if it were an unreliable friend. The sea comes close, goes away, and never explains itself, and the speaker takes each of these movements personally.
 Q Which quotation from "Letter to the Tide" most effectively illustrates the claim?
 + "You promised you would stay till I had read / one page aloud. You left. You always leave."
 - "The gulls are loud above the harbor wall, / and someone's kite has fallen in the foam." || Không gọi biển như một người.

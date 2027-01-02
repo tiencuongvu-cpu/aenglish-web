@@ -38,7 +38,7 @@ P The following text is from Thomas Hardy's 1891 novel Tess of the d'Urbervilles
 Q Which choice best states the main purpose of the text?
 + To describe a place that is little visited although it is not far from a great city
 - To explain why travelers from a great city prefer one valley to another || Khách du lịch hầu như chưa tới: "untrodden".
-- To compare the life of a village with the life of a great city || London chỉ được nhắc để đo khoảng cách.
+- To compare the quiet life of a village in a valley with the life of a great city || London chỉ được nhắc để đo khoảng cách.
 - To suggest that a place has been spoiled by the painters who have visited it || Họa sĩ cũng hầu như chưa đặt chân tới.
 E "secluded", "untrodden as yet by tourist" + "though within a four hours' journey from London": gần mà vẫn vắng.
 #TSP M
@@ -55,7 +55,7 @@ P2 At our school, everyone gets the same lunch, and I have nothing against it. B
 Q Based on the texts, how would the author of Text 2 most likely respond to Text 1?
 + By suggesting that children can also be brought together by the different foods that they bring
 - By arguing that a school should not give its children lunch at all || "I have nothing against it".
-- By claiming that children do not like the food that is brought from other homes || Ngược lại: ai cũng ăn đồ của người khác.
+- By claiming that children seldom like the food that is brought to school from other children's homes || Ngược lại: ai cũng ăn đồ của người khác.
 - By agreeing that children with strange-smelling boxes are often left out || Trong câu chuyện, món lạ lại được hỏi công thức.
 E Hôm mang đồ nhà, bọn trẻ đổi món cho nhau: khác nhau cũng gắn kết được, không cần cùng một bữa.
 #CID E
@@ -199,7 +199,7 @@ N Water makes the skin of their paws softer.
 N Softer skin sends more information to the brain.
 Q The student wants to explain why raccoons put food in water. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Water softens the skin of a raccoon's paws, which helps the animal learn more about its food by touch.
-- Raccoons, which live in forests and in cities, often feel food under water before they eat it. || Nói chúng LÀM vậy, không nói VÌ SAO.
+- Raccoons, which live in forests and in cities, have front paws that often feel food under water before they eat it. || Nói chúng LÀM vậy, không nói VÌ SAO.
 - The front paws of a raccoon, which are very sensitive, have five long toes. || Chỉ tả bàn chân.
 - Raccoons use the five long toes of their front paws to put their food in water. || Nói dùng gì, không nói lý do.
 E "why": nước làm mềm da → da mềm gửi nhiều thông tin hơn → biết rõ thức ăn hơn.

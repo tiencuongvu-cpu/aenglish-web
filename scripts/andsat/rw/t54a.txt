@@ -1,0 +1,229 @@
+#WIC H
+P Publishers in eighteenth-century London sold cheap copies of William Hogarth's engravings within days of their appearance, and paid him nothing. Hogarth might have hired lawyers or hidden his designs. He did something slower. He persuaded Parliament to pass an act, in 1735, that gave engravers the sole right to their own designs for fourteen years, and he held back the prints of "A Rake's Progress" until the day it took effect. His patience was anything but ______.
++ passive
+- costly || Bài không bàn chuyện tốn kém.
+- visible || Việc ông chờ có ai thấy hay không không phải ý chính.
+- deliberate || Ngược: kiên nhẫn của ông RẤT có chủ ý, mà câu có "anything but".
+E "anything but X" = không hề X. Ông chờ nhưng đang vận động cho luật mới → không hề THỤ ĐỘNG.
+#WIC H
+P Early telephone exchanges employed teenage boys, who had done well as telegraph messengers and were cheap. The boys wrestled, swore at the customers, and played tricks with the wires. In 1878 a Boston company hired Emma Nutt, and callers were so taken with her calm voice that within a few years nearly every operator in the country was a woman. The change was not a triumph of principle. The companies had been driven to it by sheer ______.
++ exasperation
+- generosity || "not a triumph of principle" và các cậu bé quậy phá: không phải lòng tốt.
+- nostalgia || Không ai nhớ tiếc điều gì.
+- curiosity || Họ đổi vì chịu hết nổi, không phải vì tò mò.
+E Các cậu bé đánh nhau, chửi khách → công ty đổi vì BỰC hết chịu nổi.
+#WIC X
+P For decades the dummies used in car crash tests were modeled on a man of average height and weight. Engineers did not think of this as a choice. When asked, they said that they had tested the car for a person. Seat belts and head restraints were improved year by year against that one body, and women in otherwise similar crashes went on being injured more often. Nobody had decided to neglect them. The neglect was built into a standard that passed for ______.
++ neutral
+- lenient || Bài không nói tiêu chuẩn dễ hay khó đạt.
+- obsolete || Các kỹ sư coi nó là bình thường, không phải lỗi thời.
+- experimental || Nó là chuẩn được dùng nhiều thập kỷ.
+E "did not think of this as a choice… tested for a person" → tiêu chuẩn được coi là TRUNG TÍNH, thực ra là một người đàn ông.
+K "passed for" = được coi là (nhưng không phải). Từ cần điền phải là thứ kỹ sư TIN và bài văn PHỦ NHẬN. Tìm câu tả niềm tin của họ: "tested the car for a person", tức là cho mọi người.
+#WIC X
+P The amygdala is often described in magazines as the brain's "fear center," and the phrase is not exactly false. People in whom it is damaged may walk up to a snake without hesitation. But the amygdala is also busy when we see food, hear a favorite song, or meet a stranger whose face we cannot read. It seems to mark what matters, pleasant or otherwise. To call it a fear center is like calling a post office a place for bills: the description is true and badly ______.
++ incomplete
+- technical || Cụm "fear center" đơn giản, không phải quá chuyên môn.
+- exaggerated || Không phải nói quá về nỗi sợ, mà là bỏ sót các việc khác.
+- outdated || Bài không nói đó là hiểu biết cũ.
+E Bưu điện có hóa đơn nhưng còn thư khác; hạch hạnh nhân lo nỗi sợ nhưng còn việc khác → THIẾU.
+K "exaggerated" là bẫy vì nghe như lời chê báo chí. Hãy thử phép so sánh: gọi bưu điện là "nơi nhận hóa đơn" là nói quá hay nói thiếu? Nói thiếu.
+#WIC X
+P The painted cave of Lascaux, in France, was kept safe by darkness for some seventeen thousand years and nearly ruined by fifteen years of visitors. Their breath fed a green growth on the walls, and in 1963 the cave was closed. Since 1983, crowds have been sent instead to a copy, made by hand a short walk away. It is easy to sneer at the copy. Its makers never claimed that it was as good as the original, or that it would replace it. By drawing off the crowds, it serves the original as a kind of ______.
++ bulwark
+- rival || "never claimed that it was as good as the original": không cạnh tranh.
+- relic || Bản sao mới làm, không phải di vật.
+- imitation || Nó đúng là bản mô phỏng, nhưng câu hỏi nó PHỤC VỤ bản gốc như thế nào: che chắn.
+E Hút đám đông đi chỗ khác → là TƯỜNG CHẮN bảo vệ bản gốc.
+K "imitation" đúng sự thật nhưng không trả lời "serves the original as". Cụm "By drawing off the crowds" cho biết cách phục vụ: đỡ thay. bulwark = tường thành, thứ che chở.
+#TSP H
+P The following text is from John Keats's 1820 poem "Ode to Psyche." The speaker addresses a goddess who was never given a temple. Yes, I will be thy priest, and build a fane / In some untrodden region of my mind, / Where branched thoughts, new grown with pleasant pain, / Instead of pines shall murmur in the wind
+Q Which choice best states the main idea of the text? (A "fane" is a temple.)
++ The speaker promises to honor the goddess within his own imagination.
+- The speaker plans to travel to a forest in which a temple may be built. || "region of my MIND": rừng ở trong tâm trí.
+- The speaker complains that other priests have neglected the goddess. || Không có lời phàn nàn nào trong đoạn.
+- The speaker fears that devotion to the goddess will cause him pain. || "pleasant pain" là niềm đau dễ chịu của sáng tạo, không phải nỗi sợ.
+E Đền ở "region of my mind", thông là "branched thoughts" → thờ nữ thần trong trí tưởng tượng.
+#TSP X
+P A bank lends out most of the money that is left with it, and keeps enough to pay the few customers who want theirs on any given day. This works well so long as everyone expects it to work. **If a rumor persuades enough people that the bank will fail, it will fail.** They will line up for their money, it will not all be there, and the rumor, which may have been entirely false on Monday, will be true by Thursday. Governments now insure deposits. The insurance is seldom paid out, and its chief service is to make lining up seem pointless.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It states a paradox about belief, which the rest of the text accounts for and then shows how to prevent.
+- It describes a rare event, which the rest of the text treats as the fault of dishonest customers. || Không ai bị coi là gian dối.
+- It makes a prediction about a certain bank, which the rest of the text shows to have been mistaken. || Nói về ngân hàng nói chung, và dự đoán ấy tự thành đúng.
+- It corrects the claim that banks lend out most of their money, which the rest of the text defends. || Nó dựa trên điều đó chứ không sửa.
+E Niềm tin sai tự làm mình thành đúng (nghịch lý) → giải thích (xếp hàng) → cách ngăn (bảo hiểm tiền gửi).
+K Chia phần sau thành hai đoạn: "They will line up… by Thursday" (cách nó xảy ra) và "Governments now insure…" (cách chặn). Đáp án đúng phải nhắc đủ cả hai đoạn.
+#CTC X
+P1 The coming of sound in 1927 ruined an art that had just reached perfection. Silent films had learned to tell a story with light, gesture, and the movement of the camera. For several years afterward, actors stood stiffly around a hidden microphone and talked. Audiences rushed to hear them. An entire language was given up for the sake of a novelty.
+P2 The stiffness of the first sound films is undeniable, and it was brief. Cameras had been shut up in booths so that their noise would not be recorded; by the early 1930s, quieter cameras were moving as freely as ever. Directors who had learned their craft in silence, Alfred Hitchcock among them, went on telling stories by purely visual means for decades. They simply had one more means at their disposal.
+Q Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1 that "an entire language was given up"?
++ By arguing that the setback was a temporary, technical one and that visual storytelling survived within sound films
+- By denying that the earliest sound films were any less fluid than the silent films that had come before them || "stiffness… is undeniable": tác giả 2 thừa nhận.
+- By claiming that silent films depended on visual storytelling less than the author of Text 1 supposes || Text 2 nói đạo diễn học nghề từ phim câm, kể bằng hình.
+- By suggesting that directors trained in silent films were unwilling to make use of recorded sound || "one more means at their disposal": họ có dùng.
+E Text 2: cứng nhắc là thật nhưng NGẮN, do máy quay ồn; kể chuyện bằng hình vẫn tiếp tục.
+K Tách câu trả lời thành "thừa nhận" + "phản bác". Thừa nhận: có giai đoạn cứng. Phản bác: ngôn ngữ cũ không mất, chỉ thêm phương tiện. Đáp án sai thứ nhất bỏ mất phần thừa nhận.
+#CID H
+P The following text is from Edith Wharton's 1913 novel "The Custom of the Country." Undine was fiercely independent and yet passionately imitative. She wanted to surprise every one by her dash and originality, but she could not help modelling herself on the last person she met, and the confusion of ideals thus produced caused her much perturbation when she had to choose between two courses.
+Q According to the text, why does Undine find it hard to make decisions?
++ She wants to seem original but keeps copying whomever she has just met.
+- She is afraid that her choices will surprise the people whom she admires. || Cô MUỐN làm mọi người ngạc nhiên.
+- She has met too few people to know how others behave in her position. || Vấn đề là cô bắt chước mọi người vừa gặp.
+- She is too independent to accept the advice that other people give her. || Bỏ mất nửa "imitative"; không nói đến lời khuyên.
+E "the confusion of ideals thus produced": muốn độc đáo ↔ hay bắt chước → lúng túng khi chọn.
+#CID X
+P A prize is behind one of three doors. You choose a door. The host, who knows where the prize is, opens one of the other two to show that it is empty, and asks whether you would like to change. Most people say that it makes no difference, since two doors remain. In fact your first choice was right one time in three, and nothing that the host has done can alter that; he could always find an empty door to open. The other door is therefore right two times in three. If the host had opened a door at random, and had merely happened to find it empty, there would indeed be nothing to gain by changing.
+Q Based on the text, what makes it an advantage to change doors?
++ The host's choice of which door to open was guided by what he knew.
+- The number of doors that are still closed has fallen from three to two. || Đó chính là lý do sai của đa số.
+- The player's first choice becomes less likely to be right when a door is opened. || "nothing that the host has done can alter that": vẫn 1/3.
+- The host will open an empty door only if the player's first choice was wrong. || "he could ALWAYS find an empty door": mở trong mọi trường hợp.
+E Nếu mở NGẪU NHIÊN thì đổi chẳng lợi gì; lợi có được là vì người dẫn BIẾT.
+K Câu cuối đổi đúng một điều kiện (biết → ngẫu nhiên) và lợi thế biến mất. Thứ bị bỏ đi mà kết quả đổi chính là nguyên nhân.
+#COT H
+P In Lake Victoria, two closely related species of cichlid fish live side by side; the males of one are blue and those of the other are red. Females mate almost only with males of their own species. Since the two species can produce healthy young together, biologist Femi Adeyemi proposes that nothing keeps them apart except the females' ability to see the color of the males.
+Q Which finding, if true, would most directly support Adeyemi's proposal?
++ Under orange light, in which the males look alike, females mated with males of both species equally often.
+- Under ordinary light, females spent more time near brightly colored males than they did near dull ones. || Nói về độ sáng trong nói chung, không về ranh giới hai loài.
+- The young of parents from different species were as likely to survive as other young were. || Bài đã nói rồi; không chứng minh vai trò của màu.
+- Males of the red species chased other red males away more often than they chased blue males. || Cho biết con đực cư xử với nhau ra sao, không cho biết con cái chọn bạn đời nhờ cái gì.
+E Xóa sự khác màu → rào cản biến mất → chính việc NHÌN MÀU giữ hai loài tách nhau.
+#COT X
+P "Mont Blanc" is an 1817 poem by Percy Bysshe Shelley, in which the speaker looks up at the highest mountain in the Alps. A student writes that Shelley presents the mind not as a separate observer of nature but as a channel through which nature is always moving.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "The everlasting universe of things / Flows through the mind, and rolls its rapid waves"
+- "Far, far above, piercing the infinite sky, / Mont Blanc appears,—still, snowy, and serene" || Chỉ tả ngọn núi; không nói đến tâm trí.
+- "The wilderness has a mysterious tongue / Which teaches awful doubt" || Thiên nhiên dạy, như thầy với trò: vẫn là hai bên tách rời.
+- "Power dwells apart in its tranquillity, / Remote, serene, and inaccessible" || Nhấn sự XA CÁCH, ngược với nhận định.
+E "Flows THROUGH the mind": tâm trí là lòng sông cho vạn vật chảy qua.
+K Nhận định có hình ảnh ẩn: "channel". Câu có "tongue… teaches" cũng nối thiên nhiên với con người, nhưng quan hệ là dạy–nghe, tức vẫn có người quan sát riêng.
+#COQ X
+P A state raised its minimum wage while the state next to it did not. Economists compared fast-food restaurants on both sides of the border. Some had expected restaurants to hire fewer people once each cost more. Looking at the first state alone, a journalist reported that the change had made no difference to employment. An economist replied that the figure for one state could mislead, because business was poor across the whole region that year. The comparison suggests that the higher wage had not reduced employment and may even have protected it, since ______
+T Average Number of Full-Time Workers per Restaurant
+R State | Before | After
+R Raised its minimum wage | 20.4 | 21.0
+R Did not raise its minimum wage | 23.3 | 21.2
+Q Which choice most effectively uses data from the table to complete the text?
++ employment fell from 23.3 to 21.2 where the wage stayed the same but did not fall where it was raised.
+- after the change, restaurants had almost the same number of workers in both states, at 21.0 and 21.2. || Chỉ dùng cột "After"; không thấy ai giảm, ai giữ.
+- employment rose from 20.4 to 21.0 in the state that had raised its minimum wage for fast-food workers. || Chỉ một bang, đúng cái mà nhà kinh tế bảo dễ gây hiểu nhầm.
+- restaurants in the state that did not raise its wage had more workers than the others both before and after. || Đúng số liệu nhưng nói mức cao thấp, không nói thay đổi.
+E Kết luận là "protected": nơi không tăng lương bị giảm, nơi tăng thì không → cần SO hai bang qua thời gian.
+K Câu "the figure for one state could mislead" cho biết ngay đáp án phải có cả hai hàng; "protected" cho biết phải có cả hai cột. Chỉ một đáp án dùng đủ 2 × 2.
+#INF H
+P The library of a villa at Herculaneum was buried by Vesuvius in the year 79. Its scrolls were turned to charcoal, and for two centuries the few that were unrolled mostly fell to pieces. Papyrus books elsewhere in Italy, which were never near a volcano, have disappeared entirely, because papyrus rots within a few hundred years in any climate but a very dry one. This means that, strange as it seems, ______
+Q Which choice most logically completes the text?
++ the scrolls of Herculaneum survive only because they were burned.
+- the scrolls of Herculaneum were better made than others in Italy. || Không so chất lượng làm giấy.
+- the climate of Italy was drier in 79 than it has been ever since. || Papyrus ở nơi khác tại Ý đều mục: Ý không đủ khô.
+- the library at Herculaneum held more scrolls than any other did. || Không có thông tin về số lượng.
+E Không cháy → mục hết; cháy thành than → còn. Thảm họa phá hủy lại chính là thứ GIỮ.
+#INF X
+P Mapmakers have long known that four colors are enough to color any map so that no two neighboring countries look alike. A proof was announced in 1976. It reduced the infinite number of possible maps to fewer than two thousand arrangements, and a computer checked them one by one for over a thousand hours. Some mathematicians were uneasy. No one doubted the reasoning that led to the list, and no one has found a map that needs five colors. But a proof had always been something that a person could read from beginning to end and be convinced by. Their unease suggests that, for these mathematicians, ______
+Q Which choice most logically completes the text?
++ a proof should do more than establish that a statement is true.
+- a statement about maps cannot be proved by reasoning alone. || Họ không nghi ngờ phần lập luận.
+- the computer had probably overlooked a map that needs five colors. || "no one has found…"; họ không nói máy bỏ sót.
+- a proof becomes more convincing as the number of cases in it grows. || Ngược với cảm giác của họ.
+E Họ không nghi kết quả, chỉ tiếc rằng không ai đọc và TỰ HIỂU được → chứng minh phải đem lại sự thấu hiểu.
+K Hai câu "No one doubted…", "no one has found…" có nhiệm vụ gạt bỏ lý do "sợ sai". Khi lý do hiển nhiên đã bị loại, chỗ trống phải là lý do khác: muốn được thuyết phục, không chỉ được báo là đúng.
+#BOU H
+P The Tuareg of the Sahara are sometimes called the blue ______ of indigo from the long veils that the men wear rubs off onto their skin. The color is not regarded as a stain. A veil that leaves none behind is suspected of being cheap, and its owner of being poor.
++ people because the dye
+- people. Because the dye || "Because the dye… rubs off" đứng riêng là câu cụt.
+- people; because the dye || Sau chấm phẩy phải là mệnh đề độc lập; "because…" là phụ thuộc.
+- people, the dye || Chỉ một dấu phẩy không nối được hai câu hoàn chỉnh "The Tuareg… are called…" và "the dye… rubs off" (comma splice).
+E "because" mở mệnh đề phụ đứng sau mệnh đề chính → không cần dấu.
+#BOU H
+P In the Ainu language of northern Japan, the long oral poems called yukar are told in the first person, and the person who speaks is often not a human being at ______ an owl, a whale, or a frog may tell how it was hunted, and what it thought of the hunter's manners.
++ all:
+- all, || Comma splice: vế sau có chủ ngữ và động từ "may tell".
+- all || Hai mệnh đề độc lập dính liền.
+- all, but || "but" báo tương phản, trong khi vế sau minh họa cho vế trước.
+E Vế sau minh họa "not a human being": cú, cá voi, ếch → dấu hai chấm.
+#BOU X
+P A cockroach can live for a week or more without its ______ it breathes through holes along its sides, its blood does not rush out of a wound as ours would, and it needs so little food that it does not starve for some time; what kills it in the end is usually thirst.
++ head:
+- head, || Comma splice với cả một chuỗi mệnh đề phía sau.
+- head; because || Sau "because" chuỗi mệnh đề thành phụ thuộc và không còn mệnh đề chính trước dấu chấm phẩy tiếp theo.
+- head || Hai câu hoàn chỉnh "A cockroach can live…" và "it breathes…" dính liền, không có dấu ngăn.
+E Chuỗi ba lý do giải thích vì sao sống được → dấu hai chấm.
+K Câu có sẵn một dấu ";" phía sau. Đừng để nó dẫn tới chọn ";" ở đây. Hỏi quan hệ: câu đầu nêu điều lạ, ba mệnh đề sau giải thích. Giải thích → dấu hai chấm.
+#BOU X
+P Georges Braque was wounded in the head in 1915 and was temporarily blinded. When he returned to painting two years later, he no longer worked beside ______ whose pictures had once been so like his own that the two men, by their own account, sometimes could not tell who had painted which.
++ Picasso,
+- Picasso || "whose pictures…" là mệnh đề không hạn định sau tên riêng, cần dấu phẩy.
+- Picasso; || Sau dấu chấm phẩy chỉ là mệnh đề quan hệ.
+- Picasso. He || "He whose pictures…" không có động từ chính nên là câu cụt.
+E "Picasso" là tên riêng, đã đủ rõ là ai, nên mệnh đề "whose…" chỉ thêm thông tin → cần dấu phẩy.
+K Với đáp án "Picasso. He", đọc tới hết câu: "He whose pictures had once been so like his own that…" vẫn chưa nói He LÀM gì. Câu cụt ẩn trong vẻ đầy đủ.
+#FSS H
+P The durian is banned from many hotels and trains in Southeast Asia on account of its smell, which visitors have compared to onions, turpentine, and old socks. Those who love the fruit say that the creamy flesh, once the eater has gotten past the first few breaths, ______ unlike anything else in the world.
++ tastes
+- taste || Chủ ngữ là "flesh" (số ít), không phải "breaths".
+- tasting || Mất động từ chính của mệnh đề "that".
+- to taste || Nguyên mẫu, mất động từ chính.
+E Bỏ cụm chen giữa "once the eater…" đi thì còn "the creamy flesh ___ unlike anything" → số ít: tastes.
+#FSS H
+P Long believed to kill its prey by means of the filthy bacteria in its mouth, ______ In 2009, researchers who had scanned the head of one found ducts that carry venom to the base of its teeth. The venom keeps a wound bleeding and lowers the blood pressure, so that a deer which escapes the first attack does not get far.
++ the Komodo dragon turns out to have a more elegant weapon.
+- researchers have found that the Komodo dragon has a more elegant weapon. || "researchers" không phải kẻ "kill its prey".
+- the Komodo dragon's weapon turns out to be more elegant than that. || "weapon" không có miệng hay con mồi.
+- there is a more elegant weapon to be found in the Komodo dragon. || "there" không thể là chủ thể của "believed to kill".
+E "Long believed to kill ITS prey… in ITS mouth" → chủ ngữ là con rồng Komodo.
+#FSS X
+P The zip code was introduced in 1963, and the post office, which had feared that Americans would resent being turned into numbers, hired a cartoon character named Mr. Zip to win them over. Neither the jingles that he sang nor the grin with which he carried his letters ______ everyone, but within about fifteen years nearly all the mail bore the five digits.
++ was able to persuade
+- were able to persuade || "Neither A nor B": động từ theo B = "the grin", số ít.
+- have been able to persuade || Số nhiều, và sai thì so với "within about fifteen years… bore".
+- being able to persuade || Câu chỉ còn phân từ "being", không có động từ chính cho chủ ngữ "Neither… nor the grin".
+E "nor the GRIN with which he carried his letters" → số ít → was.
+K Bẫy kép: "jingles" ở vế đầu và "letters" ngay trước chỗ trống đều số nhiều. Với neither…nor, chỉ nhìn danh từ CHÍNH sau "nor": grin.
+#TRA H
+P Rickets, which softens the bones of children, was common in the smoky cities of the nineteenth century. Some doctors blamed the lack of sunlight, and others blamed a poor diet; each side could point to children who had been cured by its methods. ______ both were right. The body makes vitamin D when sunlight falls on the skin, and it can also take it in from a few foods, cod-liver oil being the best of them.
++ As it happened,
+- As a result, || Việc cả hai đúng không phải hệ quả của việc họ tranh cãi.
+- In contrast, || Không có hai thứ được đối lập ở câu này.
+- For instance, || "both were right" là lời phân xử cho cả hai phe, không phải ví dụ minh họa cho câu trước.
+E Câu này công bố sự thật đằng sau cuộc tranh cãi: "hóa ra".
+#TRA H
+P Aircraft that carry lidar send down pulses of laser light, a few of which slip between the leaves of a forest and return from the ground. In 2018, archaeologists used it to map part of northern Guatemala and found some sixty thousand structures, many in places that had been walked over by earlier expeditions. ______ the laser can only show that a mound is there. To learn who raised it, and when, someone must still go and dig.
++ For all its power, though,
+- Thanks to this technique, || Câu nói về GIỚI HẠN của kỹ thuật, không phải lợi ích.
+- To put it another way, || Không diễn đạt lại ý trước.
+- Not surprisingly, then, || Không có lý do nào dẫn tới kết luận này; quan hệ là nhượng bộ.
+E Khen xong → nêu giới hạn → "For all its power, though".
+#TRA X
+P Franz Kafka asked his friend Max Brod to burn his unpublished manuscripts after his death. Brod did not burn them, and we owe "The Trial" and "The Castle" to his disobedience. Critics have accused him of betraying a dying man's wish. Brod answered that he had told Kafka to his face, years before, that he would never carry out such a request. ______ a man who truly wanted his papers burned would have chosen someone else to do it.
++ In Brod's view, then,
+- In the critics' view, then, || Lập luận này bênh Brod, không phải lời người chỉ trích.
+- Despite this warning, || Câu sau không kể việc gì xảy ra bất chấp lời cảnh báo; nó rút ra ý nghĩa.
+- Later in his life, || Không phải sự việc tiếp theo về thời gian.
+E Đã nói trước là sẽ không đốt mà Kafka vẫn nhờ → theo BROD, Kafka không thật sự muốn đốt.
+K Hỏi câu cuối là lời CỦA AI. Nó biện hộ cho Brod, và dựa trên chi tiết chỉ Brod nêu ra. "Despite this warning" nghe hợp nhưng cần một sự kiện (Kafka vẫn nhờ), còn câu này là suy luận.
+#SYN H
+N Around 1259 BCE, the Hittite king and the Egyptian pharaoh Ramses II agreed to a peace treaty.
+N It was written in two versions, one Egyptian and one in Akkadian, a language used in diplomacy.
+N The Egyptian version says that the Hittite king asked for peace.
+N The Akkadian version, kept at the Hittite capital, says that Ramses asked for peace.
+N A copy of the treaty is displayed at the United Nations in New York.
+Q The student wants to emphasize a disagreement between the two versions of the treaty. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The Egyptian version of the treaty says that it was the Hittite king who asked for peace, whereas the Akkadian version says that it was Ramses II.
+- Around 1259 BCE, the Hittite king and Ramses II agreed to a peace treaty that was written in two versions, one Egyptian and one in Akkadian. || Có hai bản nhưng không nêu chỗ bất đồng.
+- A peace treaty between the Hittites and the Egyptians, a copy of which is displayed at the United Nations, was made around 1259 BCE. || Chỉ nói hiệp ước có thật và được trưng bày, không nhắc rằng có hai bản khác nhau.
+- The Akkadian version of the treaty, which was kept at the Hittite capital, was written in a language that was used in diplomacy at the time. || Chỉ nói về một bản và ngôn ngữ của nó, không cho thấy hai bản mâu thuẫn ở đâu.
+E Chỗ bất đồng là ai xin hòa trước: mỗi bản đều nói chính BÊN KIA là người xin hòa.
+#SYN X
+N Iceland heats about nine in ten of its homes with hot water from underground.
+N Iceland sits on a boundary between two of the plates that make up Earth's crust.
+N Hot rock there lies close to the surface.
+N In most countries, hot rock lies several kilometers down.
+N Drilling to that depth is expensive, and the hole may not find enough water.
+N An engineer has proposed that her country, which lies far from any plate boundary, copy Iceland's system.
+Q The student wants to raise a doubt about the engineer's proposal. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Iceland's system relies on hot rock close to the surface at a plate boundary; in a country far from one, reaching such rock would mean deep, expensive, and uncertain drilling.
+- Although Iceland heats about nine in ten of its homes with hot water from underground, an engineer has proposed that her own country copy its system. || "Although" tạo vẻ phản đối nhưng không nêu lý do nghi ngờ nào.
+- Iceland sits on a boundary between two of the plates that make up Earth's crust, where hot rock that can be used to heat homes lies close to the surface. || Giải thích Iceland, không nói đến nước của kỹ sư.
+- Drilling for hot water is expensive, and for that reason Iceland heats about nine in ten of its homes, rather than all of them, from underground. || Bịa quan hệ nhân quả không có trong ghi chú.
+E Nghi ngờ cần cho thấy điều kiện của Iceland KHÔNG có ở nước kia.
+K Phản biện một đề xuất "làm như nơi khác" gồm ba bước: nơi kia dựa vào điều kiện gì → nơi này thiếu điều kiện đó → hậu quả. Chỉ một đáp án có đủ ba bước.

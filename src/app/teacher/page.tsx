@@ -10,7 +10,9 @@ import ClassCourseFields from "@/components/course/ClassCourseFields";
 import HowToUse from "@/components/HowToUse";
 import PointsBoardCard from "@/components/points/PointsBoardCard";
 import ActionForm from "@/components/ActionForm";
-import { loadStudyStats } from "@/lib/progress/study";
+import { allRows, loadStudyLog, statsFromLog } from "@/lib/progress/study";
+import SchoolCharts from "@/components/report/SchoolCharts";
+import { classGlances } from "@/lib/report/load";
 import { loadFees } from "@/lib/fees-data";
 import { addToTotals, emptyTotals, vnd, vnToday } from "@/lib/fees";
 import { courseOfLevel } from "@/lib/course/catalogue";
@@ -35,7 +37,7 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
   const emailReminder = EmailReminderCard();
   const pointsBoard = PointsBoardCard();
   const reviewP = loadReviewQueue(supabase, user.id, 100);
-  const [{ data: classes }, { data: queueRows, count: toMarkAll }, { data: assignments }, { data: subs }, { data: me }, { data: coRows }] = await Promise.all([
+  const [{ data: classes }, { data: queueRows, count: toMarkAll }, assignments, subs, { data: me }, { data: coRows }] = await Promise.all([
     supabase
       .from("classes")
       .select("id, name, level, description, join_code, teacher_id, class_members(count), assignments(count)")
@@ -46,8 +48,8 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
       .is("graded_at", null)
       .order("submitted_at", { ascending: true })
       .limit(400),
-    supabase.from("assignments").select("id, class_id, due_at"),
-    supabase.from("submissions").select("assignment_id"),
+    allRows<{ id: string; class_id: string; title: string; skill: string; max_score: number; due_at: string | null; created_at: string }>((a, b) => supabase.from("assignments").select("id, class_id, title, skill, max_score, due_at, created_at").order("id").range(a, b)),
+    allRows<{ assignment_id: string; student_id: string; score: number | null; graded_at: string | null }>((a, b) => supabase.from("submissions").select("assignment_id, student_id, score, graded_at").order("id").range(a, b)),
     supabase.from("profiles").select("can_create_classes").eq("id", profile.id).maybeSingle(),
     supabase.from("class_teachers").select("class_id, role").eq("teacher_id", profile.id),
   ]);
@@ -64,11 +66,13 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
   const toMark = isAdmin && !showAll ? queueAll.length : (toMarkAll ?? 0);
   const ids = list.map((c) => c.id);
   // Who has been quiet for a week, what is overdue and which course each class studies (update 021), for "Needs you today".
-  const [{ members, study }, { data: courseRows }, fees, reviewQueue] = await Promise.all([
+  const [{ members, study, log }, { data: courseRows }, fees, reviewQueue] = await Promise.all([
     (async () => {
-      const { data } = ids.length ? await supabase.from("class_members").select("class_id, student_id").in("class_id", ids) : { data: [] };
-      const members = (data ?? []) as { class_id: string; student_id: string }[];
-      return { members, study: await loadStudyStats(supabase, [...new Set(members.map((m) => m.student_id))]) };
+      const { data } = ids.length ? await supabase.from("class_members").select("class_id, student_id, profiles(full_name)").in("class_id", ids) : { data: [] };
+      const members = ((data ?? []) as unknown as { class_id: string; student_id: string; profiles: { full_name: string } | null }[]).map((m) => ({ class_id: m.class_id, student_id: m.student_id, name: m.profiles?.full_name || "Student" }));
+      const everyone = [...new Set(members.map((m) => m.student_id))];
+      const log = await loadStudyLog(supabase, everyone);
+      return { members, log, study: statsFromLog(log, everyone) };
     })(),
     ids.length ? supabase.from("classes").select("id, course, course_request").in("id", ids).then((r) => (r.error ? supabase.from("classes").select("id, course").in("id", ids) : r)) : Promise.resolve({ data: [] as { id: string; course: string | null }[] }),
     loadFees(supabase, { classIds: ids }),
@@ -91,10 +95,10 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
 
   // Completion: handed-in tasks / (tasks already due × students), per class
   const subCount = new Map<string, number>();
-  for (const s of subs ?? []) subCount.set(s.assignment_id, (subCount.get(s.assignment_id) ?? 0) + 1);
+  for (const s of subs) subCount.set(s.assignment_id, (subCount.get(s.assignment_id) ?? 0) + 1);
   const completion = new Map<string, number | null>();
   for (const c of list) {
-    const due = (assignments ?? []).filter((a) => a.class_id === c.id && a.due_at && new Date(a.due_at).getTime() < Date.now());
+    const due = assignments.filter((a) => a.class_id === c.id && a.due_at && new Date(a.due_at).getTime() < Date.now());
     const n = c.class_members?.[0]?.count ?? 0;
     const handed = due.reduce((t, a) => t + (subCount.get(a.id) ?? 0), 0);
     completion.set(c.id, due.length && n ? Math.round((handed / (due.length * n)) * 100) : null);
@@ -153,12 +157,14 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
                 <p className="text-mute">Everything is marked and every student has studied this week. Well done!</p>
               )}
               <p className="text-sm text-mute">
-                {list.length} class{list.length === 1 ? "" : "es"} · {students} student{students === 1 ? "" : "s"} · {assignments?.length ?? 0} tasks set
+                {list.length} class{list.length === 1 ? "" : "es"} · {students} student{students === 1 ? "" : "s"} · {assignments.length} tasks set
                 {fees.enabled && money.owed ? ` · ${vnd(money.owed)} still to pay` : ""}
               </p>
             </section>
           );
         })()}
+
+        {list.length > 0 && <SchoolCharts classes={classGlances({ classes: list, members, tasks: assignments, subs, log })} today={today} />}
 
         <div className="grid gap-8 lg:grid-cols-[1.6fr_1fr] [&>*]:min-w-0">
           <section className="scroll-mt-24 space-y-4" id="classes">

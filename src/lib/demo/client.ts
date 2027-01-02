@@ -8,7 +8,7 @@ import { NEWS_2026 } from "@/lib/content/news-2026";
 import { STUDY_TIPS } from "@/lib/content/tips";
 import { NEWS_LESSON_BODY, SAMPLE_POSTS } from "@/lib/content/sample-posts";
 import { demoWritingAttempts } from "./writing";
-import { demoPlanTasks, demoLessonResults, demoLessonWritings, demoLevelChecks, demoPigAnswers, demoPostViews, demoStudyLog, demoWordBank } from "./study";
+import { demoPlanTasks, demoLessonResults, demoLessonWritings, demoLevelChecks, demoPigAnswers, demoPostViews, demoStudyLog, demoTestAttempts, demoWordBank } from "./study";
 import { demoIeltsSubmission, demoIeltsTask, demoNotes, demoSpeakingAttempts, demoSummaries } from "./speaking";
 import {
   FX_ASSIGNMENTS,
@@ -105,6 +105,7 @@ function db(): Record<string, Row[]> {
     pig_pens: demoPens(),
     writing_attempts: demoWritingAttempts().map((r) => ({ teacher_scores: null, ...r })),
     speaking_attempts: demoSpeakingAttempts().map((r) => ({ teacher_scores: null, ...r })),
+    test_attempts: demoTestAttempts(),
     student_notes: demoNotes(),
     progress_summaries: demoSummaries(),
     lesson_results: demoLessonResults(),
@@ -361,6 +362,7 @@ function visible(data: Record<string, Row[]>, table: string, row: Row, uid: stri
     case "andsat_results":
     case "writing_attempts":
     case "speaking_attempts":
+    case "test_attempts":
       return row.user_id === uid || (me?.role === "teacher" && data.class_members.some((m) => m.student_id === row.user_id && myClasses.includes(m.class_id)));
     case "student_notes":
     case "progress_summaries":

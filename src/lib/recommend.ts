@@ -3,7 +3,7 @@
  * reason, worked out from the student's own results (level check, lesson scores, IELTS bands, course).
  * Only links to material that is already on the site; nothing here is stored.
  */
-import type { SkillSeries } from "@/components/ielts/BandTracker";
+import type { SkillSeries } from "@/lib/progress/bands";
 import { BOOK_INFO } from "@/lib/book/files";
 import { REF_INFO } from "@/lib/book/reference";
 import { bookOf } from "@/lib/academic-books/web";

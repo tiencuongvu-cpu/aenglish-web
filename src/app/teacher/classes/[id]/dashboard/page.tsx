@@ -1,10 +1,12 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import AppHeader from "@/components/AppHeader";
+import ClassCharts from "@/components/report/ClassCharts";
 import { PulseTable } from "@/components/progress/StudyCards";
 import { requireRole } from "@/lib/auth";
 import { loadClassBoard, type Cell } from "@/lib/class-board";
 import { contactEmails, nameList } from "@/lib/contact-email";
+import { classReport } from "@/lib/report/load";
 import { fmtDate, levelColor, relTime } from "@/lib/format";
 
 export const metadata = { title: "Class dashboard", robots: { index: false } };
@@ -45,14 +47,6 @@ export default async function ClassDashboard({ params }: { params: Promise<{ id:
   const noEmail = b.students.filter((s) => !emails.has(s.id));
   const col = levelColor(b.cls.level);
   const n = b.students.length;
-  const tiles: [string, string, string, string][] = [
-    ["Class average", b.totals.avgPct == null ? "–" : `${b.totals.avgPct}%`, "of all marked work", "bg-lime-100"],
-    ["Handed in", b.totals.completion == null ? "–" : `${b.totals.completion}%`, "of tasks past their deadline", "bg-sky-100"],
-    ["To mark", String(b.totals.toMark), "handed in, not marked yet", b.totals.toMark ? "bg-tang-100" : "bg-white"],
-    ["Active this week", `${b.totals.activeWeek}/${n}`, "students who studied since Monday", "bg-lilac-100"],
-    ["IELTS Writing", b.totals.writing == null ? "–" : b.totals.writing.toFixed(1), "class average band (last 5 each)", "bg-white"],
-    ["IELTS Speaking", b.totals.speaking == null ? "–" : b.totals.speaking.toFixed(1), "class average band (last 5 each)", "bg-white"],
-  ];
   const attention = b.students.filter((s) => s.missing > 0 || (s.avgPct != null && s.avgPct < 60)).sort((a, c) => c.missing - a.missing);
 
   return (
@@ -87,15 +81,7 @@ export default async function ClassDashboard({ params }: { params: Promise<{ id:
           </div>
         </div>
 
-        <section className="grid grid-cols-2 gap-3 md:grid-cols-3 xl:grid-cols-6">
-          {tiles.map(([label, value, sub, bg]) => (
-            <div key={label} className={`rounded-3xl border border-line p-4 ${bg}`}>
-              <p className="text-sm font-bold text-mute">{label}</p>
-              <p className="mt-1 font-display text-3xl font-bold tabular-nums">{value}</p>
-              <p className="text-xs text-mute">{sub}</p>
-            </div>
-          ))}
-        </section>
+        <ClassCharts r={classReport(b)} toMark={b.totals.toMark} />
 
         {attention.length > 0 && (
           <section className="rounded-3xl border-2 border-ink bg-butter-100 p-5">
@@ -159,33 +145,7 @@ export default async function ClassDashboard({ params }: { params: Promise<{ id:
           )}
         </section>
 
-        <div className="grid gap-6 lg:grid-cols-2">
-          <section className="card space-y-4">
-            <h2 className="h2">Tasks</h2>
-            <ul className="space-y-3">
-              {b.tasks.slice(0, 12).map((t) => {
-                const pct = n ? Math.round((t.handed / n) * 100) : 0;
-                return (
-                  <li key={t.id}>
-                    <Link href={`/teacher/assignments/${t.id}`} className="block rounded-2xl border border-line p-3 hover:border-ink">
-                      <span className="flex items-center justify-between gap-2 text-sm">
-                        <span className="min-w-0 truncate font-bold">{KIND_ICON[t.kind]} {t.title}</span>
-                        <span className="shrink-0 text-xs text-mute">{t.due_at ? relTime(t.due_at) : ""}</span>
-                      </span>
-                      <span className="mt-2 block h-2.5 overflow-hidden rounded-full bg-paper-2" aria-hidden>
-                        <span className="block h-full rounded-full bg-brand-500" style={{ width: `${pct}%` }} />
-                      </span>
-                      <span className="mt-1 block text-xs text-mute">
-                        Handed in {t.handed}/{n} · marked {t.marked}
-                        {t.avgPct != null ? ` · average ${t.avgPct}%` : ""}
-                      </span>
-                    </Link>
-                  </li>
-                );
-              })}
-              {!b.tasks.length && <li className="text-sm text-mute">No tasks yet.</li>}
-            </ul>
-          </section>
+        <div>
           <section className="card space-y-4">
             <h2 className="h2">Latest results</h2>
             <ul className="divide-y divide-line">

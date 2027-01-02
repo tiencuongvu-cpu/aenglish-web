@@ -78,7 +78,7 @@ function chapter(b, c, src) {
 const LOGO = '<span class="lg"><img src="icon.svg" alt="" width="40" height="40">DSAT</span>';
 const cq = t => String(t).replace(/["\\]/g, '').replace(/\*\*/g, '');
 async function printBook(b) {
-  const T = await Promise.all(b.ch.map(c => text(b.id, c))); let part = '', pi = 0; const parts = [...new Set(b.ch.map(c => c.p))];
+  const T = await Promise.all(b.ch.map(c => text(b.id, c))); await root.Bank.need(T.join('\n').match(/\br\.\w+\.\d+/g) || []); let part = '', pi = 0; const parts = [...new Set(b.ch.map(c => c.p))];
   /* running heads: every chapter is its own named page */
   const css = b.ch.map(c => `@page p${b.id}${c.n}{@top-left{content:"Chương ${+c.n} · ${cq(c.t)}"}@top-right{content:"${cq(c.p)}"}}#c-${c.n}{page:p${b.id}${c.n}}`).join('') + `@page{@bottom-left{content:"ADSAT · ${cq(b.t)}"}}`;
   const st = document.createElement('style'); st.textContent = css; document.head.append(st);
@@ -95,7 +95,7 @@ const page = a => {
   index().then(I => { const B = root.Access.staff() ? I : I.filter(x => x.id !== 'gv'); if (!a) return ok(() => put(shelf(B)))(); const pr = a.startsWith('in-'), [bid, n] = (pr ? a.slice(3) : a).split('-'), b = B.find(x => x.id === bid); if (!b) return ok(() => put(shelf(B)))();
     if (pr) return deep().then(() => printBook(b)).then(ok(h => { document.body.classList.add('printing'); put(h, b.t); document.body.dataset.ready = '1'; }));
     const c = n && b.ch.find(x => x.n === n); if (!c) return ok(() => put(toc(b), b.t))();
-    return deep().then(() => text(bid, c)).then(ok(t => { put(chapter(b, c, t), c.t); scrollTo(0, 0); }));
+    return deep().then(() => text(bid, c)).then(t => Promise.resolve(root.Bank.need(t.match(/\br\.\w+\.\d+/g) || [])).then(() => t)).then(ok(t => { put(chapter(b, c, t), c.t); root.App.top(0); }));
   }).catch(ok(fail)); return wrap;
 };
 document.addEventListener('click', e => {

@@ -3,7 +3,7 @@
 'use strict';
 const E = root.Eng, C = root.Content, L = 'ABCD';
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const tex = s => { try { return root.katex.renderToString(s, { throwOnError: false, strict: false }); } catch (e) { return esc(s); } };
+const TX = new Map(), tex = s => { let h = TX.get(s); if (h === undefined) { try { h = root.katex.renderToString(s, { throwOnError: false, strict: false }); } catch (e) { h = esc(s); } if (TX.size > 3000) TX.clear(); TX.set(s, h); } return h; };
 /* text -> html: $TeX$, **bold**, ______ , ¤ */
 /* a formula alone on its line is drawn in display style, so fractions stay readable on a phone */
 const md = s => String(s).replace(/(^|\n)\$([^$\n]+)\$(?=[.,]?(\n|$))/g, '$1$\\displaystyle $2$').replace(/(\$[^$]+\$)([?.,;:!)%]+)/g, '\u0001$1$2\u0002').split(/(\$[^$]+\$)/).map(p => p.length > 2 && p[0] === '$' && p.endsWith('$') ? tex(p.slice(1, -1)) : esc(p).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/_{4,}/g, '<span class="blank" role="img" aria-label="chỗ trống"></span>').replace(/\n/g, '<br>')).join('').replace(/\u0001/g, '<span class="nw">').replace(/\u0002/g, '</span>').replace(/¤/g, '$');
@@ -40,12 +40,23 @@ function choices(q, o) {
     return `<li><button type="button" class="ch${cl}" role="radio" aria-checked="${sel}" data-a="${i}" ${o.shown ? 'disabled' : ''} lang="en"><i>${L[i]}</i><span>${md(c.t)}</span></button>${o.cut && !o.shown ? `<button type="button" class="cutb" data-x="${i}" aria-label="${cut ? 'Bỏ gạch' : 'Gạch bỏ'} đáp án ${L[i]}" aria-pressed="${cut}">${L[i]}</button>` : ''}</li>`; }).join('')}</ul>`;
 }
 const ansText = q => q.type === 'spr' ? q.ansTxt : L[q.ans];
+/* Full explanations of Reading & Writing (q.x) live in one file per set and are fetched when needed; the short one shows until then, and without internet */
+const FULL = {}, setOf = id => id.split('.')[1], full = id => { const f = FULL[setOf(id)]; return f && !f.then ? f[id.split('.')[2]] : null; };
+const loadFull = id => { const s = setOf(id); if (!FULL[s]) FULL[s] = fetch(root.AdsatFile(`ex/${s}.json`), { cache: 'no-cache' }).then(r => { if (!r.ok) throw 0; return r.json(); }).then(j => { FULL[s] = j; }).catch(() => { delete FULL[s]; }); return Promise.resolve(FULL[s]); };
 function explain(q, a, o = {}) {
+  if (!q.x || full(q.id)) return exHtml(q, a, o);
+  loadFull(q.id).then(() => { if (full(q.id)) document.querySelectorAll(`[data-full="${q.id}"]`).forEach(d => { const t = document.createElement('div'); t.innerHTML = exHtml(q, a, o); const n = t.firstChild; if (!d.firstChild.id) n.removeAttribute('id'); d.replaceWith(n); }); });
+  return `<div data-full="${q.id}">${exHtml(q, a, o)}</div>`;
+}
+function exHtml(q, a, o) {
+  const f = q.x && full(q.id);
   const ok = E.right(q, a), un = a === undefined || a === ''; let h = `<div class="ex" id="ex"><p class="res ${ok ? 'lv4' : 'lv1'}">${o.neutral ? '' : ok ? 'Đúng rồi. ' : un ? 'Chưa trả lời. ' : 'Chưa đúng. '}<span style="color:var(--ink)">Đáp án: ${md(ansText(q))}</span></p>`;
-  if (q.think) h += `<div class="think"><b>Cách nghĩ.</b> ${md(q.think)}</div>`;
-  if (q.sec === 'R') h += `<h4>Vì sao đúng</h4><p>${md(q.e)}</p>`; else h += `<h4>Lời giải từng bước</h4><ol>${q.steps.map(s => `<li>${md(s)}</li>`).join('')}</ol>`;
-  const w = q.type === 'spr' ? (q.traps || []).map(t => [t.t, t.why, a !== undefined && Math.abs((E.parseSpr(a) ?? NaN) - t.v) < 1e-6]) : q.choices.map((c, i) => [L[i] + '. ' + c.t, c.why, +a === i && a !== undefined && a !== '']).filter((x, i) => i !== q.ans);
+  if (q.think && !f) h += `<div class="think"><b>Cách nghĩ.</b> ${md(q.think)}</div>`;
+  if (f) h += `<h4>Từng bước ra đáp án</h4><ol class="stp">${f.s.map(s => `<li>${md(s)}</li>`).join('')}</ol>`;
+  else if (q.sec === 'R') h += `<h4>Vì sao đúng</h4><p>${md(q.e)}</p>`; else h += `<h4>Lời giải từng bước</h4><ol>${q.steps.map(s => `<li>${md(s)}</li>`).join('')}</ol>`;
+  const w = q.type === 'spr' ? (q.traps || []).map(t => [t.t, t.why, a !== undefined && Math.abs((E.parseSpr(a) ?? NaN) - t.v) < 1e-6]) : q.choices.map((c, i) => [L[i] + '. ' + c.t, f ? f.w[i] : c.why, +a === i && a !== undefined && a !== '']).filter((x, i) => i !== q.ans);
   if (w.length) h += `<h4>${q.type === 'spr' ? 'Các đáp án sai hay gặp' : 'Vì sao ba đáp án kia sai'}</h4><ul>${w.map(x => `<li class="wy"${x[2] ? ' style="background:var(--r1);padding-inline:8px;border-radius:8px"' : ''}><span lang="en">${md(x[0])}</span><span>${x[2] ? '<b>Bạn chọn đáp án này. </b>' : ''}${md(x[1])}</span></li>`).join('')}</ul>`;
+  if (f) h += `<div class="think"><b>Nhớ cho lần sau.</b> ${md(f.m)}</div>`;
   if (q.tip) h += `<h4>Mẹo</h4><p>${md(q.tip)}</p>`; if (q.desmos) h += `<h4>Trên máy tính đồ thị</h4><p>${md(q.desmos)}</p>`;
   h += `<p class="row" style="margin-top:14px">${tags(q)} <a href="#bai-${q.skill.toLowerCase()}" data-leave>Xem lại bài học</a></p></div>`; return h;
 }
@@ -58,7 +69,7 @@ const X = document.getElementById('exam'); let S = null, tick = null, last = 0, 
 const mod = () => S.mods[S.mi], cur = () => mod().qs[S.qi];
 const keep = () => { if (S && !S.practice) { E.D.cur = S; } else if (S) E.D.cur = S; E.save(); };
 const mmss = s => { s = Math.max(0, Math.ceil(s)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
-function open(s) { S = s; hist = {}; panel = null; cut = false; hl = false; E.D.cur = S; E.save(); X.hidden = false; document.body.style.overflow = 'hidden'; document.getElementById('main').inert = true; document.getElementById('top').inert = true; last = performance.now(); clearInterval(tick); tick = setInterval(beat, 500); draw(); }
+function open(s) { const w = root.Bank.need(s.mods.flatMap(m => m.qs), s.kind === 'full' || s.kind === 'rw' ? ['t' + s.key] : []); if (w) return root.App.wait(w, () => open(s)); S = s; hist = {}; panel = null; cut = false; hl = false; E.D.cur = S; E.save(); X.hidden = false; document.body.style.overflow = 'hidden'; document.getElementById('main').inert = true; document.getElementById('top').inert = true; last = performance.now(); clearInterval(tick); tick = setInterval(beat, 500); draw(); }
 function close(go) { clearInterval(tick); X.hidden = true; X.innerHTML = ''; document.body.style.overflow = ''; document.getElementById('main').inert = false; document.getElementById('top').inert = false; S = null; if (go) root.App.go(go); }
 let saved = 0;
 function beat() {
@@ -90,6 +101,7 @@ function draw() {
   const m = mod(); if (S.phase === 'check') { X.innerHTML = head(m) + `<div class="eb"><div class="mid"><h2>Kiểm tra lại</h2><p class="lead">Đã trả lời ${m.qs.filter(i => has(m, i)).length} trên ${m.qs.length} câu. Bấm vào số câu để quay lại.</p>${grid(m)}<p class="row"><button class="btn y" data-e="submit">Nộp ${m.sec === 'P' ? 'bài' : 'module này'}</button></p></div></div><div class="ef"><span></span><span></span><button class="btn s" data-e="back">Quay lại</button></div>`; return; }
   const id = cur(), q = E.get(id), shown = S.practice && S.shown[id], p = passage(q), n = m.qs.length;
   const right = `<div class="qh"><span class="qn">${S.qi + 1}</span>${S.practice ? `<span class="tag ${q.d}">${DN[q.d]}</span>` : `<button type="button" class="mk" data-e="mark" aria-pressed="${!!m.mark[id]}">${m.mark[id] ? 'Đã đánh dấu' : 'Đánh dấu xem lại'}</button>`}${q.type !== 'spr' && !shown ? `<button type="button" class="mk r" data-e="cut" aria-pressed="${cut}">Gạch đáp án</button>` : ''}</div>${stem(q)}${choices(q, { ans: m.ans[id], elim: m.elim[id], shown, cut })}${S.practice && !shown && q.think ? `<details class="think"><summary style="min-height:36px;cursor:pointer"><b>Gợi ý cách nghĩ</b></summary>${md(q.think)}</details>` : ''}${shown ? explain(q, m.ans[id]) + (E.right(q, m.ans[id]) && !(S.gs && S.gs[id]) ? `<p style="margin-top:12px"><button type="button" class="btn s" data-e="guess">Đúng nhưng tôi đoán</button></p>` : causeBox(id)) : ''}`;
+  if (S.practice && q.x) loadFull(id);
   X.innerHTML = head(m) + `<div class="eb">${p ? `<div class="ep"><div class="q" id="psg" lang="en">${hist[id] || p}</div><div>${right}</div></div>` : `<div class="ep one"><div>${right}</div></div>`}</div><div class="ef"><button class="btn s" data-e="prev" ${S.qi ? '' : 'disabled'}>Trước</button><button class="gb" data-e="nav">Câu ${S.qi + 1} / ${n}</button>${S.practice && !shown ? `<button class="btn y s" data-e="chk" ${has(m, id) ? '' : 'disabled'}>Kiểm tra</button>` : `<button class="btn ${S.practice ? 'y' : 'b'} s" data-e="next">${S.qi === n - 1 ? (S.practice ? 'Xem kết quả' : 'Xem lại') : 'Tiếp'}</button>`}</div><div id="pnl"></div>`;
   if (panel) showPanel(panel);
 }
@@ -130,5 +142,5 @@ X.addEventListener('input', e => { if (e.target.id !== 'spr') return; setAns(e.t
 X.addEventListener('pointerup', e => { if (!hl) return; const p = X.querySelector('#psg'); if (!p) return; setTimeout(() => { const s = getSelection(); if (e.target.tagName === 'MARK' && s.isCollapsed) { e.target.replaceWith(...e.target.childNodes); p.normalize(); hist[cur()] = p.innerHTML; return; } if (!s.rangeCount || s.isCollapsed) return; const r = s.getRangeAt(0); if (!p.contains(r.commonAncestorContainer)) return; try { const k = document.createElement('mark'); r.surroundContents(k); hist[cur()] = p.innerHTML; s.removeAllRanges(); } catch (x) { root.App.toast('Hãy tô trong cùng một đoạn'); } }, 10); });
 document.addEventListener('keydown', e => { if (!S || X.hidden || document.getElementById('dlg').open) return; if (e.target.matches('input,textarea') || e.ctrlKey || e.metaKey || e.altKey) { if (e.key === 'Enter' && e.target.id === 'spr' && S.practice) check(); return; } if (S.phase !== 'run') return; const k = e.key.toUpperCase(), i = 'ABCD'.indexOf(k); if (i >= 0) { const b = X.querySelector(`[data-a="${i}"]`); if (b && !b.disabled) b.click(); } else if (e.key === 'ArrowRight' || (e.key === 'Enter' && e.target === document.body)) { const b = X.querySelector('[data-e=next]') || X.querySelector('[data-e=chk]'); if (b && !b.disabled) b.click(); } else if (e.key === 'ArrowLeft') { const b = X.querySelector('[data-e=prev]'); if (b && !b.disabled) b.click(); } else if (e.key === 'Escape' && panel) X.querySelector('[data-e=xp]').click(); });
 addEventListener('pagehide', () => { if (S) keep(); });
-root.Exam = { open, md, esc, tex, passage, stem, choices, explain, causeBox, said, tags, DN, L, mmss, ansText };
+root.Exam = { open, hold: () => { if (S) keep(); }, md, esc, tex, passage, stem, choices, explain, causeBox, said, tags, DN, L, mmss, ansText };
 })(window);

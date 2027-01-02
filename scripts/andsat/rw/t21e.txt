@@ -37,7 +37,7 @@ E Ông không nghĩ ra, còn hai người thợ "saw it at once": occurred to hi
 P The following text is Carl Sandburg's 1916 poem "Fog." "The fog comes / on little cat feet. / It sits looking / over harbor and city / on silent haunches / and then moves on."
 Q Which choice best states the main purpose of the text?
 + To describe the fog by comparing it to a quiet animal
-- To explain how the fog comes to be over a harbor || Không có lời giải thích khoa học nào.
+- To explain how the fog comes to be over a harbor and a city || Không có lời giải thích khoa học nào.
 - To show that a cat has been lost in the fog || Con mèo chỉ là hình ảnh so sánh.
 - To warn people in a city about the fog || Bài thơ yên tĩnh, không có cảnh báo.
 E "little cat feet", "silent haunches": sương mù được tả như một con mèo im lặng.
@@ -71,7 +71,7 @@ P In 1914, a cook in a gold rush town in Alaska had no eggs, no milk, and forty 
 Q Which choice best states the main idea of the text?
 + A food that miners in Alaska depended on gave its name to them and later to other people who have long lived there.
 - A cook in Alaska invented a new kind of bread because she had no eggs or milk to give to the miners. || Bột chua đã có từ lâu; cô không phát minh ra nó.
-- Miners in Alaska slept with jars of dough on cold nights because they were afraid that it would be stolen. || Vì sợ bột đông cứng.
+- Miners in Alaska slept with jars of sour dough on cold nights because they were afraid that it would be stolen by others. || Vì sợ bột đông cứng.
 - People in Alaska today make their bread in the same way as the miners did during the gold rush. || Đoạn nói về cái tên, không nói cách làm bánh ngày nay.
 E Bột chua, rồi tên gọi thợ mỏ, rồi tên gọi người sống lâu năm ở Alaska.
 #COT M
@@ -122,28 +122,28 @@ E Kệ gần trống khiến khách nghĩ bánh được ưa chuộng.
 #BOU E
 P The banana that most people eat today is not the one that their grandparents ______ older kind, which was sweeter, was nearly wiped out by a disease in the 1950s. Today nearly all of the bananas in shops are of a single kind, and scientists worry that it too could be lost to a disease.
 + ate. An
-- ate, an || Lỗi comma splice.
+- ate, an || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - ate an || Thiếu dấu giữa hai câu; "ate an older kind" bị đọc nhầm.
 - ate and, an || Dấu phẩy phải đứng trước "and".
 E Hai câu độc lập: dấu chấm.
 #BOU E
 P A tornado can lift a truck, but it may leave a cup on a table a few meters ______ scientists still find it hard to say exactly why. They have begun to drive toward storms with cameras and radar in order to see what happens close to the ground.
 + away, and
-- away, || Lỗi comma splice.
+- away, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - away and, || Dấu phẩy phải đứng trước "and".
 - away; and, || Dấu phẩy sau "and" sai chỗ.
 E Hai mệnh đề độc lập nối bằng phẩy + and.
 #BOU M
 P Teflon was found by accident. In 1938, a chemist opened a bottle of gas and nothing came out, although the bottle was still ______ cut it in half and found a white powder on which nothing would stick. It was soon used to cover pots and pans.
 + heavy. He
-- heavy, he || Lỗi comma splice.
+- heavy, he || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - heavy he || Thiếu dấu giữa hai câu.
 - heavy and, he || Dấu phẩy phải đứng trước "and".
 E Hai câu độc lập: dấu chấm rồi "He cut it in half...".
 #BOU M
 P Hail begins as a drop of water that is carried up by the wind into the coldest part of a ______ falls, is carried up again, and grows a new layer of ice each time. When the ball is too heavy for the wind to hold, it drops to the ground.
 + cloud. It
-- cloud, it || Lỗi comma splice.
+- cloud, it || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - cloud it || Thiếu dấu giữa hai câu.
 - cloud; and, it || Dấu phẩy sau "and" sai chỗ.
 E Hai câu độc lập: "Hail begins..." và "It falls, is carried up again, and grows...".
@@ -210,6 +210,6 @@ N Goats also eat some plants that are harmful to sheep.
 Q The student wants to explain why goats and sheep can share a field well. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Goats and sheep can share a field well because goats prefer leaves and small branches, while sheep prefer grass.
 - Goats and sheep are kept on many of the same farms, where they often share a field. || Nói có chung, không nói vì sao tốt.
-- A field with both goats and sheep can feed more animals than a field with only sheep can. || Nêu kết quả, không nêu lý do.
+- A field with both goats and sheep can feed more animals than a field of the same size with only sheep or only goats can. || Nêu kết quả, không nêu lý do.
 - Sheep prefer to eat grass, and some of the plants that grow in a field are harmful to them. || Chỉ nói về cừu.
 E "why": hai loài ăn hai thứ khác nhau nên không tranh nhau.

@@ -38,14 +38,14 @@ P The following text is from William Wordsworth's 1807 poem "The Solitary Reaper
 Q Which choice best states the main purpose of the text?
 + To show the speaker wondering what the young woman's song is about
 - To show the speaker asking the young woman to stop singing || Người nói muốn hiểu bài hát, không muốn nó dừng.
-- To describe a battle that the young woman saw long ago || "Perhaps": trận đánh chỉ là điều người nói đoán bài hát kể.
+- To describe a battle that the young woman saw in a field long ago || "Perhaps": trận đánh chỉ là điều người nói đoán bài hát kể.
 - To explain why the young woman has to work alone || Việc làm một mình là bối cảnh, không được giải thích.
 E "Will no one tell me what she sings?" rồi "Perhaps...": người nói tự hỏi và đoán nội dung bài hát.
 #TSP E
 P Many color photocopiers used to print faint yellow dots on every page. They were so small that nobody could see them without a strong light. **The dots were a kind of signature.** They gave the number of the machine and the time at which the copy had been made. If somebody tried to copy money, the police could find out which machine had been used.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It tells the reader what the dots did, and the next sentences explain how.
-- It gives a reason for which the dots were hard to see. || Lý do khó thấy (quá nhỏ) nằm ở câu trước.
+- It gives a reason for which the dots could be seen only under a strong light. || Lý do khó thấy (quá nhỏ) nằm ở câu trước.
 - It describes what happened when the police found a machine. || Câu in đậm không nhắc tới cảnh sát.
 - It shows that the dots were put there by mistake. || Chấm có mục đích rõ ràng.
 E "a kind of signature" nói chung vai trò của chấm; câu sau giải thích: số máy và giờ in.
@@ -145,7 +145,7 @@ P Leeches are still used in some hospitals. After a finger has been sewn back on
 + it, and a
 - it, a || Hai câu độc lập chỉ có dấu phẩy.
 - it and, a || Dấu phẩy phải đứng trước "and".
-- it a || Hai câu dính liền.
+- it a || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E "blood can collect in it" và "a leech will drink it" là hai câu đầy đủ: nối bằng dấu phẩy + and.
 #FSS E
 P The roller coasters in the old park, which was built in 1927, ______ of wood and make a great deal of noise. Most people hear them long before they see them. A man walks along the whole track every morning with a hammer and listens to the sound of each board.
@@ -199,7 +199,7 @@ Q The student wants to emphasize that Ochoa went on to lead the place where astr
 + Twenty years after she first traveled in space, Ellen Ochoa became the director of the Johnson Space Center, which trains astronauts.
 - Ellen Ochoa, an engineer, became the first Hispanic woman to travel in space in 1993. || Không nhắc chức giám đốc.
 - On her first flight, in 1993, Ellen Ochoa played the flute in space. || Chi tiết thú vị nhưng sai mục tiêu.
-- The Johnson Space Center, where Ellen Ochoa worked until 2018, trains astronauts. || "worked" không cho biết bà là người ĐỨNG ĐẦU.
+- The Johnson Space Center, which Ellen Ochoa left in 2018, trains astronauts, and she herself had played the flute in space. || Chỉ nói bà rời trung tâm năm 2018 ("left"), không cho biết bà là người ĐỨNG ĐẦU nơi đó.
 E Mục tiêu: lãnh đạo nơi đào tạo phi hành gia. Cần "director" + "trains astronauts".
 #SYN M
 N The abacus is a tool for counting that has beads on rods.
@@ -211,5 +211,5 @@ Q The student wants to explain how skilled users of an abacus can add numbers wi
 + Skilled users can add numbers without an abacus by imagining the beads and moving them in their minds.
 - Skilled users of an abacus, a tool that has beads on rods, can add numbers very quickly. || Nói về khi CÓ bàn tính.
 - Many skilled users of an abacus can also add numbers when they do not have one. || Nói là làm được, chưa nói làm THẾ NÀO.
-- Some skilled users of an abacus move their fingers in the air while they are adding numbers. || Chỉ là cử chỉ của một số người, chưa giải thích cách tính.
+- Some skilled users of an abacus move their fingers in the air while they are adding numbers very quickly. || Chỉ là cử chỉ của một số người, chưa giải thích cách tính.
 E "how" cần cách làm: tưởng tượng hạt và di chuyển chúng trong đầu.

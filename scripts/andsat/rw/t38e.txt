@@ -125,7 +125,7 @@ E Giữ được thì cũng quên được → vứt nhiều hơn: người ta b
 P Neurologist Oliver Sacks described patients whose cases were so strange that some readers took them for ______ music teacher, for example, could sing beautifully but tried to pick up his wife's head, believing that it was his hat. Sacks wrote about them with great kindness.
 + fiction. One
 - fiction, one || Chỉ dấu phẩy giữa hai câu độc lập là sai.
-- fiction one || Hai câu dính liền.
+- fiction one || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - fiction and, one || Dấu phẩy đứng sai chỗ.
 E Hai câu độc lập: tách bằng dấu chấm.
 #BOU H
@@ -139,14 +139,14 @@ E "The tower that stands..., [and that appears on every postcard of the region],
 P Ancient Egyptian workers cut each obelisk from a single piece of stone. The largest one ever attempted still lies in the ground near ______ cracked before the workers could free it. Visitors can still see the marks of the tools that were used on it.
 + Aswan, for it
 - Aswan, it || Chỉ dấu phẩy giữa hai câu độc lập là sai.
-- Aswan it || Hai câu dính liền.
+- Aswan it || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - Aswan for, it || Dấu phẩy phải đứng trước liên từ "for".
 E "for" (= vì) nối hai câu độc lập: dấu phẩy đứng trước nó.
 #BOU H
 P Anyone who has watched a pot of soup cool has seen the ______ on the surface are made by hot liquid rising in the middle and cool liquid sinking at the edges, and the same thing happens, on a far larger scale, on the face of the sun.
 + process: the patterns
 - process, the patterns || Dấu phẩy không nối được hai câu độc lập.
-- process the patterns || Hai câu dính liền.
+- process the patterns || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - process: the patterns, || Dấu phẩy sau "patterns" cắt chủ ngữ khỏi cụm bổ nghĩa và động từ.
 E Vế sau nói rõ "the process" là gì: dấu hai chấm.
 #FSS M

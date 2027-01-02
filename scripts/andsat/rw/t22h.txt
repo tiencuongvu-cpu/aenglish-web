@@ -130,7 +130,7 @@ E "The harbormaster, asked whether..., replied": cặp dấu phẩy, câu hỏi 
 #BOU X
 P It was not the cost of the tunnel that troubled the council, nor even the ______ was the discovery that no one could say, after forty years of planning, where the tunnel was meant to go. The members voted to put the question off until spring.
 + delay; it
-- delay, it || Lỗi comma splice.
+- delay, it || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - delay it || Thiếu dấu giữa hai mệnh đề độc lập.
 - delay, which || "which was the discovery" bổ nghĩa cho "delay" và làm sai nghĩa: sự chậm trễ không phải là phát hiện ấy.
 E "It was not A..., nor even B; it was C": hai mệnh đề độc lập.
@@ -149,9 +149,9 @@ P The second edition corrects the errors of the ______ adds, in a spirit of gene
 - first and, || Dấu phẩy sau "and" cắt "and" khỏi động từ mà nó nối.
 E "The second edition corrects... and adds...": một chủ ngữ, hai động từ, không dấu.
 #FSS X
-P Not one of the instruments that were sent to the two poles that winter, nor any of those that were kept at home for comparison, ______ found to agree with the others by the end of the year. The makers blamed the cold, and the scientists blamed the makers.
+P Not one of the instruments that were sent to the two poles that winter, nor even the one that was kept at home for comparison, ______ found to agree with the others by the end of the year. The makers blamed the cold, and the scientists blamed the makers.
 + was
-- were || Chủ ngữ là "Not one", số ít; phần "nor any of those..." nằm giữa hai dấu phẩy.
+- were || Chủ ngữ là "Not one", số ít; phần "nor even the one..." nằm giữa hai dấu phẩy và cũng là số ít. "instruments" chỉ đứng gần đó.
 - have been || Số nhiều.
 - being || Không phải động từ chính.
 E "Not one of the instruments... was found to agree".

@@ -10,8 +10,8 @@ P After the storm, the village was completely ______: the only road had been was
 + isolated
 - crowded || Không có chi tiết về đông người.
 - celebrated || Không hợp với hậu quả của bão.
-- modernized || Trái ngữ cảnh.
-E Mất đường và mất liên lạc: bị cô lập.
+- modernized || Modernized = được hiện đại hóa. Cơn bão phá đường và điện thoại, tức là ngược lại.
+E Đường duy nhất bị cuốn trôi, điện thoại mất, đồ ăn phải chở bằng thuyền: ngôi làng bị cắt khỏi bên ngoài. Isolated = bị cô lập.
 #WIC M
 P The professor's lectures were famously ______. Students joked that she could begin with Roman roads, pass through beekeeping, and end with the invention of the zipper. Few complained, for each stop on the way turned out to be fascinating in itself.
 + wide-ranging
@@ -37,16 +37,16 @@ E Không cạnh tranh, không gây chú ý: bổ trợ, làm nền. Complement (
 P The minister's apology struck many listeners as ______: it was delivered promptly and in the proper form, but it named no mistake and promised no change. A reporter noted that it had taken the minister forty seconds to read.
 + perfunctory
 - heartfelt || Trái nghĩa: không nêu lỗi, không hứa sửa.
-- belated || Trái với "promptly".
+- belated || Belated = muộn màng, trái với "delivered promptly".
 - incoherent || Đúng hình thức, không rối.
-E Perfunctory = làm cho có, chiếu lệ.
+E Lời xin lỗi đúng lúc, đúng thể thức nhưng không nhận lỗi nào và đọc trong 40 giây. Perfunctory = làm cho có, chiếu lệ.
 #WIC H
 P Rather than treating the myth as a corrupted memory of real events, the anthropologist argued that its purpose should be understood as ______: it was meant to explain why the seasons change, not to report what once happened.
 + explanatory
 - historical || Đây là cách đọc bị bác bỏ.
 - fragmentary || Bài không nói về sự thiếu sót.
 - skeptical || Thần thoại không mang giọng nghi ngờ.
-E "Meant to explain why..." định nghĩa thẳng từ cần điền.
+E Phần sau dấu hai chấm định nghĩa thẳng từ cần điền: "meant to explain why the seasons change". Explanatory = để giải thích.
 #WIC H
 P Because the two species never occur in the same valley, their nearly identical markings cannot be explained by one having ______ the other's. Biologists now think that the pattern developed separately in each valley, since on both sides of the mountains it hides a resting animal among the same gray stones.
 + mimicked
@@ -193,8 +193,8 @@ K "The only way" bị bác bởi một trường hợp: ít làn mà vẫn nhi�
 P Sea turtles return to lay eggs on the beach where they themselves hatched. A hotel recently built a wall across one such beach. Biologists worry that turtles hatched there years ago will ______
 + come back and find no place to lay their eggs.
 - hatch earlier in the season than they used to. || Bài nói về rùa đã nở nhiều năm trước.
-- build nests at the hotel instead of on the beach. || Không hợp lý.
-- learn to swim more slowly than other turtles. || Không liên quan.
+- build nests at the hotel instead of on the beach. || Đoạn văn nói rùa quay về đúng bãi biển, không có gì gợi ý chúng làm tổ trong khách sạn.
+- learn to swim more slowly than other turtles. || Bức tường chặn bãi đẻ, không ảnh hưởng gì tới tốc độ bơi.
 E Rùa quay về đúng bãi nơi chúng nở; bãi đã bị tường chắn.
 #INF M
 P Ancient builders in one region used a type of concrete that grows stronger in seawater. Modern concrete, by contrast, begins to crumble within decades when it is exposed to the sea. Engineers designing walls to protect coasts from rising water have therefore begun to ______
@@ -208,23 +208,23 @@ P Two manuscripts of the same poem survive. In Manuscript A, line 40 makes perfe
 + Manuscript B preserves what the poet originally wrote.
 - Manuscript A was copied by a more careful scribe. || Ngược: A có thể là bản bị "sửa" cho dễ hiểu.
 - the poet revised the line after Manuscript B was made. || Không có thông tin về việc nhà thơ sửa.
-- neither manuscript was copied from an older version. || Không suy ra được.
+- neither manuscript was copied from an older version. || Hai bản có một dòng khác nhau, điều đó không cho biết chúng có chép từ bản cũ hơn hay không.
 E Người chép hay đổi từ LẠ thành từ QUEN, hiếm khi ngược lại. Từ lạ ở B nhiều khả năng là bản gốc.
 K Quy luật: người chép đổi LẠ thành QUEN. Vậy thấy một bản quen, một bản lạ, bản nào có thể sinh ra bản kia?
 #BOU E
 P The soil behind the house is dark and rich, and it holds water well. We planted tomatoes in ______ by July the vines were taller than the fence. Our neighbors asked us for the seeds.
 + April;
-- April || Run-on.
-- April, || Comma splice.
-- April, by, || Phẩy đặt sai chỗ.
-E Hai mệnh đề độc lập: chấm phẩy.
+- April || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
+- April, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- April, by, || Dấu phẩy không tách được hai câu đủ, và phẩy sau by cắt đôi cụm "by July".
+E "We planted tomatoes in April" và "by July the vines were taller than the fence" đều đứng riêng được. Giữa hai mệnh đề độc lập, dùng chấm phẩy.
 #BOU M
 P The committee considered three locations for the new ______ the old train station, the empty lot on Pine Street, and the former school. Each had room for parking, but only one was within walking distance of a bus stop.
 + clinic:
 - clinic; || Sau chấm phẩy là danh sách danh từ, không phải mệnh đề.
 - clinic || Thiếu dấu giới thiệu danh sách.
 - clinic. || Phần sau thành câu cụt.
-E Mệnh đề hoàn chỉnh + danh sách: hai chấm.
+E Trước chỗ trống là câu đủ, sau đó là danh sách ba địa điểm giải thích cho "three locations". Câu đủ + danh sách: dùng hai chấm.
 #BOU M
 P Painter Amrita ______ studied in Paris before returning to India, where she developed the style for which she is best known. Her paintings of village life are now treated as national treasures, and by law they may not be taken out of India to be sold.
 + Sher-Gil
@@ -243,7 +243,7 @@ E Hai dấu ngăn phần chen phải cùng loại: phẩy và phẩy.
 P The flood damaged fewer of the archive's letters than the curators had feared. Those on the lower shelves were stained by ______ others, stored in a metal box that a careful assistant had placed near the ceiling decades earlier, looked as if they had been written the week before.
 + water;
 - water, || Comma splice: hai vế đều có chủ ngữ và động từ (others... looked).
-- water || Run-on.
+- water || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - water, with || Sau with không thể có mệnh đề có động từ chia (others looked).
 E Vế 2 có phần chen dài "stored in a metal box..."; bỏ đi còn "others looked..." là mệnh đề độc lập.
 K Đừng dừng ở "others, stored": đọc tiếp tới động từ looked. Vế sau có chủ ngữ + động từ, vậy là hai câu đầy đủ.
@@ -259,23 +259,23 @@ K Hỏi: bỏ mệnh đề who đi, người đọc còn biết "the engineer" n
 P Drivers of heavy vehicles must take the long road around the lake this month. Neither of the two bridges ______ open to trucks. Repairs are expected to last until the end of June.
 + is
 - are || Hòa hợp nhầm với bridges.
-- were || Neither là số ít.
-- have been || Số nhiều.
-E "Neither of..." làm chủ ngữ: số ít.
+- were || Were hợp với bridges, nhưng chủ ngữ là neither, số ít. Câu quanh đó cũng ở hiện tại.
+- have been || Have been là số nhiều, không đi với neither.
+E Chủ ngữ là neither (không cái nào trong hai), số ít, còn "of the two bridges" chỉ là cụm giới từ. Vì vậy dùng is.
 #FSS M
 P The city has set aside money for one new playground, and forty neighborhoods have asked for it. The committee will announce ______ decision after reviewing all forty applications. The result will be posted on the city's website in the first week of May.
 + its
-- it's || It's = it is.
+- it's || It's = it is: "announce it is decision" không có nghĩa.
 - their || Trong văn viết chuẩn của SAT, committee (một tập thể) là số ít.
-- there || Nghĩa là "ở đó".
-E Committee là danh từ tập hợp, số ít: its.
+- there || There nghĩa là "ở đó", không chỉ sở hữu.
+E The committee là danh từ tập hợp, SAT tính là số ít, và quyết định là của ủy ban. Sở hữu số ít của it là its.
 #FSS M
 P Scientists tracking the whales noticed that the animals dived deeper, stayed down longer, and ______ less often when ships were nearby. When the engines were turned off, the whales went back to their usual habits within an hour.
 + surfaced
 - surfacing || Phá vỡ cấu trúc song song.
 - to surface || Phá vỡ cấu trúc song song.
 - were surfacing || Không cùng dạng với dived, stayed.
-E Ba động từ song song: dived, stayed, surfaced.
+E Chuỗi ba việc cá voi làm phải cùng dạng quá khứ đơn: dived deeper, stayed down longer, and surfaced less often.
 #FSS H
 P Rachel Carson's Silent Spring describes what happens to birds, fish, and people when farm chemicals enter the water and the soil. Published in 1962, attacked at once by companies whose products it criticized, and quickly translated into many languages, ______
 + the book changed how the public thought about pesticides.
@@ -296,16 +296,16 @@ K Hai cụm gần giống nhau trong một câu: THE number of (số ít) và A 
 P The trail through the forest is long, and it divides in several places. The hikers forgot to bring a map. ______ one of them had walked the trail many times before.
 + Fortunately,
 - As a result, || Đi quen đường không phải do quên bản đồ.
-- For example, || Không phải ví dụ.
-- Similarly, || Không có so sánh.
+- For example, || Câu sau không phải một ví dụ của việc quên bản đồ.
+- Similarly, || Quên bản đồ và có người thuộc đường là hai chuyện trái nhau, không có điểm giống để so sánh.
 E Quên bản đồ là chuyện không may; có người quen đường là may mắn.
 #TRA M
 P Birds differ a great deal in the way they prepare to raise their young. Some birds build a new nest every year. ______ others return to the same nest again and again, adding fresh sticks each spring.
 + By contrast,
-- Therefore, || Không có nhân quả.
+- Therefore, || Việc loài khác dùng lại tổ cũ không phải kết quả của việc một số loài xây tổ mới.
 - For instance, || Nhóm thứ hai làm khác, không phải ví dụ.
 - Moreover, || Không bổ sung cùng chiều.
-E Some... others với hành vi trái nhau: tương phản.
+E "Some birds" xây tổ mới mỗi năm, "others" quay về tổ cũ. Hai hành vi trái nhau đặt cạnh nhau: By contrast.
 #TRA M
 P A blue powder turned red when it was placed under a hot lamp. The chemist wanted to be sure that the color change was caused by heat rather than by light. ______ she repeated the experiment in complete darkness.
 + To that end,
@@ -340,7 +340,7 @@ N Their papers frequently did not mention her name.
 N She sold them to visitors from a small shop near the sea.
 Q The student wants to emphasize that Anning did not receive proper credit for her work. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Scientists who bought Mary Anning's fossils often wrote papers about them without mentioning her name.
-- Mary Anning, who lived from 1799 to 1847, collected fossils along the coast of England. || Giới thiệu chung.
+- Mary Anning, who lived from 1799 to 1847, collected fossils along the coast of England. || Chỉ giới thiệu bà là ai, không nói gì tới chuyện không được ghi công.
 - In 1823, Mary Anning found the first complete skeleton of a plesiosaur, a remarkable discovery. || Nói về thành tựu, không nói về việc bị bỏ qua.
 - Male scientists often bought the fossils that Mary Anning collected along the coast. || Thiếu ý không ghi nhận công lao.
 E Mục tiêu: không được ghi nhận. Chi tiết quyết định: "did not mention her name".

@@ -130,7 +130,7 @@ E Nghĩa đã hẹn TRƯỚC giữa người gửi và người nhận → kẻ 
 P Everything in the fountain pen shop is arranged by the width of the line that it draws. The customer who asks for a blue one is ______ the owner does not believe that color is a reason to buy anything.
 + corrected;
 - corrected, || Dấu phẩy không nối được hai câu độc lập.
-- corrected || Hai câu dính liền.
+- corrected || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - corrected, because, || Không có dấu phẩy sau "because".
 E Hai câu độc lập: dấu chấm phẩy.
 #BOU X

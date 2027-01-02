@@ -30,9 +30,9 @@ P1 To learn a new language, begin with grammar. Rules are the bones of a languag
 P2 Children speak long before they can name a verb. Adults, too, can begin by listening and copying whole phrases. The rules are easier to understand once there is something for them to explain.
 Q Based on the texts, both authors would most likely agree with which statement?
 + Grammar rules have a place in learning a language.
-- Grammar rules should be studied before anything else. || Chỉ Text 1.
+- Grammar rules should be studied before anything else. || Chỉ Text 1 nghĩ vậy; Text 2 cho rằng quy tắc nên đến sau.
 - Children learn languages faster than adults can. || Text 2 không so tốc độ; Text 1 không nhắc trẻ em.
-- Copying whole phrases is a poor way to learn. || Trái với Text 2.
+- Copying whole phrases is a poor way to learn. || Trái với Text 2, vốn khuyên người lớn bắt đầu bằng nghe và chép nguyên cụm.
 E Text 2 không bỏ ngữ pháp, chỉ để sau ("The rules are easier to understand once..."). Điểm chung: ngữ pháp có ích.
 #CTC E
 P1 Astronomers once thought that Venus might be a warm, wet world covered with forests. Thick clouds hid its surface, and people imagined rain falling from them.
@@ -42,7 +42,7 @@ Q Which choice best describes how Text 2 relates to the idea about Venus describ
 - It gives a reason why people first believed the idea. || Lý do (mây dày) nằm ở Text 1.
 - It suggests that the idea may be true of other planets. || Text 2 chỉ nói về sao Kim.
 - It shows that the idea was popular until recently. || Không nói về mức phổ biến.
-E Nóng 475 độ, mây axit: không thể có rừng.
+E Text 1 kể người ta từng hình dung Venus ấm, ẩm, có rừng. Text 2 đưa số đo: nóng 475 độ, mây là axit, nên rừng không thể tồn tại.
 #CTC E
 P1 Street musicians bring life to our town. On Saturdays, crowds gather to hear them, and nearby cafés are full.
 P2 I live above the square where the musicians play. I enjoy a song as much as anyone does, but not the same six songs, through a loudspeaker, until eleven at night. A few simple rules about hours and volume would make everyone happier.
@@ -67,7 +67,7 @@ P2 In early spring, when few other plants are in bloom, dandelions are an import
 Q Based on the texts, what advice would the author of Text 2 most likely give to the gardeners in Text 1?
 + Leave the dandelions in place for a short time.
 - Plant dandelions in every part of the garden. || Text 2 chỉ xin đợi, không khuyên trồng thêm.
-- Remove the dandelions before the bees arrive. || Ngược lại.
+- Remove the dandelions before the bees arrive. || Ngược: nhổ trước khi ong tới thì ong mất nguồn thức ăn mà Text 2 muốn giữ.
 - Keep bees in order to control the dandelions. || Không nói ong kiểm soát bồ công anh.
 E "Waits two or three weeks before pulling them": cứ để đó một thời gian ngắn.
 #CTC M
@@ -94,7 +94,7 @@ P2 In the 1990s, researchers examined the brains of patients who had been given 
 Q Which choice best describes how the finding in Text 2 relates to the textbooks' statement in Text 1?
 + It presents evidence that contradicts the statement.
 - It presents evidence that the statement applies mainly to older adults. || Người trên 70 vẫn có tế bào mới.
-- It explains why the authors of textbooks came to make the statement. || Không nói lý do.
+- It explains why the authors of textbooks came to make the statement. || Text 2 chỉ kể phát hiện mới, không giải thích vì sao sách giáo khoa từng viết như vậy.
 - It confirms the statement with a more accurate method than was used before. || Kết quả ngược với phát biểu.
 E Chất đánh dấu chỉ gắn vào tế bào MỚI, và có ở tế bào thần kinh người lớn: trái với "makes no new nerve cells".
 #CTC M
@@ -112,8 +112,8 @@ P2 The gains reported from summer reading programs are real, but the useful ques
 Q Based on the texts, the author of Text 2 would most likely suggest that Marchetti should
 + test the children again later in the school year.
 - choose the winning families by another method. || Text 2 không chê việc bốc thăm.
-- compare reading tests with tests in other subjects. || Không nhắc môn khác.
-- offer the program to children who are older. || Không nói về tuổi.
+- compare reading tests with tests in other subjects. || Text 2 không nhắc tới bài kiểm tra môn nào khác.
+- offer the program to children who are older. || Text 2 lo kết quả kéo dài bao lâu, không bàn tới độ tuổi của trẻ.
 E Text 2 lo về độ bền: tháng Chín hơn, tháng Ba thì bằng. Vậy cần đo lại sau.
 #CTC M
 P1 The poet's early work is her best. In those short, plain lyrics, every word had to earn its place. The long poems of her later years sprawl, as if she no longer trusted the reader to understand without being told.
@@ -183,8 +183,8 @@ P1 Few inventions have done more for women than the washing machine. By removing
 P2 When washing machines spread, families began to change their clothes more often. Surveys show that in 1965 women with modern appliances spent nearly as many hours on housework as women in 1925 had. Standards of cleanliness had risen to fill the time.
 Q Based on the texts, what would the author of Text 2 most likely say about the claim in Text 1?
 + The time that the machine saved was largely taken up by new demands.
-- The machine was too costly to have changed the lives of most women. || Không nói về giá.
-- Women in 1925 had already found other ways to avoid heavy labor. || Không có trong bài.
+- The machine was too costly to have changed the lives of most women. || Text 2 không nhắc tới giá máy, và còn nói máy giặt đã phổ biến.
+- Women in 1925 had already found other ways to avoid heavy labor. || Text 2 dùng năm 1925 để so số giờ làm việc nhà, không nói phụ nữ khi đó đã tránh được việc nặng.
 - Families in 1965 wore clothes that were harder to wash than before. || Họ thay đồ thường hơn, không phải đồ khó giặt hơn.
 E Máy tiết kiệm sức nhưng tiêu chuẩn sạch tăng lên nên số giờ gần như không đổi.
 #CTC M
@@ -201,7 +201,7 @@ P1 Fast fashion has a simple cure: buy less. If each of us kept a shirt for twic
 P2 I am tired of being told that my shopping basket will save the planet. The brands that sell the most clothing burn what they do not sell. They decide in advance how much to make. Laws that made them pay for waste would change more in a year than our good intentions have changed in twenty.
 Q Based on the texts, the two authors would most likely agree that
 + clothing is now produced in quantities that cause a problem.
-- shoppers have the greatest power to reduce the waste of clothing. || Chỉ Text 1.
+- shoppers have the greatest power to reduce the waste of clothing. || Chỉ Text 1 tin vào sức của người mua; Text 2 chán ngán đúng ý đó.
 - laws have already forced brands to make less than they once did. || Text 2 nói NẾU có luật.
 - most shirts are thrown away because their quality is very poor. || Không ai nói về chất lượng.
 E Họ khác nhau ở cách chữa, nhưng cùng coi việc sản xuất quá nhiều là vấn đề.
@@ -212,8 +212,8 @@ Q Which choice best describes how Text 2 adds to the information in Text 1?
 + It gives an exact date for activity that Text 1 dates only roughly.
 - It shows that the settlement was occupied for longer than ten years. || Một năm duy nhất không cho biết ở bao lâu.
 - It shows that the settlement was built by people other than Vikings. || Dấu lưỡi kim loại ủng hộ là người Viking.
-- It gives a reason for the Vikings' decision to leave the settlement. || Không có lý do.
-E "Around the year 1000" thành đúng năm 1021.
+- It gives a reason for the Vikings' decision to leave the settlement. || Text 2 chỉ xác định năm đốn cây, không nói vì sao người Viking rời đi.
+E Text 1 chỉ nói "around the year 1000". Text 2 dùng vòng gỗ và dấu phóng xạ để chỉ ra đúng một năm: 1021.
 #CTC H
 P1 We remember what we repeat. A student who reads a chapter four times will know it better than one who has read it once; the point hardly needs proving. Repetition wears a path in the mind as feet wear a path across a field, and no clever method has ever been found to replace it.
 P2 In one experiment, a group read a passage four times while another read it once and then tried three times to write down what they recalled. Five minutes later, the rereaders were ahead. A week later, they had forgotten more than half of what they knew, and the others had forgotten very little. Asked to predict their scores, the rereaders had been the more confident of the two groups.
@@ -229,7 +229,7 @@ P1 In 1969, critic Harold Renn dismissed the town's mural as "history painted by
 P2 The disagreements behind the mural are visible in it. A strike appears twice, once as a riot and once as a picnic. A mayor is shown planting a tree that, two panels on, has been cut down. No single painter would have dared to be so inconsistent, or managed to be so honest.
 Q Based on the texts, the author of Text 2 would most likely regard the feature that Renn criticizes as
 + the source of the mural's particular value.
-- an unavoidable result of the mural's great size. || Không bàn kích thước.
+- an unavoidable result of the mural's great size. || Text 2 không nói tới kích thước bức tranh mà nói tới những bất đồng đằng sau nó.
 - a fault that the painters later tried to correct. || Tác giả không coi là lỗi, và không ai sửa.
 - a sign that the residents had forgotten the town's history. || Tác giả gọi sự mâu thuẫn đó là "honest", không phải nhớ sai.
 E Renn chê nhiều ý kiến lẫn lộn. Text 2 khen chính điều đó: nhờ vậy mà trung thực.
@@ -270,7 +270,7 @@ P2 The first time I heard the sonata was on a scratched disc, in a village with 
 Q Based on the texts, the author of Text 2 would most likely challenge Thorne's comparison by arguing that
 + a fixed recording can remain alive through a changing listener.
 - a recording allows listeners to notice errors in a performance. || Không nói về lỗi biểu diễn.
-- a performance in a great hall is usually no better than a recording. || Không so hơn kém.
+- a performance in a great hall is usually no better than a recording. || Text 2 có nhắc "great halls" nhưng không so bên nào hay hơn.
 - a recording can preserve details that a performer would later forget. || Text 2 nói người nghe thay đổi, không nói lưu giữ chi tiết.
 E Đĩa không đổi nhưng người nghe đổi, nên mỗi lần nghe là một bản khác: chưa hề "chết".
 K "The disc has not changed...; I have": hai vế ngăn bằng dấu chấm phẩy là toàn bộ lập luận. Cái sống nằm ở người nghe.
@@ -309,7 +309,7 @@ P1 A good city is a legible one. Its streets run straight, its districts are cle
 P2 I lived for a year in a city with numbered streets and spoke to almost no one. Then I moved to one whose alleys defeat every map. In my first week I was walked to my door by a baker, two schoolgirls, and a man carrying a ladder. I still could not draw the route for anyone. But I know where the baker's daughter is studying, and what the ladder was for.
 Q Based on the texts, the author of Text 2 would most likely say that the quality praised in Text 1
 + can come at the cost of contact among people.
-- is found more often in small cities than in large ones. || Không so kích thước.
+- is found more often in small cities than in large ones. || Text 2 so thành phố có đường đánh số với thành phố ngõ nhỏ, không so lớn với nhỏ.
 - makes a city easier for strangers to become lost in. || Ngược: đường đánh số thì dễ tìm.
 - matters less to strangers than it does to residents. || Text 2 không so người lạ với người ở lâu.
 E Dễ tìm đường thì khỏi hỏi ai, và cả năm không quen ai; lạc đường thì được người ta dắt về.
@@ -330,7 +330,7 @@ P2 Stand on a glass floor at the top of a tower. You know that it will hold; you
 Q Based on the texts, the author of Text 2 uses the example of the glass floor mainly to suggest that
 + real fear can exist alongside the knowledge that one is safe.
 - people on towers do not truly believe that the glass will hold. || "You know that it will hold".
-- fear felt on a tower is stronger than any fear felt during a film. || Không so mức độ.
+- fear felt on a tower is stronger than any fear felt during a film. || Text 2 không so mức độ sợ; sàn kính chỉ chứng minh rằng biết an toàn vẫn có thể sợ.
 - people often pretend to be braver than their bodies show them to be. || Không nói về việc giả gan.
 E Text 1: biết là không thật thì không sợ thật. Text 2: biết là an toàn mà đầu gối vẫn run thật.
 K Text 1 suy từ BIẾT sang KHÔNG SỢ. Kính sàn cho thấy có thể biết và vẫn sợ. Đáp án phải có cả hai vế.
@@ -340,7 +340,7 @@ P2 Wagon loads were taxed by weight, and before 1810 the drivers of the district
 Q Based on the texts, the author of Text 2 would most likely say that the records cited in Text 1
 + may exaggerate how much the trade in grain increased.
 - may have been altered by officials who controlled the canal. || Cái cân "could not be bribed".
-- show that barges were taxed more heavily than wagons were. || Không so mức thuế.
+- show that barges were taxed more heavily than wagons were. || Text 2 nói xe chở hàng khai gian để né thuế, không nói sà lan chịu thuế cao hơn.
 - prove that the village was prosperous before the canal opened. || Quá mạnh, Text 2 không kết luận vậy.
 E Trước 1810 khai thiếu, sau đó cân thật: một phần mức "gấp đôi" chỉ do trước kia khai gian.
 K Trước 1810 khai thiếu, sau 1810 cân đúng. Số trước bị thấp giả, nên mức tăng bị cao giả.
@@ -352,5 +352,5 @@ Q Based on the texts, the author of Text 2 most likely describes the student's n
 - correcting everything can quickly improve a student's grammar. || Câu đúng hết, nhưng chỉ vì viết câu năm chữ; giọng kể là mỉa mai.
 - students tend to ignore corrections that a teacher has made. || Cậu ta đếm từng lỗi, nên không hề bỏ qua.
 - students who are embarrassed soon stop handing in their work. || Cậu bé khoe con số và vẫn viết bài tiếp theo.
-E Hết lỗi vì hết dám viết câu phức tạp.
+E Bài sau không có lỗi vì học sinh chỉ dám viết câu năm chữ. Chữa 41 lỗi đã dạy em né rủi ro, không dạy em viết hay hơn.
 K "All of them perfect" nghe như khen. Nhưng "sentences of five words" cho thấy cái giá. Đọc giọng, đừng chỉ đọc chữ.

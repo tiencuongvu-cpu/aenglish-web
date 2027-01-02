@@ -45,14 +45,14 @@ P Is it possible for a plant to hear? One scientist played a recording of runnin
 + grew.
 - grew? || Câu này kể lại việc nhà khoa học làm, không phải câu hỏi.
 - grew, || Nối hai câu bằng phẩy: comma splice.
-- grew || Hai câu dính liền.
+- grew || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E "Which way their roots grew" là câu hỏi gián tiếp trong câu kể nên kết thúc bằng dấu chấm.
 #BOU E
 P The recipe is simple, but it takes ______ the dough has to rest overnight before it is baked. Bread that has rested this long has a deeper flavor and stays soft for several days.
 + time:
 - time || Hai câu dính liền: run-on.
 - time, || Hai câu nối bằng phẩy: comma splice.
-- time, and, || Thừa phẩy sau and.
+- time, and, || Không đặt dấu phẩy ngay sau and khi nó nối hai mệnh đề.
 E Mệnh đề sau giải thích vì sao mất thời gian. Hai chấm được phép đứng trước một câu đầy đủ mang tính giải thích.
 #BOU E
 P The singer thanked her ______ her teacher, and the three friends who had driven all night to hear her. The five of them were sitting in the front row, and she asked them to stand.
@@ -64,15 +64,15 @@ E Ba mục: mother, teacher, and the three friends. Ngăn bằng phẩy.
 #BOU E
 P A blue whale's heart is about the size of a small ______ it beats only a few times a minute when the whale is diving. Scientists measured the rate with a small device that was held to the animal's skin by suction cups.
 + piano. It
-- piano, it || Comma splice.
-- piano it || Run-on.
+- piano, it || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- piano it || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - piano, It || Phẩy không kết thúc câu, và chữ It viết hoa giữa câu.
 E Hai câu đầy đủ: tách bằng dấu chấm và viết hoa.
 #BOU M
 P The first computer bug was a real one. In 1947, engineers at Harvard found a moth stuck in a machine that had been giving wrong ______ they taped the insect into their logbook, where it can still be seen.
 + answers;
-- answers, || Comma splice.
-- answers || Run-on.
+- answers, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- answers || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - answers, which || Which cần làm chủ ngữ, nhưng sau đó đã có "they".
 E Hai mệnh đề độc lập không có liên từ: chấm phẩy.
 #BOU M
@@ -92,17 +92,17 @@ E "a small portrait..." cho biết bức nào được hỏi: hai chấm giới 
 #BOU M
 P Some deserts are ______ Antarctica, where almost no snow falls in the interior, is the largest desert on Earth. A desert is defined by how little rain or snow it receives and not by its temperature.
 + cold.
-- cold, || Comma splice.
-- cold || Run-on.
+- cold, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- cold || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - cold: and || Hai chấm không đi cùng and.
-E "Antarctica... is the largest desert" là câu mới, đầy đủ.
+E "Some deserts are cold" và "Antarctica... is the largest desert" đều là câu đủ. Giữa hai câu đủ cần dấu chấm.
 #BOU M
 P The bakery opened at six; the ______ which had been closed for repairs since March, did not open at all. Its owner had put a chair and a pot of flowers in front of the door, as if to say that she would be back.
 + café,
 - café || Phần chèn "which... March" có phẩy đóng nên cần phẩy mở.
 - café; || Chấm phẩy cắt chủ ngữ khỏi did not open.
 - café: || Hai chấm cần câu đầy đủ bên trái.
-E Mệnh đề which mang thông tin thêm: phẩy hai bên.
+E "Which had been closed for repairs since March" là thông tin thêm về café và đã có phẩy đóng sau March, nên cần phẩy mở trước which.
 #BOU M
 P The poet Ocean ______ was born in Ho Chi Minh City and moved to Connecticut as a small child. His first language was Vietnamese, and he has written about learning to read in English at the age of eleven.
 + Vuong
@@ -113,9 +113,9 @@ E "The poet Ocean Vuong": danh xưng đứng trước tên, liền khối, khôn
 #BOU M
 P Beavers do not eat fish, as many people ______ they live on bark, leaves, and water plants. In autumn, they store branches under the water near their homes so that they will have something to eat when the pond freezes.
 + believe;
-- believe, || Comma splice.
-- believe || Run-on.
-- believe, but, || Thừa phẩy sau but.
+- believe, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- believe || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
+- believe, but, || Không đặt dấu phẩy ngay sau but, và câu sau không trái ý với câu trước.
 E "Beavers do not eat fish, as many people believe" đã trọn câu; "they live on..." là câu mới.
 #BOU M
 P In 2003, volunteers finished copying every word of the encyclopedia by ______ project that had taken eleven years and used up four hundred pens. The finished copy fills ninety boxes.
@@ -129,7 +129,7 @@ P Three cities bid to host the festival: Lyon, ______ Turin, Italy; and Porto, P
 + France;
 - France, || Mỗi mục đã có phẩy bên trong nên giữa các mục phải dùng chấm phẩy, như sau Italy.
 - France: || Hai chấm đã dùng để mở danh sách.
-- France || Thiếu dấu ngăn mục.
+- France || Không có dấu nào ngăn mục Lyon với mục Turin.
 E Danh sách mà từng mục có phẩy: ngăn các mục bằng chấm phẩy.
 #BOU M
 P Researchers asked whether the monkeys could tell the difference between two and three ______ and the answer, after months of patient testing, was yes. The animals chose the larger number nine times out of ten.
@@ -148,9 +148,9 @@ E However mở mệnh đề thứ hai: chấm phẩy trước, phẩy sau.
 #BOU M
 P Lightning is hotter than the surface of the ______ in a fraction of a second, it can heat the air around it to nearly 30,000 degrees Celsius. The heated air expands so quickly that it makes the sound we call thunder.
 + Sun:
-- Sun, || Comma splice.
-- Sun || Run-on.
-- Sun, and, || Thừa phẩy sau and.
+- Sun, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- Sun || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
+- Sun, and, || Không đặt dấu phẩy ngay sau and; ở đây còn cắt rời cụm "in a fraction of a second".
 E Câu sau chứng minh câu trước, nên hai chấm rất hợp. Hai chấm có thể đứng trước một câu đầy đủ.
 #BOU M
 P The orchestra's youngest ______ joined at sixteen and is now, forty years later, its conductor. She keeps the chair in which she sat on her first night in her office, and new members are invited to try it.
@@ -172,14 +172,14 @@ P The archive holds one letter that everyone asks to ______ short note in which 
 - see; a || Phần sau là cụm danh từ, không phải câu.
 - see. A || Câu sau thiếu động từ chính.
 - see a || Đọc thành "asks to see a short note", mất phần giải thích và thừa tân ngữ cho "one letter that".
-E Hai chấm giới thiệu "one letter" là lá thư nào.
+E Trước chỗ trống là câu đủ nói về "one letter" mà chưa cho biết lá thư nào. Hai chấm mở ra phần trả lời: "a short note...".
 #BOU M
 P Jane ______ novel Persuasion was published six months after her death. Her brother Henry arranged for it to appear together with Northanger Abbey, and he added a short note that named her publicly as the author.
 + Austen's
 - Austens || Thiếu dấu sở hữu; Austens là "nhiều người họ Austen".
 - Austens' || Sở hữu số nhiều, nhưng chỉ có một Jane Austen.
 - Austen's, || Phẩy cắt từ sở hữu khỏi danh từ novel.
-E Sở hữu số ít: Austen's + novel, không có phẩy.
+E Cuốn tiểu thuyết là của một người, Jane Austen, nên dùng sở hữu số ít Austen's. Không có dấu phẩy giữa từ sở hữu và danh từ của nó.
 #BOU M
 P Working from old ______ a team of carpenters has rebuilt the ship that carried the first printing press to the islands. They used only the tools that were available two hundred years ago, and the work took them six years.
 + drawings,
@@ -205,7 +205,7 @@ E Cặp gạch ngang bao phần chèn; bỏ đi còn "The fox sat down".
 P By the mid-1940s, the hawk sanctuary that conservationist Rosalie Edge had founded on a mountain ridge once favored by hunters was drawing a steady stream of ______ among them, in 1945, was the biologist Rachel Carson, who would later cite the sanctuary's counts of passing birds when she argued against the pesticide DDT. Edge had leased the ridge in 1934 in order to stop the shooting there, and the counting, which began that same year, has gone on almost without a break ever since.
 + visitors;
 - visitors, || "among them... was the biologist Rachel Carson" là câu đảo đầy đủ, nên chỉ có phẩy là comma splice.
-- visitors || Run-on.
+- visitors || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - visitors: and || Hai chấm không đi cùng and.
 E Câu đảo "among them, in 1945, was the biologist Rachel Carson" có chủ ngữ (Rachel Carson) và động từ (was), tức là mệnh đề độc lập. Hai mệnh đề độc lập: chấm phẩy.
 K "Among them" trông như phần bổ sung, nên ai cũng muốn đặt phẩy. Tìm động từ chia ở vế sau trước khi chọn dấu.
@@ -214,7 +214,7 @@ P The library's collection of sheet music, much of it handwritten and nearly all
 + musicians, has
 - musicians has || Phần chèn mở bằng phẩy sau music thì phải đóng trước has.
 - musicians; has || Chấm phẩy cắt chủ ngữ khỏi động từ.
-- musicians, it has || Thừa chủ ngữ it.
+- musicians, it has || Chủ ngữ đã có là "collection", thêm it thành hai chủ ngữ cho has been scanned.
 E Khung câu: The library's collection [, much of it..., ] has been scanned.
 K Gạch bỏ mọi thứ từ dấu phẩy đầu tiên: "The library's collection of sheet music ... been scanned". Thiếu has, và phần vừa gạch phải được đóng bằng phẩy.
 #BOU H
@@ -228,8 +228,8 @@ K Cả mệnh đề "What the inventor wanted" là chủ ngữ. Lời dẫn chen
 #BOU H
 P That a landscape under fresh snow seems quiet is no illusion but a matter of physics, and the physics is that of the recording studio. Snow muffles sound for a simple ______ the countless gaps between the flakes trap sound waves much as the holes in a studio's foam walls do. The effect does not last. As the snow settles and its surface melts and freezes again, the gaps close, and a crust of old snow may reflect sound even better than bare ground does.
 + reason:
-- reason, || Comma splice.
-- reason || Run-on.
+- reason, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- reason || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - reason; that || Sau chấm phẩy phải là mệnh đề độc lập; mệnh đề mở bằng that không đứng riêng được.
 E Mệnh đề sau nêu chính lý do đó. Hai chấm = "và đây là lý do".
 K Vế trái là câu đủ và hứa một lý do, vế phải nói đúng lý do đó. Hứa rồi thực hiện: hai chấm.
@@ -245,7 +245,7 @@ K Tìm dấu phẩy lẻ ở phía sau ("look,"). Nó đóng cái gì? Đóng ph
 P In the 1950s, a young linguist spent two summers in the valley recording a language that children still used in the school yard. When the linguist returned in 1994, a few of the oldest villagers could still follow a conversation in the old ______ most of their neighbors, however, having been born long after its last fluent speaker died, knew it only from the names of hills and streams, names that they could pronounce but not translate.
 + language;
 - language, || "most of their neighbors... knew it only from the names" là câu đầy đủ, nên phẩy tạo comma splice.
-- language || Run-on.
+- language || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - language, with || With không đi được với mệnh đề có động từ chia knew.
 E Hai mệnh đề độc lập: "a few... could still follow" và "most of their neighbors... knew it". However ở đây chỉ chèn vào giữa mệnh đề sau, không nối hai câu.
 K However nằm giữa hai phẩy thì xóa nó đi. Sau đó xóa cả "having been born... died". Còn lại một câu đủ: knew là động từ chính.
@@ -269,7 +269,7 @@ K Dấu hai chấm đã có sẵn sau survives. Chỗ trống nằm giữa chủ
 P The physicist Hana Brandt distrusted any finding that depended on the skill of the person who had obtained it, and she applied a simple test to every new ______ if a colleague working only from her notes could not repeat it, she did not yet believe it herself. Some of the younger people in her laboratory found the rule humiliating, and several of them, having gone on to run laboratories of their own, adopted it.
 + result:
 - result, || Phẩy giữa hai mệnh đề độc lập ("she applied..." và "she did not yet believe..."): comma splice.
-- result || Run-on.
+- result || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - result, that || That if... không nối được với phần trước ở đây.
 E Phần sau trình bày chính bài kiểm tra đó, là mệnh đề đầy đủ mở bằng if: hai chấm.
 K "A simple test" là lời hứa; phần sau nói chính bài kiểm tra đó. Vế trái là câu đủ: hai chấm.
@@ -294,14 +294,14 @@ P Asked about the pool, the mayor would not say whether it would be rebuilt, whe
 + it.
 - it? || Câu hỏi gián tiếp sau "would not say" kết thúc bằng dấu chấm.
 - it, || Comma splice với câu sau, và She viết hoa.
-- it || Hai câu dính liền.
+- it || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E Cả câu là lời kể. "Who would pay for it" chỉ là phần lồng bên trong.
 K Whether, when, who đều nghe như câu hỏi. Tìm động từ chính: "the mayor would not say". Cả câu là câu kể.
 #BOU H
 P Glass, the critic wrote in an essay that architects still quote, is the most honest of ______ hides nothing, not even the hand that wiped it, whereas a wooden table can be painted, a stone wall plastered, and a brick one covered with ivy until no one remembers what holds it up. An engineer who read the essay wrote to point out that glass conceals one thing very well, namely how soon it is going to break.
 + materials: it
-- materials, it || Comma splice.
-- materials it || Run-on.
+- materials, it || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- materials it || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - materials; which || Which mở mệnh đề phụ, không đứng sau chấm phẩy.
 E Câu sau giải thích vì sao thủy tinh "honest": hai chấm + mệnh đề độc lập.
 K Vế trái: "Glass is the most honest of materials", câu đủ. Vế phải giải thích honest theo nghĩa nào: hai chấm, và cần it làm chủ ngữ cho hides.
@@ -318,7 +318,7 @@ P Maps printed before 1850 show, with great confidence and in slightly different
 + continent;
 - continent, || Comma splice: "later ones... show nothing there but sand" là câu đầy đủ.
 - continent || Đọc thành "the continent later ones": run-on.
-- continent, while, || Thừa phẩy sau while.
+- continent, while, || Không đặt dấu phẩy ngay sau while, vì while phải gắn liền với mệnh đề mà nó mở ra.
 E Hai mệnh đề song song: "Maps printed before 1850 show...; later ones show...".
 K Hai động từ show, mỗi động từ có chủ ngữ riêng (maps, ones). Hai câu đủ, không có liên từ: chấm phẩy.
 #BOU H
@@ -326,7 +326,7 @@ P For forty years, the gardener kept a record of every plant that had ______ bel
 + died,
 - died || Thiếu phẩy trước cụm phân từ believing... nói về người làm vườn; bỏ phẩy thì thành cây "tin".
 - died; || Phần sau không có động từ chia nên không độc lập.
-- died. || "Believing..." thành câu cụt.
+- died. || Dấu chấm biến phần "believing... that failures teach more" thành một câu cụt, không có động từ chính.
 E Cụm phân từ cuối câu bổ nghĩa cho chủ ngữ gardener, ngăn bằng phẩy.
 K Phần sau dài nhưng không có động từ chính: believing là phân từ. Vậy loại dấu chấm và chấm phẩy, rồi hỏi: ai believing? Người làm vườn, không phải cây.
 #BOU H

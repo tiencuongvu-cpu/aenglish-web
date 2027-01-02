@@ -122,16 +122,16 @@ E Mọi bản đều từ bản thiếu trang; câu ở lề đúng nghĩa, đú
 #BOU M
 P The lighthouse at Alexandria stood for more than fifteen hundred ______ of the world's ancient wonders, only the pyramid at Giza has stood longer. Earthquakes damaged the lighthouse several times before it finally fell. Divers have found large blocks of its stone on the floor of the harbor.
 + years;
-- years, || Comma splice.
-- years || Hai câu dính liền.
+- years, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- years || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - years, and, || Dấu phẩy sau and không có cặp hợp lệ.
 E Hai mệnh đề độc lập không có liên từ: chấm phẩy.
 #BOU H
 P According to the ship's log, the captain ordered the anchor raised at ______ passengers, few of whom had been told of the storm, were still asleep. The ship had left the harbor before most of them awoke. Several of them wrote angry letters to the company afterward.
 + dawn, while the
 - dawn; while the || "While..." là mệnh đề phụ, không đứng sau chấm phẩy.
-- dawn, the || Comma splice.
-- dawn the || Hai câu dính liền.
+- dawn, the || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- dawn the || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E Mệnh đề phụ while nối vào mệnh đề chính bằng dấu phẩy.
 #BOU H
 P Among the questions that the committee did not address ______ who had authorized the payment, when it was made, and why no record of it could be found. A reporter who asked about them at the door was told that they would be taken up at the next meeting, for which no date had been set.
@@ -169,7 +169,7 @@ P If the glacier ______ at its present rate, geologists estimate, the lake below
 - had continued to melt || Trái quá khứ, không hợp với "will double".
 E Vế chính "will double": điều kiện loại 1, mệnh đề if dùng hiện tại đơn.
 #TRA H
-P Until then, prisoners had been kept together in large, noisy rooms, and the young were said to learn their trade there from the old. Nineteenth-century reformers built the prison with a single window in each cell, placed too high to see through. Silence and a view of the sky, they believed, would turn prisoners toward reflection. ______ many went mad.
+P Prisoners had long been kept together in large, noisy rooms, where the young were said to learn their trade from the old. In the 1830s, reformers built a prison with a single window in each cell, placed too high to see through. Silence and a view of the sky, they believed, would turn prisoners toward reflection. ______ many went mad.
 + Instead,
 - Accordingly, || Đây không phải kết quả mà họ mong đợi theo lẽ tự nhiên của kế hoạch.
 - Moreover, || Không thêm ý cùng chiều.

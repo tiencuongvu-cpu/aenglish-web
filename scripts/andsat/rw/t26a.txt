@@ -43,7 +43,7 @@ P The following text is from Sherwood Anderson's 1919 book Winesburg, Ohio. The 
 Q Which choice best describes the overall structure of the text?
 + It mentions a difficulty and then goes back to tell how a man's wish led to the work that lay behind it.
 - It describes a man's wish and then explains why the wish could not be granted. || Đoạn không nói việc nâng giường thất bại.
-- It introduces two men and then contrasts what each of them remembers of a war. || Chỉ người thợ mộc từng đi lính, và chưa có ký ức nào được kể.
+- It introduces two men who were once soldiers and then contrasts what each of them remembers of a war. || Chỉ người thợ mộc từng đi lính, và chưa có ký ức nào được kể.
 - It presents a problem that a man has had and then lists several solutions that he has considered. || Chỉ có một cách: kê bệ nâng giường.
 E Câu 1: khó lên giường. Câu 2: ông muốn nhìn cây lúc thức dậy. Rồi mới kể chuyện thợ mộc tới nâng giường: quay lại nguyên nhân.
 K Chú ý trật tự thời gian: việc khó lên giường xảy ra SAU khi giường được nâng, nhưng lại được kể trước.
@@ -53,7 +53,7 @@ Q Which choice best describes the function of the bolded sentence in the text as
 + It presents a fact that calls an earlier interpretation of a behavior into question.
 - It presents a fact on which an earlier interpretation of a behavior was based. || Khách du lịch dựa vào vẻ ngoài bị nhốt; nếu biết điều này họ đã không nghĩ là nhà tù.
 - It explains how a behavior makes it possible for a bird to be fed by its mate. || Việc cho ăn qua khe đã được tả ở câu trước.
-- It describes a behavior that early travelers saw but chose not to mention. || Đoạn không nói họ thấy rồi giấu đi.
+- It describes a behavior that early travelers saw for themselves but chose not to mention. || Đoạn không nói họ thấy rồi giấu đi.
 E "described this as a prison" → "however... by the female herself": tự xây thì không phải bị nhốt.
 K Chữ "however" nằm GIỮA câu vẫn báo tương phản. Hỏi: câu này chống lại điều gì ở ngay trước nó?
 #CTC H

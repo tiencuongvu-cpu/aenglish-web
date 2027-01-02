@@ -4,14 +4,14 @@ P In the workshops of Renaissance painters, a beginner might wait years before b
 - cleaning || Hai mục trước dùng to V.
 - she cleaned || Chen một câu vào danh sách to V.
 - the cleaning of || Danh từ, không song song.
-E Song song: to grind, to stretch, and to clean.
+E Chuỗi ba việc học đều theo sau learned và phải cùng dạng: to grind, to stretch, and to clean.
 #FSS M
 P The common swift spends almost its entire life in the air, eating, drinking, and even sleeping on the wing. Its body is shaped for the task, with a short tail and tiny feet that are nearly useless on the ground. The wings of the common swift are longer in proportion to its body than ______
 + those of most other birds its size.
 - most other birds its size. || So sánh wings với birds: khác loại.
 - most other birds of its size are. || Vẫn so wings với birds.
 - that of most other birds its size. || That thay cho danh từ số ít; wings là số nhiều.
-E So wings với wings: those = the wings.
+E Phải so cánh với cánh, không so cánh với con chim. Those thay cho the wings (số nhiều), nên "those of most other birds" là đúng.
 #FSS H
 P After the accident on the lake, investigators found that the vessel had met every existing rule, and they concluded that the rules themselves were at fault. The safety board recommended that every ferry ______ enough rafts for all passengers and that crews practice launching them monthly. Operators were given one year to comply.
 + carry

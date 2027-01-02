@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support the teacher's claim?
 - Some students chose books that their friends had recommended. || Không nói về lượng đọc.
 E Cần so sánh nhóm tự chọn với nhóm được giao, theo LƯỢNG đọc.
 #COT M
-P "Letter to the Tide" is a poem by an imagined writer, Oren Blake. The speaker of the poem addresses the sea as if it were an unreliable friend. The sea comes close, goes away, and never explains itself, and the speaker takes each of these movements personally.
+P "Letter to the Tide" is a poem from a student magazine. The speaker of the poem addresses the sea as if it were an unreliable friend. The sea comes close, goes away, and never explains itself, and the speaker takes each of these movements personally.
 Q Which quotation from "Letter to the Tide" most effectively illustrates the claim?
 + "You promised you would stay till I had read / one page aloud. You left. You always leave."
 - "The gulls are loud above the harbor wall, / and someone's kite has fallen in the foam." || Không gọi biển như một người.
@@ -122,8 +122,8 @@ E Nhiều lựa chọn hút người xem nhưng làm giảm tỉ lệ mua.
 P The city's museum of ships is easy to reach by tram and costs nothing on weekdays. Plan to arrive early if you would like to see the submarine. The museum opens at nine o'clock in the ______ it closes at five.
 + morning, and
 - morning and, || Phẩy phải đứng trước and.
-- morning, || Comma splice.
-- morning || Run-on.
+- morning, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- morning || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 E Hai mệnh đề độc lập: ", and".
 #BOU E
 P Every summer, my parents and I take a night train down the coast to visit my mother's side of the family. My cousin lives in Da ______ a city on the central coast of Vietnam. He meets us at the station with a bag of warm bread, and we walk to the beach before breakfast.

@@ -123,7 +123,7 @@ E Nước giống nhau, chỉ khác thông tin in trên hóa đơn: chính thôn
 P The Giant's Causeway in Northern Ireland consists of about 40,000 columns of ______ most of them have six sides and fit together as neatly as the cells of a honeycomb. The columns formed about sixty million years ago, when a thick sheet of lava cooled slowly and cracked as it shrank.
 + basalt;
 - basalt, || Hai câu đủ nối bằng phẩy: comma splice.
-- basalt || Hai câu dính liền.
+- basalt || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - basalt; which || "Which most of them have" sai cấu trúc.
 E "The Giant's Causeway consists of..." và "most of them have six sides..." đều là câu đủ: chấm phẩy.
 #BOU M
@@ -137,7 +137,7 @@ E Tên nhạc cụ là phần chêm, sau đó là mệnh đề "which" không gi
 P Lobsters do not grow steadily, as people do. A lobster's shell cannot stretch, so the animal must crawl out of it from time to time and wait for a larger one to harden. During these weeks, the lobster is soft and nearly ______ hides among rocks and hardly eats.
 + helpless; it
 - helpless, it || Comma splice: hai mệnh đề độc lập nối chỉ bằng phẩy.
-- helpless it || Hai câu dính liền.
+- helpless it || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - helpless; and || Sau "; and" thiếu chủ ngữ cho "hides", vế sau không thành câu đủ.
 E "The lobster is soft and nearly helpless" đủ câu; "it hides among rocks..." đủ câu: chấm phẩy.
 #BOU H

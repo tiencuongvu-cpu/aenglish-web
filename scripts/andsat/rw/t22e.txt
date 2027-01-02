@@ -123,7 +123,7 @@ E Bắt hỏi mà không tốt hơn: câu hỏi chỉ là dấu hiệu của ng�
 #BOU M
 P The great stone city of Göbekli Tepe, in Turkey, is about eleven thousand years ______ is older than writing, older than the wheel, and older, perhaps, than farming. People carved foxes, snakes, and birds into its tall pillars. Only a small part of it has been dug up so far.
 + old. It
-- old, it || Lỗi comma splice.
+- old, it || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - old it || Thiếu dấu giữa hai câu.
 - old and, it || Dấu phẩy phải đứng trước "and".
 E Hai câu độc lập: dấu chấm.
@@ -144,7 +144,7 @@ E "The horseshoe crab, which is not a crab, has blood...".
 #BOU H
 P The first typewriters wrote only in capital ______ the writer's page was hidden inside the machine, so that a mistake was not discovered until four lines later. Later machines let the writer see each word as it appeared, and that change did more than any other to make them popular in offices.
 + letters, and
-- letters, || Lỗi comma splice.
+- letters, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - letters and, || Dấu phẩy phải đứng trước "and".
 - letters; and, || Dấu phẩy sau "and" sai chỗ.
 E Hai mệnh đề độc lập: phẩy + and.
@@ -212,5 +212,5 @@ Q The student wants to emphasize the importance of Latimer's 1882 patent to peop
 + The first electric lamps burned out within hours or days, but those made by the method that Latimer patented in 1882 lasted longer and cost less.
 - Lewis Latimer, who had drawn the plans for the patent of Bell's telephone, received a patent of his own in 1882. || Không nói bằng sáng chế có ích gì cho người dùng đèn.
 - In 1882, Latimer patented a better way of making the carbon threads that glowed inside electric lamps. || Cho biết nó là gì, chưa nói lợi ích cho người dùng.
-- Before Latimer received a patent in 1882, people who used electric lamps had to replace them after a few hours or days. || Chỉ có tình trạng trước đó, không nói bằng sáng chế đã thay đổi gì.
+- Before Latimer received a patent in 1882, people who used electric lamps had to replace them often, since the lamps burned out after a few hours or days. || Chỉ có tình trạng trước đó, không nói bằng sáng chế đã thay đổi gì.
 E Tầm quan trọng với người dùng: từ cháy sau vài giờ tới bền hơn và rẻ hơn.

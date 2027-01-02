@@ -70,7 +70,7 @@ E "liked whate'er she looked on", "too easily impressed": ông trách bà gì c�
 P An ice core is often called an archive, and for some purposes it is a very good one. Each winter's snow is pressed down by the next, and the air between the flakes is sealed into bubbles that can be opened hundreds of thousands of years later. But the bubbles do not close at once. For decades, and at the coldest sites for thousands of years, air goes on moving through the upper snow, so that the air in a bubble is younger than the ice around it. Early studies that overlooked this seemed to show warming coming long before the rise in carbon dioxide. When the difference in age was worked out more exactly, most of the gap closed. The archive had been truthful all along, but it had been keeping two calendars.
 Q Which choice best states the main idea of the text?
 + Ice cores preserve reliable evidence of past climates, but it can mislead those who do not allow for the difference in age between the ice and the air within it.
-- Ice cores preserve reliable evidence of past temperatures, but the air within them is too young to show how much carbon dioxide there once was. || Không khí vẫn dùng được; chỉ cần tính đúng tuổi của nó.
+- Ice cores preserve reliable evidence of past temperatures, but the air that is trapped within them is too young to show how much carbon dioxide the atmosphere once held. || Không khí vẫn dùng được; chỉ cần tính đúng tuổi của nó.
 - Early studies of ice cores overlooked the movement of air through the upper snow and therefore failed to find any sign of past warming. || Họ thấy có ấm lên, nhưng xếp sai thứ tự thời gian.
 - Ice cores show that, contrary to what has long been believed, past rises in carbon dioxide took place long before the warming that is linked with them. || Đoạn chỉ nói khoảng cách gần như khép lại, không đảo thứ tự.
 E "truthful all along" (đáng tin) + "keeping two calendars" (băng và khí khác tuổi): phải tính tới chênh lệch ấy.
@@ -102,7 +102,7 @@ Q Which choice most effectively uses data from the table to complete the physici
 + among mild cases, 95 percent recovered with the new drug and 90 percent with the old, and among severe cases, 50 percent recovered with the new drug and 40 percent with the old.
 - the new drug was given to 160 of the severe cases and only 40 of the mild ones, whereas the old drug was given to 40 of the severe cases and 160 of the mild ones. || Đúng và giải thích vì sao tổng số gây hiểu lầm, nhưng chưa cho thấy kết quả khi so người bệnh ngang nhau.
 - among patients who were given the new drug, 95 percent of the mild cases recovered but only 50 percent of the severe ones, and the old drug showed a similar pattern. || So nhẹ với nặng, không so hai loại thuốc.
-- among mild cases, 144 patients recovered with the old drug and 38 with the new, and among severe cases, 80 patients recovered with the new drug and 16 with the old. || Dùng số người thay vì tỉ lệ, trong khi số người được điều trị rất khác nhau.
+- among mild cases, 144 patients recovered with the old drug and only 38 with the new, and among severe cases, 80 patients recovered with the new drug and only 16 recovered with the old. || Dùng số người thay vì tỉ lệ, trong khi số người được điều trị rất khác nhau.
 E Phải so TỈ LỆ trong từng mức bệnh: nhẹ 38/40 = 95% với 144/160 = 90%; nặng 80/160 = 50% với 16/40 = 40%. Thuốc mới hơn ở cả hai.
 #INF X
 P Fishing crews on a certain coast must report every shark that they catch by accident. After the reports were required, the number of sharks reported rose for three years, and a member of the regional council declared that the crews had grown careless. A biologist on the council was less sure. Observers had been placed on a tenth of the boats, chosen by lot, in all three years, and they counted sharks for themselves. Their counts did not rise. What had risen was the share of the sharks counted by the observers that the crews of those same boats also put into their reports. The biologist concluded that over the three years, the crews had ______
@@ -123,14 +123,14 @@ E Loại trừ: không sắc hơn, không dùng khác, đá gần không cạn. 
 #BOU X
 P The astronomer had asked for one clear night, and she was given ______ by the time the clouds came in on the tenth, she had photographed the object so often that she could have drawn it from memory. The rest of the week was cloudy, and she did not mind at all.
 + nine;
-- nine, || Lỗi comma splice.
+- nine, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - nine || Thiếu dấu; người đọc sẽ hiểu nhầm "nine by the time".
 - nine, and, || Dấu phẩy sau "and" cắt sai khi không có phần chèn đóng lại.
 E Mệnh đề sau là "by the time..., she had photographed...": độc lập, nên cần chấm phẩy.
 #BOU X
 P Critics who call the novel plotless are not wrong, but they have mistaken a decision for a ______ nothing happens to the two sisters because, as the author tells us on the first page, everything already has. The reader is meant to watch two people live among the consequences.
 + defect:
-- defect, || Lỗi comma splice.
+- defect, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - defect || Thiếu dấu giữa hai mệnh đề độc lập.
 - defect that || "a defect that nothing happens" làm hỏng nghĩa và cấu trúc.
 E Phần sau giải thích vì sao sự thiếu cốt truyện là chủ ý: hai chấm.
@@ -212,5 +212,5 @@ Q The student wants to show why Snow's comparison told against the belief of mos
 + Houses in the same streets shared the same air, yet those whose water was drawn near the city's sewage had more than eight times as many cholera deaths as an equal number supplied from upriver.
 - Houses supplied by one company had more than eight times as many cholera deaths as an equal number supplied by the other, which had moved its pipe away from the city's sewage. || Có số liệu nhưng thiếu mấu chốt: hai loại nhà ở CÙNG phố, tức cùng không khí.
 - Most doctors in the 1850s believed that cholera was spread by bad air, but John Snow, who compared houses that were supplied by two companies, suspected that it was spread by water. || Nêu hai ý kiến trái nhau, không nêu bằng chứng.
-- Two companies supplied water to the same streets of London in the 1850s, and only one of them had moved its pipe upriver, away from the sewage that most doctors blamed for bad air. || Không có kết quả về số người chết; phần cuối còn thêm điều ghi chú không nói.
+- Two companies supplied water to the same streets of London in the 1850s, and only one of them had moved its pipe upriver, away from the sewage that most doctors of the time blamed for the bad air of the city. || Không có kết quả về số người chết; phần cuối còn thêm điều ghi chú không nói.
 E Muốn bác "bad air" phải cho thấy không khí GIỐNG nhau (cùng phố) mà số chết khác hẳn, do nước.

@@ -6,6 +6,12 @@ let RW = [], RI = {}; const cache = new Map();
 const setRW = a => { RW = a; RI = Object.fromEntries(a.filter(q => !q.lock).map(q => [q.id, q])); };
 const setOf = q => q.id.split('.')[1];
 const isMock = q => /^t\d/.test(setOf(q));
+/* The browser gets a light list of every question first, and the full text in parts when a page needs it (Bank in js/sync.js):
+   one part for each mock test, each Reading & Writing skill, and all written Math questions together. */
+const partOf = q => isMock(q) ? setOf(q).match(/^t\d+/)[0] : q.sec === 'M' ? 'M' : q.skill;
+/* whole bank -> { q: the light list, parts: { name: questions with their text } }; used by the server and the book printer */
+const split = a => { const parts = {}; a.forEach(q => { if (!q.lock) (parts[partOf(q)] = parts[partOf(q)] || []).push(q); }); return { q: a.map(q => [q.id, q.skill, q.d, q.v || 0, q.type || 0, q.lock || 0]), parts }; };
+const fill = a => a.forEach(q => { if (RI[q.id]) Object.assign(RI[q.id], q); });
 function get(id) {
   if (id[0] === 'v') return root.Videos && root.Videos.q ? root.Videos.q(id) || null : null;
   if (id[0] === 'r') return RI[id] || null;
@@ -227,6 +233,6 @@ function fingerprints() {
   for (let v = 1; v <= NOW; v++) for (const c of ['LE1-LE2-LF-SYS-INQ-MIX-30-7', 'EQV-NLE-NLF-HX-30-8', 'ARV-ANG-TRI-CIR-PRB-ALL-30-9', 'WIC-CID-INF-BOU-TRA-SYN-ALL-30-10']) f('code-' + c + '-V' + v, pick(readCode(c + (v > 1 ? '-V' + v : ''))));
   return o;
 }
-const api = { mockMath: { FIRST: MOCK1, PLAN, HARDER, table: MOCKM }, fingerprints, hardMock, trial, merge, insight, guessed, weeks, summary, useKey, drop, put, onsave: null, isDirty: false, setRW, get, buildMath, start, next, route, score, result, right, parseSpr, sprErr, pick, practice, codeOf, readCode, mocks, count, load, save, record, mastery, LV, due, streak, weakest, day, plus, blank, hash, TB, get D() { return D; }, set D(x) { D = { ...blank(), ...x }; save(); }, set raw(x) { D = { ...blank(), ...x }; put(); }, get ok() { return okStore; }, get RW() { return RW; }, isMock, setOf };
+const api = { partOf, split, fill, mockMath: { FIRST: MOCK1, PLAN, HARDER, table: MOCKM }, fingerprints, hardMock, trial, merge, insight, guessed, weeks, summary, useKey, drop, put, onsave: null, isDirty: false, setRW, get, buildMath, start, next, route, score, result, right, parseSpr, sprErr, pick, practice, codeOf, readCode, mocks, count, load, save, record, mastery, LV, due, streak, weakest, day, plus, blank, hash, TB, get D() { return D; }, set D(x) { D = { ...blank(), ...x }; save(); }, set raw(x) { D = { ...blank(), ...x }; put(); }, get ok() { return okStore; }, get RW() { return RW; }, isMock, setOf };
 if (typeof module !== 'undefined') module.exports = api; else root.Eng = api;
 })(typeof window !== 'undefined' ? window : globalThis);

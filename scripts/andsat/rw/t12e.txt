@@ -120,8 +120,8 @@ E Nghe chuông là tới, kể cả ở ao mới không thức ăn: chúng gắn
 #BOU E
 P The world's smallest country is Vatican ______ has fewer than a thousand citizens and is smaller than many golf courses. People can walk across it in less than half an hour. It has its own post office, its own newspaper, and a small army of guards in striped uniforms.
 + City. It
-- City, it || Comma splice.
-- City it || Hai câu dính liền.
+- City, it || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
+- City it || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - City, and, it || Dấu phẩy sau and thừa.
 E Hai câu đầy đủ: dấu chấm.
 #BOU E

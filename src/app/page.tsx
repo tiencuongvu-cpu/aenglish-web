@@ -512,7 +512,7 @@ export default async function Home() {
                   30 skill lessons explained in Vietnamese, adaptive mock tests in English, and a 1600 course for the hardest questions. Free to use.
                 </p>
               </div>
-              <a href="/andsat" target="_blank" rel="noopener" className="btn btn-lg btn-accent shrink-0">Go to ADSAT</a>
+              <a href="/andsat/index.html" target="_blank" rel="noopener" className="btn btn-lg btn-accent shrink-0">Go to ADSAT</a>
             </div>
           </div>
         </section>

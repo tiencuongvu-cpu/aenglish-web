@@ -128,7 +128,7 @@ E Các mục của chuỗi (1610; 1612; 1616) ngăn bằng chấm phẩy; bên t
 #BOU H
 P The puffin's beak is bright orange in summer and dull gray in winter. The change puzzled the first naturalists who kept the birds in captivity, for they found the floor of the cage littered every autumn with bits of what looked like painted ______ is in fact the outer layer of the beak, which the bird sheds when it no longer needs to impress a mate.
 + horn. This
-- horn, this || Lỗi comma splice.
+- horn, this || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - horn this || Thiếu dấu giữa hai câu.
 - horn, which this || Thừa đại từ: "which" và "this" cùng làm chủ ngữ.
 E "for they found..." kết thúc ở "painted horn"; "This is in fact..." là câu mới.

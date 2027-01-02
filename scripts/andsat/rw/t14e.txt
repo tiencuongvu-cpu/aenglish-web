@@ -125,7 +125,7 @@ E Mùa nhiều giun, chọn lá ráp, giun mắc vào lông lá: nuốt lá đ�
 P The bagpipe is usually associated with Scotland. Versions of the instrument have been played from Ireland to ______ the bag may be made of the skin of a sheep, a goat, or a cow, and the number of pipes varies from one to four.
 + India;
 - India, || Hai câu đủ nối bằng phẩy: comma splice.
-- India || Hai câu dính liền.
+- India || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - India, but, || Phẩy sau "but" cắt liên từ khỏi mệnh đề.
 E Hai câu đủ về cùng một chủ đề: chấm phẩy.
 #BOU M
@@ -146,7 +146,7 @@ E "The sailors' own diaries, however, describe...": however kẹp giữa hai d�
 P Geologists drilling in Antarctica have brought up ice that is more than two million years old. Bubbles in the ice hold samples of the ______ by measuring the gases in them, scientists can tell how much carbon dioxide it contained long before there were people to breathe it.
 + ancient air;
 - ancient air, || Hai câu đủ nối bằng phẩy: comma splice.
-- ancient air || Hai câu dính liền.
+- ancient air || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - ancient air: and || Không đặt hai chấm trước "and".
 E "Bubbles... hold samples of the ancient air" là câu đủ. "By measuring..., scientists can tell..." cũng là câu đủ. Chấm phẩy.
 #FSS M

@@ -8,23 +8,23 @@ E Da đen, chỉ lông làm trông trắng. Mất lông thì thấy da.
 #INF E
 P A certain orchid smells strongly after sunset and has almost no scent during the day. Its flowers are pale and easy to see in the dark. Flowers usually put their energy into attracting visitors at the hours when those visitors are active. It is likely, then, that the insects that visit this orchid ______
 + fly mainly at night.
-- prefer dark flowers. || Hoa này màu nhạt.
+- prefer dark flowers. || Trái với bài: hoa này màu nhạt và dễ thấy trong tối.
 - have no sense of smell. || Hoa tỏa hương để thu hút chúng.
-- avoid other orchids. || Không có thông tin.
+- avoid other orchids. || Đoạn văn chỉ nói về một loài lan, không so với các loài lan khác.
 E Thơm và dễ thấy ban đêm, vậy khách của nó hoạt động ban đêm.
 #INF E
 P When Ana's grandfather was a boy, his town had one telephone, in the post office. To call someone there, you telephoned the post office and asked for the person, and a child was sent running to fetch them. Calls were therefore usually ______
 + slow to begin.
 - made by children. || Trẻ em chỉ chạy đi gọi người.
 - kept secret. || Gọi ở bưu điện thì khó giữ kín.
-- free of charge. || Không nói về tiền.
-E Phải chờ một đứa trẻ chạy đi tìm người nghe.
+- free of charge. || Đoạn văn tả cách gọi người nghe, không nhắc tới tiền cước.
+E Người gọi phải chờ một đứa trẻ chạy đi tìm người nghe về bưu điện. Vì vậy cuộc gọi bắt đầu rất chậm.
 #INF E
 P Concrete can crack when water inside it freezes, because water takes up more space as ice. In one city, builders used the same concrete for sidewalks in the north, where winters are mild, and the south, where the temperature falls below freezing many times each winter. After ten years, the city will probably find that the sidewalks ______
 + in the south have more cracks.
 - in the north have more cracks. || Miền bắc ở đây ấm hơn, đọc kỹ.
 - in both areas have no cracks. || Đóng băng nhiều lần thì phải nứt.
-- in both areas need less water. || Không hợp nghĩa.
+- in both areas need less water. || Vỉa hè không "cần nước"; nước đóng băng là thứ làm bê tông nứt.
 E Chú ý bẫy: ở thành phố này miền nam lạnh hơn. Đóng băng nhiều thì nứt nhiều.
 #INF E
 P Goats and sheep often eat side by side, but not the same things. Sheep keep their heads down and eat grass. Goats reach up for leaves and twigs, and they touch grass only when nothing else is left. A farmer whose field is filling up with bushes would therefore do well to ______
@@ -38,12 +38,12 @@ P In a taste test, people were given the same orange drink in two glasses, one w
 + what people see.
 - how much people drink. || Lượng uống không phải thứ thay đổi.
 - the shape of a glass. || Hai ly không được nói là khác hình.
-- the amount of sugar. || Đường bằng nhau.
+- the amount of sugar. || Hai ly có lượng đường bằng nhau, nên đường không thể tạo ra khác biệt.
 E Chỉ khác màu, mà thấy vị khác: mắt ảnh hưởng tới vị.
 #INF E
 P Before 1900 the island had no trees, and its houses were built of stone. Records show that in one old house, the roof beams are made of oak and have holes in them for iron bolts, like those used in ships. The beams most likely came from ______
 + a wrecked or dismantled ship.
-- a forest on the island. || Đảo không có cây.
+- a forest on the island. || Trước năm 1900 đảo không có cây, nên không thể có rừng.
 - another stone house. || Nhà đá không có gỗ sồi với lỗ bu lông tàu.
 - a factory that made bolts. || Bu lông là sắt, dầm là gỗ.
 E Không có cây + lỗ bu lông kiểu tàu: gỗ lấy từ tàu.
@@ -51,7 +51,7 @@ E Không có cây + lỗ bu lông kiểu tàu: gỗ lấy từ tàu.
 P Some words in English come in pairs, one for the animal and one for the meat: cow and beef, pig and pork. The animal names come from Old English, spoken by the farmers; the meat names come from French, spoken by the rulers after 1066. The pairs suggest that in those days the rulers knew these animals mainly as ______
 + food on the table.
 - pets in the house. || Tên tiếng Pháp chỉ thịt.
-- a source of income. || Không nói về tiền.
+- a source of income. || Đoạn văn nói tới tên gọi con vật và món thịt, không nói tới thu nhập.
 - workers in the field. || Việc đồng áng gắn với nông dân nói tiếng Anh cổ.
 E Người cai trị đặt tên cho phần thịt, tức là họ gặp con vật ở bàn ăn.
 #INF E
@@ -60,12 +60,12 @@ P A museum put a small mirror beside a painting of a crowd, with a label that re
 - are told who painted it. || Nhãn không nói tên họa sĩ.
 - have seen it several times. || Không nói tới xem lại.
 - can stand close to a mirror. || Gương chỉ để so mặt mình với người trong tranh.
-E Có nhiệm vụ tìm kiếm nên xem lâu hơn.
+E Lời đề nghị "Find the person who looks most like you" cho khách một việc phải tìm trong tranh, và họ xem lâu hơn gấp nhiều lần.
 #INF M
 P Clownfish live among the stinging arms of sea anemones, which protect them from larger fish. A clownfish is not born immune to the sting. When it first approaches an anemone, it touches the arms briefly, again and again, for several hours, and a protective layer builds up on its skin. A clownfish that is moved to a tank without an anemone for several weeks and then returned to one will therefore probably ______
 + need to repeat the process before it can settle there safely.
 - be stung no matter how often it touches the anemone's arms. || Nó đã từng tạo được lớp bảo vệ.
-- be able to enter at once, since its skin has always been immune. || "Not born immune".
+- be able to enter at once, since its skin has always been immune. || Trái với câu "A clownfish is not born immune to the sting".
 - protect the anemone from larger fish that have entered the tank. || Đảo vai: hải quỳ bảo vệ cá.
 E Lớp bảo vệ hình thành nhờ tiếp xúc; lâu không tiếp xúc thì phải làm lại.
 #INF M
@@ -78,51 +78,51 @@ E Giao của hai khoảng: tem ba xu (7/1917–7/1919) và sau chiến tranh (t�
 #INF M
 P Many people keep a "good" set of dishes for special occasions and eat from chipped plates the rest of the year. In a survey, those who did so reported using the good set, on average, twice in twelve months. When asked what occasion they were saving it for, most could not say. For these owners, the value of the dishes seems to lie less in use than in ______
 + the idea of having something set aside.
-- the price for which they could be sold. || Không ai nhắc bán.
+- the price for which they could be sold. || Không ai trong khảo sát nhắc tới chuyện bán bộ bát đĩa.
 - the chance to eat with family members. || Họ hầu như không dùng.
-- the memory of a particular celebration. || "Most could not say".
+- the memory of a particular celebration. || Trái với bài: khi được hỏi để dành cho dịp nào, "most could not say".
 E Không dùng, cũng không biết để dành cho dịp nào: giá trị ở chỗ có của để dành.
 #INF M
 P Crickets chirp faster in warm weather, because the chemical reactions that move their muscles speed up with heat. The relationship is so regular that one can estimate the temperature by counting chirps. On a night when crickets in a garden chirp at half the rate that they did the night before, a listener can reasonably conclude that ______
 + the garden has become cooler.
 - half of the crickets have left. || Đếm nhịp của từng con, không phải số con.
 - the crickets have grown older. || Một đêm không đủ, và không có thông tin.
-- the crickets have found more food. || Không liên quan.
-E Ấm thì nhanh, vậy chậm lại nghĩa là lạnh hơn.
+- the crickets have found more food. || Đoạn văn nối tiếng kêu với nhiệt độ, không nối với thức ăn.
+E Dế kêu nhanh khi trời ấm, và quan hệ này rất đều. Tiếng kêu chậm còn một nửa thì suy ra trời lạnh hơn.
 #INF M
 P Two versions of an old folk song survive. In the version sung on the coast, the hero drowns in a storm. In the mountain version, he drowns too, although no body of water is mentioned anywhere else in the song, and the villagers who sing it have never seen the sea. The song most likely ______
 + began near the coast and was carried to the mountains.
 - began in the mountains and was carried to the coast. || Khi đó cái chết đuối khó có lý do xuất hiện.
 - was composed separately in both of the regions. || Hai nơi khó cùng nghĩ ra anh hùng chết đuối.
-- describes a storm that destroyed a mountain village. || Không có thông tin.
+- describes a storm that destroyed a mountain village. || Không chi tiết nào nói tới một ngôi làng miền núi bị bão phá.
 E Chi tiết lạc lõng ở miền núi nhưng tự nhiên ở biển: bài hát gốc từ biển.
 #INF M
 P Researchers gave shoppers a loyalty card for a car wash that required eight purchases for a free wash. A second group got a card that required ten, but two of its spaces had already been stamped. Both groups needed eight more purchases. Yet 19 percent of the first group finished the card, compared with 34 percent of the second. The result suggests that people work harder toward a goal when they ______
 + believe that they have already made progress toward it.
-- know that others are working toward the same goal. || Không có người khác.
+- know that others are working toward the same goal. || Không nhóm nào được cho biết về người khác cùng làm.
 - are asked to make fewer purchases in order to reach it. || Số lần mua phải làm thêm như nhau.
-- are offered a reward that is more valuable than usual. || Phần thưởng giống nhau.
+- are offered a reward that is more valuable than usual. || Cả hai nhóm nhận cùng một phần thưởng: một lần rửa xe miễn phí.
 E Cùng cần tám lần, chỉ khác cảm giác đã đi được một đoạn.
 #INF M
 P The oldest known maps of one river valley, drawn by its farmers, show wells, ditches, and the names of field owners, but they give no sense of distance: a field an hour's walk away may appear beside the farmer's house. Later maps, made by the king's surveyors, are exact in distance and leave out the wells. The two kinds of map differ, it seems, because ______
 + they were made to serve different needs.
 - the farmers were unable to walk long distances. || "An hour's walk" chỉ là ví dụ khoảng cách.
 - the surveyors had never visited the river valley. || Họ đo chính xác thì phải tới đó.
-- the wells had dried up before the later maps were made. || Không có thông tin.
+- the wells had dried up before the later maps were made. || Đoạn văn không nói giếng cạn; bản đồ sau chỉ bỏ giếng ra vì không cần tới.
 E Nông dân cần biết nước và chủ ruộng, vua cần diện tích và khoảng cách.
 #INF M
 P Lemurs on Madagascar have no natural enemies that hunt by day from the ground. Even so, when a dog first appears in a forest, the lemurs there give the same alarm call that they use for a large hawk, and they climb higher, which is the wrong response to a hawk but a good one to a dog. This suggests that the lemurs' alarm call ______
 + signals danger in general rather than a specific response.
 - signals only the presence of animals that are able to fly. || Chó không bay mà vẫn được báo.
 - is learned by watching how dogs behave in the forest. || Chó vừa mới xuất hiện.
-- is ignored by lemurs that have already climbed high. || Không có thông tin.
+- is ignored by lemurs that have already climbed high. || Đoạn văn không nói con nào phớt lờ tiếng kêu; cả đàn đều trèo lên cao.
 E Cùng tiếng kêu cho hai mối nguy, nhưng phản ứng khác: tiếng kêu chỉ báo có nguy hiểm.
 #INF M
 P An old recipe for ink calls for "rainwater, or, if it has not rained, wine." Modern chemists were puzzled that the writer did not suggest water from a well. When they tested the recipe with hard water, which contains dissolved minerals, the ink turned pale and formed lumps. With wine it stayed dark and smooth. The writer, who knew nothing of minerals, had probably learned from experience that well water ______
 + could spoil the ink.
 - was unsafe for people to drink. || Bàn về mực, không về uống.
 - was harder to find than wine. || Không nói về độ hiếm.
-- would make the ink too dark. || Ngược: mực nhạt đi.
+- would make the ink too dark. || Ngược: với nước cứng, mực nhạt đi chứ không đậm hơn.
 E Nước giếng thường cứng, làm mực vón cục; kinh nghiệm dạy người viết tránh.
 #INF M
 P The poet revised her work endlessly, and scholars have long used the last version of each poem as the one that she preferred. But a newly found notebook lists her poems with a small star beside certain versions, and in eleven cases of twenty the star is next to an earlier draft. If the stars mark the versions that she liked best, then scholars may have been wrong to assume that ______
@@ -134,7 +134,7 @@ E Giả định cũ: bản cuối là bản bà thích nhất. Ngôi sao cho th�
 #INF M
 P Sharks have skeletons made of cartilage, which rots quickly, so complete shark fossils are rare. Their teeth, however, are extremely hard, and a single shark may shed thirty thousand of them in its life. It is not surprising, then, that what scientists know about the size and diet of ancient sharks ______
 + comes largely from their teeth.
-- is limited to the past thirty years. || Lẫn con số.
+- is limited to the past thirty years. || Lẫn con số: "thirty thousand" là số răng, không phải số năm.
 - comes largely from their skeletons. || Bộ xương hiếm khi còn.
 - is less than what they know of living ones. || Có thể đúng nhưng không phải kết luận của phần nói về răng.
 E Xương mất, răng nhiều và bền: hiểu biết dựa vào răng.
@@ -142,22 +142,22 @@ E Xương mất, răng nhiều và bền: hiểu biết dựa vào răng.
 P In a study of office workers, those who sat closest to the kitchen ate the most snacks. But when the researchers asked them why, hardly any mentioned the kitchen. They spoke of stress, a missed lunch, or a love of chocolate. The researchers concluded that people may be ______
 + unaware of how much their surroundings affect them.
 - unwilling to admit that they eat snacks at work. || Họ thừa nhận và còn nêu lý do.
-- unable to work well when they sit near a kitchen. || Không đo hiệu suất.
+- unable to work well when they sit near a kitchen. || Nghiên cứu đo lượng đồ ăn vặt, không đo hiệu quả làm việc.
 - mistaken about how many snacks they have eaten. || Họ sai về lý do, không phải về số lượng.
 E Yếu tố thật là vị trí ngồi, nhưng không ai nhận ra.
 #INF M
 P Desert beetles were thought to collect water by standing in the fog until drops ran down their backs. When engineers copied the bumpy surface of the beetle's back, their material gathered water well, but no better than a smooth sheet cooled to the same temperature. The bumps, then, may matter less than was supposed, and future designs might do better to concentrate on ______
 + keeping the surface cool.
 - making the bumps larger. || Gờ không phải yếu tố quyết định.
-- using materials that are lighter. || Không nhắc trọng lượng.
+- using materials that are lighter. || Thí nghiệm so bề mặt và nhiệt độ, không so trọng lượng vật liệu.
 - placing the surface in thicker fog. || Thí nghiệm không so độ dày sương.
 E Tấm trơn cùng nhiệt độ gom nước ngang nhau: nhiệt độ mới là điều quan trọng.
 #INF M
 P Many languages have separate words for "left" and "right," but some have none. Speakers of one such language say "the cup is north of the plate." To speak this way, they must know at every moment which way they are facing, even indoors. When asked to point north in a windowless room, they do so easily, while speakers of English generally ______
 + have to guess.
 - refuse to answer. || Quá lạ, không có căn cứ.
-- do so more quickly. || Trái với "while".
-- point to the left. || Không có lý do.
+- do so more quickly. || Nếu cả hai nhóm đều làm tốt thì không cần "while", từ báo hiệu đối lập.
+- point to the left. || Người nói tiếng Anh không có lý do gì để luôn chỉ sang trái.
 E "While" báo đối lập với "do so easily". Tiếng Anh không buộc phải để ý phương hướng.
 #INF M
 P When a city offered free museum tickets to anyone under eighteen, the number of young visitors barely changed. The next year, the city added a free bus that ran from distant neighborhoods to the museums on weekends, and the number doubled. For many young people, it appears, the main obstacle had been ______
@@ -170,8 +170,8 @@ E Hết tốn vé: không đổi. Có xe buýt: gấp đôi. Trở ngại là đ
 P Some songbirds bury thousands of seeds in autumn and find most of them again in winter. The part of the brain that handles memory for places is larger in these species than in related species that do not store food. In captive birds of a storing species that were never given seeds to hide, however, this part of the brain stayed small. Its growth thus seems to depend not only on the bird's species but also on ______
 + whether the bird actually stores food.
 - whether the bird lives through a winter. || Khác biệt được nêu là có hạt để giấu hay không.
-- how many related species live nearby. || Không liên quan.
-- how large the seeds that it eats are. || Không nhắc cỡ hạt.
+- how many related species live nearby. || Số loài họ hàng sống gần đó không hề được nhắc tới trong thí nghiệm.
+- how large the seeds that it eats are. || Đoạn văn không so cỡ hạt; điều thay đổi là chim có được giấu hạt hay không.
 E Cùng loài mà không được giấu hạt thì vùng não không lớn: cần thực hành.
 #INF M
 P The novelist told interviewers that she never planned her plots and was "as surprised as anyone" by her endings. Her papers, opened after her death, include a chart for each of her nine novels. Each chart is dated months before the first chapter was begun, and each gives the ending in full. The papers suggest that her statements to interviewers were ______
@@ -225,14 +225,14 @@ P Two groups of volunteers were asked to estimate the length of a river. The fir
 + a belief that it carries information.
 - the volunteers' having heard it beforehand. || Họ đều nghe trước; đó là điều kiện để có ảnh hưởng.
 - a difference between the two groups' numbers. || Chính khác biệt này tạo ra kết quả.
-- the volunteers' ability to make an estimate. || Không bàn khả năng.
+- the volunteers' ability to make an estimate. || Cả hai nhóm đều ước lượng được; điều được thử là họ có bị con số ảnh hưởng hay không.
 E Biết con số do quay bánh xe (vô nghĩa) mà vẫn bị ảnh hưởng.
 K Chi tiết "even among volunteers who had been told" loại bỏ một điều kiện. Điều kiện nào? Việc tin rằng con số có nghĩa.
 #INF H
 P The city's oldest cookbook, printed in 1747, instructs readers to roast meat "until it is enough" and to add flour "as you see good." A recipe for cake fails to mention an oven. Modern cooks find the book maddening. Its first readers, who had stood beside a stove since childhood, evidently did not. They seem to have bought it, to have used it, and to have bought it again for their daughters. The book was reprinted seventeen times. Its instructions seem vague today because the author assumed that her readers ______
 + already possessed much of the knowledge that a modern book would supply.
 - would be cooking on stoves that were quite unlike the ones used today. || Bếp khác không giải thích vì sao lời dặn mơ hồ.
-- would complain if the instructions were longer than they were used to. || Không có thông tin.
+- would complain if the instructions were longer than they were used to. || Đoạn văn không nói người đọc thích sách ngắn hay dài.
 - already owned one of the earlier printings of the same cookbook. || In lại nhiều lần cho thấy bán chạy, không phải lý do viết mơ hồ.
 E Người đọc xưa đứng bếp từ nhỏ nên không cần chỉ rõ.
 K "Its first readers... evidently did not": vì sao họ không thấy khó? Lý do nằm giữa hai dấu phẩy: đứng bếp từ nhỏ.
@@ -257,7 +257,7 @@ P Surveys find that people who own dogs walk more than people who do not. The di
 + the same people's habits before and after they acquired a dog.
 - the habits of dog owners with those of people who own cats. || Vẫn là người tự chọn vật nuôi.
 - the habits of people who own large dogs and small ones. || Vẫn có sự tự chọn.
-- the number of dogs in cities where people walk a great deal. || Vẫn là tương quan.
+- the number of dogs in cities where people walk a great deal. || So giữa các thành phố vẫn chỉ cho thấy tương quan, không loại được lý do "người thích đi bộ mới nuôi chó".
 E Vấn đề là người thích đi bộ mới nuôi chó. So cùng một người trước và sau thì loại được.
 K "Nobody is assigned a dog": người ta tự chọn. Phép so tốt phải loại được sự tự chọn, tức là so một người với chính họ.
 #INF H
@@ -274,7 +274,7 @@ P Glaciers carry stones frozen into their undersides, and these scratch the bedr
 - from east to west or the reverse, and later along a north–south line. || Vết đông–tây cắt NGANG vết kia nên phải có sau.
 - in a single direction that turned gradually from the north to the east. || Đổi hướng dần sẽ cho vết cong, không phải hai bộ cắt nhau.
 - in both directions at once, as two glaciers met and joined together. || Vết này đè lên vết kia nên không cùng lúc.
-E Vết cắt lên trên là vết đến sau.
+E Vết mảnh hướng đông-tây cắt ngang qua vết sâu hướng bắc-nam, nên nó có sau. Băng đi theo hướng bắc-nam trước, đông-tây sau.
 K Sâu hay nông không cho biết trước hay sau. Vết nào CẮT NGANG vết nào mới cho biết: vết cắt lên là vết đến sau.
 #INF H
 P The biographer had access to every letter that the general wrote to his wife but to none that she wrote to him; he had burned them, he told a friend, "out of respect." The resulting book portrays a marriage in which one person explains and the other is explained to. More than one reviewer has called the wife a shadow. Readers should bear in mind that this impression may reflect ______

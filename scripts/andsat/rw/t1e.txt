@@ -112,7 +112,7 @@ P Museums often wonder whether the price of a ticket keeps people away. Some of 
 - visitors prefer the café to the museum's exhibits. || Không so sánh sở thích.
 E Miễn phí vé đi cùng với lượng bán gấp ba; cách giải thích đơn giản nhất là có đông khách hơn.
 #INF M
-P The people of the city wrote down almost everything that was bought or sold in its markets, and the lists have survived because clay does not burn or rot. Clay tablets from an ancient city record thousands of sales of wool but only a handful of sales of fish. Yet excavations of the city's houses have uncovered large quantities of fish bones in nearly every kitchen. One possible explanation is that ______
+P The people of one ancient city wrote down almost everything that was bought or sold in its markets, and the lists have survived because clay does not burn or rot. The city's tablets record thousands of sales of wool but only a handful of sales of fish. Yet excavations of the city's houses have uncovered large quantities of fish bones in nearly every kitchen. One possible explanation is that ______
 + residents often obtained fish in ways that were not written down.
 - residents rarely ate fish. || Trái với xương cá có trong gần như mọi bếp.
 - wool was more valuable than any other product that the residents traded. || Không giải thích được mâu thuẫn về cá.
@@ -122,7 +122,7 @@ E Mâu thuẫn: ghi chép ít cá, nhưng ăn nhiều cá. Cách hòa giải: c�
 P Visitors to the city's largest park often stop to have their picture taken beside one particular trunk. Eight children holding hands can barely reach around it. The oldest tree in the park is a giant ______ was planted more than two hundred years ago.
 + oak. It
 - oak it || Hai câu độc lập dính liền (run-on).
-- oak, it || Comma splice.
+- oak, it || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - oak and, it || Đặt sai dấu phẩy sau and.
 E Hai mệnh đề độc lập: tách bằng dấu chấm.
 #BOU E

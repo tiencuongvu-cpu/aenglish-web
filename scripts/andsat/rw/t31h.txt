@@ -43,7 +43,7 @@ Q Which choice best describes the overall structure of the text?
 + The speaker describes a troubled state and then accounts for it in a way that the reader might not expect.
 - The speaker describes a troubled state and then recalls the events that have led up to it. || Không có sự kiện nào được kể; "as though" chỉ là so sánh.
 - The speaker describes the happiness of the bird and then contrasts it with his own envy. || Ông nói rõ "not through envy".
-- The speaker describes the effects of a drug and then explains why he has decided to take it. || "as though": ông không uống gì cả.
+- The speaker describes the effects of a drug and then explains to the bird why he has decided to take it that night. || "as though": ông không uống gì cả.
 E Bốn dòng đầu: đau, tê dại. Hai dòng sau: nguyên nhân không phải ghen tị mà là QUÁ VUI với niềm vui của con chim, điều khá bất ngờ.
 K Chia đoạn ở dấu hai chấm sau "sunk", rồi gọi tên từng nửa: triệu chứng / nguyên nhân lạ.
 #TSP H
@@ -106,7 +106,7 @@ R Rich in phosphorus|14|12
 P A fungus that lives on the roots of many plants passes phosphorus to them and takes sugar in return. It is usually described as the plant's partner. Ecologist Rosalind Achebe prefers to speak of a tenant, who is welcome or not according to what he brings. The sugar, she points out, has to be paid in any case, whereas phosphorus is worth paying for only where it is scarce. The same fungus, on the same kind of plant, can therefore be a gain in one place and a cost in another. Her experiment bears this out: ______
 Q Which choice most effectively uses data from the table to complete the text?
 + in poor soil, seedlings with the fungus weighed 9 grams and those without it 4, but in rich soil, those with the fungus weighed 12 grams and those without it 14.
-- seedlings with the fungus weighed more than twice as much as those without it in soil that was poor in phosphorus, 9 grams as against 4. || Chỉ cho thấy "a gain"; thiếu nơi nấm thành gánh nặng.
+- seedlings with the fungus weighed more than twice as much as those without it in soil that was poor in phosphorus, 9 grams as against 4, which was the largest difference that was found in the experiment. || Chỉ cho thấy "a gain"; thiếu nơi nấm thành gánh nặng.
 - seedlings without the fungus weighed 4 grams in soil that was poor in phosphorus and 14 grams in soil that was rich in it. || Cho thấy phốt pho quan trọng, không nói gì về nấm.
 - seedlings with the fungus weighed 12 grams in soil that was rich in phosphorus and only 9 grams in soil that was poor in it. || Đều CÓ nấm: không so được lợi hay hại của nấm.
 E Đất nghèo: 9 > 4 (lợi). Đất giàu: 12 < 14 (hại). Cần cả hai phép so sánh có nấm / không nấm.

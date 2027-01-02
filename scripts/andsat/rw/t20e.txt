@@ -123,21 +123,21 @@ E Ngày 11: như nhau. Một tháng sau: khác hẳn. Kiểm tra ngay thì khôn
 #BOU M
 P Scientists used to ask people to rate a tickle on a scale from one to ten, but the numbers were of little ______ who are being tickled do not think carefully about numbers. Now the scientists film their faces instead, and they count how many times each person laughs and how long it lasts.
 + use. People
-- use, people || Lỗi comma splice.
+- use, people || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - use people || Thiếu dấu giữa hai câu.
 - use and, people || Dấu phẩy phải đứng trước "and".
 E Hai câu độc lập: "the numbers were of little use" và "People who are being tickled do not think...".
 #BOU M
 P Judo was created in 1882 by Jigoro Kano, a small ______ had been thrown to the floor so often at school that he decided to study how it was done. He found that a small person could throw a large one by using the large one's own weight. Millions of people now practice the sport.
 + man who
-- man, he || Lỗi comma splice.
+- man, he || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - man; who || Sau chấm phẩy phải là mệnh đề độc lập.
 - man. Who || Phần sau thành câu cụt.
 E "who had been thrown..." là mệnh đề quan hệ cần thiết, bổ nghĩa trực tiếp cho "a small man": không dấu.
 #BOU M
 P A ballet dancer's shoe is stiff at the toe, but there is no wood or metal in ______ layers of paper and cloth are glued together and left to dry, and a dancer may wear out a pair in one evening.
 + it: the
-- it, the || Lỗi comma splice.
+- it, the || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - it the || Thiếu dấu giữa hai mệnh đề độc lập.
 - it, which the || "which the layers" không thành mệnh đề đúng.
 E Phần sau giải thích vì sao đầu giày cứng mà không có gỗ hay kim loại: hai chấm.
@@ -199,7 +199,7 @@ N Her prints used flat areas of color and strong outlines, as the Japanese print
 Q The student wants to describe how Japanese prints influenced Cassatt's work. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + After she saw an exhibition of Japanese prints in 1890, Cassatt made color prints of her own with the same flat areas of color and strong outlines.
 - Mary Cassatt, an American painter who often painted mothers with their children, saw an exhibition of Japanese prints in Paris in 1890. || Có triển lãm nhưng không nói nó thay đổi tác phẩm của bà ra sao.
-- In 1891, a year after an exhibition of Japanese prints was held in Paris, Mary Cassatt showed ten color prints of her own there. || Chỉ có trình tự thời gian, thiếu nét ảnh hưởng.
+- In 1891, a year after an exhibition of Japanese prints was held in Paris, Mary Cassatt, an American who lived there, showed ten color prints of her own. || Chỉ có trình tự thời gian, thiếu nét ảnh hưởng.
 - Mary Cassatt's prints, which she showed in 1891, are known for their flat areas of color and strong outlines. || Có đặc điểm nhưng không nối với tranh Nhật.
 E "how... influenced": cần tranh Nhật bà đã xem VÀ đặc điểm giống trong tác phẩm của bà.
 #SYN H
@@ -210,7 +210,7 @@ N A second village put up low fences of brushwood, which trapped mud.
 N Mangroves took root in the mud, and the shore began to grow.
 Q The student wants to contrast the results of the two villages' efforts to protect their shores. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + The shore in front of one village's sea wall washed away in four years, whereas brushwood fences at a second village trapped mud in which mangroves grew, and its shore began to grow.
-- One village in Indonesia built a sea wall to protect its shore, whereas a second village put up low fences of brushwood that trapped mud. || So sánh CÁCH LÀM, không so sánh kết quả.
+- One village in Indonesia built a sea wall to protect its shore, whereas a second village put up low fences of brushwood to trap mud, since the roots of mangroves hold the mud in place. || So sánh CÁCH LÀM, không so sánh kết quả.
 - Mangroves, whose roots slow the waves and hold the mud in place, took root behind the brushwood fences of a village in Indonesia. || Chỉ có một làng.
 - Two villages in Indonesia tried to protect their shores, and the results show that mangroves grow along warm coasts. || Không nêu kết quả của từng làng.
 E "contrast the results": bờ bị cuốn mất ở làng thứ nhất, bờ lớn thêm ở làng thứ hai.

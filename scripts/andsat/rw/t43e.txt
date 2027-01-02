@@ -138,7 +138,7 @@ E "Ashoka, [an emperor who... ago], had his laws cut...": đủ hai dấu phẩy
 P Mail still reaches the cabin at the top of the pass, but nobody drives it there. In summer, it goes up by ______ in winter, a neighbor takes it on skis. It takes most of a day either way, and a letter is always answered with a cup of soup.
 + mule;
 - mule, || Dấu phẩy không nối được hai câu độc lập.
-- mule || Hai câu dính liền.
+- mule || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - mule, and, || Dấu phẩy sau "and" cắt liên từ khỏi cụm "in winter" một cách không cần thiết; cấu trúc ", and," sai ở đây.
 E Hai câu độc lập cân nhau ("In summer...; in winter..."): dấu chấm phẩy.
 #BOU M
@@ -170,12 +170,12 @@ P Some works of art are never finished. The sculptor Auguste Rodin worked on one
 - its. || "its" là tính từ sở hữu, cần danh từ theo sau.
 E "one pair of doors": vật được giao là "doors" → "them".
 #TRA E
-P The old theater has no heating, and the seats are made of wood. In January, you can see the breath of the actors. ______ every ticket for the winter plays is sold by October. People bring blankets. The actors say that they can hear them laughing under the wool.
+P The café on the corner has only four tables. It opens at five in the morning and closes at ten, and the owner refuses to make tea. ______ people stand outside in the dark every day until she unlocks the door. Her cinnamon bread is always gone by seven.
 + Nevertheless,
-- Therefore, || Lạnh và ghế cứng không phải lý do để bán hết vé.
-- For example, || Việc hết vé không phải ví dụ về cái lạnh.
-- Similarly, || Hai câu trái nhau.
-E Lạnh và ghế gỗ THẾ MÀ vé hết từ tháng Mười: nhượng bộ.
+- Therefore, || Ít bàn, giờ mở cửa khó chịu và không có trà không phải LÝ DO để người ta xếp hàng.
+- For example, || Việc khách đứng chờ không phải một ví dụ về quán nhỏ hay giờ mở cửa.
+- Similarly, || Hai ý trái nhau (quán bất tiện, khách vẫn đông), không giống nhau.
+E Câu trước nêu toàn điều bất tiện; câu sau: THẾ MÀ khách vẫn chờ trong bóng tối. Quan hệ nhượng bộ: Nevertheless.
 #TRA M
 P In the 1880s, George Westinghouse wanted to send electricity over long distances, and the kind of current that Thomas Edison sold would not do. It lost its strength within a mile or two. ______ Westinghouse bought the rights to Nikola Tesla's motor, which ran on a different kind of current, and built his system around it.
 + So
@@ -210,7 +210,7 @@ N About two thousand people came every week.
 N Addams received the Nobel Peace Prize in 1931.
 Q The student wants to describe what Hull House did for the people who lived near it. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 + Hull House gave its immigrant neighbors classes, a kitchen, and a place for the children of working mothers.
-- Hull House, which Jane Addams opened in 1889, was a large house in a poor part of Chicago. || Nói ở đâu, khi nào; không nói nó LÀM gì cho dân.
+- Hull House, which Jane Addams opened in 1889, was a large house in a poor part of Chicago with many immigrants. || Nói ở đâu, khi nào; không nói nó LÀM gì cho dân.
 - Jane Addams, who opened Hull House in Chicago, received the Nobel Peace Prize in 1931. || Nói về giải thưởng.
 - About two thousand people came every week to Hull House, which was opened in 1889. || Nói số người, không nói họ được giúp gì.
 E "what it did": lớp học, bếp ăn, chỗ GIỮ TRẺ.

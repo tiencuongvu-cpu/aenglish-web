@@ -2,13 +2,13 @@
 P When the volcano erupted in 1815, it threw so much ash into the atmosphere that crops failed on the other side of the ______ snow fell in New England in June.
 + world;
 - world, || Comma splice: "snow fell in New England in June" là câu đủ.
-- world || Run-on.
+- world || Hai câu đủ đứng liền nhau mà không có dấu nào ngăn: lỗi run-on.
 - world, where || "Where snow fell in New England" gán sai nơi chốn và câu rối nghĩa.
-E Hai câu đủ, câu sau minh họa câu trước.
+E "It threw so much ash... that crops failed" và "snow fell in New England in June" đều là câu đủ. Câu sau minh họa câu trước: dùng chấm phẩy.
 #FSS H
 P The discovery of a second set of footprints, smaller than the first and spaced as though the walker had been carrying something heavy, ______ the investigators to reconsider how many people had crossed the lakebed that day.
 + led
-- leading || Mất động từ chính.
+- leading || Leading thiếu was đứng trước nên không làm động từ chính, câu thành câu cụt.
 - have led || Chủ ngữ là "The discovery", số ít.
 - which led || "The discovery" mất động từ chính.
 E Gạch phần chen "smaller than... heavy": The discovery ... led the investigators to reconsider.
@@ -16,7 +16,7 @@ E Gạch phần chen "smaller than... heavy": The discovery ... led the investig
 P Grafting, the technique of joining a branch from one tree to the trunk of another, allows a grower to raise several kinds of fruit on a single plant. Few people have taken the idea further than one man in Herefordshire. The orchard's owner—a former ship's engineer who claimed never to have eaten an ______ grafted more than two hundred varieties onto just nine trees. In October, each tree bears fruit in a dozen colors.
 + apple—
 - apple, || Mở bằng gạch ngang phải đóng bằng gạch ngang.
-- apple || Phần chen chưa đóng.
+- apple || Phần chen mở bằng gạch ngang sau owner mà chưa có gạch ngang đóng lại.
 - apple; || Bên trái chưa phải câu đủ, chấm phẩy cũng không đóng phần chen.
 E Bỏ phần chen: The orchard's owner grafted more than two hundred varieties. Hai đầu cùng gạch ngang.
 #FSS M
@@ -24,22 +24,22 @@ P The report on the condition of the region's lighthouses, most of which have st
 + concludes
 - conclude || Chủ ngữ "The report" số ít.
 - concluding || Không phải động từ chia.
-- have concluded || Số nhiều.
-E The report ... concludes that.
+- have concluded || Have concluded là số nhiều, hợp với lighthouses, nhưng chủ ngữ là the report.
+E Bỏ "on the condition of the region's lighthouses" và phần chen giữa hai phẩy, còn lại: The report ___ that only four could be repaired. Số ít, cần động từ chia: concludes.
 #BOU M
 P Before deciding which of its crossings to repair first, the city wanted more than traffic counts, which show how many people use a bridge but not what draws them there. The survey asked residents which of the city's bridges they crossed most often and why they preferred ______ Many of the answers mentioned the view rather than the distance.
 + it.
 - it? || Câu hỏi gián tiếp trong câu kể: dấu chấm.
 - it, || Không kết thúc câu bằng dấu phẩy.
 - it; || Không có câu nào theo sau.
-E "The survey asked residents which... and why...": câu kể.
+E Cả câu kể rằng cuộc khảo sát đã hỏi gì ("asked residents which... and why..."), nên đây là câu hỏi gián tiếp. Câu kể kết thúc bằng dấu chấm.
 #FSS H
 P Stage lighting in the 1930s was usually a matter of bright or dim, and colored light was produced by sliding sheets of tinted glass in front of a lamp. One newcomer to the profession thought that chemistry offered something better. Trained as a chemist but drawn to the theater, ______
 + Ofelia Brandt designed stage lights that changed color as the actors spoke.
 - stage lights that changed color as the actors spoke were designed by Ofelia Brandt. || Đèn sân khấu không được đào tạo làm nhà hóa học.
 - Ofelia Brandt's stage lights changed color as the actors spoke. || Danh từ chính là "lights".
 - the actors spoke while Ofelia Brandt's stage lights changed color. || Diễn viên không phải người được mô tả.
-E Ai được đào tạo làm nhà hóa học? Ofelia Brandt.
+E Ai được đào tạo làm nhà hóa học và mê sân khấu? Ofelia Brandt, không phải đèn hay diễn viên. Tên bà phải đứng ngay sau dấu phẩy.
 #BOU H
 P The grave had escaped the looters who emptied the others on the hill, perhaps because a fallen oak concealed it. What it held was modest in quantity but not in workmanship. Three objects were buried with the ______ a bronze mirror, its face still bright; a comb carved from whalebone; and a small clay owl. Nothing similar to the owl has been found anywhere else in the region.
 + woman:
@@ -53,11 +53,11 @@ P The play has only one character, who speaks for ninety minutes without leaving
 - takes || Insist that (yêu cầu) + động từ nguyên thể.
 - took || Không thuật lại sự việc; đây là yêu cầu.
 - would have taken || Diễn tả giả định trái quá khứ, không hợp.
-E Insisted that + S + V nguyên thể.
+E Insist that (đòi hỏi) đi với chủ ngữ + động từ nguyên mẫu, không chia theo ngôi hay thì: that no understudy take the role.
 #BOU H
 P Many of the songs that the collector recorded in the mountain villages had been carried there by ______ few of the singers, she noted, had ever seen the ocean.
 + sailors; ironically,
-- sailors, ironically, || Comma splice.
+- sailors, ironically, || Comma splice: một mình dấu phẩy không nối được hai câu đủ.
 - sailors, ironically; || Gán "ironically" cho câu một, trong khi điều trớ trêu nằm ở câu hai.
 - sailors, ironically || Comma splice, thiếu cả dấu phẩy sau trạng từ.
 E Câu một: Many songs had been carried there by sailors. Câu hai: few of the singers had ever seen the ocean.
@@ -65,9 +65,9 @@ E Câu một: Many songs had been carried there by sailors. Câu hai: few of the
 P The great lantern that hangs in the market hall was made in 1764 by the town's guild of glassworkers, who wished to advertise their skill. Every one of the lantern's glass panels ______ painted by a different member of the guild. The signatures, no larger than a grain of rice, can be read only with a magnifying glass.
 + was
 - were || Every one = số ít.
-- are || Số nhiều.
-- have been || Số nhiều.
-E Every one of the panels was painted.
+- are || Are là số nhiều và ở hiện tại, trong khi tấm kính được vẽ từ năm 1764.
+- have been || Have been là số nhiều, hợp với panels, nhưng chủ ngữ là every one.
+E Chủ ngữ là every one, số ít; "of the lantern's glass panels" chỉ bổ nghĩa. Việc xảy ra năm 1764 nên dùng was.
 #FSS H
 P Scientists who want to know what the climate was like before thermometers must rely on natural archives, living things whose growth varies with the conditions around them. The coral's skeleton records changes in water temperature much as the rings of a tree ______ changes in rainfall. By counting and measuring the layers, researchers can reconstruct several centuries of ocean history.
 + do

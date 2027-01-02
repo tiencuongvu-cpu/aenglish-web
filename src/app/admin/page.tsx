@@ -4,14 +4,18 @@ import { loadReviewQueue } from "@/lib/review-queue";
 import { KIND_LABEL, postDate } from "@/lib/posts";
 import { firstName, initials, relTime } from "@/lib/format";
 import { setPublished, setTeacherStatus } from "./actions";
+import Workspace, { type Section } from "@/components/dash/Workspace";
+import AdminCharts, { type AdminReport } from "@/components/report/AdminCharts";
+import { studyWeeks } from "@/lib/report/types";
+import { vnDay } from "@/lib/pig/engine";
 import HowToUse from "@/components/HowToUse";
 import PointsBoardCard from "@/components/points/PointsBoardCard";
 import ActionForm from "@/components/ActionForm";
 import LevelChip from "@/components/LevelChip";
 import { schoolReport } from "@/lib/school-report";
-import { loadStudyStats } from "@/lib/progress/study";
+import { loadStudyLog } from "@/lib/progress/study";
 import { loadFees } from "@/lib/fees-data";
-import { addToTotals, emptyTotals, receivedInMonth, vnd, vnToday } from "@/lib/fees";
+import { addToTotals, billState, emptyTotals, lastMonths, receivedInMonth, vnd, vnToday } from "@/lib/fees";
 import { courseOfLevel } from "@/lib/course/catalogue";
 import { EVENT_ICON, plural, loadSchoolEvents } from "@/lib/school-calendar";
 import { addDays } from "@/lib/schedule";
@@ -37,14 +41,14 @@ export default async function AdminHome() {
     supabase.from("posts").select("id, kind, title, slug, created_at, published_at, profiles(full_name)").eq("published", false).order("created_at", { ascending: false }).limit(6),
     supabase.from("messages").select("id, name, topic, body, created_at").eq("handled", false).order("created_at", { ascending: false }).limit(4),
   ]);
-  const activeLoad = Promise.resolve(supabase.from("profiles").select("id").eq("role", "student").eq("status", "active").eq("is_test", false)).then(async (r) => {
-    const ids = ((r.data ?? []) as { id: string }[]).map((x) => x.id);
-    return { ids, study: await loadStudyStats(supabase, ids) };
+  const activeLoad = Promise.resolve(supabase.from("profiles").select("id, full_name, created_at").eq("role", "student").eq("status", "active").eq("is_test", false)).then(async (r) => {
+    const people = (r.data ?? []) as { id: string; full_name: string | null; created_at: string }[];
+    return { people, log: await loadStudyLog(supabase, people.map((x) => x.id)) };
   });
   const pointsBoard = PointsBoardCard();
   const today = vnToday();
   // The whole school today: classes, study this week and money, each read once.
-  const [[toCheck, newRegs], [{ count: waitingStudents }, { data: pendingT }, { count: studentCount }, { count: teacherCount }, { count: classCount }, { count: liveCount }, { data: drafts }, { data: msgs }], { ids, study }, report, fees, { data: courseRows }, weekEvents] = await Promise.all([
+  const [[toCheck, newRegs], [{ count: waitingStudents }, { data: pendingT }, { count: studentCount }, { count: teacherCount }, { count: classCount }, { count: liveCount }, { data: drafts }, { data: msgs }], { people, log }, report, fees, { data: courseRows }, weekEvents] = await Promise.all([
     firstLoad,
     countsLoad,
     activeLoad,
@@ -61,19 +65,44 @@ export default async function AdminHome() {
   // Update 029: "Other class" is settled (no course on purpose); a teacher's course pick waits for the admin.
   const settledOther = new Set(courseList.filter((c) => !c.course && c.course_request === "NONE").map((c) => c.id));
   const coursePicks = courseList.filter((c) => !c.course && c.course_request && c.course_request !== "NONE").length;
-  const studiedWeek = ids.filter((id) => study.get(id)?.weekDays.some(Boolean)).length;
   const todayEvents = weekEvents.filter((e) => e.day === today);
   const weekCount = (l: (typeof weekEvents)[number]["layer"]) => weekEvents.filter((e) => e.layer === l).length;
   const money = emptyTotals();
   for (const b of fees.bills) addToTotals(money, b, fees.payments, today);
-  const owedByClass = new Map<string, number>();
+  const owedByClass = new Map<string, { owed: number; overdue: number }>();
+  const billCount = { paid: 0, partial: 0, due: 0, overdue: 0 };
   for (const b of fees.bills) {
+    const st = billState(b, fees.payments, today);
+    if (st !== "waived") billCount[st]++;
     const t = addToTotals(emptyTotals(), b, fees.payments, today);
-    if (b.class_id && t.owed) owedByClass.set(b.class_id, (owedByClass.get(b.class_id) ?? 0) + t.owed);
+    if (!b.class_id || !t.owed) continue;
+    const was = owedByClass.get(b.class_id) ?? { owed: 0, overdue: 0 };
+    owedByClass.set(b.class_id, { owed: was.owed + t.owed, overdue: was.overdue + t.overdue });
   }
-  const thisMonth = receivedInMonth(fees.bills, fees.payments, today.slice(0, 7));
-  const handed = report.classes.reduce((t, c) => t + c.handedDue, 0);
-  const expected = report.classes.reduce((t, c) => t + c.expected, 0);
+  const className = new Map(report.classes.map((c) => [c.id, c.name]));
+  const courseName = (id: string) => (courseOf.get(id) ? courseOfLevel(courseOf.get(id)!)?.short ?? courseOf.get(id)! : "");
+  const paidFor = [...new Set(fees.bills.map((b) => b.class_id))];
+  const school: AdminReport = {
+    feesOn: fees.enabled, bills: billCount, owed: money.owed, overdue: money.overdue, students: studentCount ?? 0, teachers: teacherCount ?? 0,
+    weeks: studyWeeks(log, today, people.length),
+    months: lastMonths(6, today).map((month) => ({
+      month,
+      received: receivedInMonth(fees.bills, fees.payments, month),
+      byClass: paidFor
+        .map((id) => {
+          const bills = fees.bills.filter((b) => b.class_id === id);
+          const ids = new Set(bills.map((b) => b.id));
+          return { name: (id && className.get(id)) || "Not in a class", amount: receivedInMonth(bills, fees.payments.filter((p) => ids.has(p.fee_id)), month) };
+        })
+        .filter((x) => x.amount > 0)
+        .sort((x, y) => y.amount - x.amount),
+      joined: people.filter((p) => vnDay(new Date(p.created_at)).startsWith(month)).map((p) => ({ id: p.id, name: p.full_name || "Student" })),
+    })),
+    classes: report.classes.map((c) => ({
+      id: c.id, name: c.name, course: courseName(c.id), teachers: c.teachers.map((t) => t.name).filter(Boolean).join(", "), students: c.students, avg: c.avgPct, toMark: c.toMark, missing: c.missing, quiet: c.quiet,
+      handed: c.expected ? Math.round((c.handedDue / c.expected) * 100) : null, owed: owedByClass.get(c.id)?.owed ?? 0, overdue: owedByClass.get(c.id)?.overdue ?? 0,
+    })),
+  };
   const toMark = report.classes.reduce((t, c) => t + c.toMark, 0);
   const noCourse = report.classes.filter((c) => !courseOf.get(c.id) && !settledOther.has(c.id)).length - coursePicks;
 
@@ -92,12 +121,6 @@ export default async function AdminHome() {
   ];
   const todoNow = todo.filter(([n]) => n > 0);
 
-  const tiles: [string, string, string, string][] = [
-    ["Studied this week", `${studiedWeek}/${ids.length}`, "bg-lime-100", "/admin/progress"],
-    ["Homework handed in", expected ? `${Math.round((handed / expected) * 100)}%` : "No deadlines yet", "bg-sky-100", "/admin/report"],
-    ["Received this month", fees.enabled ? vnd(thisMonth) : "Not on yet", "bg-butter-100", "/admin/fees"],
-    ["Owed (overdue)", fees.enabled ? `${vnd(money.owed)} (${vnd(money.overdue)})` : "Not on yet", money.overdue ? "bg-rose-100" : "bg-white", "/admin/fees"],
-  ];
   const counts: [string, number, string][] = [
     ["Students", studentCount ?? 0, "/admin/directory?tab=students"],
     ["Teachers", teacherCount ?? 0, "/admin/teachers"],
@@ -116,96 +139,54 @@ export default async function AdminHome() {
     ["/admin/game", "Check the Pig Talk board", "🐷"],
   ];
 
-  return (
-    <>
-      <div>
-        <p className="eyebrow">Aenglish admin</p>
-        <h1 className="h1 mt-2">Hello, {first || "admin"}!</h1>
-        <p className="mt-2 text-mute">The whole school today: what waits on you, how classes are doing and the money. The menu has everything else.</p>
+  const pointsCard = await pointsBoard;
+  const needs = (
+    <section className="card" data-needs-you>
+      <h2 className="h2">{todoNow.length ? "Needs you today" : "Nothing waits on you today"}</h2>
+      {todoNow.length > 0 ? (
+        <ul className="dash-scroll mt-1 divide-y divide-line" style={{ "--scroll": "216px" } as React.CSSProperties}>
+          {todoNow.map(([n, what, act, href]) => (
+            <li key={what}>
+              <Link href={href} className="group flex items-center gap-2.5 py-1.5 text-sm" title={act}>
+                <span className="inline-flex min-w-7 justify-center rounded-full bg-tang-100 px-1.5 font-bold tabular-nums">{n}</span>
+                <span className="min-w-0 flex-1 font-semibold group-hover:underline">{n === 1 ? what : what.replace(/^(new course registration|student|teacher application|overdue bill|AI mark|hand-in|draft|new message|teacher's course choice|class)/, (x) => (x === "class" ? "classes" : `${x}s`))}</span>
+                <span className="text-mute" aria-hidden="true">›</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p className="mt-1 text-sm text-mute">No registrations, approvals, overdue bills or drafts are waiting.</p>
+      )}
+    </section>
+  );
+  const todayCard = (
+    <section className="card" data-week-panel>
+      <div className="flex items-baseline justify-between gap-2">
+        <h2 className="h2">Today at school</h2>
+        <Link href="/admin/calendar" className="text-sm font-bold text-brand-600 hover:underline">Calendar ›</Link>
       </div>
-
-      <section className="card-pop space-y-3" data-needs-you>
-        <h2 className="h2 text-2xl">{todoNow.length ? "Needs you today" : "Nothing waits on you today"}</h2>
-        {todoNow.length > 0 ? (
-          <ul className="divide-y divide-line">
-            {todoNow.map(([n, what, act, href]) => (
-              <li key={what} className="flex flex-wrap items-center justify-between gap-3 py-2.5">
-                <span className="font-bold">
-                  <span className="mr-2 inline-flex min-w-8 justify-center rounded-full bg-tang-100 px-2 py-0.5 font-display text-lg">{n}</span>
-                  {what}
-                  {n === 1 ? "" : "s"}
-                </span>
-                <Link href={href} className="btn-soft">{act} →</Link>
-              </li>
-            ))}
-          </ul>
-        ) : (
-          <p className="text-mute">No registrations, approvals, overdue bills or drafts are waiting.</p>
-        )}
-      </section>
-
-      <section className="card space-y-3" data-week-panel>
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <h2 className="h2 text-2xl">🗓️ Today at school</h2>
-          <Link href="/admin/calendar" className="btn-soft">School calendar →</Link>
-        </div>
-        {todayEvents.length ? (
-          <ul className="divide-y divide-line">
-            {todayEvents.slice(0, 8).map((e) => (
-              <li key={e.id} className="flex flex-wrap items-baseline justify-between gap-2 py-2">
-                <Link href={e.href} className={`font-bold hover:underline ${e.warn ? "text-rose-500" : ""}`}>
-                  <span aria-hidden className="mr-1">{EVENT_ICON[e.layer]}</span>
-                  {e.title}
-                </Link>
-                <span className="text-sm text-mute">{e.sub}</span>
-              </li>
-            ))}
-            {todayEvents.length > 8 && <li className="py-2 text-sm text-mute">and {todayEvents.length - 8} more on the calendar.</li>}
-          </ul>
-        ) : (
-          <p className="text-mute">No classes, homework, fees or requests today.</p>
-        )}
-        <p className="text-sm font-semibold text-mute">
-          Next 7 days: {plural(weekCount("classes"), "class session")} · {plural(weekCount("homework"), "homework day")} · {plural(weekCount("fees"), "fee day")} · {plural(weekCount("people"), "request or level check", "requests and level checks")}
-        </p>
-      </section>
-
-      <section className="grid gap-3 sm:grid-cols-2" data-people-panel>
-        <div className="card space-y-3">
-          <div className="flex items-baseline justify-between gap-2">
-            <h2 className="h2 text-2xl">🧑‍🏫 Teachers</h2>
-            <span className="font-display text-3xl font-bold">{teacherCount ?? 0}</span>
-          </div>
-          <p className="text-sm text-mute">{pending.length ? `${pending.length} waiting for your approval.` : "Nobody waiting."} New teachers apply at aenglish.online/teach, or you add them yourself.</p>
-          <div className="flex flex-wrap gap-2">
-            <Link href="/admin/teachers" className="btn-soft">Teachers list →</Link>
-            <Link href="/admin/teachers#add-teacher" className="btn-soft">+ Add a teacher</Link>
-            {pending.length > 0 && <Link href="/admin/people#waiting-teachers" className="btn btn-accent">Approve ({pending.length})</Link>}
-          </div>
-        </div>
-        <div className="card space-y-3">
-          <div className="flex items-baseline justify-between gap-2">
-            <h2 className="h2 text-2xl">🎒 Students</h2>
-            <span className="font-display text-3xl font-bold">{studentCount ?? 0}</span>
-          </div>
-          <p className="text-sm text-mute">{waitingStudents ? `${waitingStudents} waiting for your approval.` : "Nobody waiting."} {studiedWeek} of {ids.length} studied this week.</p>
-          <div className="flex flex-wrap gap-2">
-            <Link href="/admin/directory?tab=students" className="btn-soft">Students list →</Link>
-            <Link href="/admin/progress" className="btn-soft">Who studied</Link>
-            {(waitingStudents ?? 0) > 0 && <Link href="/admin/people#waiting-students" className="btn btn-accent">Approve ({waitingStudents})</Link>}
-          </div>
-        </div>
-      </section>
-
-      <div className="grid grid-cols-2 gap-3 xl:grid-cols-4" data-school-today>
-        {tiles.map(([label, n, bg, href]) => (
-          <Link key={label} href={href} className={`rounded-3xl border border-line p-4 transition hover:-translate-y-0.5 ${bg}`}>
-            <p className="text-xs font-bold text-mute">{label}</p>
-            <p className="mt-1 font-display text-2xl font-bold break-words sm:text-3xl">{n}</p>
-          </Link>
-        ))}
-      </div>
-
+      {todayEvents.length ? (
+        <ul className="dash-scroll mt-1 divide-y divide-line" style={{ "--scroll": "200px" } as React.CSSProperties}>
+          {todayEvents.map((e) => (
+            <li key={e.id} className="py-1.5 text-sm">
+              <Link href={e.href} className={`font-semibold hover:underline ${e.warn ? "text-rose-500" : ""}`}><span aria-hidden className="mr-1">{EVENT_ICON[e.layer]}</span>{e.title}</Link>
+              <span className="block text-xs text-mute">{e.sub}</span>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p className="mt-1 text-sm text-mute">No classes, homework, fees or requests today.</p>
+      )}
+      <p className="mt-2 text-xs font-semibold text-mute">
+        Next 7 days: {plural(weekCount("classes"), "class session")} · {plural(weekCount("homework"), "homework day")} · {plural(weekCount("fees"), "fee day")} · {plural(weekCount("people"), "request or level check", "requests and level checks")}
+      </p>
+    </section>
+  );
+  const waiting = pending.length + (drafts?.length ?? 0) + (msgs?.length ?? 0);
+  const sections: Section[] = [
+    { id: "overview", label: "Overview", icon: "📊", body: <AdminCharts r={school} needs={needs} today={todayCard} /> },
+    { id: "classes", label: "Classes", icon: "🏫", body: (
       <section className="card space-y-3" data-class-table>
         <div className="flex flex-wrap items-center justify-between gap-3">
           <h2 className="h2 text-2xl">Classes</h2>
@@ -233,7 +214,7 @@ export default async function AdminHome() {
               <tbody className="divide-y divide-line">
                 {report.classes.map((c) => {
                   const course = courseOf.get(c.id);
-                  const owedHere = owedByClass.get(c.id) ?? 0;
+                  const owedHere = owedByClass.get(c.id)?.owed ?? 0;
                   return (
                     <tr key={c.id}>
                       <td className="py-2 pr-3">
@@ -262,19 +243,10 @@ export default async function AdminHome() {
           ))}
         </p>
       </section>
-
-      <section className="card space-y-4">
-        <h2 className="h2 text-2xl">Quick actions</h2>
-        <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-          {quick.map(([href, label, icon]) => (
-            <Link key={href} href={href} className="flex items-center gap-3 rounded-2xl border border-line bg-paper px-4 py-3 font-bold transition hover:bg-lime-300">
-              <span className="text-xl" aria-hidden="true">{icon}</span> {label}
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      <div className="grid gap-8 xl:grid-cols-2">
+    ) },
+    { id: "approvals", label: "Approvals and messages", icon: "⏳", badge: waiting, body: (
+      <>
+      <div className="grid gap-3 xl:grid-cols-2">
         <section className="card space-y-4" id="teacher-applications">
           <h2 className="h2 text-2xl">Teacher applications</h2>
           {pending.length === 0 && <p className="text-mute">No applications waiting.</p>}
@@ -336,8 +308,22 @@ export default async function AdminHome() {
           {!msgs?.length && <li className="py-3 text-mute">No new messages.</li>}
         </ul>
       </section>
-      {pointsBoard}
-      <HowToUse role="admin" />
-    </>
-  );
+      </>
+    ) },
+    { id: "quick", label: "Quick actions", icon: "⚡", body: (
+      <section className="card space-y-4">
+        <h2 className="h2 text-2xl">Quick actions</h2>
+        <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+          {quick.map(([href, label, icon]) => (
+            <Link key={href} href={href} className="flex items-center gap-3 rounded-2xl border border-line bg-paper px-4 py-2 text-sm font-bold transition hover:bg-lime-300">
+              <span className="text-xl" aria-hidden="true">{icon}</span> {label}
+            </Link>
+          ))}
+        </div>
+      </section>
+    ) },
+    ...(pointsCard ? [{ id: "points", label: "Points board", icon: "⭐", body: pointsCard }] : []),
+    { id: "guide", label: "How to use", icon: "🧭", body: <HowToUse role="admin" open /> },
+  ];
+  return <Workspace label="Overview sections" side={false} sections={sections} head={<h1 className="h1">Hello, {first || "admin"}!</h1>} />;
 }

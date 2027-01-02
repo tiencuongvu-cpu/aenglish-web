@@ -7,6 +7,8 @@ import { loadReviewQueue } from "@/lib/review-queue";
 import { firstName, levelColor, LEVELS, relTime, SKILL_COLOR, SKILL_LABEL } from "@/lib/format";
 import { createClass } from "./actions";
 import ClassCourseFields from "@/components/course/ClassCourseFields";
+import Workspace, { Kpi, type PageLink, type Section } from "@/components/dash/Workspace";
+import { mondayOf, studyWeeks } from "@/lib/report/types";
 import HowToUse from "@/components/HowToUse";
 import PointsBoardCard from "@/components/points/PointsBoardCard";
 import ActionForm from "@/components/ActionForm";
@@ -104,72 +106,64 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
     completion.set(c.id, due.length && n ? Math.round((handed / (due.length * n)) * 100) : null);
   }
 
-  return (
-    <>
-      <AppHeader name={profile.full_name} role={profile.role} />
-      <main className="container-x space-y-8 py-8 sm:py-10">
+  const noClass = isAdmin && !showAll ? "You don't teach a class yet. Add yourself as a lead teacher in Manage classes, or open All classes." : canCreate ? "No classes yet. Create your first class below." : "No classes yet. The admin will add you to a class.";
+  const glances = classGlances({ classes: list, members, tasks: assignments, subs, log });
+  const pct = (of: number, n: number) => (n ? `${Math.round((of / n) * 100)}%` : "–");
+  const dueAll = glances.filter((c) => c.handed != null);
+  const handedAll = dueAll.length ? Math.round(dueAll.reduce((t, c) => t + c.handed! * c.students, 0) / Math.max(1, dueAll.reduce((t, c) => t + c.students, 0))) : null;
+  const active = new Set(log.filter((r) => r.day >= mondayOf(today)).map((r) => r.student_id)).size;
+  const people = new Set(members.map((m) => m.student_id)).size;
+  const pages: PageLink[] = [
+    { href: showAll ? "/teacher?view=all" : "/teacher", label: showAll ? "All classes" : "My classes", icon: "🏫", active: true },
+    { href: "/teacher/review", label: "AI marks to check", icon: "🎯", badge: toCheck },
+    { href: "/teacher/fees", label: "Fees", icon: "💵", badge: money.overdueBills },
+    { href: "/teacher/resources", label: "Resources", icon: "📘" },
+    { href: "/teacher/bank", label: "Teaching bank", icon: "📚" },
+    { href: "/teacher/posts", label: "Posts", icon: "✍️" },
+  ];
+  const sections: Section[] = [
+    { id: "overview", label: "Overview", icon: "📊", body: (
+      <>
         {emailReminder}
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <p className="font-hand text-2xl text-tang-600">Hello, {firstName(profile.full_name)}!</p>
-            <h1 className="h1">{showAll ? "All classes" : "My classes"}</h1>
-            {isAdmin && (
-              <div className="mt-2 flex flex-wrap items-center gap-2 text-sm" data-class-view>
-                <Link href="/teacher" className={`chip ${showAll ? "" : "bg-ink text-white"}`} aria-current={showAll ? undefined : "page"}>Classes I teach ({allClasses.filter(mine).length})</Link>
-                <Link href="/teacher?view=all" className={`chip ${showAll ? "bg-ink text-white" : ""}`} aria-current={showAll ? "page" : undefined}>All classes ({allClasses.length})</Link>
-                <Link href="/admin/classes" className="font-semibold text-brand-700 underline">Manage classes and teachers →</Link>
-              </div>
-            )}
-          </div>
-          <div className="flex flex-wrap gap-2">
-            <Link href="/teacher/resources" className="btn-ghost">📘 Teaching resources</Link>
-            <Link href="/teacher/bank" className="btn-ghost">📚 Teaching bank</Link>
-            <Link href="/teacher/fees" className="btn-ghost">💵 Fees</Link>
-            <Link href="/teacher/posts" className="btn-ghost">✍️ Write a post or shout-out</Link>
-            {canCreate && <a href="#new-class" className="btn">+ New class</a>}
-          </div>
+        <nav aria-label="My classes in numbers" className="grid grid-cols-2 gap-3 sm:grid-cols-3 xl:grid-cols-6" data-needs-you>
+          <Kpi label="To mark" value={toMark} sub={toMark ? "answers waiting for you" : "everything is marked"} href="#needs-marking" tone={toMark ? "warn" : ""} />
+          <Kpi label="AI marks to check" value={toCheck} sub="the AI examiners disagreed" href="/teacher/review" tone={toCheck ? "warn" : ""} />
+          <Kpi label="Studied this week" value={`${active}/${people}`} sub={`${pct(active, people)} of students`} href="#my-classes" />
+          <Kpi label="Quiet for 7 days" value={quietTotal} sub="students to contact" href="#my-classes" tone={quietTotal ? "warn" : ""} />
+          <Kpi label="Work handed in" value={handedAll == null ? "–" : `${handedAll}%`} sub="of work past its deadline" href="#my-classes" />
+          {fees.enabled ? <Kpi label="Fees still to pay" value={vnd(money.owed)} sub={`${money.overdueBills} overdue bill${money.overdueBills === 1 ? "" : "s"}`} href="/teacher/fees" tone={money.overdueBills ? "warn" : ""} /> : <Kpi label="Tasks set" value={assignments.filter((a) => listIds.has(a.class_id)).length} sub="in these classes" href="#my-classes" />}
+        </nav>
+        <div className="grid grid-cols-1 gap-3 lg:grid-cols-[minmax(0,1.7fr)_minmax(0,1fr)] [&>*]:min-w-0">
+          {list.length > 0 ? <SchoolCharts classes={glances} today={today} weeks={studyWeeks(log, today, people)} /> : <p className="card text-mute">{noClass}</p>}
+          <section className="card scroll-mt-24" id="needs-marking">
+            <div className="flex items-center justify-between">
+              <h2 className="h2">Needs marking</h2>
+              <span className="badge bg-tang-500 text-ink">{toMark ?? 0}</span>
+            </div>
+            <ul className="dash-scroll mt-3 space-y-2" style={{ "--scroll": "430px" } as React.CSSProperties}>
+              {((queue ?? []) as unknown as Queue[]).map((q) => (
+                <li key={q.id}>
+                  <Link href={`/teacher/assignments/${q.assignment_id}`} className="flex items-center gap-3 rounded-2xl bg-paper p-3 transition hover:bg-paper-2">
+                    <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-[11px] font-extrabold ${SKILL_COLOR[q.assignments?.skill ?? "writing"][1]}`}>
+                      {SKILL_LABEL[q.assignments?.skill ?? "writing"].slice(0, 2).toUpperCase()}
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      <span className="block truncate text-sm font-bold">{q.profiles?.full_name}</span>
+                      <span className="block truncate text-xs text-mute">{q.assignments?.title} · {className.get(q.assignments?.class_id ?? "")}</span>
+                    </span>
+                    <span className="text-xs font-semibold whitespace-nowrap text-mute">{relTime(q.submitted_at)}</span>
+                  </Link>
+                </li>
+              ))}
+              {!queue?.length && <li className="rounded-2xl bg-lime-100 p-3 text-sm font-semibold">All marked. Nice work! 🎉</li>}
+            </ul>
+          </section>
         </div>
-
-        {(() => {
-          const todo: [number, string, string, string][] = [
-            [toMark ?? 0, "hand-in waiting for marking", "Mark", "#needs-marking"],
-            [toCheck, "AI mark to check (the AI examiners disagreed)", "Check", "/teacher/review"],
-            [money.overdueBills, "overdue fee bill in your classes", "See fees", "/teacher/fees"],
-            [quietTotal, "student quiet for 7 days or more", "See classes", "#classes"],
-          ];
-          const now = todo.filter(([n]) => n > 0);
-          return (
-            <section className="card-pop space-y-3" data-needs-you>
-              <h2 className="h2 text-2xl">{now.length ? "Needs you today" : "Nothing waits on you today"}</h2>
-              {now.length ? (
-                <ul className="divide-y divide-line">
-                  {now.map(([n, what, act, href]) => (
-                    <li key={what} className="flex flex-wrap items-center justify-between gap-3 py-2.5">
-                      <span className="font-bold">
-                        <span className="mr-2 inline-flex min-w-8 justify-center rounded-full bg-tang-100 px-2 py-0.5 font-display text-lg">{n}</span>
-                        {n === 1 ? what : what.replace(/^(hand-in|AI mark|overdue fee bill|student)/, "$1s")}
-                      </span>
-                      <Link href={href} className="btn-soft">{act} →</Link>
-                    </li>
-                  ))}
-                </ul>
-              ) : (
-                <p className="text-mute">Everything is marked and every student has studied this week. Well done!</p>
-              )}
-              <p className="text-sm text-mute">
-                {list.length} class{list.length === 1 ? "" : "es"} · {students} student{students === 1 ? "" : "s"} · {assignments.length} tasks set
-                {fees.enabled && money.owed ? ` · ${vnd(money.owed)} still to pay` : ""}
-              </p>
-            </section>
-          );
-        })()}
-
-        {list.length > 0 && <SchoolCharts classes={classGlances({ classes: list, members, tasks: assignments, subs, log })} today={today} />}
-
-        <div className="grid gap-8 lg:grid-cols-[1.6fr_1fr] [&>*]:min-w-0">
-          <section className="scroll-mt-24 space-y-4" id="classes">
-            <h2 className="h2 text-2xl">{showAll ? "Every class in the school" : "Your classes"}</h2>
-            <div className="grid gap-4 sm:grid-cols-2">
+      </>
+    ) },
+    { id: "my-classes", label: showAll ? "Every class" : "Class list", icon: "🏫", body: (
+      <div id="classes">
+            <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
               {list.map((c) => {
                 const col = levelColor(c.level);
                 const pct = completion.get(c.id);
@@ -204,36 +198,12 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
                   </Link>
                 );
               })}
-              {!list.length && <p className="card text-mute sm:col-span-2">{isAdmin && !showAll ? "You don't teach a class yet. Add yourself as a lead teacher in Manage classes, or open All classes." : canCreate ? "No classes yet. Create your first class below." : "No classes yet. The admin will add you to a class."}</p>}
+              {!list.length && <p className="card text-mute sm:col-span-2">{noClass}</p>}
             </div>
-          </section>
-
-          <section className="card-pop h-fit scroll-mt-24" id="needs-marking">
-            <div className="flex items-center justify-between">
-              <h2 className="h2">Needs marking</h2>
-              <span className="badge bg-tang-500 text-ink">{toMark ?? 0}</span>
-            </div>
-            <ul className="mt-4 space-y-2">
-              {((queue ?? []) as unknown as Queue[]).map((q) => (
-                <li key={q.id}>
-                  <Link href={`/teacher/assignments/${q.assignment_id}`} className="flex items-center gap-3 rounded-2xl bg-paper p-3 transition hover:bg-paper-2">
-                    <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-[11px] font-extrabold ${SKILL_COLOR[q.assignments?.skill ?? "writing"][1]}`}>
-                      {SKILL_LABEL[q.assignments?.skill ?? "writing"].slice(0, 2).toUpperCase()}
-                    </span>
-                    <span className="min-w-0 flex-1">
-                      <span className="block truncate text-sm font-bold">{q.profiles?.full_name}</span>
-                      <span className="block truncate text-xs text-mute">{q.assignments?.title} · {className.get(q.assignments?.class_id ?? "")}</span>
-                    </span>
-                    <span className="text-xs font-semibold whitespace-nowrap text-mute">{relTime(q.submitted_at)}</span>
-                  </Link>
-                </li>
-              ))}
-              {!queue?.length && <li className="rounded-2xl bg-lime-100 p-3 text-sm font-semibold">All marked. Nice work! 🎉</li>}
-            </ul>
-          </section>
-        </div>
-
-        {canCreate && <ActionForm id="new-class" action={createClass} reset className="card grid scroll-mt-24 gap-4 sm:grid-cols-4 sm:items-end">
+      </div>
+    ) },
+    ...(canCreate ? [{ id: "new", label: "New class", icon: "➕", body: (
+        <ActionForm id="new-class" action={createClass} reset className="card grid scroll-mt-24 gap-4 sm:grid-cols-4 sm:items-end">
           <h2 className="h2 sm:col-span-4">Create a new class</h2>
           <div className="sm:col-span-2">
             <label className="label" htmlFor="name">Class name</label>
@@ -245,9 +215,39 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
             <label className="label" htmlFor="description">Description (optional)</label>
             <input className="input" id="description" name="description" placeholder="Schedule, goals of the course…" />
           </div>
-        </ActionForm>}
-        {pointsBoard}
-        <HowToUse role="teacher" />
+        </ActionForm>
+    ) }] : []),
+    ...(pointsBoard ? [{ id: "points", label: "Points board", icon: "⭐", body: pointsBoard }] : []),
+    { id: "guide", label: "How to use", icon: "🧭", body: <HowToUse role="teacher" open /> },
+  ];
+
+  return (
+    <>
+      <AppHeader name={profile.full_name} role={profile.role} wide />
+      <main className="container-wide py-4 sm:py-5">
+        <Workspace
+          label="Teacher menu"
+          pages={pages}
+          sections={sections}
+          head={
+            <header className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
+              <div>
+                <h1 className="h1">{showAll ? "All classes" : `Hello, ${firstName(profile.full_name)}!`}</h1>
+                <p className="text-sm text-mute">{list.length} class{list.length === 1 ? "" : "es"} · {students} student{students === 1 ? "" : "s"}</p>
+              </div>
+              <div className="flex flex-wrap items-center gap-2">
+            {isAdmin && (
+              <div className="flex flex-wrap items-center gap-2 text-sm" data-class-view>
+                <Link href="/teacher" className={`chip ${showAll ? "" : "bg-ink text-white"}`} aria-current={showAll ? undefined : "page"}>Classes I teach ({allClasses.filter(mine).length})</Link>
+                <Link href="/teacher?view=all" className={`chip ${showAll ? "bg-ink text-white" : ""}`} aria-current={showAll ? "page" : undefined}>All classes ({allClasses.length})</Link>
+                <Link href="/admin/classes" className="font-semibold text-brand-700 underline">Manage classes and teachers →</Link>
+              </div>
+            )}
+                {canCreate && <a href="#new-class" className="btn">+ New class</a>}
+              </div>
+            </header>
+          }
+        />
       </main>
     </>
   );

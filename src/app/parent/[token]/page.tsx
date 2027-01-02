@@ -4,6 +4,9 @@ import { notFound } from "next/navigation";
 import { monthFacts, monthName, vnMonth, type MonthFacts } from "@/lib/parent-report";
 import { createAdminClient } from "@/lib/supabase/server";
 import { firstName, fmtDate } from "@/lib/format";
+import Workspace, { type Section } from "@/components/dash/Workspace";
+import ParentCharts from "@/components/report/ParentCharts";
+import { loadStudentReport } from "@/lib/report/load";
 import HowToUse from "@/components/HowToUse";
 import AssessmentList, { assessmentTexts, ScaleNote } from "@/components/assess/AssessmentList";
 import type { EntryRow } from "@/lib/assessment-entries";
@@ -105,7 +108,7 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
   const name = String((st as { full_name: string }).full_name ?? "");
   const [now, prev] = [vnMonth(0), vnMonth(-1)];
   // One round trip for everything the page needs (each read is independent).
-  const [a, b, { data: letters }, { data: cls }, feeRes, settings, check, assessRes, prefs] = await Promise.all([
+  const [a, b, { data: letters }, { data: cls }, feeRes, settings, check, assessRes, prefs, live] = await Promise.all([
     monthFacts(sid, name, now),
     monthFacts(sid, name, prev),
     db.from("parent_reports").select("period, body, sent_at, updated_at").eq("student_id", sid).order("period", { ascending: false }).limit(6),
@@ -117,7 +120,15 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
     db.from("assessment_entries").select("*").eq("student_id", sid).eq("shared", true).order("updated_at", { ascending: false }).limit(5),
     // Email notices switch (update 024). Hidden until the database has it.
     db.from("email_prefs").select("parent_notices").eq("student_id", sid).maybeSingle(),
+    loadStudentReport(db, sid),
   ]);
+  // Parents have no account: the charts carry no links, and no feedback the page did not show before.
+  const report = {
+    ...live, lessons: [],
+    tasks: live.tasks.map((x) => ({ ...x, feedback: "", href: "" })),
+    attempts: live.attempts.map((x) => ({ ...x, href: null })),
+    log: Object.fromEntries(Object.entries(live.log).map(([d, items]) => [d, items.map(({ kind, label }) => ({ kind, label }))])),
+  };
   const assessed = assessRes.error ? [] : ((assessRes.data ?? []) as EntryRow[]);
   // Fee notices (update 017): the same bills the student sees on their dashboard. Empty if fees are not switched on.
   const bills = feeRes.error ? [] : ((feeRes.data ?? []) as Bill[]);
@@ -134,11 +145,6 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
   const toPay = open.reduce((t, x) => t + owed(x, payments), 0);
   const late = open.some((x) => billState(x, payments) === "overdue");
   const t = a.tasks;
-  const glance: [string, string, string, string, string?][] = [
-    ["Days studied this month", "Số ngày học trong tháng", String(a.studyDays), a.studyDays ? "bg-lime-100" : "bg-white"],
-    ["Homework handed in", "Bài tập đã nộp", t.set ? `${t.handedIn} of ${t.set}` : String(t.handedIn), t.missing ? "bg-butter-100" : "bg-sky-100", t.set ? `${t.handedIn} trên ${t.set} bài` : undefined],
-    ["Fees", "Học phí", open.length ? `${vnd(toPay)} to pay` : bills.length ? "All paid" : "No bills", late ? "bg-rose-100" : "bg-white", open.length ? `Còn ${vndVi(toPay)}` : bills.length ? "Đã đóng đủ" : "Chưa có khoản nào"],
-  ];
   const strengths = a.strengths.length ? a.strengths : b.strengths;
   const next = a.nextSteps.length ? a.nextSteps : b.nextSteps;
   const words = letter ? splitBi(letter.body) : null;
@@ -147,34 +153,9 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
   const howToPay = open.length ? settings.fees.howToPay.trim() : "";
   const all: Tr = translateMany([oneLetter, ...a.teacherNotes, ...b.teacherNotes, ...strengths, ...next, howToPay, ...assessmentTexts(assessed)]).catch(() => new Map<string, string>());
 
-  return (
-    <main className="paper-grid min-h-screen">
-      <div className="container-x max-w-3xl space-y-6 py-10 sm:py-14">
-        <header>
-          <p className="eyebrow">Aenglish · Progress report · Báo cáo học tập</p>
-          <h1 className="section-title mt-3">{name}</h1>
-          {classes.length > 0 && (
-            <p className="mt-2 text-ink-2">
-              {classes.map((c) => `${c.name}${c.course && courseOfLevel(c.course) ? `: ${courseOfLevel(c.course)!.name}` : ` (${c.level})`}`).join(" · ")}
-            </p>
-          )}
-          {check && (
-            <p className="mt-1 text-sm text-mute" data-parent-check>
-              Latest level check ({fmtDate(check.taken_at)}): <b className="text-ink">{placementLine(check)}</b>
-              <Vi>Kết quả kiểm tra trình độ gần nhất</Vi>
-            </p>
-          )}
-        </header>
-        <div className="grid grid-cols-3 gap-3" data-parent-glance>
-          {glance.map(([k, kv, v, bg, vv]) => (
-            <a key={k} href={k === "Fees" && bills.length ? "#fees" : "#months"} className={`rounded-2xl border border-line p-3 sm:p-4 ${bg}`}>
-              <p className="text-xs font-bold text-mute">{k}<Vi>{kv}</Vi></p>
-              <p className="mt-1 font-display text-base font-bold break-words sm:text-2xl">{v}</p>
-              {vv && <Vi className="text-[13px] sm:text-sm">{vv}</Vi>}
-            </a>
-          ))}
-        </div>
-        {letter && words && (
+  const sections: Section[] = [
+    { id: "overview", label: "Overview", vi: "Tổng quan", icon: "📊", body: <ParentCharts r={report} month={{ days: a.studyDays, handedIn: t.handedIn, set: t.set, missing: t.missing }} /> },
+    ...(letter && words ? [{ id: "letter", label: "Teacher's letter", vi: "Thư của giáo viên", icon: "💌", body: (
           <section className="card">
             <h2 className="h2">Teacher&apos;s letter for {monthName(letter.period)}<Vi>Thư của giáo viên, {viPeriod(letter.period)}</Vi></h2>
             {words.en && <p lang="en" className="mt-3 text-sm leading-7 whitespace-pre-wrap">{words.en}</p>}
@@ -186,21 +167,15 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
             )}
             {oneLetter && <div className="mt-4 text-sm"><T text={oneLetter} all={all} /></div>}
           </section>
-        )}
-        <div className="grid scroll-mt-6 gap-6 sm:grid-cols-2" id="months">
+    ) }] : []),
+    { id: "by-month", label: "Month by month", vi: "Từng tháng", icon: "📆", body: (
+        <div className="grid scroll-mt-6 gap-3 lg:grid-cols-2" id="months">
           <MonthCard f={a} highlight all={all} />
           <MonthCard f={b} all={all} />
-          {assessed.length > 0 && (
-            <section className="card space-y-3">
-              <h2 className="h2">
-                The teacher&apos;s assessments
-                <span className="block text-base font-normal text-mute">Đánh giá của giáo viên</span>
-              </h2>
-              <AssessmentList rows={assessed} tr={(x) => <T text={x} all={all} />} />
-              <ScaleNote />
-            </section>
-          )}
         </div>
+    ) },
+    ...(strengths.length || next.length || assessed.length ? [{ id: "advice", label: "Strengths and next steps", vi: "Điểm mạnh và bước tiếp theo", icon: "🌱", body: (
+      <>
         {(strengths.length > 0 || next.length > 0) && (
           <section className="card grid gap-6 sm:grid-cols-2">
             {strengths.length > 0 && (
@@ -217,7 +192,21 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
             )}
           </section>
         )}
-        {bills.length > 0 && <StudentFees bills={bills} payments={payments} classNames={{}} points={null} howToPay={settings.fees.howToPay} who={firstName(name)} bilingual howToPayVi={howToPay ? <div className="text-sm"><T text={howToPay} all={all} /></div> : null} />}
+          {assessed.length > 0 && (
+            <section className="card space-y-3">
+              <h2 className="h2">
+                The teacher&apos;s assessments
+                <span className="block text-base font-normal text-mute">Đánh giá của giáo viên</span>
+              </h2>
+              <AssessmentList rows={assessed} tr={(x) => <T text={x} all={all} />} />
+              <ScaleNote />
+            </section>
+          )}
+      </>
+    ) }] : []),
+    ...(bills.length ? [{ id: "my-fees", label: "Fees", vi: "Học phí", icon: "💵", badge: open.length, body: <StudentFees bills={bills} payments={payments} classNames={{}} points={null} howToPay={settings.fees.howToPay} who={firstName(name)} bilingual howToPayVi={howToPay ? <div className="text-sm"><T text={howToPay} all={all} /></div> : null} /> }] : []),
+    { id: "more", label: "Emails and help", vi: "Email và hướng dẫn", icon: "⚙️", body: (
+      <>
         {notices && (
           <section id="email-notices" className="card scroll-mt-6 space-y-2" data-parent-notices>
             <h2 className="font-display text-lg font-bold">Email notices<Vi>Email nhắc</Vi></h2>
@@ -230,6 +219,44 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
         )}
         <HowToUse role="parent" />
         <p className="text-sm text-mute">This page updates every time {firstName(name)} studies. It is private: please do not share the link. Questions? Reply to the teacher&apos;s email or message.<Vi>Trang này tự cập nhật mỗi khi {firstName(name)} học bài. Đây là trang riêng của gia đình, xin đừng chia sẻ đường dẫn. Nếu có câu hỏi, phụ huynh cứ trả lời email hoặc tin nhắn của giáo viên.</Vi></p>
+      </>
+    ) },
+  ];
+
+  return (
+    <main className="min-h-screen">
+      <div className="container-wide space-y-4 py-5">
+        <Workspace
+          label="Progress report"
+          sections={sections}
+          head={
+            <header className="flex flex-wrap items-end justify-between gap-x-6 gap-y-2 border-b border-line pb-3">
+              <div>
+                <p className="eyebrow">Aenglish · Progress report · Báo cáo học tập</p>
+                <h1 className="h1 mt-1">{name}</h1>
+                {classes.length > 0 && (
+                  <p className="mt-0.5 text-sm text-ink-2">
+                    {classes.map((c) => `${c.name}${c.course && courseOfLevel(c.course) ? `: ${courseOfLevel(c.course)!.name}` : ` (${c.level})`}`).join(" · ")}
+                  </p>
+                )}
+              </div>
+              <div className="flex flex-wrap gap-2 text-sm">
+                {check && (
+                  <p className="rounded-xl bg-paper-2 px-3 py-2 text-mute" data-parent-check>
+                    Latest level check ({fmtDate(check.taken_at)}): <b className="text-ink">{placementLine(check)}</b>
+                    <Vi>Kết quả kiểm tra trình độ gần nhất</Vi>
+                  </p>
+                )}
+                {open.length > 0 && (
+                  <a href="#fees" className={`rounded-xl px-3 py-2 hover:underline ${late ? "bg-rose-100" : "bg-butter-100"}`} data-parent-fees>
+                    Fees to pay: <b>{vnd(toPay)}</b>
+                    <Vi>Còn {vndVi(toPay)} học phí{late ? ", có khoản quá hạn" : ""}</Vi>
+                  </a>
+                )}
+              </div>
+            </header>
+          }
+        />
         <Suspense fallback={null}><AutoNote all={all} /></Suspense>
       </div>
     </main>

@@ -1,6 +1,8 @@
 import { dsatName } from "@/lib/class-course";
 import { SERIES } from "@/lib/course/series";
 import { createClient } from "@/lib/supabase/server";
+import Workspace, { type Section } from "@/components/dash/Workspace";
+import { classPages } from "@/lib/class-pages";
 import ClassCodeCard from "@/components/teacher/ClassCodeCard";
 import { SITE_URL } from "@/lib/story-email-format";
 import Link from "next/link";
@@ -161,69 +163,23 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
   const col = levelColor(cls.level);
 
   const fees = await feesP;
-  const NAV = [...(cls.course && courseOfLevel(cls.course) ? [["course-materials", "Course materials"]] : []), ["overview", "Overview"], ["tasks", `Tasks (${tasks.length})`], ["students", `Students (${students.length})`], ...(fees ? [["fees", "Fees"]] : []), ["ielts", `IELTS (${writing.length + speaking.length})`], ["materials", `Materials (${materials?.length ?? 0})`]];
-
-  return (
-    <>
-      <AppHeader name={profile.full_name} role={profile.role} />
-      <main className="container-x space-y-8 py-8 sm:py-10">
-        <div>
-          <Link href="/teacher" className="text-sm font-bold text-brand-600 hover:underline">← All classes</Link>
-          <div className="mt-3 flex flex-wrap items-start justify-between gap-4">
-            <div>
-              <span className={`badge text-white ${col.solid}`}>{cls.level}</span>
-              <h1 className="h1 mt-2">{cls.name}</h1>
-              {cls.description && <p className="mt-1 text-mute">{cls.description}</p>}
-              <div className="mt-2 flex flex-wrap items-center gap-2 text-sm" data-class-course>
-                <span className="text-mute">Course:</span>
-                {dsatName(cls.course) ? <a href={`/andsat/teacher/classes/${id}`} className="badge bg-butter-300 hover:underline">{dsatName(cls.course)}</a> : cls.course ? <Link href={learnHref(courseOfLevel(cls.course) ?? COURSES[0])} className="badge bg-lime-100 hover:underline">{courseOfLevel(cls.course)?.name ?? cls.course}</Link> : (cls as { course_request?: string | null }).course_request === "NONE" ? <span className="badge bg-paper-2">Other class (no course)</span> : (cls as { course_request?: string | null }).course_request ? <span className="badge bg-butter-100">{courseOfLevel((cls as { course_request?: string | null }).course_request!)?.name ?? dsatName((cls as { course_request?: string | null }).course_request) ?? "Course"}: waiting for the school to confirm</span> : <span className="badge bg-butter-100">No course yet</span>}
-                {profile.role === "admin" && <ClassCoursePicker compact action={setClassCourse.bind(null, id)} course={cls.course ?? null} />}
-                {profile.role !== "admin" && !cls.course && (cls as { course_request?: string | null }).course_request !== "NONE" && <span className="text-mute">The school confirms the course. Students then open exactly that course.</span>}
-              </div>
-              {staff.length > 0 && (
-                <p className="mt-1 text-sm text-mute" data-class-staff>
-                  Teachers: {staff.map((t, i) => (
-                    <span key={t.teacher_id}>{i ? " · " : ""}<b className="text-ink">{t.full_name || "Teacher"}</b> ({ROLE_LABEL[t.role].toLowerCase()})</span>
-                  ))}
-                </p>
-              )}
-              {role === "marking" && (
-                <p className="mt-2 rounded-2xl bg-butter-100 px-3 py-2 text-sm" data-marking-only>
-                  You are a teaching assistant in this class. You can see its materials, students and their work, take attendance, write lesson notes, mark and give feedback. Adding students, setting tasks, the timetable, course and fees are done by the lead teachers.
-                </p>
-              )}
-              <div className="mt-3 flex flex-wrap gap-2">
-                <Link href={`/teacher/classes/${id}/dashboard`} className="btn btn-accent">📊 Class dashboard</Link>
-                <Link href={`/teacher/classes/${id}/schedule`} className="btn">📅 Timetable &amp; attendance</Link>
-              </div>
-            </div>
-            <ClassCodeCard code={cls.join_code} className={cls.name} site={SITE_URL} />
-          </div>
-          <nav className="mt-6 flex gap-2 overflow-x-auto pb-1" aria-label="Class sections">
-            {NAV.map(([href, label]) => (
-              <a key={href} href={`#${href}`} className="chip bg-white whitespace-nowrap hover:bg-paper-2">{label}</a>
-            ))}
-          </nav>
-        </div>
-
-        {cls.course && courseOfLevel(cls.course) && <ClassCourseMaterials course={cls.course} teacher classId={id} className="scroll-mt-24" />}
-
-        {/* Overview */}
-        <section id="overview" className="scroll-mt-24 space-y-6">
-          <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
+  const sections: Section[] = [
+    { id: "overview", label: "At a glance", icon: "👀", body: (
+      <>
+          <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
             {[
               ["Class average", classAvg == null ? "–" : `${classAvg}%`, "bg-lime-100"],
               ["Handed in on time", completion == null ? "–" : `${completion}%`, "bg-sky-100"],
               ["Waiting for marking", toMark, toMark ? "bg-tang-100" : "bg-white"],
               ["Students", students.length, "bg-lilac-100"],
             ].map(([l, v, bg]) => (
-              <div key={l as string} className={`rounded-3xl border border-line p-5 ${bg}`}>
+              <div key={l as string} className={`rounded-xl border border-line px-4 py-2.5 ${bg}`}>
                 <p className="text-sm font-bold text-mute">{l}</p>
-                <p className="mt-1 font-display text-4xl font-bold">{v}</p>
+                <p className="mt-1 font-display text-2xl font-extrabold">{v}</p>
               </div>
             ))}
           </div>
-          <div className="grid gap-6 lg:grid-cols-3">
+          <div className="grid gap-3 lg:grid-cols-3">
             <div className="card">
               <h2 className="h2">Class skills</h2>
               <p className="mb-5 text-sm text-mute">Average mark in each skill.</p>
@@ -262,22 +218,17 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
               </ol>
             </div>
           </div>
-          <div className="card" id="study-week">
-            <h2 className="h2">Study this week</h2>
-            <p className="mb-4 text-sm text-mute">Saved automatically when students check lesson quizzes, get Writing or Speaking marked, chat with Pig Talk or take the level check.</p>
-            <PulseTable rows={pulse} />
-          </div>
-        </section>
-
-        {/* Tasks */}
-        <section id="tasks" className="card scroll-mt-24 space-y-5">
+      </>
+    ) },
+    { id: "tasks", label: "Tasks", icon: "📝", badge: toMark, body: (
+        <section className="card scroll-mt-24 space-y-5">
           <h2 className="h2 text-2xl">Tasks</h2>
-          <ul className="space-y-2">
+          <ul className="divide-y divide-line">
             {tasks.map((a) => {
               const n = a.submissions?.[0]?.count ?? 0;
               return (
                 <li key={a.id}>
-                  <Link href={`/teacher/assignments/${a.id}`} className="group flex items-center gap-3 rounded-2xl border border-line bg-paper p-3.5 transition hover:border-ink">
+                  <Link href={`/teacher/assignments/${a.id}`} className="group flex items-center gap-3 rounded-lg px-2 py-2 transition hover:bg-paper-2">
                     <span className={`badge shrink-0 ${SKILL_COLOR[a.skill][1]} ${SKILL_COLOR[a.skill][2]}`}>{SKILL_LABEL[a.skill]}</span>
                     <span className="min-w-0 flex-1">
                       <span className="block font-bold group-hover:text-brand-700">{a.title}</span>
@@ -290,6 +241,10 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             })}
             {!tasks.length && <li className="text-mute">No tasks yet.</li>}
           </ul>
+        </section>
+    ) },
+    ...(manage ? [{ id: "set-work", label: "Set work", icon: "➕", body: (
+        <section className="card space-y-5">
           {manage && (
             <CoursePlanForm
               action={courseHomework.bind(null, id)}
@@ -300,9 +255,9 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
           {manage && <AssignWorkForm action={assignWork.bind(null, id)} draft={aiTaskNote.bind(null, id)} draftOwn={aiOwnTask.bind(null, id)} options={workOptions} isAdmin={profile.role === "admin"} emailNote={emailNote} />}
           {manage && <p className="text-sm text-mute">Looking for something? <Link href="/teacher/bank" className="font-bold text-brand-600 underline">Search the whole teaching bank</Link> and set it from there.</p>}
         </section>
-
-        {/* Students */}
-        <section id="students" className="card scroll-mt-24 space-y-5">
+    ) }] : []),
+    { id: "students", label: `Students (${students.length})`, icon: "🎒", body: (
+        <section className="card scroll-mt-24 space-y-5">
           <h2 className="h2 text-2xl">Students</h2>
           {noEmail.length > 0 && (
             <p className="rounded-2xl bg-butter-100 p-3 text-sm" data-no-email>
@@ -367,7 +322,11 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             ))}
             {!students.length && <li className="py-3 text-mute">No students yet. Share the class code, or add students below.</li>}
           </ul>
-          {manage && <><div className="rounded-3xl bg-paper p-5">
+        </section>
+    ) },
+    ...(manage ? [{ id: "add-students", label: "Add students", icon: "👋", body: (
+      <>
+        <div className="rounded-3xl bg-paper p-5">
             <PickStudentsForm action={addExistingStudents.bind(null, id)} candidates={picker.list} more={picker.more} />
           </div>
           <div className="space-y-5 rounded-3xl border-2 border-dashed border-ink/40 p-5">
@@ -377,43 +336,25 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
             </div>
             <AddStudentForm action={addStudent.bind(null, id)} />
             <ImportStudentsForm action={importStudents.bind(null, id)} />
-          </div></>}
-        </section>
-
-        {/* Fees: main and full teachers, and the admin (Row Level Security gives marking-only teachers no fee rows) */}
-        {fees && (
-          <section id="fees" className="card scroll-mt-24 space-y-5">
-            <div>
-              <h2 className="h2 text-2xl">Fees</h2>
-              <p className="mt-1 text-sm text-mute">A record of what each student owes and has paid. Nothing here takes or sends money. Students see only their own bills.</p>
-            </div>
-            {fees.enabled ? (
-              <ClassFees
-                classId={id}
-                plan={{ amount: (cls as { fee_amount?: number | null }).fee_amount ?? null, cycle: (cls as { fee_cycle?: "month" | "term" | "course" | null }).fee_cycle ?? null, dueDay: (cls as { fee_due_day?: number | null }).fee_due_day ?? null, earlyPercent: (cls as { fee_early_percent?: number | null }).fee_early_percent ?? null, earlyUntil: (cls as { fee_early_until?: string | null }).fee_early_until ?? null, teacherShare: (cls as { teacher_share?: number | null }).teacher_share ?? null }}
-                students={students.map((s) => ({ id: s.id, name: s.full_name, email: emailInfo.get(s.id)?.email ?? null }))}
-                bills={fees.bills}
-                payments={fees.payments}
-                discounts={fees.discounts}
-                manage={manage}
-                isAdmin={profile.role === "admin"}
-presets={SERIES.map((x) => ({ label: `${x.name} course: ${pricing[x.id].toLocaleString("en-US")} đ`, amount: pricing[x.id], earlyPercent: offerOpen(pricing) ? pricing.offer.pct : 0, earlyUntil: pricing.offer.ends }))}
-              />
-            ) : (
-              <p className="rounded-2xl bg-butter-100 p-4 text-sm font-semibold">Fee tracking is ready but not switched on yet: it needs database update 017.</p>
-            )}
-          </section>
-        )}
-
-        {/* IELTS practice */}
-        <section id="ielts" className="card scroll-mt-24 space-y-5">
+          </div>
+      </>
+    ) }] : []),
+    { id: "study", label: "Study this week", icon: "📆", body: (
+          <div className="card" id="study-week">
+            <h2 className="h2">Study this week</h2>
+            <p className="mb-4 text-sm text-mute">Saved automatically when students check lesson quizzes, get Writing or Speaking marked, chat with Pig Talk or take the level check.</p>
+            <PulseTable rows={pulse} />
+          </div>
+    ) },
+    { id: "ielts", label: "IELTS answers", icon: "🎓", body: (
+        <section className="card scroll-mt-24 space-y-5">
           <div>
             <h2 className="h2 text-2xl">IELTS Writing and Speaking</h2>
             <p className="text-sm text-mute">
               Everything your students did on the <Link href="/writing" className="font-semibold underline">IELTS Writing</Link> and <Link href="/speaking" className="font-semibold underline">IELTS Speaking</Link> pages, with estimated bands (average of the last 5). Open a student for their AI summary and to write notes.
             </p>
           </div>
-          <p className="rounded-2xl bg-paper p-3 text-sm">To set an IELTS Writing question, a Speaking set or a mock test as homework, use <a href="#tasks" className="font-bold underline">Set work</a> in Tasks.</p>
+          <p className="rounded-2xl bg-paper p-3 text-sm">To set an IELTS Writing question, a Speaking set or a mock test as homework, use <a href="#set-work" className="font-bold underline">Set work</a>.</p>
           {ieltsBy.length ? (
             <div className="overflow-x-auto">
               <table className="w-full min-w-[560px] text-sm">
@@ -464,9 +405,10 @@ presets={SERIES.map((x) => ({ label: `${x.name} course: ${pricing[x.id].toLocale
             </div>
           )}
         </section>
-
-        {/* Materials */}
-        <section id="materials" className="card scroll-mt-24 space-y-5">
+    ) },
+    ...(cls.course && courseOfLevel(cls.course) ? [{ id: "course", label: "Course materials", icon: "📘", body: <ClassCourseMaterials course={cls.course} teacher classId={id} className="scroll-mt-24" /> }] : []),
+    { id: "materials", label: `Files (${materials?.length ?? 0})`, icon: "📎", body: (
+        <section className="card scroll-mt-24 space-y-5">
           <h2 className="h2 text-2xl">Materials</h2>
           <ul className="grid gap-2 sm:grid-cols-2">
             {(materials ?? []).map((m) => (
@@ -497,13 +439,85 @@ presets={SERIES.map((x) => ({ label: `${x.name} course: ${pricing[x.id].toLocale
             </ActionForm>
           </div>}
         </section>
-
+    ) },
+    ...(fees ? [{ id: "fees", label: "Fees", icon: "💵", body: (
+          <section className="card scroll-mt-24 space-y-5">
+            <div>
+              <h2 className="h2 text-2xl">Fees</h2>
+              <p className="mt-1 text-sm text-mute">A record of what each student owes and has paid. Nothing here takes or sends money. Students see only their own bills.</p>
+            </div>
+            {fees.enabled ? (
+              <ClassFees
+                classId={id}
+                plan={{ amount: (cls as { fee_amount?: number | null }).fee_amount ?? null, cycle: (cls as { fee_cycle?: "month" | "term" | "course" | null }).fee_cycle ?? null, dueDay: (cls as { fee_due_day?: number | null }).fee_due_day ?? null, earlyPercent: (cls as { fee_early_percent?: number | null }).fee_early_percent ?? null, earlyUntil: (cls as { fee_early_until?: string | null }).fee_early_until ?? null, teacherShare: (cls as { teacher_share?: number | null }).teacher_share ?? null }}
+                students={students.map((s) => ({ id: s.id, name: s.full_name, email: emailInfo.get(s.id)?.email ?? null }))}
+                bills={fees.bills}
+                payments={fees.payments}
+                discounts={fees.discounts}
+                manage={manage}
+                isAdmin={profile.role === "admin"}
+presets={SERIES.map((x) => ({ label: `${x.name} course: ${pricing[x.id].toLocaleString("en-US")} đ`, amount: pricing[x.id], earlyPercent: offerOpen(pricing) ? pricing.offer.pct : 0, earlyUntil: pricing.offer.ends }))}
+              />
+            ) : (
+              <p className="rounded-2xl bg-butter-100 p-4 text-sm font-semibold">Fee tracking is ready but not switched on yet: it needs database update 017.</p>
+            )}
+          </section>
+    ) }] : []),
+    { id: "class-settings", label: "Code and settings", icon: "⚙️", body: (
+      <>
+        <ClassCodeCard code={cls.join_code} className={cls.name} site={SITE_URL} />
+        <section className="card">
+          <h2 className="h2">Course and teachers</h2>
+              <div className="mt-2 flex flex-wrap items-center gap-2 text-sm" data-class-course>
+                <span className="text-mute">Course:</span>
+                {dsatName(cls.course) ? <a href={`/andsat/teacher/classes/${id}`} className="badge bg-butter-300 hover:underline">{dsatName(cls.course)}</a> : cls.course ? <Link href={learnHref(courseOfLevel(cls.course) ?? COURSES[0])} className="badge bg-lime-100 hover:underline">{courseOfLevel(cls.course)?.name ?? cls.course}</Link> : (cls as { course_request?: string | null }).course_request === "NONE" ? <span className="badge bg-paper-2">Other class (no course)</span> : (cls as { course_request?: string | null }).course_request ? <span className="badge bg-butter-100">{courseOfLevel((cls as { course_request?: string | null }).course_request!)?.name ?? dsatName((cls as { course_request?: string | null }).course_request) ?? "Course"}: waiting for the school to confirm</span> : <span className="badge bg-butter-100">No course yet</span>}
+                {profile.role === "admin" && <ClassCoursePicker compact action={setClassCourse.bind(null, id)} course={cls.course ?? null} />}
+                {profile.role !== "admin" && !cls.course && (cls as { course_request?: string | null }).course_request !== "NONE" && <span className="text-mute">The school confirms the course. Students then open exactly that course.</span>}
+              </div>
+              {staff.length > 0 && (
+                <p className="mt-1 text-sm text-mute" data-class-staff>
+                  Teachers: {staff.map((t, i) => (
+                    <span key={t.teacher_id}>{i ? " · " : ""}<b className="text-ink">{t.full_name || "Teacher"}</b> ({ROLE_LABEL[t.role].toLowerCase()})</span>
+                  ))}
+                </p>
+              )}
+        </section>
         {role === "owner" && <section className="flex flex-wrap items-center justify-between gap-4 rounded-3xl border-2 border-rose-500/40 bg-rose-100/50 p-5">
           <p className="text-sm"><span className="font-bold">Delete this class.</span> All its tasks and handed-in work are deleted too.</p>
           <ActionForm action={deleteClass.bind(null, id)}>
             <ConfirmButton message="Delete this class with all its tasks and handed-in work? This cannot be undone.">Delete class</ConfirmButton>
           </ActionForm>
         </section>}
+      </>
+    ) },
+  ];
+
+  return (
+    <>
+      <AppHeader name={profile.full_name} role={profile.role} wide />
+      <main className="container-wide py-4 sm:py-5">
+        <Workspace
+          label="Class menu"
+          pages={classPages(id, "class")}
+          sections={sections}
+          head={
+            <header>
+              <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
+                <h1 className="h1"><Link href="/teacher" className="mr-2 text-mute hover:text-ink" aria-label="Back to my classes">←</Link>{cls.name} <span className={`badge align-middle text-white ${col.solid}`}>{cls.level}</span></h1>
+                <div className="flex flex-wrap items-center gap-2">
+                  <a href="#class-settings" className="chip" title="Students type this code in Join a class">Code <span className="font-mono text-sm tracking-widest">{cls.join_code}</span></a>
+                  {manage && <a href="#set-work" className="btn btn-accent">+ Set work</a>}
+                </div>
+              </div>
+              {cls.description && <p className="text-sm text-mute">{cls.description}</p>}
+              {role === "marking" && (
+                <p className="mt-2 rounded-2xl bg-butter-100 px-3 py-2 text-sm" data-marking-only>
+                  You are a teaching assistant in this class. You can see its materials, students and their work, take attendance, write lesson notes, mark and give feedback. Adding students, setting tasks, the timetable, course and fees are done by the lead teachers.
+                </p>
+              )}
+            </header>
+          }
+        />
       </main>
     </>
   );

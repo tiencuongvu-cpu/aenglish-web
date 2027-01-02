@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import AppHeader from "@/components/AppHeader";
+import Workspace from "@/components/dash/Workspace";
+import { classPages } from "@/lib/class-pages";
 import ClassSchedule, { type Mark, type Session } from "@/components/schedule/ClassSchedule";
 import ClassRoomForm from "@/components/schedule/ClassRoomForm";
 import { requireRole } from "@/lib/auth";
@@ -28,13 +30,13 @@ export default async function SchedulePage({ params }: { params: Promise<{ id: s
 
   return (
     <>
-      <AppHeader name={profile.full_name} role={profile.role} />
-      <main className="container-x space-y-6 py-8">
-        <div>
-          <Link href={`/teacher/classes/${id}`} className="text-sm font-bold text-brand-600 hover:underline">← {cls.name}</Link>
-          <h1 className="h1 mt-2">Timetable and attendance</h1>
-          <p className="mt-1 text-mute">Plan the lessons, take the register after each one, and see who is missing classes. Students see their next lesson and their own attendance on their dashboard.</p>
-        </div>
+      <AppHeader name={profile.full_name} role={profile.role} wide />
+      <main className="container-wide py-4 sm:py-5">
+        <Workspace
+          label="Class menu"
+          pages={classPages(id, "schedule")}
+          sections={[{ id: "timetable", label: "Timetable", icon: "📅", body: (
+            <>
         {sess.error ? (
           <p className="rounded-2xl bg-butter-100 p-4 font-semibold">The timetable is ready but not switched on yet: it needs database update 015. Ask the site owner to run it.</p>
         ) : (
@@ -46,6 +48,15 @@ export default async function SchedulePage({ params }: { params: Promise<{ id: s
           <ClassSchedule classId={id} sessions={sessions} marks={(att ?? []) as Mark[]} students={students} canEdit={!!role && (canManage(role) || role === "marking")} canPlan={canManage(role)} now={Date.now()} />
           </>
         )}
+            </>
+          ) }]}
+          head={
+            <header>
+              <h1 className="h1"><Link href="/teacher" className="mr-2 text-mute hover:text-ink" aria-label="Back to my classes">←</Link>{cls.name}: timetable and attendance</h1>
+              <p className="max-w-4xl text-sm text-mute">Plan the lessons, take the register after each one, and see who is missing classes. Students see their next lesson and their own attendance on their dashboard.</p>
+            </header>
+          }
+        />
       </main>
     </>
   );

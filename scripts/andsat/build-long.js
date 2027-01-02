@@ -17,6 +17,8 @@ const LIST = [
   { k: 'M5', sec: 'M', t: 'Math dài 5, toàn câu cực khó', min: 50, ids: book('x/19-toan-vuot-suc') },
   { k: 'R4', sec: 'R', t: 'Reading and Writing dài 3, khó hơn đề thật', min: 42, ids: fresh(0) },
   { k: 'R5', sec: 'R', t: 'Reading and Writing dài 4, khó hơn đề thật', min: 42, ids: fresh(1) },
+  { k: 'M6', sec: 'M', t: 'Math dài 6, toàn câu cực khó', min: 50, ids: MP.LONG[2].ids },
+  { k: 'M7', sec: 'M', t: 'Math dài 7, toàn câu cực khó', min: 50, ids: MP.LONG[3].ids },
 ];
 const out = at('js/long.js'), old = fs.existsSync(out) ? require(out) : [], err = [];
 for (const x of LIST) {

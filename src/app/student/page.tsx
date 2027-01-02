@@ -8,13 +8,12 @@ import { byCourseOrder, isCourseCode, type CourseCode, dsatName } from "@/lib/cl
 import { isPlanTask, todayLine } from "@/lib/course/homework-plan";
 import AppHeader from "@/components/AppHeader";
 import EmailReminderCard from "@/components/EmailReminderCard";
-import { SkillBars, Sparkline } from "@/components/Charts";
 import JoinClassForm from "@/components/JoinClassForm";
 import { PigFace, PlayPigButton } from "@/components/pig/PigLauncher";
 import { stageOf } from "@/lib/pig/engine";
 import { publishedPosts } from "@/lib/content/cache";
 import { requireRole } from "@/lib/auth";
-import { firstName, fmtDate, levelsCovered, relTime, SKILL_COLOR, SKILL_LABEL, SKILLS, youtubeEmbed } from "@/lib/format";
+import { firstName, fmtDate, levelsCovered, relTime, SKILL_COLOR, SKILL_LABEL, youtubeEmbed } from "@/lib/format";
 import type { Post } from "@/lib/posts";
 import { getPrompt, TASK1, TASK2 } from "@/lib/writing";
 import { setTitle } from "@/lib/speaking";
@@ -24,7 +23,8 @@ import { refreshMySummary } from "./summary-actions";
 import { loadCustomIelts } from "@/lib/ielts-custom";
 import LevelSync from "@/components/progress/LevelSync";
 import { LessonResultsList, StudyWeekCard } from "@/components/progress/StudyCards";
-import BandTracker from "@/components/ielts/BandTracker";
+import StudentCharts from "@/components/report/StudentCharts";
+import { loadStudentReport } from "@/lib/report/load";
 import { loadBandSeries } from "@/lib/progress/bands";
 import NextLesson from "@/components/schedule/NextLesson";
 import BadgesCard from "@/components/progress/Badges";
@@ -99,6 +99,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
   const bandSeries = loadBandSeries(supabase, user.id);
   // Fee notices and Aenglish points (migrations 017 and 020); each comes back empty until its update has run.
   const feesAndPoints = Promise.all([loadFees(supabase, { studentId: user.id }), loadPoints(supabase), loadBoard(supabase, "month", 5), getSettings()]);
+  const liveReport = tab === "progress" ? loadStudentReport(supabase, user.id) : null;
   const study = loadAchievements(supabase, user.id);
   const parentInfo = loadParentState(supabase, user.id);
   const myPlacements = placementsOf(supabase, user.id, 10);
@@ -132,7 +133,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
       mine,
     ]);
   const parent = await parentInfo;
-  const [[{ stats, badges, words, latestLevel: levelCheck, lessons }], [fees, myPoints, pointsBoard, settings], placements] = await Promise.all([Promise.all([study, customIelts]), feesAndPoints, myPlacements]);
+  const [[{ stats, input: totals, badges, words, latestLevel: levelCheck, lessons }], [fees, myPoints, pointsBoard, settings], placements] = await Promise.all([Promise.all([study, customIelts]), feesAndPoints, myPlacements]);
   const lastPlacement = placements.find((r) => r.result) ?? null;
   const pig = pigRow as { pig_name: string; kg: number; streak: number; talks: number } | null;
   const writing = (writingRows ?? []) as { id: string; task: number; prompt_id: string; overall: number; created_at: string }[];
@@ -169,12 +170,6 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
     .sort((x, y) => String(x.a.due_at ?? x.s.graded_at).localeCompare(String(y.a.due_at ?? y.s.graded_at)));
   const avg = graded.length ? Math.round(graded.reduce((t, g) => t + g.pct, 0) / graded.length) : null;
   const points = done * 50 + graded.reduce((t, g) => t + g.pct, 0);
-
-  const skillData: Record<string, number | null> = {};
-  for (const s of SKILLS) {
-    const v = graded.filter((g) => g.a.skill === s).map((g) => g.pct);
-    skillData[s] = v.length ? Math.round(v.reduce((x, y) => x + y, 0) / v.length) : null;
-  }
 
   // Weekly streak: consecutive weeks (up to this week) with at least one task handed in
   const weeks = new Set((subs ?? []).map((s) => weekKey(new Date(s.submitted_at))));
@@ -477,6 +472,21 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                 </div>
               </section>
             )}
+            {/* The live reports are one press away: each number opens its own report on the Progress tab. */}
+            <nav aria-label="My progress in numbers" className="grid grid-cols-2 gap-3 sm:grid-cols-4" data-progress-strip>
+              {([
+                ["study", "Study streak", `${stats.streak} day${stats.streak === 1 ? "" : "s"}`],
+                ["marks", "Average mark", avg == null ? "–" : `${avg}%`],
+                ["ielts", "IELTS answers marked", String(totals.writing + totals.speaking)],
+                ["lessons", "Lessons", String(lessons.length)],
+              ] as const).map(([report, label, value]) => (
+                <Link key={report} href={`/student?tab=progress#report=${report}`} className="rounded-2xl border border-line bg-white p-4 transition hover:border-ink">
+                  <span className="block text-sm font-bold text-ink-2">{label}</span>
+                  <span className="mt-1 block font-display text-2xl font-extrabold">{value}</span>
+                  <span className="mt-0.5 block text-xs font-bold text-brand-600">See the chart →</span>
+                </Link>
+              ))}
+            </nav>
             {classes.length > 0 && <PickedForYou recs={recs} />}
 
             {/* Today: what to do now. */}
@@ -828,14 +838,12 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
               <Link href="/student/plan" className="chip bg-lilac-100 hover:bg-white">🗺️ My study plan</Link>
               <Link href="/record" className="chip bg-rose-100 hover:bg-white">🖨️ My study record (print or PDF)</Link>
             </nav>
-            <section className="grid gap-6 lg:grid-cols-[1fr_1.2fr] [&>*]:min-w-0" id="my-week">
-              <div className="space-y-3">
-                <StudyWeekCard stats={stats} you level={levelCheck} />
-                <PlacementCard rows={placements} who="student" />
-              </div>
-            </section>
+            {liveReport && <StudentCharts r={await liveReport} you />}
 
-            <BandTracker series={await bandSeries} />
+            <section className="grid gap-6 lg:grid-cols-2 [&>*]:min-w-0" id="my-week">
+              <StudyWeekCard stats={stats} you level={levelCheck} />
+              <PlacementCard rows={placements} who="student" />
+            </section>
 
             {myPoints && (
               <section className="grid gap-6 lg:grid-cols-[1.3fr_1fr] [&>*]:min-w-0" id="points">
@@ -884,24 +892,6 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                   {!leaderboard.length && <li className="text-sm text-mute">The leaderboard appears once your class has marked work.</li>}
                 </ol>
               </section>
-            </section>
-            <section className="grid gap-6 md:grid-cols-2">
-              <div className="card">
-                <h2 className="h2">Strengths and next steps</h2>
-                <p className="mb-5 text-sm text-mute">Your average mark in each skill.</p>
-                <SkillBars data={skillData} />
-              </div>
-              <div className="card flex flex-col">
-                <h2 className="h2">Your results over time</h2>
-                <p className="mb-5 text-sm text-mute">Every marked task, oldest to newest.</p>
-                <Sparkline values={graded.map((g) => g.pct)} />
-                {graded.length > 1 && (
-                  <p className="mt-auto pt-4 text-sm font-semibold">
-                    {graded[graded.length - 1].pct >= graded[0].pct ? "📈 Up " : "📉 Down "}
-                    {Math.abs(graded[graded.length - 1].pct - graded[0].pct)} percentage points since your first marked task.
-                  </p>
-                )}
-              </div>
             </section>
             <section className="grid gap-6 lg:grid-cols-[1.2fr_1fr] [&>*]:min-w-0">
               <BadgesCard {...badges} nextLimit={20} />

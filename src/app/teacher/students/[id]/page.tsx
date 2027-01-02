@@ -25,6 +25,8 @@ import { getPrompt } from "@/lib/writing";
 import { loadCustomIelts } from "@/lib/ielts-custom";
 import { LessonResultsList, StudyWeekCard, type LevelCheck } from "@/components/progress/StudyCards";
 import { EMPTY_STATS, loadStudyStats, type LessonResult } from "@/lib/progress/study";
+import StudentCharts from "@/components/report/StudentCharts";
+import { loadStudentReport } from "@/lib/report/load";
 import ActionForm from "@/components/ActionForm";
 
 import PointsCard from "@/components/points/PointsCard";
@@ -59,6 +61,7 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
     loadPoints(supabase, id),
     supabase.from("points_ledger").select("id, points, kind, reason, created_at").eq("student_id", id).order("created_at", { ascending: false }).limit(10),
   ]);
+  const liveReport = loadStudentReport(supabase, id, true);
   const [{ data: st }, { data: pf }] = await studentLoad;
   if (!st || st.role !== "student") notFound();
   const parentFields = (pf as ParentFields | null) ?? null;
@@ -111,6 +114,8 @@ export default async function StudentProgressForTeacher({ params }: { params: Pr
             ))}
           </div>
         </header>
+
+        <StudentCharts r={await liveReport} you={false} name={fname} />
 
         <div className="grid gap-6 lg:grid-cols-[1fr_1.4fr] [&>*]:min-w-0" id="study">
           <div className="space-y-3">

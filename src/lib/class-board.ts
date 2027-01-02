@@ -3,7 +3,7 @@
  * bands and study activity. Read as the signed-in teacher, so Row Level Security decides what
  * they see (the admin sees every class).
  */
-import { loadPulse, type PulseRow } from "@/lib/progress/study";
+import { allRows, loadPulse, loadStudyLog, type LogRow, type PulseRow } from "@/lib/progress/study";
 import type { createClient } from "@/lib/supabase/server";
 
 type Supa = Awaited<ReturnType<typeof createClient>>;
@@ -18,6 +18,9 @@ export type ClassBoard = {
   students: BoardStudent[];
   pulse: PulseRow[];
   totals: { avgPct: number | null; completion: number | null; toMark: number; activeWeek: number; writing: number | null; speaking: number | null };
+  /** For the live charts: every study day of the class (90 days) and the marked IELTS answers, newest first. */
+  log: LogRow[];
+  ielts: { id: string; user_id: string; skill: "writing" | "speaking"; task: number | null; overall: number; crits: number[]; at: string }[];
   recent: { kind: string; label: string; student: string; href: string; at: string; score: string }[];
 };
 
@@ -26,11 +29,11 @@ const half = (x: number | null) => (x == null ? null : Math.round(x * 2) / 2);
 
 export async function loadClassBoard(supabase: Supa, classId: string): Promise<ClassBoard | null> {
   // All at once; Row Level Security keeps another teacher's class (and its rows) out.
-  const [{ data: cls }, { data: members }, { data: assignments }, { data: subs }] = await Promise.all([
+  const [{ data: cls }, { data: members }, { data: assignments }, subs] = await Promise.all([
     supabase.from("classes").select("id, name, level, description, teacher_id, profiles!classes_teacher_id_fkey(full_name)").eq("id", classId).maybeSingle(),
     supabase.from("class_members").select("student_id, profiles(id, full_name, username)").eq("class_id", classId),
     supabase.from("assignments").select("id, title, skill, max_score, due_at, created_at, ielts_kind").eq("class_id", classId).order("created_at", { ascending: false }),
-    supabase.from("submissions").select("id, student_id, assignment_id, score, graded_at, submitted_at, assignments!inner(class_id)").eq("assignments.class_id", classId),
+    allRows((a, b) => supabase.from("submissions").select("id, student_id, assignment_id, score, graded_at, submitted_at, assignments!inner(class_id)").eq("assignments.class_id", classId).order("id").range(a, b)),
   ]);
   if (!cls) return null;
   const people = (members ?? [])
@@ -38,14 +41,16 @@ export async function loadClassBoard(supabase: Supa, classId: string): Promise<C
     .filter((p): p is { id: string; full_name: string; username: string | null } => !!p)
     .sort((a, b) => a.full_name.localeCompare(b.full_name, "vi"));
   const ids = people.map((p) => p.id);
-  const [{ data: wr }, { data: sp }, pulse] = await Promise.all([
-    ids.length ? supabase.from("writing_attempts").select("id, user_id, task, prompt_id, overall, created_at").in("user_id", ids).order("created_at", { ascending: false }).limit(400) : Promise.resolve({ data: [] }),
-    ids.length ? supabase.from("speaking_attempts").select("id, user_id, set_id, overall, created_at").in("user_id", ids).order("created_at", { ascending: false }).limit(400) : Promise.resolve({ data: [] }),
-    loadPulse(supabase, people.map((p) => ({ id: p.id, full_name: p.full_name }))).catch(() => [] as PulseRow[]),
+  const logP = loadStudyLog(supabase, ids);
+  const [{ data: wr }, { data: sp }, pulse, log] = await Promise.all([
+    ids.length ? supabase.from("writing_attempts").select("id, user_id, task, prompt_id, overall, ta, cc, lr, gra, created_at").in("user_id", ids).order("created_at", { ascending: false }).limit(400) : Promise.resolve({ data: [] }),
+    ids.length ? supabase.from("speaking_attempts").select("id, user_id, set_id, overall, fc, lr, gra, pr, created_at").in("user_id", ids).order("created_at", { ascending: false }).limit(400) : Promise.resolve({ data: [] }),
+    loadPulse(supabase, people.map((p) => ({ id: p.id, full_name: p.full_name })), logP).catch(() => [] as PulseRow[]),
+    logP,
   ]);
-  const writing = (wr ?? []) as { id: string; user_id: string; task: number; prompt_id: string; overall: number; created_at: string }[];
-  const speaking = (sp ?? []) as { id: string; user_id: string; set_id: string; overall: number; created_at: string }[];
-  const allSubs = (subs ?? []) as unknown as { id: string; student_id: string; assignment_id: string; score: number | null; graded_at: string | null; submitted_at: string }[];
+  const writing = (wr ?? []) as { id: string; user_id: string; task: number; prompt_id: string; overall: number; ta: number; cc: number; lr: number; gra: number; created_at: string }[];
+  const speaking = (sp ?? []) as { id: string; user_id: string; set_id: string; overall: number; fc: number; lr: number; gra: number; pr: number; created_at: string }[];
+  const allSubs = subs as unknown as { id: string; student_id: string; assignment_id: string; score: number | null; graded_at: string | null; submitted_at: string }[];
   const now = Date.now();
 
   const tasks: BoardTask[] = ((assignments ?? []) as { id: string; title: string; skill: string; max_score: number; due_at: string | null; created_at: string; ielts_kind: string | null }[]).map((a) => {
@@ -126,6 +131,11 @@ export async function loadClassBoard(supabase: Supa, classId: string): Promise<C
       writing: half(avg(students.map((s) => s.writing).filter((x): x is number => x != null))),
       speaking: half(avg(students.map((s) => s.speaking).filter((x): x is number => x != null))),
     },
+    log,
+    ielts: [
+      ...writing.map((w) => ({ id: w.id, user_id: w.user_id, skill: "writing" as const, task: w.task, overall: Number(w.overall), crits: [w.ta, w.cc, w.lr, w.gra].map(Number), at: w.created_at })),
+      ...speaking.map((w) => ({ id: w.id, user_id: w.user_id, skill: "speaking" as const, task: null, overall: Number(w.overall), crits: [w.fc, w.lr, w.gra, w.pr].map(Number), at: w.created_at })),
+    ],
     recent,
   };
 }

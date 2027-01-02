@@ -41,6 +41,8 @@ jobs:
         run: npx jiti scripts/check-ielts-marking.ts
       - name: Full mock tests (every part exists, none used twice)
         run: npx jiti scripts/check-ielts-mocks.ts
+      - name: Live reports (marks, deadlines, weeks, averages)
+        run: npx jiti scripts/check-reports.ts
       - name: Academic IELTS books (every quotation matches its model)
         run: npx jiti scripts/check-academic-books.ts
       - name: AnDSAT question bank (format, one answer each, maths answers)

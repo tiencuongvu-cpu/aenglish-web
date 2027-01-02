@@ -17,8 +17,9 @@ import AdsatHeader from "@/components/andsat/AdsatHeader";
 import Copy from "@/components/andsat/Copy";
 import Desk, { type DeskTab } from "@/components/andsat/Desk";
 import { boardData } from "@/lib/andsat/board-data";
+import { learnOf, workOf, workTile } from "@/lib/andsat/work";
 import { summary } from "@/lib/andsat/summary";
-import { errorsOf, lastVi, today, latestScore, membersOf, progressOf, resultsOf, timeVi, week } from "@/lib/andsat/data";
+import { logsOf, lastVi, today, latestScore, membersOf, progressOf, resultsOf, timeVi, week } from "@/lib/andsat/data";
 import { BOOKS, Content, Eng, LONG, readItem, SKILLS, skillName } from "@/lib/andsat/engine";
 import { A } from "@/lib/andsat/site";
 import { studentCandidates } from "@/lib/class-roster";
@@ -45,11 +46,11 @@ export default async function ClassPage({ params, searchParams }: { params: Prom
   ]);
   const ids = students.map((s) => s.id);
   const tasks = (taskRows ?? []) as Task[];
-  const [{ ready, map }, results, { data: subRows }, errs] = await Promise.all([
+  const [{ ready, map }, results, { data: subRows }, logs] = await Promise.all([
     progressOf(supabase, ids),
     resultsOf(supabase, ids, 400),
     tasks.length ? supabase.from("submissions").select("assignment_id, student_id, score, attempt_path, graded_at").in("assignment_id", tasks.map((t) => t.id)) : Promise.resolve({ data: [] }),
-    errorsOf(supabase, ids),
+    logsOf(supabase, ids),
   ]);
   const subs = new Map(((subRows ?? []) as Sub[]).map((s) => [`${s.assignment_id} ${s.student_id}`, s]));
 
@@ -76,14 +77,15 @@ export default async function ClassPage({ params, searchParams }: { params: Prom
   const road = courseProgress(students.map((s) => ({ id: s.id, name: s.full_name, href: `/andsat/teacher/students/${s.id}`, prog: progs.get(s.id) })), [courseKey(course)]), r0 = road[0];
   const at = new Map(r0.people.map((p) => [p.id, { p, ...whereIs(p, r0.weeks) }])), going = [...at.values()].filter((x) => x.started), stopped = going.filter((x) => x.stopped).length;
   const mid = going.map((x) => (x.end ? r0.weeks.length : x.at + 1)).sort((a, b) => a - b)[Math.floor((going.length - 1) / 2)];
-  const bd = boardData({ people: students.map((s) => ({ id: s.id, name: s.full_name, stats: map.get(s.id)?.stats, err: errs.get(s.id), classIds: [id] })), results, classes: manage ? [{ id, name: cls.name }] : [], lines: 120 });
-  const near = tasks.filter((t) => isNear(t.due_at)), later = tasks.filter((t) => !isNear(t.due_at)).reverse(), nearIds = new Set(near.map((t) => t.id)), handedNear = [...subs.values()].filter((s) => nearIds.has(s.assignment_id)).length;
+  const work = await workOf(supabase, [{ id }], ids, results);
+  const bd = boardData({ people: students.map((s) => ({ id: s.id, name: s.full_name, stats: map.get(s.id)?.stats, err: logs.get(s.id)?.err, learn: learnOf(logs.get(s.id), map.get(s.id)?.stats.voc), classIds: [id] })), results, work, classes: manage ? [{ id, name: cls.name }] : [], lines: 120 });
+  const near = tasks.filter((t) => isNear(t.due_at)), later = tasks.filter((t) => !isNear(t.due_at)).reverse();
   const sessions = (sessionRows ?? []) as { id: string; starts_at: string; minutes: number; topic: string | null }[];
   const kit = courseKit(course, true), nowWeek = weekNow(course, sessions, tasks), anyWeek = given.some(Boolean);
   const inWeeks = weekData(course, tasks, sessions, (t) => ({ href: t.ielts_item === "own" ? `/andsat/teacher/cham-bai/${t.id}` : `#bai-${t.id}`, handed: students.filter((s) => subs.has(`${t.id} ${s.id}`)).length, total: students.length }));
-  const want = near.length * students.length, base = `/andsat/teacher/classes/${id}`;
+  const base = `/andsat/teacher/classes/${id}`;
   const tabs: DeskTab[] = [
-    { id: "chuong-trinh", label: "Chương trình", value: `Tuần ${nowWeek + 1}/${kit.length}`, note: "bài giảng, bài tập", body: (
+    { id: "chuong-trinh", label: "Chương trình", value: `Tuần ${nowWeek + 1}/${kit.length}`, note: "bài từng tuần", body: (
       <CourseWeeks course={DSAT_COURSES[course]} kit={kit} data={inWeeks} now={nowWeek} staff assign={manage ? assignDsat.bind(null, id) : undefined} timetable={manage ? `${base}/lich` : undefined}>
         {manage && (
           <Fold open={!anyWeek} title={anyWeek ? "Giao bài cả khóa, hoặc rút bài đã giao" : `Lớp chưa có bài về nhà. Giao luôn cả ${kit.length} tuần một lần`}>
@@ -98,7 +100,7 @@ export default async function ClassPage({ params, searchParams }: { params: Prom
         )}
       </CourseWeeks>
     ) },
-    { id: "hoc-sinh", label: "Học sinh", value: students.length, note: `${S.active} em học tuần này`, body: (
+    { id: "hoc-sinh", label: "Học sinh", value: students.length, note: `${S.active} em đang học`, body: (
       <div className="dgr" style={{ "--n": 3 } as React.CSSProperties}>
         <section className="dcd w2"><h2>Từng em</h2>{students.length ? <div className="relative overflow-x-auto">
               <table className="w-full text-left text-sm">
@@ -151,7 +153,7 @@ export default async function ClassPage({ params, searchParams }: { params: Prom
         </div>
       </div>
     ) },
-    { id: "giao-bai", label: "Bài giao", value: want ? `${Math.round((handedNear / want) * 100)}%` : tasks.length, note: want ? `đã nộp, ${near.length} bài` : tasks.length ? "bài đã giao" : "chưa giao bài nào", body: (
+    { id: "giao-bai", label: "Giao bài", value: tasks.length, note: later.length ? `${later.length} bài tuần sau` : tasks.length ? "bài đã giao" : "chưa giao bài nào", body: (
       <div className="dgr" style={{ "--n": manage ? 5 : 3 } as React.CSSProperties}>
         {manage && <section className="dcd w2"><h2>Giao bài mới</h2><AssignForm action={assignDsat.bind(null, id)} courseName={DSAT_COURSES[course]} weeks={weeks} nextWeek={given[nextWeek] ? nowWeek : nextWeek} skills={[...domains].map(([domain, list]) => ({ domain, list }))} tests={tests} books={BOOKS} weak={weak} preset={preset} key={preset.join()} /></section>}
         <section className="dcd w3"><h2>Bài đã giao</h2>{tasks.length ? (
@@ -175,12 +177,13 @@ export default async function ClassPage({ params, searchParams }: { params: Prom
           ) : <p className="mt-3">Chưa giao bài nào. Giao theo từng tuần hoặc cả khóa ở mục Chương trình.</p>}</section>
       </div>
     ) },
+    { id: "ket-qua", label: "Kết quả bài", ...workTile(work, true), view: "work" },
     { id: "diem", label: "Điểm", value: S.avg ?? "Chưa thi", note: S.avg ? `trung bình ${S.tested} em` : "chưa em nào thi thử", view: "score" },
     { id: "luyen-tap", label: "Luyện tập", value: `${S.week} câu`, note: "trong 7 ngày qua", view: "study" },
     { id: "ky-nang", label: "Kỹ năng", value: S.weakPct === null ? "–" : `${S.weakPct}%`, note: S.weakPct === null ? "hiện khi có bài làm" : `yếu nhất: ${skillName(S.weak)}`, view: "skill" },
     { id: "so-loi", label: "Sổ lỗi", value: S.err, note: `${S.due} câu tới hạn`, alert: S.due > 0, view: "err" },
     { id: "giao-trinh", label: "Tiến độ tuần", value: mid ? `Tuần ${mid}` : "Chưa có", note: stopped ? `${stopped} em đang dừng` : going.length ? `${going.length}/${students.length} em đang học` : "chưa em nào bắt đầu", alert: stopped > 0, body: <CourseMap courses={road} /> },
-    { id: "tai-lieu", label: "Tài liệu", value: docs.length, note: "tệp và đường dẫn", body: <div className="dcd max-w-4xl space-y-5">{docs.length ? <Docs list={docs} classId={manage ? id : undefined} /> : <p>Chưa có tài liệu. Tệp và đường dẫn thêm ở đây thì cả lớp mở được.</p>}{manage && <AddDocs classId={id} />}</div> },
+    { id: "tai-lieu", label: "Tài liệu", value: docs.length, note: "tệp, đường dẫn", body: <div className="dcd max-w-4xl space-y-5">{docs.length ? <Docs list={docs} classId={manage ? id : undefined} /> : <p>Chưa có tài liệu. Tệp và đường dẫn thêm ở đây thì cả lớp mở được.</p>}{manage && <AddDocs classId={id} />}</div> },
   ];
   const links: [string, string][] = [[`${base}/lich`, "Lịch và điểm danh"], ...(manage ? ([[`${base}/hoc-phi`, "Học phí"], [`${base}/cai-dat`, "Cài đặt lớp"]] as [string, string][]) : [])];
   return (

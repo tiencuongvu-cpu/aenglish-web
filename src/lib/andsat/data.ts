@@ -35,11 +35,12 @@ export async function progressOf(supabase: Supa, ids?: string[]): Promise<{ read
   return { ready: !error, map: new Map(((data ?? []) as (Saved & { user_id: string })[]).map((r) => [r.user_id, r])) };
 }
 
-/** The whole error log of each student, for the reports. */
-export async function errorsOf(supabase: Supa, ids: string[]): Promise<Map<string, Record<string, Mistake>>> {
+/** What the small summary does not hold: each student's whole error log, videos watched, lessons and chapters read. */
+export type Log = { err: Record<string, Mistake>; vid: Record<string, { done?: string | false }> | null; read: Record<string, string> | null };
+export async function logsOf(supabase: Supa, ids: string[]): Promise<Map<string, Log>> {
   if (!ids.length) return new Map();
-  const { data } = await supabase.from("andsat_progress").select("user_id, err:data->err").in("user_id", ids);
-  return new Map(((data ?? []) as unknown as { user_id: string; err: Record<string, Mistake> | null }[]).map((r) => [r.user_id, r.err ?? {}]));
+  const { data } = await supabase.from("andsat_progress").select("user_id, err:data->err, vid:data->vid, read:data->read").in("user_id", ids);
+  return new Map(((data ?? []) as unknown as (Omit<Log, "err"> & { user_id: string; err: Log["err"] | null })[]).map((r) => [r.user_id, { err: r.err ?? {}, vid: r.vid, read: r.read }]));
 }
 
 export async function resultsOf(supabase: Supa, ids: string[] | null, limit = 300): Promise<Result[]> {

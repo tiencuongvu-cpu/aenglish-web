@@ -50,7 +50,7 @@ export function demoAdsat(): Record<string, Row[]> {
     const wk: Record<string, number | true> = {}, done = [3, 7, 1, 4, 2, 9, 0, 2][k] ?? 2, stop = [0, 1, 12, 2, 9, 0, 0, 3][k] ?? 1;
     if (done) Content.COURSE15.weeks.slice(0, done + 1).forEach((w, i) => { const L = Eng.parts(w), t = (j: number) => (k === 7 ? true as const : now - (stop + (done - i) * 5 + (i < done ? 1 - j / L.length : (3 - j) * 0.3)) * DAY); L.slice(0, i < done ? L.length : 3).forEach((p2, j) => { wk[`a${i}.${p2}`] = t(j); }); if (i < done) wk[`a${i}`] = t(L.length - 1); });
     if (k === 2) ["a", "r", "b", "m", "o", "v", "e", "c"].forEach((p2) => { wk[`n0.${p2}`] = now - 40 * DAY; });
-    const data = { ...d, wk, tests: [], voc: {}, off: {}, read: {}, plan: { now: 1200, goal, date: "2027-05-01", min: 60 }, name: p.full_name } as unknown as Progress;
+    const data = { ...d, wk, tests: [], voc: {}, off: {}, read: Object.fromEntries([...skills.slice(0, 4 + k * 2), "sach-np-01", "sach-np-02", "sach-math-01"].map((s, i) => [s, vn(now - (i * 3 + k) * DAY)])), vid: Object.fromEntries(skills.slice(0, 2 + ((k * 3) % 9)).map((s, i) => [`${s.toLowerCase()}-1`, { t: 0, at: now, done: vn(now - (i * 4 + k) * DAY) }])), plan: { now: 1200, goal, date: "2027-05-01", min: 60 }, name: p.full_name } as unknown as Progress;
     progress.push({ user_id: p.id, data, stats: Eng.summary(data), updated_at: new Date(now).toISOString() });
   });
   const at = (days: number, h = 12) => new Date(Date.parse(`${vn(now + days * DAY)}T00:00:00Z`) + h * 3600_000).toISOString();
@@ -61,6 +61,7 @@ export function demoAdsat(): Record<string, Row[]> {
     classes: [{ id: C, teacher_id: TEACHER, name: "W501-1450", description: "Thứ Ba và thứ Bảy, 19:00 tới 20:30.", join_code: "SAT145", course: "S15", created_at: at(-50), level: null }],
     class_members: kids.map((p) => ({ class_id: C, student_id: p.id, joined_at: at(-49) })),
     class_sessions: [-4, 0, 3].map((n, i) => ({ id: `df500000-0000-4000-8000-00000000000${i + 1}`, class_id: C, starts_at: at(n), minutes: 90, topic: ["Boundaries và dấu chấm phẩy", "Hệ phương trình bằng Desmos", "Chữa mock test"][i], place: null })),
+    attendance: kids.map((p, k) => ({ session_id: "df500000-0000-4000-8000-000000000001", student_id: p.id, status: k === 2 ? "absent" : k === 4 ? "late" : k === 6 ? "excused" : "present", note: null, marked_by: TEACHER, marked_at: at(-4, 21), joined_at: null, source: "teacher" })),
     assignments: [["set:BOU-TRA-MIX-15-4", "Tuần 3 · Ngữ pháp", -6], ["set:SYS-LF-MIX-15-9", "Tuần 3 · Algebra", -2], ["full:4", "Mock test 4", 3]].map(([item, title, due], i) => ({ id: `de500000-0000-4000-8000-00000000000${i + 1}`, class_id: C, title, instructions: null, ielts_kind: "dsat", ielts_item: item, max_score: item === "full:4" ? 1600 : 10, due_at: at(due as number), created_at: at((due as number) - 6) })),
     submissions: kids.flatMap((p, k) => [1, 2].filter((i) => (k + i) % 4 !== 0).map((i) => ({ id: `db500000-0000-4000-8000-0000000000${k}${i}`, assignment_id: `de500000-0000-4000-8000-00000000000${i}`, student_id: p.id, score: 6 + ((k * 3 + i) % 5) * 0.9, submitted_at: at(-3), graded_at: null, attempt_path: null, content: "" }))),
     andsat_progress: progress, andsat_results: results, fee_records: bills,

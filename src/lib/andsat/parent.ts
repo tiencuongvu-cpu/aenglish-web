@@ -2,7 +2,7 @@
 import { Eng, skillName, SKILLS, type Progress, type Stats } from "@/lib/andsat/engine";
 import { daysAgo, dsatClasses, latestScore, resultsOf, week } from "@/lib/andsat/data";
 import { courseFacts, courseKey, courseName, progOf } from "@/lib/andsat/course";
-import { isNear } from "@/lib/andsat/week-data";
+import { learnOf, workOf, workSum } from "@/lib/andsat/work";
 import { billState, owed, vnd, vndVi } from "@/lib/fees";
 import { loadFees } from "@/lib/fees-data";
 import type { createClient } from "@/lib/supabase/server";
@@ -12,26 +12,24 @@ export type Lang = "vi" | "en";
 
 /** db: the service role on the private parent page (after the token check), or a teacher's own client. */
 export async function parentFacts(db: Supa, sid: string) {
-  const [{ data: prog }, results, { data: mem }, { data: notes }, fee, { data: subs }] = await Promise.all([
+  const [{ data: prog }, results, { data: mem }, { data: notes }, fee] = await Promise.all([
     db.from("andsat_progress").select("data, stats").eq("user_id", sid).maybeSingle(),
     resultsOf(db, [sid], 60),
     db.from("class_members").select("class_id").eq("student_id", sid),
     db.from("student_notes").select("id, kind, body, author_name, created_at").eq("student_id", sid).order("created_at", { ascending: false }).limit(4),
     loadFees(db, { studentId: sid }),
-    db.from("submissions").select("assignment_id").eq("student_id", sid),
   ]);
   const inn = new Set((mem ?? []).map((m) => m.class_id as string));
   const classes = (await dsatClasses(db)).filter((c) => inn.has(c.id)), ids = classes.map((c) => c.id);
   const none = Promise.resolve({ data: [] as never[] });
-  const [{ data: tasks }, { data: sessions }] = await Promise.all([
-    ids.length ? db.from("assignments").select("id, title, due_at").in("class_id", ids).eq("ielts_kind", "dsat") : none,
+  const [work, { data: sessions }] = await Promise.all([
+    workOf(db, classes, [sid], results),
     ids.length ? db.from("class_sessions").select("id, class_id, starts_at, minutes, topic").in("class_id", ids).order("starts_at").limit(400) : none,
   ]);
   const se = (sessions ?? []) as { id: string; class_id: string; starts_at: string; minutes: number; topic: string | null }[];
-  const { data: att } = se.length ? await db.from("attendance").select("session_id, status").eq("student_id", sid).in("session_id", se.map((s) => s.id)) : { data: [] };
-  const done = new Set((subs ?? []).map((s) => s.assignment_id as string));
-  const T = ((tasks ?? []) as { id: string; title: string; due_at: string | null }[]).filter((t) => done.has(t.id) || isNear(t.due_at));
-  const st = (prog?.stats ?? {}) as Partial<Stats>, m = (att ?? []) as { status: string }[];
+  const mine = work.by.get(sid)!, sum = workSum(work), learn = learnOf(prog?.data as never, (prog?.stats as Partial<Stats> | undefined)?.voc);
+  const T = mine.hw.map(([i, state, , mark, at]) => ({ id: work.tasks[i].id, title: work.tasks[i].n, due: work.tasks[i].d, state, mark, at }));
+  const st = (prog?.stats ?? {}) as Partial<Stats>, m = mine.att.map(([i, status]) => ({ status, day: work.ses[i].d, title: work.ses[i].n }));
   const month = Object.entries(st.days ?? {}).filter(([d]) => d >= daysAgo(30));
   const sk = Object.entries(st.sk ?? {}).filter(([s, v]) => SKILLS[s] && v[1] !== null).sort((a, b) => b[1][1]! - a[1][1]!);
   const bills = fee.bills.filter((b) => inn.has(b.class_id ?? "") && ids.includes(b.class_id ?? "")), open = bills.filter((b) => owed(b, fee.payments) > 0);
@@ -39,8 +37,10 @@ export async function parentFacts(db: Supa, sid: string) {
     classes, st, results, score: latestScore(results), week: week(st),
     courses: courseFacts(progOf(st, (prog?.data ?? null) as Progress | null), [...new Set(classes.map((c) => courseKey(c.course)))]),
     month: { days: month.length, n: month.reduce((a, [, n]) => a + n, 0) },
-    tasks: { set: T.length, done: T.filter((t) => done.has(t.id)).length, late: T.filter((t) => !done.has(t.id) && t.due_at && Date.parse(t.due_at) < Date.now()) },
-    came: m.filter((x) => x.status === "present" || x.status === "late").length, marked: m.length, absent: m.filter((x) => x.status === "absent").length,
+// The same numbers as on the student's and the teacher's dashboards: only work whose deadline has come, or that is handed in.
+    tasks: { set: sum.want, done: sum.done, onTime: sum.done - sum.late, late: T.filter((t) => t.state === 3), recent: T.filter((t) => t.state > 0).sort((a, b) => ((b.due ?? b.at ?? "") < (a.due ?? a.at ?? "") ? -1 : 1)).slice(0, 8) },
+    learn: learn.n, missed: m.filter((x) => x.status === "absent" || x.status === "excused").slice(-4).reverse(),
+    came: m.filter((x) => x.status === "present" || x.status === "late").length, marked: m.filter((x) => x.status !== "excused").length, absent: m.filter((x) => x.status === "absent").length,
     next: se.find((s) => Date.parse(s.starts_at) + s.minutes * 60_000 > Date.now()),
     strong: sk.filter(([, v]) => v[1]! >= 75).slice(0, 3).map(([s]) => skillName(s)),
     weak: sk.filter(([, v]) => v[1]! < 75).slice(-3).reverse().map(([s]) => skillName(s)),

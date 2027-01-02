@@ -8,7 +8,7 @@
  *   3. else nothing (username accounts: <username>@STUDENT_EMAIL_DOMAIN is not a real mailbox).
  * contact_email never changes how anyone signs in.
  */
-import { realAuthEmail } from "@/lib/school-accounts";
+import { isInternal, realAuthEmail } from "@/lib/school-accounts";
 import { createAdminClient } from "@/lib/supabase/server";
 
 const STUDENT_DOMAIN = (process.env.STUDENT_EMAIL_DOMAIN || "students.aenglish.online").toLowerCase();
@@ -27,7 +27,7 @@ export function cleanEmail(raw: unknown): { email: string | null; error?: undefi
   if (!v) return { email: null };
   if (v.length > 254) return { error: "That email address is too long." };
   if (!PATTERN.test(v)) return { error: `"${v.slice(0, 80)}" is not a valid email address. It should look like name@example.com.` };
-  if (v.endsWith(`@${STUDENT_DOMAIN}`)) return { error: "That is the website's internal sign-in address, not a real mailbox. Please type an email address you can open." };
+  if (v.endsWith(`@${STUDENT_DOMAIN}`) || isInternal(v)) return { error: "That is the website's internal sign-in address, not a real mailbox. Please type an email address you can open." };
   return { email: v };
 }
 

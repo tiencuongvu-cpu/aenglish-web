@@ -5,7 +5,7 @@
 'use strict';
 const E = root.Eng, C = root.Content, Q = root.Exam, VD = root.VideoData || { list: {}, qs: {} }, { md, esc } = Q, L = 'ABCD';
 const ORDER = Object.keys(C.SKILLS).filter(s => VD.list[s]), ALL = ORDER.flatMap(s => VD.list[s].map(v => ({ ...v, s }))), by = id => ALL.find(v => v.id === id);
-const LV = { 1400: 'Basic 1400', 1600: 'Intensive 1600' };
+const LV = { 1400: 'Basic 1450', 1600: 'Intensive 1600' };
 const mine = () => (E.D.vid = E.D.vid || {}), clock = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 const PREF = 'andsat.video', pref = (() => { try { return { sp: 1, cc: 1, gl: 1, ...JSON.parse(localStorage.getItem(PREF) || '{}') }; } catch (e) { return { sp: 1, cc: 1, gl: 1 }; } })();
 const keepPref = () => { try { localStorage.setItem(PREF, JSON.stringify(pref)); } catch (e) {} };

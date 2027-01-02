@@ -3,7 +3,7 @@
 import { cookies, headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
-import { adsatLogin, loginsFor, MAX_EMAIL } from "@/lib/school-accounts";
+import { adsatLogin, isInternal, loginsFor, MAX_EMAIL } from "@/lib/school-accounts";
 import { homeFor, loginToEmail, type Profile } from "@/lib/auth";
 import { FX_ADSAT, FX_PROFILES } from "@/lib/demo/fixtures";
 import { adsatHome, isAdsat } from "@/lib/andsat/site";
@@ -89,6 +89,8 @@ async function signUpAdsat(a: { full_name: string; email: string; password: stri
   const { data: link, error } = before
     ? await admin.auth.admin.generateLink({ type: "recovery", email: login })
     : await admin.auth.admin.generateLink({ type: "signup", email: login, password: a.password, options: { data: { full_name: a.full_name, role: a.role, bio: a.bio, school: "adsat" } } });
+  // What they typed this time counts, and the account is ADSAT's; one the admin already approved keeps its role.
+  if (before) await admin.from("profiles").update({ school: "adsat", role: a.role, full_name: a.full_name, bio: a.bio }).eq("id", before.id).eq("status", "pending");
   const token = link?.properties?.hashed_token;
   if (error || !token) return { error: /password/i.test(error?.message ?? "") ? "Please choose a stronger password." : "We couldn't create your account. Please try again." };
   const url = `${SITE}/auth/confirm?token_hash=${encodeURIComponent(token)}&type=${before ? "recovery" : "signup"}&site=andsat`;
@@ -105,6 +107,7 @@ async function signUp(formData: FormData, role: "student" | "teacher"): Promise<
   const bio = str(formData, "bio");
   const school = schoolOf(formData);
   if (!full_name || !email) return { error: "Please enter your full name and email." };
+  if (isInternal(email)) return { error: "Type a real email address." };
   if (password.length < 8) return { error: "Your password needs at least 8 characters." };
   if (role === "teacher" && bio.length < 20) {
     return { error: "Please tell us about your qualifications and teaching experience (at least 20 characters) so the admin can review your application." };

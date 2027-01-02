@@ -18,6 +18,9 @@ export const MAX_EMAIL = 200;
 
 export const adsatLogin = (email: string) => `${email.trim().toLowerCase().replace(/@(?=[^@]*$)/, "=")}@${DOMAIN}`;
 
+/** Nobody may sign up with an address of this kind: it would take the place of someone's ADSAT login. */
+export const isInternal = (email: string) => email.trim().toLowerCase().endsWith(`@${DOMAIN}`);
+
 /** The address a person typed when signing up, whichever platform the login belongs to. */
 export function realAuthEmail(auth: string | null | undefined): string {
   const v = (auth ?? "").toLowerCase();

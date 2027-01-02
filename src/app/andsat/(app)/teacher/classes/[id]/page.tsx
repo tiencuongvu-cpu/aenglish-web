@@ -153,7 +153,7 @@ export default async function ClassPage({ params, searchParams }: { params: Prom
     ) },
     { id: "diem", label: "Điểm", value: S.avg ?? "Chưa thi", note: S.avg ? `trung bình ${S.tested} em` : "chưa em nào thi thử", view: "score" },
     { id: "luyen-tap", label: "Luyện tập", value: `${S.week} câu`, note: "trong 7 ngày qua", view: "study" },
-    { id: "ky-nang", label: "Kỹ năng", value: S.weakPct === null ? "Chưa có" : `${S.weakPct}%`, note: S.weakPct === null ? "cần thêm bài làm" : `yếu nhất: ${skillName(S.weak)}`, view: "skill" },
+    { id: "ky-nang", label: "Kỹ năng", value: S.weakPct === null ? "–" : `${S.weakPct}%`, note: S.weakPct === null ? "hiện khi có bài làm" : `yếu nhất: ${skillName(S.weak)}`, view: "skill" },
     { id: "so-loi", label: "Sổ lỗi", value: S.err, note: `${S.due} câu tới hạn`, alert: S.due > 0, view: "err" },
     { id: "giao-trinh", label: "Giáo trình", value: mid ? `Tuần ${mid}` : "Chưa có", note: stopped ? `${stopped} em đang dừng` : going.length ? `${going.length}/${students.length} em đang học` : "chưa em nào bắt đầu", alert: stopped > 0, body: <CourseMap courses={road} /> },
     { id: "tai-lieu", label: "Tài liệu", value: docs.length, note: "tệp và đường dẫn", body: <div className="dcd max-w-4xl space-y-5">{docs.length ? <Docs list={docs} classId={manage ? id : undefined} /> : <p>Chưa có tài liệu. Tệp và đường dẫn thêm ở đây thì cả lớp mở được.</p>}{manage && <AddDocs classId={id} />}</div> },

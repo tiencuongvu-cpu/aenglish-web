@@ -4,6 +4,8 @@ export async function register() {
   // Once per server start: re-check the AI examiner against the calibration set when its version is
   // new (see src/lib/calibration/run.ts). Runs in the background; never during a build.
   if (process.env.NEXT_RUNTIME === "nodejs" && process.env.NEXT_PHASE !== "phase-production-build") {
+    const { warmPages } = await import("./lib/ops/warm");
+    void warmPages();
     const { calibrateOnBoot, probeFeedbackOnBoot } = await import("./lib/calibration/run");
     void calibrateOnBoot();
     void probeFeedbackOnBoot();

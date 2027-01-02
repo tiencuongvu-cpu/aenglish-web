@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Tardigrades are killed by temperatures that most other small animals are able to withstand. || Không so với loài khác.
 E "But they do so only in a special state": bền bỉ có điều kiện; khi hoạt động thì mong manh.
 #COT M
-P In one city, minibuses carry slogans, from jokes to prayers, painted in letters so large that they can be read from the other end of the street. Anthropologist Kwame Boateng claims that the drivers paint the slogans chiefly to attract regular customers and not, as visitors tend to assume, to express personal beliefs.
+P In one city, minibuses carry slogans, from jokes to prayers, painted in letters so large that they can be read from the other end of the street. Anthropologist Kwame Boateng claims that the drivers paint the slogans chiefly to attract regular customers and not, as visitors tend to assume, to express personal beliefs. He spent a year riding the buses and writing down what he saw. A driver has many rivals on the same road, he points out, and a rider who is waiting in the rain has only a few seconds to decide which bus to wave at. The drivers themselves, when he asked them, mostly smiled and changed the subject.
 Q Which finding, if true, would most directly support Boateng's claim?
 + Drivers who move to a new route often repaint their slogans to match the tastes of the riders there.
 - Drivers who paint their own slogans spend more time on them than drivers who hire a sign painter do. || Thời gian vẽ không cho biết mục đích.
@@ -112,7 +112,7 @@ P In 1883, the volcano Krakatau erupted with such force that no plant or animal 
 - hatched from an egg laid before the eruption. || Trứng cũng khó sống sót, và trái dữ kiện về gió.
 E Loại trừ bơi và thuyền; nhện con bay theo gió nhờ tơ: nó đến bằng đường không.
 #INF H
-P A museum asked visitors to stand before a painting and press a button whenever they felt moved. Half of the visitors had first read a label explaining how the painter had mixed her blues. These visitors looked at the painting for longer than the others did, but they pressed the button less often. When questioned later, they described the paint in detail and seldom mentioned the woman whom it portrayed. The label, in short, seems to have ______
+P A museum asked visitors to stand before a painting and press a button whenever they felt moved. Half of the visitors had first read a label explaining how the painter had mixed her blues. The label had been written with care, and the museum was rather proud of it. These visitors looked at the painting for longer than the others did, but they pressed the button less often. When questioned later, they described the paint in detail and seldom mentioned the woman whom it portrayed. The label, in short, seems to have ______
 + directed visitors' attention to the painter's technique at some cost to their feeling.
 - persuaded visitors that the painting was less skillful than they had first supposed. || Không có thông tin về đánh giá tay nghề thấp đi.
 - caused visitors to spend less time with the painting than they would have otherwise. || Họ nhìn lâu hơn.

@@ -59,7 +59,7 @@ Q Based on the texts, how would the researchers in Text 2 most likely view the c
 - As incomplete, because the original study did not record the children's test scores || Text 1 nói rõ có điểm thi về sau.
 E Text 2: khi tính tới thu nhập gia đình, mối liên hệ phần lớn biến mất. Vậy chờ đợi là dấu hiệu của hoàn cảnh hơn là nguyên nhân thành công.
 #CID H
-P Economist Ngozi Adeyemi observed that when a city began charging a small fee for plastic bags, use fell sharply, though the fee was too small to affect most shoppers' budgets. She proposed that the fee worked mainly as an interruption: at the moment of being asked "Do you want a bag?", shoppers who had always taken one without thinking had to make a decision. Those who really needed a bag still paid for one without complaint. Many of the others, she noticed, looked at the two things in their hands, laughed, and said that they could manage.
+P Economist Ngozi Adeyemi observed that when a city began charging a small fee for plastic bags, use fell sharply, though the fee was too small to affect most shoppers' budgets. She proposed that the fee worked mainly as an interruption: at the moment of being asked "Do you want a bag?", shoppers who had always taken one without thinking had to make a decision. Those who really needed a bag still paid for one without complaint. Many of the others, she noticed, looked at the two things in their hands, laughed, and said that they could manage. Adeyemi wrote down what they said.
 Q According to the text, Adeyemi believes that the fee reduced bag use primarily because it
 + turned an automatic behavior into a conscious choice.
 - made bags too expensive for most shoppers. || Bài nói phí quá nhỏ để ảnh hưởng ngân sách.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Loose brushwork became common only after photographs did. || Trái với "decades before".
 E "It is tempting to say... The timeline is less tidy": tác giả phản bác một câu chuyện quá gọn, bằng hai chi tiết trái chiều.
 #COT H
-P A whistled message can be understood several kilometers away by someone who knows the language. Shepherds use such messages to warn one another of storms or to ask for help. Linguist Paulo Reis argues that whistled languages, used by herders in several mountain regions, arose because whistles carry farther than speech across deep valleys, not because whistling is easier to learn.
+P A whistled message can be understood several kilometers away by someone who knows the language. Shepherds use such messages to warn one another of storms or to ask for help. Linguist Paulo Reis argues that whistled languages, used by herders in several mountain regions, arose because whistles carry farther than speech across deep valleys, not because whistling is easier to learn. The idea has been challenged by people who point out that children pick up whistling quickly and seem to enjoy it. Reis does not deny this. He replies that children everywhere enjoy whistling, and that in most of the world it has never become a language.
 Q Which finding, if true, would most directly support Reis's argument?
 + Whistled languages are found mainly in areas of steep terrain, and herders on nearby plains who speak the same languages do not whistle them.
 - Children in mountain regions learn to whistle at about the same age as they learn to read. || Nói về độ tuổi học, không nói về địa hình.
@@ -112,7 +112,7 @@ P Certain orchids produce no nectar, yet bees visit them because the flowers res
 - increases once bees have learned to recognize it. || Khi nhận ra, ong tránh đi.
 E Lan nhiều → ong học nhanh → tránh → ít thụ phấn. Vậy lan càng nhiều, cơ hội của mỗi cây càng giảm.
 #INF H
-P In about 1100, several thousand people lived in the stone towns along the river. By 1200, only birds did. What happened in between has been argued over for a century. Tree rings show that a severe drought struck the region around 1150, and many scholars link the drought to the abandonment of the region's large towns. But radiocarbon dates from hearths in the towns indicate that most households had already left by 1120. If both sets of dates are accurate, then ______
+P In about 1100, several thousand people lived in the stone towns along the river. By 1200, only birds did. What happened in between has been argued over for a century. Some have blamed war, and others disease, though there are few signs of either. Tree rings show that a severe drought struck the region around 1150, and many scholars link the drought to the abandonment of the region's large towns. But radiocarbon dates from hearths in the towns indicate that most households had already left by 1120. If both sets of dates are accurate, then ______
 + the drought cannot have been what first caused most households to leave.
 - the tree rings must have been damaged before they were studied by researchers. || Trái với giả định cả hai đều chính xác.
 - the region's towns were larger than scholars have believed. || Không có thông tin quy mô.

@@ -83,7 +83,7 @@ Q Which result, if true, would most directly support the student's hypothesis?
 - Seedlings kept without music produced darker leaves. || Màu lá không phải chiều cao.
 E Muốn quy cho âm nhạc thì hai nhóm phải giống nhau mọi điều kiện, chỉ khác ở nhạc, và nhóm có nhạc cao hơn.
 #COT M
-P Some researchers claim that people remember handwritten notes better than typed ones because writing by hand is slower, which forces note takers to put ideas into their own words. Typists, by contrast, can often keep up with a speaker, and so they tend to record every word without thinking about it.
+P Some researchers claim that people remember handwritten notes better than typed ones because writing by hand is slower, which forces note takers to put ideas into their own words. Typists, by contrast, can often keep up with a speaker, and so they tend to record every word without thinking about it. The pen, on this view, is useful because it cannot keep up. A student who has time for only six words out of every twenty must decide which six are worth having, and that decision, the researchers say, is what fixes the idea in the memory.
 Q Which finding, if true, would most directly weaken the researchers' explanation?
 + People who copied sentences by hand word for word remembered them as well as people who rephrased the ideas by hand.
 - People who typed notes wrote more words per minute than people who wrote by hand and finished their notes several minutes sooner. || Phù hợp với giải thích, không làm yếu.
@@ -92,18 +92,19 @@ Q Which finding, if true, would most directly weaken the researchers' explanatio
 E Lời giải thích dựa vào việc DIỄN ĐẠT LẠI. Nếu chép nguyên văn cũng nhớ tốt như vậy, thì diễn đạt lại không phải nguyên nhân.
 #COQ E
 T Books Borrowed by Students in One Month
+G bar
 R Type of book|Grade 9|Grade 10
 R Fiction|84|61
 R Science|32|47
 R History|25|28
 R Biography|12|19
 P Do students read more as they grow older, and do they go on reading the same kinds of books? A librarian compared the books borrowed by students in two grades. She noticed that for most types of books, grade 10 students borrowed more than grade 9 students did. The one exception was ______
-Q Which choice most effectively uses data from the table to complete the statement?
+Q Which choice most effectively uses data from the graph to complete the statement?
 + fiction, with 84 books borrowed in grade 9 and 61 in grade 10.
 - science, with 32 books borrowed in grade 9 and 47 in grade 10. || Lớp 10 mượn nhiều hơn, không phải ngoại lệ.
 - biography, which was the least borrowed type of book in both grades. || Đúng số liệu, nhưng lớp 10 vẫn mượn nhiều hơn.
 - history, with 28 books borrowed in grade 9 and 25 in grade 10. || Đảo số liệu của hai lớp.
-E Tìm dòng duy nhất mà lớp 9 lớn hơn lớp 10: Fiction 84 so với 61.
+E Tìm nhóm duy nhất mà lớp 9 lớn hơn lớp 10: Fiction 84 so với 61.
 #INF E
 P Museums often wonder whether the price of a ticket keeps people away. Some of them have tried giving the ticket away on certain days, to see what happens. A museum lets visitors enter for free on the first Sunday of each month. On those days, the museum's café sells about three times as much food as it does on other Sundays. This pattern suggests that ______
 + more people visit the museum on days when entry is free.
@@ -112,7 +113,7 @@ P Museums often wonder whether the price of a ticket keeps people away. Some of 
 - visitors prefer the café to the museum's exhibits. || Không so sánh sở thích.
 E Miễn phí vé đi cùng với lượng bán gấp ba; cách giải thích đơn giản nhất là có đông khách hơn.
 #INF M
-P The people of one ancient city wrote down almost everything that was bought or sold in its markets, and the lists have survived because clay does not burn or rot. The city's tablets record thousands of sales of wool but only a handful of sales of fish. Yet excavations of the city's houses have uncovered large quantities of fish bones in nearly every kitchen. One possible explanation is that ______
+P The people of one ancient city wrote down almost everything that was bought or sold in its markets, and the lists have survived because clay does not burn or rot. Scribes noted the price, the weight, and the names of the buyer and the seller, and a second scribe often checked the sum. The city's tablets record thousands of sales of wool but only a handful of sales of fish. Yet excavations of the city's houses have uncovered large quantities of fish bones in nearly every kitchen. One possible explanation is that ______
 + residents often obtained fish in ways that were not written down.
 - residents rarely ate fish. || Trái với xương cá có trong gần như mọi bếp.
 - wool was more valuable than any other product that the residents traded. || Không giải thích được mâu thuẫn về cá.

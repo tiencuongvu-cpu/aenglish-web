@@ -79,7 +79,7 @@ B Anh chỉ nói mình đã ra ngoài trời.
 C "I SUPPOSED the laboratory had been destroyed": anh đoán, và nó không đo được thời gian.
 M Câu hỏi "how does he know": tìm điều anh NHÌN THẤY. Chữ "marking" = đánh dấu, tức là dùng để đếm.
 
-@t25a.10 8c1b35
+@t25a.10 f04a37
 S Người ta tưởng lửa là kẻ thù của cây redwood.
 S Cây già có vỏ dày ba mươi phân, lửa đi qua chỉ để lại "black feet and more light".
 S Hạt cần đất trống, và lửa dọn đất cho nó. Cây già không hại, cây mới được lợi: B.
@@ -88,7 +88,7 @@ C Vỏ "holds almost nothing that burns easily". Cây già thì an toàn.
 D Không nhắc tới côn trùng ăn hạt.
 M "People often SUPPOSE" báo điều sắp bị sửa. Câu "A fire DOES kill the young trees" chỉ là nhượng bộ. Ý chính nằm sau But.
 
-@t25a.11 69612d
+@t25a.11 5d74f6
 S Lindqvist: điện thoại hại sự chú ý dù KHÔNG AI DÙNG, chỉ vì NHÌN THẤY nó.
 S Cần điện thoại tắt, một bên thấy, một bên không, và đo sự chú ý.
 S A: để trên bàn kém hơn để trong cặp. Đủ.
@@ -322,7 +322,7 @@ B "Words of wonder" là điều cậu nghe thấy, không phải cậu kể.
 D Cậu ngồi ở cửa, không đi dạo.
 M Với thơ tả người, gạch các động từ: sat, heard, heard. Đáp án chỉ cần đúng hai động từ ấy. A và B mượn danh từ trong bài rồi gán sai việc.
 
-@t25e.10 a2e856
+@t25e.10 fa4add
 S Bước sang trái thì cầu vồng "takes a step with you".
 S Hai người đứng cạnh nhau là chỉ vào "two different ones".
 S Cầu vồng tùy chỗ đứng của người nhìn: A.
@@ -331,7 +331,7 @@ C "Made by SUNLIGHT": ánh sáng vẫn từ mặt trời, mưa chỉ bẻ cong n
 D Người bước đi vẫn thấy, vì nó đi theo.
 M Câu đầu nêu ý chung ("never where they seem to be"), các ví dụ giải thích. Tìm đáp án bao được cả hai ví dụ: một bước chân và hai người.
 
-@t25e.11 7cccfe
+@t25e.11 e1d1b7
 S Y tá: nước LẠNH hơn thì học sinh uống nhiều hơn.
 S Phép thử: cùng một vòi, chỉ đổi độ lạnh.
 S B: tuần làm lạnh uống nhiều hơn tuần trước đó.
@@ -349,7 +349,7 @@ B Tả hoàng hôn và tiếng gọi.
 C Tả chiều tối và bóng đêm.
 M Grieve và sadness cùng nhóm nghĩa. "May there be no..." là lời ước, khớp với "does not want". Ba câu kia không nhắc tới cảm xúc của ai khác.
 
-@t25e.13 2a55aa
+@t25e.13 bccadb
 S Câu cần: nắp giúp nồi GANG tiết kiệm nhiều thời gian nhất.
 S Gang: 13 - 9 = 4 phút. Thép: 8 - 6 = 2. Thủy tinh: 11 - 8 = 3.
 S C nêu cả 9 và 13 của gang.
@@ -367,7 +367,7 @@ C "Her prices never change."
 D "The same number of loaves every day."
 M Bài loại sẵn hai khả năng (giá, số bánh) rồi để lại một điều khác. Đáp án nối điều khác ấy với kết quả.
 
-@t25e.15 c50b3f
+@t25e.15 5b30d6
 S Hải mã kiếm ăn ở đáy biển TỐI.
 S Bịt mắt, nó vẫn phân biệt được hình nhỏ bằng ria mép.
 S Ngoài tự nhiên, nó dùng ria để dò thức ăn không nhìn thấy: B.
@@ -574,7 +574,7 @@ C Phần sau đoạn chính là lời giải thích.
 D Thợ săn vẫn giết hàng triệu con. Chỉ đoạn KẾT là do chuyện khác.
 M Đáp án đúng có hai vế thời gian: while they were many, once they were few. Bài cũng chia đúng hai thời ấy. D là bẫy cho người biến "không chỉ do thợ săn" thành "không do thợ săn".
 
-@t25h.11 3a37c4
+@t25h.11 2e90c2
 S Imanov: cây phố chết sớm là do mấy năm ĐẦU. Cây nào qua được thì sống lâu như cây rừng.
 S Phép thử: chỉ xét cây đã qua giai đoạn đầu, so phố với rừng.
 S B: các cây đã tới mười tuổi, hai nơi sống gần bằng nhau.

@@ -138,7 +138,7 @@ P The accordion is heavy, loud, and hard to ______ sailors took it all over the 
 + tune. Still,
 - tune, still, || Hai câu độc lập nối bằng dấu phẩy: comma splice.
 - tune still, || Thiếu dấu câu giữa hai câu.
-- tune. Still || Trạng từ nối đứng đầu câu cần dấu phẩy; thiếu nó, câu đọc thành "những thủy thủ đứng yên".
+- tune and still, || "And" nối hai câu đủ mà không có dấu phẩy đứng trước, nên hai câu dính vào nhau.
 E "Still, sailors took it..." là câu mới mở bằng từ nối: dấu chấm trước, dấu phẩy sau.
 #BOU H
 P A book on stuttering that the speech teacher had been told would help her students turned out to have been written by someone who had never met a person who ______ bought a second copy, and used the two of them to hold up a shelf.

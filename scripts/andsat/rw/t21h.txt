@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - The rhythm of the beaters allows older women in Tonga to teach those who are new how to make cloth for weddings and funerals. || Nhịp gõ cho biết ai mệt, ai mới; không nói là cách dạy, và chỉ là một chi tiết.
 E Nhịp chung, làm theo nhóm, vẫn làm dù mua cotton rất dễ: giá trị nằm ở cả việc cùng làm.
 #COT H
-P Pumice is a volcanic stone so full of holes that it floats. Geologist Hana Morioka claims that rafts of floating pumice have carried corals across parts of the Pacific that young corals could not have crossed by swimming. After one large eruption in the sea, a raft of it drifted for months.
+P Pumice is a volcanic stone so full of holes that it floats. Geologist Hana Morioka claims that rafts of floating pumice have carried corals across parts of the Pacific that young corals could not have crossed by swimming. After one large eruption in the sea, a raft of it drifted for months. Nobody had thought of looking at it closely while it was at sea. Most of the stones were no larger than a fist, and ships went around the raft because they were afraid for their engines. To the sailors, it was a nuisance. To Morioka, it looked rather like a fleet.
 Q Which finding, if true, would most directly support Morioka's claim?
 + Pieces of pumice that were collected in the open ocean, months after an eruption, carried living corals from reefs near the volcano.
 - Pieces of pumice that were collected on a beach near the volcano had holes in which young corals would have been able to settle. || Cho thấy có thể bám, chưa cho thấy đã được chở đi xa.
@@ -92,19 +92,20 @@ Q Which quotation from the poem most effectively illustrates the student's claim
 E "Could I revive" (tìm lại thứ đã mất) và "I would build that dome in air" (sức sáng tạo).
 #COQ H
 T Share of Visitors Who Read a Label, by Length and Position (percent)
+G bar
 R Length of label|At eye level|Below eye level
 R 25 words|71|52
 R 75 words|44|23
 R 150 words|19|8
 P A museum found that few of its visitors read the labels beside its paintings. A member of its board proposed that all the labels should be moved up to eye level, and that nothing else need be done. The curator who had run the trial agreed that the move would help. She denied, however, that position was the chief thing. A label that was too long, she said, would be passed over wherever it was put, while a short one would be read by many people even in a poor place: ______
-Q Which choice most effectively uses data from the table to complete the curator's argument?
+Q Which choice most effectively uses data from the graph to complete the curator's argument?
 + 52 percent of visitors read a 25-word label below eye level, but only 19 percent read a 150-word label at eye level.
 - 71 percent of visitors read a 25-word label at eye level, but only 52 percent read one of the same length below eye level. || Cho thấy vị trí quan trọng: ủng hộ thành viên hội đồng.
 - 71 percent of visitors read a 25-word label at eye level, but only 8 percent read a 150-word label below eye level. || Đổi cả hai yếu tố cùng lúc, không cho biết yếu tố nào mạnh hơn.
 - 23 percent of visitors read a 75-word label below eye level, and 19 percent read a 150-word label at eye level. || Đúng nhưng chênh lệch nhỏ và không dùng nhãn NGẮN.
 E Nhãn ngắn ở chỗ xấu (52) vẫn hơn hẳn nhãn dài ở chỗ tốt (19): độ dài quan trọng hơn.
 #INF H
-P Researchers who study cooperation among chimpanzees gave pairs of them a tray that could be drawn in only if both pulled at once. Some pairs did well and others failed. It was tempting to say that the pairs that failed had not understood the task. The researchers then changed the partners. Animals that had failed together now succeeded with others at the first attempt, and when the first pairs were tried again, they failed as before. The trouble with those pairs, it appears, was not that the animals ______
+P Researchers who study cooperation among chimpanzees gave pairs of them a tray that could be drawn in only if both pulled at once. Some pairs did well and others failed. It was tempting to say that the pairs that failed had not understood the task. One of the keepers said so at once and proposed that they be given an easier one. The researchers then changed the partners. Animals that had failed together now succeeded with others at the first attempt, and when the first pairs were tried again, they failed as before. The trouble with those pairs, it appears, was not that the animals ______
 Q Which choice most logically completes the text?
 + did not know what to do but that they would not do it with each other.
 - would not work with each other but that they did not know what to do. || Đảo ngược: chúng thành công ngay với bạn khác, tức là đã hiểu.

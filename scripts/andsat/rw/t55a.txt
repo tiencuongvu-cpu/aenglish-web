@@ -67,7 +67,7 @@ Q Based on the text, what is most surprising about Jasper's remark?
 - The sound that he hears is too faint for the rest of his family to notice. || Tiếng chuông vọng đến "very distinctly", nghĩa là nghe rất rõ.
 E Nói về người bị treo cổ mà "with cheerfulness", lại đang đập trứng ăn sáng → GIỌNG VUI không hợp CHUYỆN nói.
 #CID M
-P Until the 1800s, English shoemakers made most shoes straight, so that either shoe could be worn on either foot. A cobbler needed only one wooden form for each size instead of two, and a customer could trade the shoes from foot to foot to make them wear evenly. They were not comfortable at first. After some weeks, the leather gave way and each shoe took the shape of the foot that was most often in it. Left and right shoes returned when machines made it cheap to carve the forms in pairs.
+P Until the 1800s, English shoemakers made most shoes straight, so that either shoe could be worn on either foot. A cobbler needed only one wooden form for each size instead of two, and a customer could trade the shoes from foot to foot to make them wear evenly. They were not comfortable at first. After some weeks, the leather gave way and each shoe took the shape of the foot that was most often in it. Left and right shoes returned when machines made it cheap to carve the forms in pairs. Customers who had just broken in a pair were not always grateful for the change.
 Q According to the text, why did shoemakers make straight shoes?
 + They could make do with fewer wooden forms.
 - Their customers found them more comfortable. || Đoạn nói thẳng lúc đầu chúng "were not comfortable".
@@ -75,7 +75,7 @@ Q According to the text, why did shoemakers make straight shoes?
 - Their machines could not carve forms in pairs. || Máy móc đến sau và chính chúng giúp làm khuôn theo đôi; trước đó không có máy.
 E "needed only one wooden form for each size instead of two" → lý do là ÍT KHUÔN GỖ hơn.
 #COT M
-P A stoat hunting rabbits will sometimes leap, twist, and roll in an open field as if it had gone mad. Rabbits nearby often stop eating and watch. Some naturalists think that the animal is only playing or is sick. Biologist Hanna Voss claims instead that the dance is a hunting trick, which lets the stoat come close while its prey is looking at the show.
+P A stoat hunting rabbits will sometimes leap, twist, and roll in an open field as if it had gone mad. Rabbits nearby often stop eating and watch. Some naturalists think that the animal is only playing or is sick. Biologist Hanna Voss claims instead that the dance is a hunting trick, which lets the stoat come close while its prey is looking at the show. A person who has seen it does not soon forget it. The animal throws itself about, chases its own tail, and seems to take no interest in anything else. It is a small hunter, and a rabbit that has been warned can easily outrun it. Voss has spent two winters in a cold hut with a camera, waiting for it to happen again.
 Q Which finding, if true, would most directly support Voss's claim?
 + Stoats that danced moved nearer to the rabbits as they did so and usually ended by seizing one of them.
 - Stoats that danced were found to carry a small worm that makes an animal twist its body without meaning to. || Ký sinh trùng làm con vật vặn mình là bằng chứng cho ý "bị bệnh", không phải mẹo săn.
@@ -93,18 +93,19 @@ E Claim có HAI vế: vui thì tìm đến, buồn thì bỏ đi. Chỉ "seek yo
 #COQ M
 P Students who were learning to touch-type practiced for the same total time each week, but some did it in one long session and others in several short ones. Their teacher recorded how many correct words each group could type in a minute. She concluded that the students who practiced in short sessions learned faster, even though they were no better at the start. For example, ______
 T Average Number of Correct Words Typed per Minute
+G bar
 R Group | Week 1 | Week 4 | Week 8
 R One 2-hour session a week | 14 | 21 | 27
 R Two 1-hour sessions a week | 13 | 24 | 33
 R Four half-hour sessions a week | 14 | 29 | 41
-Q Which choice most effectively uses data from the table to complete the example?
+Q Which choice most effectively uses data from the graph to complete the example?
 + students with four short sessions and students with one long session both began at 14 words a minute, but by week 8 the first group reached 41 and the second only 27.
 - students with one long session a week went from 14 words a minute in week 1 to 21 words a minute in week 4 and then to 27 words a minute by the end of week 8. || Chỉ theo dõi một nhóm, không so nhóm buổi ngắn với nhóm buổi dài.
 - students with two sessions a week typed 13 words a minute in week 1, fewer than either of the other two groups did at that time. || Chỉ nói tuần 1, chưa cho thấy nhóm nào học nhanh hơn.
 - students with four short sessions a week typed 29 words a minute in week 4 and 41 in week 8, so that they were still improving in the second month. || Đúng số liệu nhưng không có nhóm buổi dài để so và không có điểm xuất phát.
 E Cần đủ HAI ý: xuất phát ngang nhau (14 và 14) và về sau nhóm buổi ngắn vượt lên (41 so với 27).
 #INF M
-P A museum in Ohio keeps a large dollhouse that was built in the 1890s. Its tiny kitchen has an iron stove, copper pans, and a sink, but there is no icebox, although families of that time who could afford such a toy nearly always owned one. The museum's records show that the toy was played with by three generations of children. Many of its chairs and plates are also gone. The missing icebox, then, probably does not mean that the builder forgot it. More likely, ______
+P A museum in Ohio keeps a large dollhouse that was built in the 1890s. Its tiny kitchen has an iron stove, copper pans, and a sink, but there is no icebox, although families of that time who could afford such a toy nearly always owned one. Visitors often point this out to the guards, as if they had caught the builder in a mistake. The museum's records show that the toy was played with by three generations of children. Many of its chairs and plates are also gone. The missing icebox, then, probably does not mean that the builder forgot it. More likely, ______
 Q Which choice most logically completes the text?
 + it was lost by children who played with the house.
 - the builder did not know what an icebox was for. || Nhà khá giả thời đó hầu như nhà nào cũng có tủ đá, nên người làm khó mà không biết.

@@ -42,7 +42,7 @@ Q Which choice best states the main purpose of the text?
 - To explain why the speaker decided to leave England in April || Không nói lý do ra đi.
 E "Oh, to be in England / Now that April's there": NỖI NHỚ quê khi xuân về.
 #TSP M
-P A bear that sleeps through the winter does not eat, drink, or move about for as long as six months. A person who lay in bed for so long would lose much of his strength and a good part of his bones. **The bear gets up in spring and walks away.** Scientists have found that the blood of a sleeping bear contains substances that protect its muscles, and they hope that these may one day help patients who cannot leave their beds.
+P A bear that sleeps through the winter does not eat, drink, or move about for as long as six months. A person who lay in bed for so long would lose much of his strength and a good part of his bones. **The bear gets up in spring and walks away.** Scientists have found that the blood of a sleeping bear contains substances that protect its muscles, and they hope that these may one day help patients who cannot leave their beds. In people, even a few weeks in bed can make it hard to climb a flight of stairs.
 Q Which choice best states the function of the bolded sentence in the text as a whole?
 + It points out a difference between bears and people that scientists have tried to explain.
 - It points out a difference between bears and people that scientists have begun to doubt. || Nhà khoa học tìm ra lý do, không nghi ngờ khác biệt ấy.
@@ -75,7 +75,7 @@ Q According to the text, why do the villagers build a new bridge every year?
 - The families want to sell the ropes that they make. || Không nói tới việc bán dây.
 E "has grown weak in a year of sun and rain": nắng mưa làm cầu cũ YẾU đi.
 #COT M
-P Roads are crowded every morning. Most cars carry only one person to work. City planner Amara Diallo claims that more people would share a car if they could be sure of getting home when they had to leave work early.
+P Roads are crowded every morning. Most cars carry only one person to work. City planner Amara Diallo claims that more people would share a car if they could be sure of getting home when they had to leave work early. At present, people who share a car are at the mercy of its owner. If a child falls ill at noon, or if the work is finished at three, they have no way to leave. Most of them will never need to, Diallo says, but it is the thought of that one afternoon that keeps them in their own cars.
 Q Which finding, if true, would most directly support Diallo's claim?
 + After a company promised a free taxi to any worker who shared a car and had to leave early, the number of workers who shared cars doubled.
 - After a company built a larger parking lot near its front door, the number of workers who shared cars fell by nearly half. || Nói chỗ đậu xe, không nói chuyện về sớm.
@@ -112,7 +112,7 @@ Q Which choice most logically completes the text?
 - worked only if patients knew what it was. || Không nhóm nào được cho biết.
 E Hai tỉ lệ bằng nhau → thuốc KHÔNG hơn viên đường.
 #INF M
-P Kelp is a kind of seaweed that can grow two feet in a single day. Most of it is eaten or rots near the shore. During storms, however, some kelp is torn loose, and scientists have found pieces of it three miles down on the floor of the ocean, far from any coast. Whatever sinks that deep stays there for hundreds of years, and so does the carbon that it contains. Kelp forests may therefore help to ______
+P Kelp is a kind of seaweed that can grow two feet in a single day. Most of it is eaten or rots near the shore. When it rots, the carbon that it took in while it was growing goes back into the water and the air. During storms, however, some kelp is torn loose, and scientists have found pieces of it three miles down on the floor of the ocean, far from any coast. Whatever sinks that deep stays there for hundreds of years, and so does the carbon that it contains. Kelp forests may therefore help to ______
 Q Which choice most logically completes the text?
 + keep some carbon out of the air for a long time.
 - protect ships from storms that are far from the coast. || Bão làm đứt tảo, không nói tảo che cho tàu.

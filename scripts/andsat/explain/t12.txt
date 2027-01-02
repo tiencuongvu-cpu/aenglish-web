@@ -106,14 +106,14 @@ C Nói về phía bên kia địa cầu, không dính tới thức tỉnh.
 D Ông khoe dậy sớm theo nghĩa đen. Dậy sớm chưa phải là sống có ý thức hơn.
 M "Lapse of time" = sự trôi qua của thời gian. Khi nhận định có chữ "alone will not", tìm câu trích có "mere" hoặc "only": chúng làm cùng việc.
 
-@t12a.13 22c692
+@t12a.13 091d62
 S Điều cần chứng minh: "heat alone was a poor guide". Nghĩa là khu NÓNG NHẤT chưa chắc là khu được lợi nhất từ cây.
 S Tính mức giảm: Business 39 trừ 36 = 3; Old Town 37 trừ 30 = 7; Riverside 33 trừ 31 = 2.
 S Nóng nhất là Business nhưng lợi nhất là Old Town. D có cả hai dữ kiện.
 A Cây làm mát ở mọi khu là đúng, nhưng không cho thấy nóng nhất có phải lợi nhất hay không.
 B Chỉ cho biết khu nào nóng nhất. Đó là lập luận của các quan chức bị bác.
-C 30 độ thấp nhất bảng là đúng, song mát nhất khác với GIẢM nhiều nhất, và khu nóng nhất không được nhắc.
-M Nhiều câu bảng đòi bạn tự làm một phép trừ. Nếu lập luận nói về "tác dụng" hay "lợi ích", hãy tính hiệu số, đừng nhìn số gốc.
+C 30 độ thấp nhất biểu đồ là đúng, song mát nhất khác với GIẢM nhiều nhất, và khu nóng nhất không được nhắc.
+M Nhiều câu biểu đồ đòi bạn tự làm một phép trừ. Nếu lập luận nói về "tác dụng" hay "lợi ích", hãy tính hiệu số, đừng nhìn số gốc.
 
 @t12a.14 cd6825
 S Ngựa đúng khi người hỏi biết đáp án và nó nhìn thấy người hỏi. Người hỏi căng người rồi thả lỏng, ngựa đọc các dấu hiệu ấy.

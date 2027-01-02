@@ -67,7 +67,7 @@ Q According to the text, what did Ichabod Crane look like?
 - He was strong, with the hands of a man who used a shovel. || "feet that might have served for shovels" là nói quá về BÀN CHÂN to, không phải nghề xúc đất.
 E "exceedingly lank" = rất gầy; tay thò "a mile", chân như xẻng = TO quá khổ.
 #CID M
-P For years, a strange object puzzled the staff of a small museum. It was a smooth stone ball with six round bumps, about the size of an apple, and nobody knew what it had been made for. Hundreds of such balls have been found in Scotland, and they are more than four thousand years old. They have been called weapons, weights, and toys. Few of them show any damage, which makes it unlikely that they were thrown at anything. They vary in weight, so they can hardly have been used for weighing.
+P For years, a strange object puzzled the staff of a small museum. It was a smooth stone ball with six round bumps, about the size of an apple, and nobody knew what it had been made for. Hundreds of such balls have been found in Scotland, and they are more than four thousand years old. They have been called weapons, weights, and toys. Few of them show any damage, which makes it unlikely that they were thrown at anything. They vary in weight, so they can hardly have been used for weighing. The director has put the ball in a case by the door, with a card that asks visitors for their ideas.
 Q According to the text, why is it unlikely that the balls were used as weapons?
 + Most of them are not damaged.
 - Most of them are not the same weight. || Đó là lý do chúng không phải QUẢ CÂN.
@@ -75,7 +75,7 @@ Q According to the text, why is it unlikely that the balls were used as weapons?
 - Most of them were found in museums. || Chỉ một quả ở bảo tàng nhỏ được nhắc; không phải lý do.
 E "Few of them show any damage, which makes it unlikely that they were thrown".
 #COT M
-P Oxpeckers are small birds that ride on the backs of large animals in Africa and eat the insects that they find there. Biologist Hanne Lindqvist claims that the birds also help rhinoceroses, which see badly, by calling loudly when a person comes near.
+P Oxpeckers are small birds that ride on the backs of large animals in Africa and eat the insects that they find there. Biologist Hanne Lindqvist claims that the birds also help rhinoceroses, which see badly, by calling loudly when a person comes near. She first thought of it when she was trying to photograph a rhinoceros from behind a bush. She had made no sound, and the wind was blowing toward her. A bird on the animal's shoulder gave a harsh cry, and the rhinoceros swung around to face her. It might have been chance, and so she began to keep a record.
 Q Which finding, if true, would most directly support Lindqvist's claim?
 + Rhinoceroses with oxpeckers on their backs noticed a person from farther away than rhinoceroses without them did.
 - Rhinoceroses without oxpeckers on their backs noticed a person from farther away than rhinoceroses with them did. || Ngược: có chim mà lại nhận ra muộn hơn.
@@ -92,18 +92,19 @@ Q Which quotation from the poem most effectively illustrates the student's claim
 E "Dirty", "salt-caked smoke stack": con tàu hơi nước thời nay BẨN và tầm thường.
 #COQ E
 T Number of Books Borrowed from a School Library
+G bar
 R Kind of book|September|October|November
 R Comics|210|230|225
 R Novels|140|150|190
 R Science|60|75|70
 R Poetry|15|40|20
 P In October, a poet visited the school and read to every class. The librarian wanted to know whether the visit had made students more interested in poems. She was pleased to see that, between September and October, the number of poetry books that were borrowed ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + rose from 15 to 40.
 - rose from 60 to 75. || Đó là sách khoa học.
 - fell from 40 to 20. || Đó là từ tháng Mười sang tháng Mười Một.
 - rose from 140 to 150. || Đó là tiểu thuyết.
-E Hàng Poetry: tháng Chín 15, tháng Mười 40.
+E Nhóm Poetry: tháng Chín 15, tháng Mười 40.
 #INF M
 P Mosquitoes find people partly by the gas that we breathe out. A scientist had two tents set up in the same field. She put nobody in the first, but she let the gas flow into it slowly from a bottle. In the second, she put a large doll that was dressed in clothes that a man had worn. By morning, the first tent was full of mosquitoes, and there were only a few in the second. The mosquitoes, it seems, had been drawn more strongly by ______
 Q Which choice most logically completes the text?
@@ -113,7 +114,7 @@ Q Which choice most logically completes the text?
 - the shape of a person than by anything that they could smell. || Lều có hình người (búp bê) lại ít muỗi.
 E Lều có KHÍ đầy muỗi; lều có quần áo ít muỗi → khí thở hút muỗi mạnh hơn.
 #INF M
-P In many old photographs, nobody smiles. It is often said that people had to sit still for several minutes and that no smile lasts so long. That was true in 1840. By 1880, however, a photograph took less than a second, and people still looked as serious as judges. A photograph was expensive, and many people had only one taken in their lives. They thought of it as a painted portrait, in which important people had never smiled. The serious faces of 1880 were therefore a matter not of time but of ______
+P In many old photographs, nobody smiles. It is often said that people had to sit still for several minutes and that no smile lasts so long. That was true in 1840. Some photographers even had an iron stand that held the sitter's head from behind. By 1880, however, a photograph took less than a second, and people still looked as serious as judges. A photograph was expensive, and many people had only one taken in their lives. They thought of it as a painted portrait, in which important people had never smiled. The serious faces of 1880 were therefore a matter not of time but of ______
 Q Which choice most logically completes the text?
 + custom.
 - speed. || Máy ảnh đã nhanh từ 1880 mà họ vẫn nghiêm.

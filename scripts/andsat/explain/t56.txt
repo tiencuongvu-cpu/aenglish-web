@@ -310,7 +310,7 @@ A Kể những điều quê hương đã cho: cảnh, tiếng cười, sự dị
 B Nói trái tim sau khi chết thành một nhịp trong "the eternal mind". Đó là chuyện linh hồn, không phải đất đai.
 D Nói nước Anh sinh ra và nuôi dưỡng nắm bụi ấy. Đáp án á quân: có England, có dust, nhưng thiếu đất nước khác.
 M Nhận định nhắc hai phía thì đánh dấu từng phía trong câu trích: foreign ở đây, England ở kia. Thiếu một phía là loại.
-@t56e.13 ece6c4
+@t56e.13 67f0b9
 S Người đồng nghiệp nói học đọc nốt trước chỉ giúp "with music that the students had not seen before". Phần còn lại phải cho thấy chỗ nó KHÔNG giúp.
 S Với bài đã tập, hai nhóm được 80 và 81, gần như bằng nhau.
 S B cho con số ấy, nên chữ "only" trong câu của cô được chứng minh.
@@ -526,11 +526,11 @@ A Dòng này nói những kẻ dưới kia là con mồi của lòng kiêu hãnh
 B Vết sẹo nhắc lại cuộc nổi loạn xưa, lần hắn thua vì bị ĐÁNH. Hơn nữa hắn vẫn đang bay lên.
 C Là lúc mở đầu: hắn chán vương quốc tối và trồi dậy. Chưa có gì làm hắn quay lại.
 M Nhận định kể một quá trình "vì nhìn thấy A nên B": câu trích phải có cả động từ nhìn lẫn động từ kết quả.
-@t56h.13 f0107c
+@t56h.13 d57c9d
 S Bà hội viên nói số liệu không cho thấy đèn mới có ích, vì trộm giảm "everywhere". Cần so mức giảm của hai loại phố.
 S Phố đèn mới: 40 xuống 30, giảm một phần tư. Phố đèn cũ: 80 xuống 60, cũng giảm một phần tư.
 S Giảm bằng nhau thì không thể ghi công cho đèn. Đó là C.
-A Con số cả thị trấn đúng, nhưng chưa tách hai loại phố. Ý "largest fall" cũng không có trong bảng.
+A Con số cả thị trấn đúng, nhưng chưa tách hai loại phố. Ý "largest fall" cũng không có trong biểu đồ.
 B Là lập luận của thị trưởng: phố đèn mới chỉ có một nửa số vụ. Bà vừa nhắc rằng các phố đó vốn đã an toàn.
 D Nêu mức giảm ở phố đèn mới mà không có phố đèn cũ để so, nghe lại như đèn có tác dụng.
 M Muốn biết một biện pháp có tác dụng không, so TỈ LỆ thay đổi của nhóm có với nhóm không có biện pháp, đừng so số cuối.

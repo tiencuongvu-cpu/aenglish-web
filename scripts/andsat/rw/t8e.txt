@@ -59,7 +59,7 @@ Q Based on the texts, what would the author of Text 2 most likely say about the 
 - It shows that large farms treat their workers badly. || Không bàn cách đối xử.
 E Trang trại lớn mua được mười con; gia đình bốn mẫu thì "a dream... for many years".
 #CID E
-P In 1912, a dealer named Wilfrid Voynich bought a strange old book. Its pages are covered with drawings of plants that no one can name and with writing that no one can read. Tests show that the pages were made in the early 1400s. Codebreakers from two world wars have studied the book, and so have powerful computers. None of them has been able to explain it.
+P In 1912, a dealer named Wilfrid Voynich bought a strange old book. Its pages are covered with drawings of plants that no one can name and with writing that no one can read. Tests show that the pages were made in the early 1400s. Codebreakers from two world wars have studied the book, and so have powerful computers. None of them has been able to explain it. People who have tried to read it have thought of Latin, of Hebrew, and of languages that somebody invented. Each has found a few words that seemed to make sense, and each has been stopped by the words that came next.
 Q According to the text, what is known about the Voynich book?
 + When its pages were made
 - Who wrote it and why || Không ai biết.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support the teacher's belief?
 - Students whose tests were corrected by the teacher got their tests back sooner than the students in the other class did. || Nói về thời gian trả bài.
 E Cần so sánh KẾT QUẢ HỌC của hai cách sửa bài: tự sửa làm tốt hơn ở bài sau.
 #COT M
-P Some people say that plants near busy roads grow less because of the noise. Botanist Omar Aziz thinks that dust from the road, and not noise, is the cause. A road makes both, however, so it is not easy to tell which of the two does the harm.
+P Some people say that plants near busy roads grow less because of the noise. Botanist Omar Aziz thinks that dust from the road, and not noise, is the cause. A road makes both, however, so it is not easy to tell which of the two does the harm. He became curious about the question on a walk beside the highway, when he noticed that the leaves there were gray instead of green. A friend who was with him had noticed only the trucks. Since then, each of them has been trying to persuade the other.
 Q Which finding, if true, would most directly support Aziz's view?
 + Plants near a busy road grew normally when their leaves were washed every day, though the noise continued.
 - Plants near a busy road grew poorly in every season of the year, even when they were given plenty of water. || Không phân biệt được bụi hay tiếng ồn.
@@ -113,7 +113,7 @@ P A pearl begins when a grain of sand or a tiny animal gets inside an oyster's s
 - grown around several other pearls. || Không có thông tin.
 E Lớp chồng lớp qua nhiều năm: ngọc càng lớn, thời gian càng dài.
 #INF M
-P A store played French music on some days and German music on others. On the days with French music, most of the wine that was sold was French. On the days with German music, most of it was German. As customers left, they were asked why they had chosen their wine. Hardly anyone mentioned the music. The results suggest that the music ______
+P A store played French music on some days and German music on others. On the days with French music, most of the wine that was sold was French. On the days with German music, most of it was German. The bottles stood on the same shelves all the time, and their prices did not change. As customers left, they were asked why they had chosen their wine. Hardly anyone mentioned the music. The results suggest that the music ______
 + affected the customers without their being aware of it.
 - was so loud that the customers left the store quickly. || Không có thông tin về âm lượng.
 - had no effect on the kind of wine that customers chose. || Trái với số liệu bán hàng.

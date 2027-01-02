@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Doctors in the 1920s did not know how the medicine that they gave for malaria was made. || Bài không nói bác sĩ thiếu hiểu biết; bài nói họ phải mua thuốc từ một nơi duy nhất.
 E Hơn 9/10 nguồn từ Java → 1942 mất nguồn. Ý chính gồm cả PHỤ THUỘC và MẤT.
 #COT M
-P Many people stop going to the gym a few weeks after the new year. Psychologist Dara Lindgren claims that people are more likely to keep exercising when they have promised a friend to go with them. She does not think that it matters whether the friend is good at sports or whether the two enjoy the same kind of exercise.
+P Many people stop going to the gym a few weeks after the new year. Psychologist Dara Lindgren claims that people are more likely to keep exercising when they have promised a friend to go with them. She does not think that it matters whether the friend is good at sports or whether the two enjoy the same kind of exercise. Her own sister goes running twice a week with a neighbor who complains the whole way. Neither of them likes to run, and neither has missed a morning since January. Each of them has told Lindgren privately that she would be glad to stop if only the other one would say so first.
 Q Which finding, if true, would most directly support Lindgren's claim?
 + After three months, people who had promised to go with a friend were twice as likely to be exercising as people who had promised only themselves.
 - After three months, people who went to a gym near their homes were more likely to be exercising than people who had to travel a long way. || Nói về khoảng cách, không phải lời hứa với bạn.
@@ -93,19 +93,20 @@ E "at your age, it is right?" = ở tuổi cha, làm vậy có ĐÚNG không →
 #COQ M
 P A food truck parks near an office building four days a week. Its owner wanted to know whether rain hurt her sales, and she wrote down how many lunches she sold. She had expected to sell less of everything when it rained. She found that rain did lower her total sales but that it did not lower the sales of every item, since ______
 T Average Lunches Sold per Day
+G bar
 R Item | Dry days | Rainy days
 R Tacos | 84 | 41
 R Salads | 37 | 12
 R Soup | 18 | 46
 R All items | 139 | 99
-Q Which choice most effectively uses data from the table to complete the statement?
+Q Which choice most effectively uses data from the graph to complete the statement?
 + she sold 46 bowls of soup on an average rainy day and only 18 on a dry one.
 - she sold 41 tacos on an average rainy day, which was fewer than the 84 on a dry one. || Taco giảm khi mưa, ngược với điều cần chứng minh.
 - she sold 99 lunches in all on an average rainy day and 139 on a dry one. || Đây là phần tổng giảm, đã nói ở vế trước.
 - she sold 46 bowls of soup on an average rainy day, more than the 12 salads. || So hai món trong cùng ngày mưa, không cho biết mưa làm tăng hay giảm.
 E Cần MỘT món bán không giảm khi trời mưa: súp tăng từ 18 lên 46 bát, trong khi tổng số vẫn giảm.
 #INF M
-P A city put a large clock on a bridge that thousands of people cross on foot each morning. It counted down the seconds until the next train left the station on the other side. The city hoped that people would walk a little faster and that fewer of them would miss the train. Those who were close to the station did walk faster. But people who saw, from the far end of the bridge, that they had only thirty seconds left slowed down. They had learned from the clock that ______
+P A city put a large clock on a bridge that thousands of people cross on foot each morning. It counted down the seconds until the next train left the station on the other side. The numbers were so bright that they could be read from a long way off. The city hoped that people would walk a little faster and that fewer of them would miss the train. Those who were close to the station did walk faster. But people who saw, from the far end of the bridge, that they had only thirty seconds left slowed down. They had learned from the clock that ______
 Q Which choice most logically completes the text?
 + it was already too late to catch the train.
 - the train would be more crowded than usual. || Đồng hồ không cho biết tàu đông hay vắng.

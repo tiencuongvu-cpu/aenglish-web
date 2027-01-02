@@ -68,7 +68,7 @@ Q Which choice best states the main idea of the text?
 - People who are unknown have difficulty finding friends. || Người nói vừa gặp được một người giống mình: "a pair of us".
 E "How dreary to be Somebody!": làm người nổi tiếng chán ngắt như con ếch kêu tên mình cho cả đầm lầy.
 #CID M
-P Prairie dogs live in large groups and cry out when an enemy comes near. To a visitor, the cries all sound alike. A biologist recorded them and studied them with a computer. The cry for a hawk was different from the cry for a dog, and the cry for a person in a yellow shirt was a little different from the cry for the same person in a blue one. When a recording of the cry for a hawk was played, the animals dived into their holes, although no hawk was there.
+P Prairie dogs live in large groups and cry out when an enemy comes near. To a visitor, the cries all sound alike. A biologist recorded them and studied them with a computer. The cry for a hawk was different from the cry for a dog, and the cry for a person in a yellow shirt was a little different from the cry for the same person in a blue one. When a recording of the cry for a hawk was played, the animals dived into their holes, although no hawk was there. They did not come out again for several minutes.
 Q Based on the text, which statement about the cries of prairie dogs is most strongly supported?
 + They carry more information than a person who listens to them is likely to notice.
 - They are made more loudly when the enemy is a hawk than when it is a dog. || Không nói cái nào to hơn, chỉ nói khác nhau.
@@ -76,7 +76,7 @@ Q Based on the text, which statement about the cries of prairie dogs is most str
 - They help prairie dogs to recognize the members of their own group. || Không có chi tiết này.
 E Người nghe thấy "all sound alike", nhưng máy tính tìm ra tiếng kêu khác nhau cho từng kẻ thù, cả màu áo.
 #COT M
-P Even the sound of a baby's cry may have something to tell us. Newborn babies cry in different ways. Linguist Hanne Overgaard claims that babies begin to learn the melody of their parents' language before they are born, when they can hear voices from inside the womb.
+P Even the sound of a baby's cry may have something to tell us. Newborn babies cry in different ways. Linguist Hanne Overgaard claims that babies begin to learn the melody of their parents' language before they are born, when they can hear voices from inside the womb. The voices that reach a child there are not clear. Words are lost, but the rise and fall of a sentence comes through, rather as it does when people are talking in the next room. Other linguists think it more likely that all babies cry alike at first and that they begin to imitate what they hear only much later.
 Q Which finding, if true, would most directly support Overgaard's claim?
 + In their first days of life, babies of French-speaking parents cry with a rising melody like that of French, and babies of German-speaking parents cry with a falling one like that of German.
 - In their first days of life, babies of French-speaking parents and babies of German-speaking parents cry with the same melody, and differences appear after a year. || Ngược: như vậy trẻ học SAU khi sinh.
@@ -106,7 +106,7 @@ Q Which choice most effectively uses data from the table to complete the text?
 - 9,000 visitors. || Đó là số khách mùa thu của Rose Garden.
 E Hàng Japanese Garden, cột Fall: 29,000.
 #INF M
-P A dentist noticed that patients who had looked up their symptoms before a visit asked for more treatments than patients who had not. She wondered whether reading had made them anxious. Then she looked at their records. The patients who had read about their symptoms had also been in pain for longer, on average, before they came to see her. It is possible, therefore, that they asked for more treatments not because of what they had read but because ______
+P A dentist noticed that patients who had looked up their symptoms before a visit asked for more treatments than patients who had not. She wondered whether reading had made them anxious. There is no illness so small, she used to say, that it cannot be made to sound like a large one on a screen. Then she looked at their records. The patients who had read about their symptoms had also been in pain for longer, on average, before they came to see her. It is possible, therefore, that they asked for more treatments not because of what they had read but because ______
 Q Which choice most logically completes the text?
 + their teeth were in worse condition.
 - they trusted the dentist more than others did. || Không có chi tiết nào về sự tin tưởng.

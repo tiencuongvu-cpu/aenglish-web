@@ -68,7 +68,7 @@ Q According to the text, what is true of the fog?
 - It is thicker on the heights than on the marshes. || Hai nơi chỉ được liệt kê, không được so sánh.
 E "Fog everywhere": đồng cỏ, đầm lầy, đồi cao và cả "a great (and dirty) city".
 #CID M
-P In the sixteenth century, merchants in Italian cities kept their accounts by a method now called double-entry. Every sale was written down twice: once as goods that had gone out and once as money that had come in. The method took more time than a simple list, but it had an advantage that merchants valued highly. At the end of the month, the two sets of figures had to agree. If they did not, the merchant knew at once that something had been left out or written wrongly, although he still had to search for it.
+P In the sixteenth century, merchants in Italian cities kept their accounts by a method now called double-entry. Every sale was written down twice: once as goods that had gone out and once as money that had come in. The method took more time than a simple list, but it had an advantage that merchants valued highly. At the end of the month, the two sets of figures had to agree. If they did not, the merchant knew at once that something had been left out or written wrongly, although he still had to search for it. It was the kind of work that could keep a clerk at his table until morning.
 Q Based on the text, what was the main advantage of the double-entry method?
 + It let merchants know when their accounts contained an error.
 - It let merchants record a sale more quickly than a list did. || Ngược: "took more time than a simple list".
@@ -76,7 +76,7 @@ Q Based on the text, what was the main advantage of the double-entry method?
 - It prevented merchants from leaving anything out. || Vẫn có thể bỏ sót; cách này chỉ giúp phát hiện ra.
 E Hai bên phải khớp; lệch là biết ngay "something had been left out or written wrongly".
 #COT M
-P Army ants march through the forest in long columns. Where there is a gap in the path, some of the ants join their bodies together to form a bridge, and the rest walk over them. Biologist Lena Okoro claims that the ants adjust these bridges to the amount of traffic: the more ants that need to cross, the more ants take part in the bridge.
+P Army ants march through the forest in long columns. Where there is a gap in the path, some of the ants join their bodies together to form a bridge, and the rest walk over them. Biologist Lena Okoro claims that the ants adjust these bridges to the amount of traffic: the more ants that need to cross, the more ants take part in the bridge. A bridge is not free, she points out. Every ant that hangs in the gap with others walking over its back is an ant that is carrying nothing home. If too many of them join in, food is lost, and if too few do, the column has to wait.
 Q Which finding, if true, would most directly support Okoro's claim?
 + When researchers blocked most of the ants from reaching a bridge, ants began to leave the bridge until it was much narrower.
 - When researchers widened a gap, the ants in the column walked around it instead of forming a bridge. || Nói về độ rộng của khe hở, không nói về LƯỢNG kiến qua lại.
@@ -105,7 +105,7 @@ Q Which choice most effectively uses data from the table to complete the text?
 - visitors with questions stayed 11 minutes on average, and there were 198 of them, fewer than in either of the other groups. || Thiếu nhóm cầm bản đồ nên không so được "tìm" với "cầm".
 E Kết luận có hai vế: câu hỏi giúp ở lâu (11), còn chỉ cầm thứ gì đó thì không (4 < 5).
 #INF M
-P Archaeologists digging in the Norwegian city of Bergen have found more than six hundred pieces of wood with short messages cut into them. Most date from the twelfth to the fourteenth century. Before they were found, historians supposed that hardly anyone in the city except priests and officials could read at that time. But the messages on the wood are not about religion or law. "You should come home," says one. Others give the name of the owner of a sack or complain about a late payment. The finds suggest that, in medieval Bergen, ______
+P Archaeologists digging in the Norwegian city of Bergen have found more than six hundred pieces of wood with short messages cut into them. Most date from the twelfth to the fourteenth century. Before they were found, historians supposed that hardly anyone in the city except priests and officials could read at that time. Books were rare and costly, and most of those that have survived were made for churches. But the messages on the wood are not about religion or law. "You should come home," says one. Others give the name of the owner of a sack or complain about a late payment. The finds suggest that, in medieval Bergen, ______
 Q Which choice most logically completes the text?
 + reading and writing were part of ordinary people's daily lives.
 - priests and officials wrote more often than historians supposed. || Nội dung là chuyện đời thường, không phải của tu sĩ, quan chức.
@@ -175,7 +175,7 @@ E Cụm "Having spent..." phải bổ nghĩa cho NGƯỜI đã làm việc ấy:
 P Light travels so fast that it makes the trip from the moon to the earth in a little more than one second. Astronomers sometimes use this fact to help students imagine how far away the stars are. ______ light from the nearest star other than the sun takes more than four years to reach us.
 + By comparison,
 - As a result, || Ánh sáng sao đến lâu không phải kết quả của việc ánh trăng đến nhanh.
-- For instance, || Bốn năm không phải ví dụ của "hơn một giây".
+- In conclusion, || Câu sau đưa ra một con số mới để đặt cạnh, không tóm lại điều đã nói.
 - Likewise, || Một giây và bốn năm KHÁC nhau xa, không giống nhau.
 E Mặt trăng: một giây; ngôi sao gần nhất: hơn bốn năm. Đặt cạnh nhau để SO SÁNH.
 #TRA M

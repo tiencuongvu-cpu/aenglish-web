@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - The regent honeyeater can be saved only if young males are taught to sing by recordings of the songs of older males. || Đoạn không nêu giải pháp.
 E Vòng luẩn quẩn: ít chim, mất bài hót, chim mái không đáp, lại ít hơn: "the second hastens the first".
 #COT H
-P Between 1740 and 1750, more than sixty coffeehouses opened in a city of forty thousand people, and observers put this down to a new taste for a bitter drink. Historian Marta Kowalczyk contends that the sudden popularity of the coffeehouses owed little to coffee itself. What drew customers, she argues, was access to newspapers, which few households could afford.
+P Between 1740 and 1750, more than sixty coffeehouses opened in a city of forty thousand people, and observers put this down to a new taste for a bitter drink. Historian Marta Kowalczyk contends that the sudden popularity of the coffeehouses owed little to coffee itself. What drew customers, she argues, was access to newspapers, which few households could afford. Coffee, she points out, had been on sale in the city for thirty years before anyone thought of opening a room to drink it in. And several visitors complained in their letters that what they were given was weak, burned, or cold. They went back, all the same, on the following morning.
 Q Which finding, if true, would most directly support Kowalczyk's argument?
 + Coffeehouses that let their newspaper subscriptions lapse lost most of their trade, while those that began serving cheaper drinks but kept their papers did not.
 - The number of coffeehouses in the city rose at about the same rate as the number of newspapers printed there did between 1720 and 1750. || Tương quan; hai thứ có thể cùng tăng vì lý do khác.
@@ -92,12 +92,13 @@ Q Which finding, if true, would most strongly support Arai's hypothesis?
 E Giữ nguyên lông, chỉ bỏ cát: sâu ăn nhiều hơn. Vậy chính CÁT bảo vệ cây.
 #COQ H
 T Mean Number of Words Recalled (out of 30)
+G bar
 R Study method|After 5 minutes|After 1 week
 R Reread the list|21|8
 R Tested on the list|18|15
 R Reread, then tested|22|14
 P Students in an experiment studied a list of thirty words by one of three methods and were asked to recall it twice. The experimenters warn that a method's success shortly after study can be a poor guide to its lasting value. As evidence they note that ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + students who reread the list recalled more words than those who were tested on it after 5 minutes (21 versus 18) but far fewer after 1 week (8 versus 15).
 - students who were tested on the list recalled 18 words after 5 minutes and 15 after 1 week, forgetting fewer words than either of the other groups did. || Cho thấy cách này bền, nhưng không cho thấy thứ hạng đảo chiều.
 - students who reread the list and were then tested on it recalled the most words after 5 minutes (22) and nearly the most after 1 week (14). || Ở đây thành công sớm lại báo đúng kết quả sau, trái với ý cần chứng minh.

@@ -76,7 +76,7 @@ Q Which choice best states the main idea of the text?
 - Account books give more accurate information about the past than personal letters do. || Không so sánh độ chính xác.
 E Cuốn sổ chi tiêu bình thường gây nhiều câu hỏi hơn, và lý do ở câu cuối: người ta tò mò về cuộc sống giống mình.
 #COT M
-P When a certain kind of moth is resting, it folds its plain brown front wings over the back ones, and the spots cannot be seen. If something touches it, the wings snap open. Biologist Hana Sato hypothesizes that the bright spots on the wings of this moth protect it by startling birds, which hesitate when the spots suddenly appear and so give the moth time to escape.
+P When a certain kind of moth is resting, it folds its plain brown front wings over the back ones, and the spots cannot be seen. If something touches it, the wings snap open. Biologist Hana Sato hypothesizes that the bright spots on the wings of this moth protect it by startling birds, which hesitate when the spots suddenly appear and so give the moth time to escape. Sato points out that the spots look rather like a pair of eyes, though she does not insist that the birds take them for eyes. Anything sudden might do as well. A bird has only a moment in which to strike, and a moment is all that the moth needs in order to drop into the grass.
 Q Which finding, if true, would most directly support Sato's hypothesis?
 + Birds took longer to strike moths with spots than moths whose spots had been painted over, and more of the spotted moths got away.
 - Moths with spots were more common in forests with many birds than in forests where there were few birds or none at all. || Tương quan nơi ở, không cho thấy chim giật mình.
@@ -93,20 +93,21 @@ Q Which quotation from "The Clockmaker" most effectively illustrates the claim?
 E Cần đủ hai ý: chăm chú vào công việc (chỉnh vạn chiếc kim) và không để ý thời gian của mình trôi (never looked up to see it go).
 #COQ M
 T Average Time to Fall Asleep in a Sleep Study (minutes)
+G bar
 R Group|Week 1|Week 4
 R No change in habits|31|30
 R No screens after 9 p.m.|32|21
 R Afternoon exercise|30|24
 R Both changes|31|15
 P Most advice about sleep comes without any numbers. In one study, groups of adults spent four weeks without screens late in the evening, exercised every afternoon, did both, or did neither. The researchers wanted to know whether these changes in habits help adults fall asleep faster. They concluded that each change helped on its own but that combining the two was most effective. For example, ______
-Q Which choice most effectively uses data from the table to complete the example?
+Q Which choice most effectively uses data from the graph to complete the example?
 + by week 4, the group that made both changes fell asleep in 15 minutes on average, compared with 21 and 24 minutes for the groups that made one change.
 - in week 1, all four groups took about the same time to fall asleep, with averages between 30 and 32 minutes, before anyone had made any change in habits. || Số đúng nhưng chỉ là tuần 1, chưa cho thấy hiệu quả.
 - the group that made no change in habits took 31 minutes to fall asleep in week 1 and 30 minutes in week 4, which is a very small difference. || Chỉ nói nhóm đối chứng.
 - the group that avoided screens after 9 p.m. fell asleep 11 minutes faster in week 4 than in week 1, a greater gain than any other group had. || Sai: nhóm làm cả hai giảm 16 phút.
 E Kết luận cần so sánh "cả hai" với "từng cái một". Đáp án đúng đặt 15 cạnh 21 và 24.
 #INF M
-P A flower that opens in a desert has two problems: it must find a visitor to carry its pollen, and it must not dry out while it waits. Some desert plants open their flowers only at night. Daytime heat would cause the flowers to lose a great deal of water. In addition, the moths and bats that carry pollen for these plants are active after dark. It is reasonable to conclude, then, that by blooming at night these plants ______
+P Water is not the only thing that is hard to find in a dry place. Plants there grow far apart, and a grain of pollen may have a long way to travel. Some desert plants open their flowers only at night. Daytime heat would cause the flowers to lose a great deal of water. In addition, the moths and bats that carry pollen for these plants are active after dark. It is reasonable to conclude, then, that by blooming at night these plants ______
 + save water while still being visited by the animals they need.
 - attract more kinds of insects than plants that bloom during the day. || Không có so sánh số loài.
 - are able to grow in deserts where no rain falls at all. || Đi quá xa.

@@ -42,7 +42,7 @@ Q Which choice best describes what the text suggests about the judge?
 - He has arranged for his daughter to overhear a conversation that he believes will please her. || Ông chỉ thấy cô khi đứng dậy.
 E Người con trai xin cưới con gái ông; ông hỏi chi phí, ngày tháng như xét đơn. Cô con gái đứng ngoài vườn cho thấy chuyện này hệ trọng với cô.
 #TSP H
-P Most accounts of the invention of writing begin with literature or law. **The oldest tablets we can read, however, are receipts.** They record barley, beer, and sheep. This has disappointed some readers, but it should not. A receipt is a small argument with the future: it assumes that memory will fail, that people will disagree, and that something outside both of them ought to decide.
+P Most accounts of the invention of writing begin with literature or law. **The oldest tablets we can read, however, are receipts.** They record barley, beer, and sheep. This has disappointed some readers, but it should not. A receipt is a small argument with the future: it assumes that memory will fail, that people will disagree, and that something outside both of them ought to decide. We may prefer to think that our ancestors first picked up a pen in order to sing. They seem to have picked it up in order to be sure how many sheep there were.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It presents a fact whose apparent dullness the text goes on to challenge.
 - It offers evidence that literature and law developed earlier than most accounts have claimed. || Ngược: biên nhận có trước.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most strongly support the linguists' proposal ov
 - Several ancestral languages that lacked the sounds are known to have been spoken in humid regions before they spread to dry ones. || Ủng hộ Tanaka: tổ tiên đã thiếu âm từ trước.
 E Cần bằng chứng mà "tình cờ lịch sử" không giải thích được: nhiều họ KHÔNG liên quan, cùng mất âm SAU khi chuyển tới vùng khô, còn nhánh ở lại thì giữ.
 #COT H
-P In many medieval towns, a craftsman who was found at his bench after sunset could be made to pay a fine or even lose the right to sell his work. Historian Paul Ferreira argues that the guild's famous rule against working by candlelight was intended to protect the quality of its goods, not, as is usually said, to protect workers from long hours.
+P In many medieval towns, a craftsman who was found at his bench after sunset could be made to pay a fine or even lose the right to sell his work. Historian Paul Ferreira argues that the guild's famous rule against working by candlelight was intended to protect the quality of its goods, not, as is usually said, to protect workers from long hours. He admits that the usual explanation is an attractive one. It is pleasant to imagine a guild that sent its members home to supper. But candles were dim and smoky, he points out, and a guild whose name was on every piece of work had its own reasons to worry about what was done beside them.
 Q Which finding, if true, would most directly support Ferreira's argument?
 + The rule applied to the cutting and joining of cloth but allowed workers to sweep, pack, and carry goods by candlelight until any hour.
 - The rule was adopted in the same year that workers in the guild complained to the city about the length of the working day. || Ủng hộ cách hiểu cũ.
@@ -92,12 +92,13 @@ Q Which finding, if true, would most directly support Ferreira's argument?
 E Nếu bảo vệ người lao động thì phải cấm mọi việc ban đêm. Chỉ cấm việc cần tinh mắt nghĩa là lo chất lượng.
 #COQ H
 T Percent of Seedlings Surviving One Year
+G bar
 R Site|Planted alone|Planted under shrubs
 R Lower slope (mild)|64|41
 R Middle slope|48|50
 R Upper slope (harsh)|15|46
 P Plants that grow close together have to share light, water, and food. But a plant can also shelter its neighbor from wind and frost. An ecologist hypothesizes that neighboring plants compete with one another where conditions are mild but protect one another where conditions are harsh. The data from three sites on a mountain are consistent with this hypothesis: ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + growing under shrubs lowered survival from 64% to 41% on the lower slope but raised it from 15% to 46% on the upper slope.
 - seedlings planted alone survived at a rate of 64% on the lower slope but at a rate of only 15% on the harsher upper slope. || Chỉ cho thấy điều kiện khắc nghiệt, không cho thấy vai trò của bụi cây.
 - seedlings planted under shrubs survived at similar rates on all three slopes, ranging only from 41% to 50% of the seedlings. || Thiếu so sánh với trồng một mình.
@@ -111,7 +112,7 @@ P In the 1920s, collectors recorded hundreds of folk songs in one mountain regio
 - proof that laments were older than the dance tunes sung in the same region. || Đó chỉ là niềm tin của người sưu tầm.
 E Người thu loại nhạc vui ngay từ đầu, nên tỉ lệ 4/5 bài buồn phản ánh cách chọn, không phản ánh sở thích người hát.
 #INF H
-P A bird called the honeyguide leads people to wild beehives; the people take the honey and leave the wax, which the bird eats. In places where people now buy sugar and no longer look for honey, honeyguides have mostly stopped approaching them. In places where the custom continues, young honeyguides, which are raised by birds of other species and never meet their parents, guide people as readily as adults do. Together these observations suggest that guiding is ______
+P A bird called the honeyguide leads people to wild beehives; the people take the honey and leave the wax, which the bird eats. The bird calls, flies a short way, and waits to see whether anyone is following. In places where people now buy sugar and no longer look for honey, honeyguides have mostly stopped approaching them. In places where the custom continues, young honeyguides, which are raised by birds of other species and never meet their parents, guide people as readily as adults do. Together these observations suggest that guiding is ______
 + an inherited tendency that nevertheless weakens where it goes unrewarded.
 - a skill that young honeyguides acquire by watching their parents. || Chim non không gặp bố mẹ.
 - a behavior that people deliberately taught to honeyguides long ago. || Không có bằng chứng dạy.

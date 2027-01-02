@@ -7,6 +7,7 @@
 import { createAdminClient, createClient } from "@/lib/supabase/server";
 import { belongs, classSchool, type School } from "@/lib/school";
 import { canManage, classRole } from "@/lib/class-access";
+import { realAuthEmail } from "@/lib/school-accounts";
 
 type Supa = Awaited<ReturnType<typeof createClient>>;
 
@@ -55,7 +56,7 @@ export async function studentCandidates(supabase: Supa, classId: string): Promis
     try {
       for (let page = 1; page <= 5; page++) {
         const { data } = await admin.auth.admin.listUsers({ page, perPage: 1000 });
-        for (const u of data?.users ?? []) if (u.email) emailOf.set(u.id, u.email);
+        for (const u of data?.users ?? []) if (u.email) emailOf.set(u.id, realAuthEmail(u.email));
         if ((data?.users?.length ?? 0) < 1000) break;
       }
     } catch {

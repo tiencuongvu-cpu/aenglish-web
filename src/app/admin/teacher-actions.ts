@@ -14,6 +14,7 @@ import { adsatInvite } from "@/lib/andsat/mail";
 import { isAdsat } from "@/lib/andsat/site";
 import { inviteTeacherEmail, mailReady, SITE } from "@/lib/mail";
 import { createAdminClient, createClient } from "@/lib/supabase/server";
+import { adsatLogin, MAX_EMAIL } from "@/lib/school-accounts";
 
 type Result = { ok?: string; error?: string; id?: string } | undefined;
 const str = (f: FormData, k: string) => String(f.get(k) ?? "").trim();
@@ -124,16 +125,19 @@ export async function addTeacher(_prev: Result, formData: FormData): Promise<Res
   if (DEMO) return { ok: `Demo mode: ${full_name} would get a teacher account and an email to choose a password.` };
 
   const admin = createAdminClient();
-  const { data: existing } = await admin.rpc("auth_user_id_by_email", { e: email });
+  // ADSAT logins have an address of their own, so an Aenglish teacher's email can be used there too.
+  const dsat = await isAdsat(), login = dsat ? adsatLogin(email) : email;
+  if (email.length > MAX_EMAIL) return { error: "Type a real email address for the teacher." };
+  const { data: existing } = await admin.rpc("auth_user_id_by_email", { e: login });
   if (existing) {
-    return { error: "This email already has an Aenglish account. Open that person in People and change the role to Teacher.", id: String(existing) };
+    return { error: dsat ? "This email already has an ADSAT account." : "This email already has an Aenglish account. Open that person in People and change the role to Teacher.", id: String(existing) };
   }
   // A long random password nobody knows; the teacher chooses their own from the email link.
   const { data: made, error } = await admin.auth.admin.createUser({
-    email,
+    email: login,
     password: randomBytes(24).toString("base64url"),
     email_confirm: true,
-    user_metadata: { full_name, role: "teacher", added_by_admin: true, school: (await isAdsat()) ? "adsat" : "aenglish" },
+    user_metadata: { full_name, role: "teacher", added_by_admin: true, school: dsat ? "adsat" : "aenglish" },
   });
   if (error || !made?.user) return { error: `The account could not be made: ${error?.message ?? "unknown error"}` };
   const id = made.user.id;
@@ -142,11 +146,11 @@ export async function addTeacher(_prev: Result, formData: FormData): Promise<Res
 
   let sent = false;
   if (mailReady()) {
-    const { data: link } = await admin.auth.admin.generateLink({ type: "recovery", email });
+    const { data: link } = await admin.auth.admin.generateLink({ type: "recovery", email: login });
     const token = link?.properties?.hashed_token;
     if (token) {
-      const url = `${SITE}/auth/confirm?token_hash=${encodeURIComponent(token)}&type=recovery`;
-      sent = (await ((await isAdsat()) ? adsatInvite : inviteTeacherEmail)({ full_name, email, link: url })).sent;
+      const url = `${SITE}/auth/confirm?token_hash=${encodeURIComponent(token)}&type=recovery${dsat ? "&site=andsat" : ""}`;
+      sent = (await (dsat ? adsatInvite : inviteTeacherEmail)({ full_name, email, link: url })).sent;
     }
   }
   refresh();

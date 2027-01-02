@@ -9,7 +9,7 @@ export async function GET(request: NextRequest) {
   const base = process.env.NEXT_PUBLIC_SITE_URL || url.origin;
   const code = url.searchParams.get("code");
   if (code) {
-    const supabase = await createClient();
+    const supabase = await createClient("aenglish");
     const { data } = await supabase.auth.exchangeCodeForSession(code);
     if (data.user) {
       const { data: profile } = await supabase

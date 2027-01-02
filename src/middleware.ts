@@ -2,6 +2,7 @@ import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 import { DEMO, DEMO_COOKIE } from "@/lib/demo/mode";
 import { missingLesson } from "@/lib/lesson-404";
+import { sessionCookie } from "@/lib/school-accounts";
 import { SCHOOL_HEADER, schoolOfPath } from "@/lib/school-path";
 
 const PRIVATE = ["/teacher", "/student", "/admin", "/andsat/teacher", "/andsat/student", "/andsat/admin", "/andsat/buoi-hoc", "/andsat/lop", "/andsat/bai-nop", "/andsat/bai-da-lam", "/andsat/tai-khoan"];
@@ -30,6 +31,7 @@ export async function middleware(request: NextRequest) {
     process.env.NEXT_PUBLIC_SUPABASE_URL!,
     process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
     {
+      cookieOptions: { name: sessionCookie(request.cookies.getAll().map((c) => c.name), schoolOfPath(path)) },
       cookies: {
         getAll() {
           return request.cookies.getAll();

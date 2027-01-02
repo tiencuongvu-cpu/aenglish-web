@@ -1,0 +1,53 @@
+@g06.1 fe424f
+S Câu chính: "The poet Wisława Szymborska SPENT much of her working life...".
+S "Who received the Nobel Prize in 1996" chen giữa, đã ĐÓNG bằng phẩy sau 1996.
+S Mở cũng phải bằng phẩy: đáp án D.
+A Chấm phẩy không mở được phần chen.
+B Có dấu đóng mà thiếu dấu mở. Đáp án á quân.
+C Gạch ngang mở thì phải gạch ngang đóng.
+M Tìm dấu ở đầu KIA của phần chen rồi chép lại đúng loại dấu đó.
+
+@g06.2 b930a0
+S Câu chính: "The bridge's cables... WERE replaced over the course of a single winter".
+S Phần chen mở bằng GẠCH NGANG sau cables.
+S Đóng bằng gạch ngang, rồi tới were: đáp án B.
+A Không có dấu đóng.
+C Phẩy khác loại với dấu mở. Đáp án á quân.
+D Chấm phẩy không đóng phần chen, và bên phải không có chủ ngữ.
+M Một cặp, một loại dấu. Nhìn kỹ dấu mở: gạch ngang hay phẩy rất dễ lướt qua.
+
+@g06.3 085fb2
+S "CHEMIST Alice Ball": chức danh đứng ngay trước tên, không có the.
+S Cả cụm là chủ ngữ của "developed".
+S Không dấu giữa chủ ngữ và động từ: đáp án C.
+A Hai chấm cắt chủ ngữ khỏi động từ.
+B Gạch ngang lẻ cũng vậy.
+D Một phẩy lẻ trước động từ. Đáp án á quân vì cuối câu có phần chen khác dùng phẩy.
+M Một dấu phẩy ĐƠN ĐỘC giữa chủ ngữ và động từ luôn sai. Hoặc không có, hoặc đủ một cặp.
+
+@g06.4 29cf61
+S Câu chính: "The novelist's most quoted line... DOES NOT in fact appear in any of her novels".
+S Lời trích nằm giữa, nói rõ line ấy là gì, và kết bằng phẩy trong ngoặc kép.
+S Mở bằng phẩy: đáp án A.
+B Có phẩy đóng mà thiếu phẩy mở. Đáp án á quân.
+C Sau hai chấm là hết câu chính, does not appear sẽ mất chủ ngữ.
+D Bên trái chấm phẩy chưa phải câu.
+M Most quoted line chỉ có MỘT, nên lời trích là phần thêm, kẹp giữa hai phẩy. Đừng thấy lời trích là đặt hai chấm.
+
+@g06.5 5fbf64
+S Chủ ngữ: "Birds that nest in cavities". Mệnh đề that cho biết loài chim NÀO.
+S Động từ: TEND.
+S Mệnh đề cần thiết không kẹp phẩy, và không có dấu trước động từ: đáp án A.
+B They là chủ ngữ thừa.
+C Gạch ngang cắt chủ ngữ khỏi động từ.
+D Phẩy lẻ trước động từ. Đáp án á quân vì chủ ngữ hơi dài, đọc muốn ngừng.
+M Mệnh đề bắt đầu bằng THAT thì không có phẩy. Bỏ nó đi câu thành nói về mọi loài chim, sai nghĩa.
+
+@g06.6 d7ea6a
+S Câu chính: "the painting... WAS not the work of the master himself".
+S Phần chen "though skillfully done and certainly old" mở bằng phẩy sau painting.
+S Đóng bằng phẩy, rồi was: đáp án D.
+A Thiếu dấu đóng. Đáp án á quân vì old was đọc liền vẫn hiểu.
+B Chấm phẩy không đóng phần chen.
+C Đóng đúng nhưng thêm it thừa: the painting, it was.
+M Bỏ phần chen ra và đọc: "the painting was not the work...". Xuôi thì đáp án đúng, thừa chữ thì sai.

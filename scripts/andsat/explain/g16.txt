@@ -1,0 +1,107 @@
+@g16.1 851912
+S Câu một: tro nhiều tới mức "CROPS FAILED on the other side of the world".
+S Câu hai: "SNOW FELL in New England in June". Đủ câu.
+S Hai câu đủ: chấm phẩy, đáp án A.
+B Không dấu thì hai câu dính nhau.
+C Chỉ có phẩy là comma splice. Đáp án á quân.
+D Where snow fell nghe như cả nửa kia thế giới là New England, rối nghĩa.
+M Câu rất ngắn vẫn là câu đủ: snow fell có chủ ngữ và động từ.
+
+@g16.2 b5b051
+S Chủ ngữ: "The DISCOVERY of a second set of footprints". Gạch phần chen "smaller than... heavy".
+S Còn lại: The discovery ___ the investigators to reconsider. Thiếu động từ chính.
+S Led: đáp án C.
+A Have led là số nhiều, hợp với footprints. Đáp án á quân.
+B Which led để discovery mất động từ.
+D Leading không chia.
+M Sau phần chen dài, đọc lại chủ ngữ liền với chỗ trống. Câu còn thiếu gì sẽ hiện ra.
+
+@g16.3 339690
+S Câu chính: "The orchard's owner... GRAFTED more than two hundred varieties".
+S Phần chen mở bằng GẠCH NGANG sau owner.
+S Đóng bằng gạch ngang: đáp án B.
+A Chấm phẩy không đóng phần chen.
+C Không có dấu đóng.
+D Phẩy khác loại với dấu mở. Đáp án á quân.
+M Thấy một gạch ngang ở giữa câu thì tìm chiếc thứ hai. Nếu chưa có, chỗ trống chính là nó.
+
+@g16.4 7d3039
+S Chủ ngữ: "The REPORT". Gạch "on the condition of the region's lighthouses" và phần most of which.
+S Còn lại: The report ___ that only four could be repaired.
+S Số ít, động từ chia: concludes, đáp án D.
+A Concluding không chia.
+B Have concluded là số nhiều.
+C Conclude là số nhiều, hợp với lighthouses. Đáp án á quân.
+M Danh từ sau on, of, in không làm chủ ngữ. Hai lớp chen thì gạch cả hai.
+
+@g16.5 f94d56
+S Câu chính: "The survey ASKED residents which... and why...". Câu kể.
+S Chữ sau chỗ trống viết hoa (Many), nên ở đây là hết câu.
+S Dấu chấm: đáp án C.
+A Chấm phẩy không đi trước chữ viết hoa mở câu mới.
+B Phẩy không kết thúc câu.
+D Dấu hỏi chỉ cho câu hỏi trực tiếp. Đáp án á quân vì có asked, which, why.
+M Asked + which, why, whether: câu kể về một câu hỏi, vẫn kết bằng dấu chấm.
+
+@g16.6 7f574f
+S "TRAINED as a chemist but drawn to the theater": ai được đào tạo?
+S Ofelia Brandt. Tên bà phải đứng ngay sau phẩy.
+S Đáp án B.
+A Diễn viên không học hóa.
+C "Ofelia Brandt's stage LIGHTS": danh từ chính là đèn. Đáp án á quân.
+D Đèn cũng không học hóa.
+M Tên người ở dạng 's không làm chủ ngữ. Chữ quyết định là danh từ đứng sau 's.
+
+@g16.7 dc4230
+S Trước chỗ trống: "THREE objects were buried with the woman". Đủ câu.
+S Sau đó là ba món, ngăn nhau bằng chấm phẩy vì bên trong có phẩy.
+S Mở danh sách bằng hai chấm: đáp án D.
+A Phẩy làm chiếc gương trông như người thứ hai được chôn.
+B Không có dấu mở danh sách.
+C Chấm phẩy NGĂN các mục, không MỞ danh sách. Đáp án á quân vì phía sau toàn chấm phẩy.
+M Hai việc khác nhau: hai chấm mở danh sách, chấm phẩy ngăn các mục. Một câu có thể cần cả hai.
+
+@g16.8 89eee5
+S "The playwright INSISTED that no understudy ___ the role": đòi hỏi.
+S Sau insist that kiểu đòi hỏi dùng nguyên mẫu.
+S Take: đáp án A.
+B Takes chia theo understudy như câu thường. Đáp án á quân.
+C Took kể việc đã xảy ra, mà đây là điều kiện đặt ra.
+D Would have taken là giả định trái quá khứ.
+M Insist có hai nghĩa: ĐÒI HỎI thì dùng nguyên mẫu, còn KHẲNG ĐỊNH điều gì là thật thì chia bình thường.
+
+@g16.9 7b7888
+S Câu một: "MANY of the songs... had been carried there by SAILORS".
+S Câu hai: "FEW of the singers... had ever seen the ocean". Điều trớ trêu nằm ở đây.
+S Chấm phẩy, rồi ironically, rồi phẩy: đáp án D.
+A Thiếu dấu mạnh giữa hai câu.
+B Chấm phẩy sau ironically gán chữ trớ trêu cho câu một. Người đi biển mang bài hát đi thì có gì lạ. Đáp án á quân.
+C Hai phẩy quanh ironically, nhưng hai bên vẫn là hai câu: comma splice.
+M Trạng từ nằm giữa hai câu: xét nghĩa xem nó thuộc câu NÀO, rồi đặt chấm phẩy ở phía kia.
+
+@g16.10 b46247
+S Chủ ngữ: "EVERY ONE". Gạch "of the lantern's glass panels".
+S Every one là số ít. Đèn làm năm 1764 nên dùng quá khứ.
+S Was painted: đáp án B.
+A Have been là số nhiều.
+C Are là số nhiều, lại ở hiện tại.
+D Were đúng thì, sai số, hợp với panels. Đáp án á quân.
+M Every one of the + số nhiều: động từ số ít. Chia xong số rồi kiểm tiếp thì.
+
+@g16.11 61050d
+S "Much as the rings of a tree ___ changes in rainfall": chỗ trống thay cho RECORD.
+S Chủ ngữ là the RINGS, số nhiều.
+S Do: đáp án C.
+A Is không thay cho record được, lại là số ít.
+B Are: vòng cây LÀ sự thay đổi? Sai nghĩa.
+D Does đúng kiểu thay thế, nhưng số ít, hợp với tree. Đáp án á quân.
+M Do, does, did thay cho động từ thường đã nhắc. Be chỉ thay cho be. Rồi chia theo chủ ngữ mới.
+
+@g16.12 e23a2c
+S Câu chính: "The town's FOUNDER... PERSUADED his neighbors into draining the marsh".
+S "Elias Thorne" là tên của người ấy, chen giữa, đã mở bằng phẩy sau founder.
+S Đóng bằng phẩy, rồi tới động từ: đáp án A.
+B Mở mà không đóng. Đáp án á quân.
+C Sau chấm phẩy không có chủ ngữ.
+D Phẩy thứ hai sau persuaded cắt động từ khỏi tân ngữ.
+M Đếm phẩy quanh tên: đúng HAI, một trước một sau. Ít hơn hay nhiều hơn đều sai.

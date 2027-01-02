@@ -1,0 +1,44 @@
+@g11.1 ce3e37
+S "Working from a single jawbone..." chỉ là cụm mở đầu.
+S Sau phẩy: "the paleontologist ___ the animal's size". Câu chính chưa có động từ.
+S Estimated: đáp án A.
+B Having estimated không chia.
+C To estimate không chia.
+D Estimating không chia. Đáp án á quân vì giống dạng với working ở đầu câu.
+M Mỗi câu cần ít nhất một động từ CHIA. Đếm xem đã có chưa, chưa có thì chỗ trống phải là nó.
+
+@g11.2 36c590
+S Câu đã có động từ chính: "The desert tortoise SURVIVES long droughts by storing water".
+S Phần sau phẩy chỉ nói thêm, không có and.
+S Dùng V-ing: carrying, đáp án C.
+A It carries thành câu thứ hai nối bằng phẩy.
+B Carried sai thì, lại thiếu từ nối.
+D Carries là động từ chia thứ hai mà không có and. Đáp án á quân vì cùng thì với survives.
+M Đã có động từ chính, không có and: phần thêm dùng V-ing. Có and: dùng động từ song song.
+
+@g11.3 398ae5
+S Chủ ngữ: "The TREATY". Hiệp ước ĐƯỢC soạn và ĐƯỢC ký, nên drafted, signed là V3 bổ nghĩa.
+S Phần ấy nằm gọn giữa hai phẩy. Câu còn thiếu động từ chính.
+S Contained: đáp án B.
+A Containing không chia.
+C And contained cần một động từ chính ở trước để nối. Đáp án á quân nếu tưởng drafted, signed là động từ chính.
+D Which contained lại là mệnh đề phụ.
+M V-ed ngay sau phẩy: hỏi chủ ngữ làm hay được làm. Được làm thì đó là V3, chưa phải động từ chính.
+
+@g11.4 993677
+S Câu chính đã đủ: "the researchers LOWERED microphones into holes".
+S Phần đầu cho biết họ làm vậy ĐỂ làm gì.
+S To + nguyên mẫu: to determine, đáp án D.
+A To determining sai dạng. To ở đây chỉ mục đích, không phải giới từ. Đáp án á quân.
+B To determined không tồn tại.
+C To have determined nói việc đã xong, không phải mục đích.
+M To ở đầu câu + việc làm ở câu chính: to V = để. Chỉ dùng to V-ing sau vài cụm như look forward to.
+
+@g11.5 04e404
+S Câu đảo: chủ ngữ thật là "the historian LENA AHO", động từ was.
+S Phần sau có "and SPENT": cần một động từ quá khứ song song, và một từ nối vào Lena Aho.
+S Who found... and spent: đáp án A.
+B She found sau phẩy là comma splice.
+C Finding không song song với spent. Đáp án á quân vì finding them nghe rất tự nhiên.
+D Found thiếu từ nối, câu đã có was rồi.
+M Đọc QUA chỗ trống tới hết câu. Chữ and spent ở xa mới quyết định dạng của chỗ trống.

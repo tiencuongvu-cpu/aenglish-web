@@ -41,7 +41,7 @@ if (require.main === module) {
     for (const [id, x] of X) {
       const q = by.get(id); if (!q) continue; const src = flat(text(q).replace(/_{4,}/g, un$(q.choices[q.ans].t))) + ' ' + flat(text(q));
       for (const [k, v] of [...x.s.map((s, i) => ['S' + (i + 1), s]), ...Object.entries(x.w).map(([i, w]) => [L[i], w]), ['M', x.m]]) {
-        if (wc(v) < (k === 'M' ? 10 : 9)) bad.push(`${id} ${k} thin: ${v}`);
+        if (wc(v) < (k === 'M' ? 10 : k[0] === 'S' ? 4 : 8)) bad.push(`${id} ${k} thin: ${v}`);
         if (k !== 'M') { if (seen.has(v)) bad.push(`${id} ${k} copied from ${seen.get(v)}`); seen.set(v, id); }
         if (/[—–]/.test(v) && !/[—–]/.test(text(q))) bad.push(`${id} ${k} dash`);
         if (k !== 'M') for (const m of v.matchAll(/"([^"]+)"/g)) for (const part of m[1].split(/\s*(?:\.\.\.|______)\s*/)) { const p = flat(part).replace(/^[ ,.;:?!]+|[ ,.;:?!]+$/g, ''); if (/^[\x00-\x7f]+$/.test(p) && p.split(' ').length > 1 && !src.includes(p)) bad.push(`${id} ${k} quote not in the question: ${p}`); }

@@ -1,6 +1,7 @@
 /** The monthly letter to parents: the month's facts, and a first draft in both languages for the teacher to edit. */
 import { dsatClasses, resultsOf, vnDate } from "@/lib/andsat/data";
 import { skillName, SKILLS, type Stats } from "@/lib/andsat/engine";
+import { courseName, type courseFacts } from "@/lib/andsat/course";
 import { monthName } from "@/lib/parent-report";
 import { viPeriod, type Bi } from "@/lib/bilingual";
 import type { createClient } from "@/lib/supabase/server";
@@ -46,12 +47,13 @@ export async function monthOf(db: Supa, sid: string, period: string) {
 export type Month = Awaited<ReturnType<typeof monthOf>>;
 
 const s = (n: number) => (n === 1 ? "" : "s");
-export function draftLetter(name: string, period: string, m: Month): Bi {
+export function draftLetter(name: string, period: string, m: Month, c?: ReturnType<typeof courseFacts>[number]): Bi {
   const up = m.score && m.before ? m.score - m.before : 0;
   const vi = [
     `Kính gửi phụ huynh em ${name},`,
     m.days ? `Trong ${viPeriod(period)}, em học ${m.days} ngày trên ADSAT và làm ${m.n} câu.` : `Trong ${viPeriod(period)}, em chưa tự luyện trên ADSAT.`,
     [m.lessons ? `Em đi học ${m.came} trên ${m.lessons} buổi.` : "", m.set ? `Em nộp ${m.done} trên ${m.set} bài được giao.` : ""].filter(Boolean).join(" "),
+    c ? `Trong khóa ${courseName(c.key)}, em đã xong ${c.done} trên ${c.n} tuần${c.at ? ` và đang ở tuần ${c.at}` : ""}.` : "",
     m.score ? `Mock test gần nhất trong tháng em đạt ${m.score}/1600${m.before ? (up > 0 ? `, tăng ${up} điểm so với trước` : up < 0 ? `, thấp hơn lần trước ${-up} điểm` : ", bằng lần trước") : ""}.${m.goal ? ` Mục tiêu của em là ${m.goal}.` : ""}` : "Trong tháng em chưa thi mock test nào.",
     [m.strong.length ? `Em làm tốt: ${m.strong.join(", ")}.` : "", m.weak.length ? `Tháng tới em cần luyện thêm: ${m.weak.join(", ")}.` : ""].filter(Boolean).join(" "),
     "Ở nhà, gia đình giúp em giữ đều mỗi ngày khoảng 30 phút, và nhắc em làm lại các câu trong sổ lỗi.",
@@ -60,6 +62,7 @@ export function draftLetter(name: string, period: string, m: Month): Bi {
     `Dear parents of ${name},`,
     m.days ? `In ${monthName(period)}, ${name} studied on ADSAT on ${m.days} day${s(m.days)} and answered ${m.n} question${s(m.n)}.` : `In ${monthName(period)}, ${name} did not practise on ADSAT outside class.`,
     [m.lessons ? `Attendance: ${m.came} of ${m.lessons} lesson${s(m.lessons)}.` : "", m.set ? `Homework handed in: ${m.done} of ${m.set}.` : ""].filter(Boolean).join(" "),
+    c ? `In ${courseName(c.key, "en")}, ${name} has finished ${c.done} of ${c.n} weeks${c.at ? ` and is now in week ${c.at}` : ""}.` : "",
     m.score ? `The latest practice test of the month was ${m.score}/1600${m.before ? (up > 0 ? `, ${up} points higher than before` : up < 0 ? `, ${-up} points lower than before` : ", the same as before") : ""}.${m.goal ? ` The goal is ${m.goal}.` : ""}` : "There was no full practice test this month.",
     [m.strong.length ? `Strong skills: ${m.strong.join(", ")}.` : "", m.weak.length ? `To practise next month: ${m.weak.join(", ")}.` : ""].filter(Boolean).join(" "),
     "At home, please help keep a steady 30 minutes a day, and ask for the questions in the error log to be done again.",

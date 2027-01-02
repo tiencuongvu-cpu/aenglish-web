@@ -100,6 +100,7 @@ function notes() {
 }
 function close(quiet) { if (!P) return; if (!P.end && P.d) save(); cancelAnimationFrame(P.raf); P.au.pause(); P.au.removeAttribute('src'); P.o.remove(); document.body.style.overflow = P.bo; ['main', 'top', 'foot'].forEach(i => { const e = document.getElementById(i); if (e) e.inert = false; }); const f = P.back; P = null; if (!quiet) { if (/^#video-./.test(location.hash) && root.App) root.App.go('video'); else { document.querySelectorAll('[data-video]').forEach(b => { const v = by(b.dataset.video); if (v && b.classList.contains('vcard')) b.outerHTML = card(v); }); const n = f && f.dataset && f.dataset.video && document.querySelector(`[data-video="${f.dataset.video}"]`); (n || f || document.body).focus && (n || f).focus(); } } }
 async function open(id, at) {
+  if (root.App.locked()) return;
   if (!by(id) && by(id + '-' + at)) { id += '-' + at; at = undefined; } /* #video-nle-1 */
   const v = by(id); if (!v) return; const back = document.activeElement; close(true);
   const o = document.createElement('div'); o.id = 'vplay'; o.tabIndex = -1; o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true'); o.setAttribute('aria-label', 'Video: ' + v.t);

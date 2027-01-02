@@ -26,7 +26,7 @@ export default async function AdminHome() {
   const { supabase, user, profile } = await requireAdsat("admin");
   const count = (role: string, status: string) => supabase.from("profiles").select("id", { count: "exact", head: true }).eq("role", role).eq("status", status).then((r) => r.count ?? 0);
   const msgs = (course: boolean) => { const q = supabase.from("messages").select("id", { count: "exact", head: true }).ilike("body", "[ADSAT]%"); return (course ? q.eq("topic", "course").eq("status", "new") : q.neq("topic", "course").eq("handled", false)).then((r) => r.count ?? 0); };
-  const [classes, { ready, map }, results, waitS, waitT, allS, { data: teachers }, regs, mail, report, words] = await Promise.all([
+  const [classes, { ready, map }, every, waitS, waitT, allS, { data: teachers }, regs, mail, report, words] = await Promise.all([
     dsatClasses(supabase), progressOf(supabase), resultsOf(supabase, null, 1000),
     count("student", "pending"), count("teacher", "pending"), count("student", "active"),
     supabase.from("profiles").select("id, full_name").in("role", ["teacher", "admin"]).eq("status", "active").order("full_name"),
@@ -36,11 +36,13 @@ export default async function AdminHome() {
   const [members, lessons, toMark, fee, own, asks] = await Promise.all([membersOf(supabase, cids), lessonsOf(supabase, cids, dayStart(today()), dayStart(plusDays(today(), 7))), untaken(supabase, cids), loadFees(supabase, { classIds: cids }), toGrade(supabase, cids), askThreads(supabase)]);
   const grade = own.reduce((a, x) => a + x.n, 0);
   const names = new Map(members.map((m) => [m.id, m.full_name]));
-  const others = [...new Set(results.map((r) => r.user_id))].filter((x) => !names.has(x));
+  const others = [...new Set(every.map((r) => r.user_id))].filter((x) => !names.has(x));
   if (others.length) {
-    const { data } = await supabase.from("profiles").select("id, full_name").in("id", others);
+    const { data } = await supabase.from("profiles").select("id, full_name").in("id", others).eq("role", "student");
     (data ?? []).forEach((p) => names.set(p.id as string, p.full_name as string));
   }
+  // Tests that teachers and the admin try themselves are not students' work.
+  const results = every.filter((r) => names.has(r.user_id));
   const inClass = [...new Set(members.map((m) => m.id))];
   const errs = await errorsOf(supabase, inClass);
   const quiet = inClass.filter((x) => (week(map.get(x)?.stats).last ?? "") < daysAgo(5));

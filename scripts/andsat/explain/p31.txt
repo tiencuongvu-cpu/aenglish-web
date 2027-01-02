@@ -1,9 +1,9 @@
-@p31.1 c70c19
+@p31.1 7fb89f
 S Câu hỏi "why does... need people in order to survive" hỏi lý do cây không tự sống tiếp được.
 S Chi tiết trả lời: "The plant makes no seeds that will grow."
 S Vì vậy năm nào nông dân cũng phải đào củ, tách củ con và trồng lại. Họ dừng thì cây hết.
 A Đoạn chỉ nói mỗi bông có ba sợi đỏ, không nói gì tới sức nặng.
-B Hái trước bình minh là để giữ vị của saffron, không phải để cây sống được.
+B Hái trước bình minh là vì hoa héo dần trong ngày, không phải để cây sống được.
 D Hai tuần là thời gian hoa nở mỗi mùa thu, không phải tuổi thọ của cây.
 M Đoạn có nhiều con số và chi tiết thú vị. Chỉ giữ chi tiết trả lời đúng chữ hỏi, ở đây là "survive", không phải "picked" hay "expensive".
 @p31.2 cdf3f1

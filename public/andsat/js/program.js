@@ -12,14 +12,9 @@ const lessons = L => L.map(s => `<a class="wkl" href="#bai-${s.toLowerCase()}">$
 /* the last time a set of this week was finished */
 const lastOf = (k, p) => E.D.tests.filter(t => t.key === `WK:${k}:${p}`).pop();
 const sum = t => t.mods.reduce((a, m) => [a[0] + m.n, a[1] + m.qs.length], [0, 0]);
-const parts = w => ['a', 'r', 'b', 'm', ...(w.rev ? ['o'] : []), ...(w.voc ? ['v'] : []), 'e', w.mock ? 't' : 'c'];
+const parts = E.parts;
 /* finished sets and tests become ticks: results are kept only for the last 60, ticks stay */
-function sync(id) {
-  const D = E.D, P = pre(id); let ch = false; const on = k => { if (!D.wk[k]) { D.wk[k] = true; ch = true; } };
-  D.tests.forEach(t => { const m = /^WK:([an]?)(\d+):([rmoc])$/.exec(t.key || ''); if (!m || m[1] !== P) return; const [ok, n] = sum(t); if (m[3] === 'c' ? ok / n >= PASS : n >= 8) on(`${P}${m[2]}.${m[3]}`); });
-  plan(id).forEach((w, i) => { const k = P + i; if (w.mock) { const [a, b] = w.mock.split(':'); if (D.tests.some(t => t.kind === a && String(t.key) === b)) on(k + '.t'); } if (!D.wk[k] && parts(w).every(p => D.wk[`${k}.${p}`])) on(k); });
-  if (ch) E.save();
-}
+const sync = id => { if (E.ticks(E.D, pre(id))) E.save(); };
 const box = (k, t) => `<label class="wkt"><input type="checkbox" data-wk="${k}" ${E.D.wk[k] ? 'checked' : ''}><span>${t}</span></label>`;
 const auto = (k, t) => `<span class="wkt${E.D.wk[k] ? ' on' : ''}"><i aria-hidden="true">${E.D.wk[k] ? '✓' : ''}</i><span>${t}${E.D.wk[k] ? '<span class="vh"> (đã xong)</span>' : ''}</span></span>`;
 const btn = (o, i, p, t, y) => `<button class="btn s${y ? ' y' : ''}" data-do="wk" data-c="${o.id}" data-i="${i}" data-p="${p}">${t}</button>`;
@@ -68,11 +63,7 @@ W.next = () => {
   const P = pre(id), i = plan(id).findIndex((w, j) => !E.D.wk[P + j]); if (i < 0) return null; const w = plan(id)[i], p = parts(w).find(x => !E.D.wk[`${P}${i}.${x}`]);
   return { href: '#' + PAGE[id][0], name: PAGE[id][1], week: w.t, step: STEP[p] };
 };
-/* where to start, from the diagnostic: 22 Medium questions, so it can tell "not ready" from "ready", but not 1400 from 1500 */
-W.advice = R => { const x = share(R); return x < .5
-  ? { t: 'Bắt đầu từ chặng nền tảng', d: 'Bạn đúng chưa tới một nửa số câu mức vừa. Bốn tuần tự học miễn phí sẽ giúp phần ngữ pháp, từ vựng và tiếng Anh Toán chắc trước khi vào khóa.', href: '#nen-tang', b: 'Mở chặng nền tảng' }
-  : x < .9 ? { t: 'Bạn hợp với khóa Basic 1450', d: 'Bạn đã có nền. Khóa này đi hết 30 kỹ năng trong 12 tuần. Các kỹ năng sai ở dưới là chỗ cần chú ý nhất.', href: '#khoa-1450', b: 'Xem khóa Basic 1450' }
-  : { t: 'Làm một mock test để chọn khóa', d: 'Bạn làm rất tốt các câu mức vừa. Bài này chưa đủ khó để biết bạn đã tới 1450 chưa. Mock test từ 1450 trở lên thì vào Intensive 1600, dưới mức đó thì học Basic 1450.', href: '#thi-thu', b: 'Mở phòng thi thử' }; };
+W.advice = R => { const [ok, n] = sum(R); return root.Content.advise({ kind: R.kind, ok, n, total: R.total }); };
 /* the courses laid over the weeks left before the test; null when the first of them does not fit */
 W.path = (now, goal, n) => {
   const link = id => `<a href="#${PAGE[id][0]}">${PAGE[id][1]}</a>`, L = []; let at = 1; const add = (id, k, t) => { if (at + k - 1 > n) return false; L.push([`Tuần ${at} đến ${at + k - 1}`, t || `${link(id)}, học theo từng tuần trong khóa.`]); at += k; return true; };
@@ -80,5 +71,7 @@ W.path = (now, goal, n) => {
   else if (now < 1350) { if (!add(15, 12)) return null; } else if (now < 1450) { if (!add(15, 7, `${link(15)}, bắt đầu từ tuần 6. Kỹ năng nào của năm tuần đầu còn yếu thì tự ôn.`)) return null; } else if (!add(16, 8)) return null;
   if (now < 1450 && goal > 1450) add(16, 8, `${link(16)}, khi mock test đã ổn định từ khoảng 1450. Chưa tới thì ôn lại các kỹ năng yếu của khóa Basic.`); if (at <= n) L.push(at === n ? [`Tuần ${n}`, 'Một mock test trên Bluebook đầu tuần. Ba ngày cuối chỉ ôn sổ lỗi.'] : [`Tuần ${at} đến ${n}`, 'Mỗi tuần một mock test, có ít nhất hai đề trên Bluebook. Ba ngày cuối chỉ ôn sổ lỗi.']); return L;
 };
+/* who still needs the advice: not staff, and not a student whose class already gives the path */
+W.guide = () => { const A = root.Access; return !A.staff() && !(A.member() && (A.course('S15') || A.course('S16'))); };
 root.Program = W;
 })(window);

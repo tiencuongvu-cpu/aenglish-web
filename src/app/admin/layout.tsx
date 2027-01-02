@@ -27,12 +27,12 @@ export default async function AdminLayout({ children }: { children: React.ReactN
   const mkt = marketing.ready ? reminders(mergeTasks(MARKETING_TASKS, marketing.rows, today, false, PLAN_START), today) : null;
   return (
     <>
-      <AppHeader name={profile.full_name} role="admin" />
-      <div className="container-x grid grid-cols-1 gap-6 py-6 sm:py-8 lg:grid-cols-[220px_minmax(0,1fr)] lg:gap-10">
+      <AppHeader name={profile.full_name} role="admin" wide />
+      <div className="container-wide grid grid-cols-1 gap-4 py-4 sm:py-5 lg:grid-cols-[212px_minmax(0,1fr)] lg:gap-6">
         <Suspense fallback={null}>
           <AdminNav badges={{ posts: drafts ?? 0, messages: msgs ?? 0, people: waiting ?? 0, registrations: regs.error ? 0 : (regs.count ?? 0), research: research.error ? 0 : (research.count ?? 0), marketing: mkt ? mkt.overdue.length + mkt.today.length : 0 }} />
         </Suspense>
-        <main className="min-w-0 space-y-8">{children}</main>
+        <main className="dash min-w-0 space-y-5">{children}</main>
       </div>
     </>
   );

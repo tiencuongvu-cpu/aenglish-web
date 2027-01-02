@@ -10,7 +10,7 @@ const ROLE_LABEL: Record<Role, string> = { admin: "Admin", teacher: "Teacher", s
 const SWITCH = "/site/adsat";
 
 /** Header of the signed-in Aenglish pages. */
-export default async function AppHeader({ name, role }: { name: string; role: Role }) {
+export default async function AppHeader({ name, role, wide = false }: { name: string; role: Role; /** the same width as the dashboards */ wide?: boolean }) {
   const links: [string, string][] =
     role === "student"
       ? [["/student", "My dashboard"], ["/student/work", "My work"], ["/library?type=news", "News Lessons"], ["/ielts", "IELTS practice"], ["/books", "Books"], ["/level-test", "Level check"]]
@@ -19,7 +19,7 @@ export default async function AppHeader({ name, role }: { name: string; role: Ro
         : [["/teacher", "My classes"], ["/teacher/resources", "Resources"], ["/teacher/bank", "Bank"], ["/teacher/posts", "Posts"], ["/library", "News Lessons"], ["/ielts", "IELTS practice"], ["/books", "Books"]];
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-paper/95 backdrop-blur">
-      <div className="container-x flex h-16 items-center justify-between gap-4">
+      <div className={`${wide ? "container-wide" : "container-x"} flex h-16 items-center justify-between gap-4`}>
         <div className="flex items-center gap-6">
           <Logo href={links[0][0]} />
           <nav className="hidden items-center gap-1 text-sm font-bold md:flex">

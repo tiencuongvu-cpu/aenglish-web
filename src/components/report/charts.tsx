@@ -100,7 +100,7 @@ export function Bars({ rows, max = 100 }: { rows: Bar[]; max?: number }) {
         );
         return (
           <li key={r.key}>
-            {r.onOpen ? <button type="button" onClick={r.onOpen} className="rp-mark rp-track block w-full px-2 py-1.5 text-left hover:bg-paper-2">{inner}</button> : <div className="px-2 py-1.5">{inner}</div>}
+            {r.onOpen ? <button type="button" onClick={r.onOpen} className="rp-mark rp-track block w-full px-2 py-1 text-left hover:bg-paper-2">{inner}</button> : <div className="px-2 py-1">{inner}</div>}
           </li>
         );
       })}
@@ -166,13 +166,13 @@ const HEAT = ["#f0f0f4", "#bdc9ff", "#7d92ff", "#3d5dff", "#1b33c9"];
 export const heat = (n: number, top: number) => (n <= 0 ? HEAT[0] : HEAT[Math.min(4, Math.max(1, Math.ceil((n / Math.max(1, top)) * 4)))]);
 
 /** Weeks across, Monday to Sunday down. Darker = more. Days after `today` are left empty. */
-export function Calendar({ days, today, top, tip, onOpen }: { days: { day: string; n: number; month: string | null }[]; today: string; top: number; tip: (day: string, n: number) => Tip; onOpen: (day: string) => void }) {
+export function Calendar({ days, today, top, tip, onOpen, weekdays = ["Mon", "", "Wed", "", "Fri", "", "Sun"], less = "Less", more = "More" }: { weekdays?: string[]; less?: string; more?: string; days: { day: string; n: number; month: string | null }[]; today: string; top: number; tip: (day: string, n: number) => Tip; onOpen: (day: string) => void }) {
   const weeks = Math.ceil(days.length / 7);
   return (
     <div>
       <div className="flex gap-1.5">
         <div className="grid shrink-0 grid-rows-7 gap-[3px] pt-4 text-[11px] leading-none text-mute" aria-hidden="true">
-          {["Mon", "", "Wed", "", "Fri", "", "Sun"].map((d, i) => <span key={i} className="flex items-center">{d}</span>)}
+          {weekdays.map((d, i) => <span key={i} className="flex items-center">{d}</span>)}
         </div>
         <div className="grid min-w-0 flex-1 gap-[3px]" style={{ gridTemplateColumns: `repeat(${weeks}, minmax(0, 1fr))` }}>
           {Array.from({ length: weeks }, (_, w) => (
@@ -180,9 +180,9 @@ export function Calendar({ days, today, top, tip, onOpen }: { days: { day: strin
               <span className="h-[13px] text-[11px] leading-none whitespace-nowrap text-mute" aria-hidden="true">{days[w * 7].month}</span>
               {days.slice(w * 7, w * 7 + 7).map((d) =>
                 d.day > today ? (
-                  <span key={d.day} className="aspect-square max-h-7 w-full" />
+                  <span key={d.day} className="aspect-square max-h-4 w-full" />
                 ) : (
-                  <Mark key={d.day} tip={tip(d.day, d.n)} onOpen={() => onOpen(d.day)} x={((w + 0.5) / weeks) * 100} className="aspect-square max-h-7 w-full !rounded">
+                  <Mark key={d.day} tip={tip(d.day, d.n)} onOpen={() => onOpen(d.day)} x={((w + 0.5) / weeks) * 100} className="aspect-square max-h-4 w-full !rounded">
                     <span className={`rp-fill block h-full w-full rounded ${d.day === today ? "outline-2 -outline-offset-2 outline-ink" : ""}`} style={{ background: heat(d.n, top) }} />
                   </Mark>
                 ),
@@ -192,7 +192,7 @@ export function Calendar({ days, today, top, tip, onOpen }: { days: { day: strin
         </div>
       </div>
       <p className="mt-2 flex items-center justify-end gap-1 text-[11px] text-mute" aria-hidden="true">
-        Less {HEAT.map((c) => <span key={c} className="h-2.5 w-2.5 rounded-[3px]" style={{ background: c }} />)} More
+        {less} {HEAT.map((c) => <span key={c} className="h-2.5 w-2.5 rounded-[3px]" style={{ background: c }} />)} {more}
       </p>
     </div>
   );
@@ -201,7 +201,7 @@ export function Calendar({ days, today, top, tip, onOpen }: { days: { day: strin
 /** Each student is a dot in the column of their mark or band, so the whole class shows at once. */
 export function PeopleDots({ groups, onOpen }: { groups: { label: string; people: { id: string; initials: string; tip: Tip; flag?: boolean }[] }[]; onOpen: (id: string) => void }) {
   return (
-    <div className="flex min-h-40 items-end">
+    <div className="flex min-h-32 items-end">
       {groups.map((g, i) => (
         <div key={g.label} className="min-w-0 flex-1">
           <div className="flex flex-wrap-reverse content-start justify-center gap-1 border-b border-line px-0.5 pb-1.5">

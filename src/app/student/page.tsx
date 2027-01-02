@@ -11,6 +11,12 @@ import EmailReminderCard from "@/components/EmailReminderCard";
 import JoinClassForm from "@/components/JoinClassForm";
 import { PigFace, PlayPigButton } from "@/components/pig/PigLauncher";
 import { stageOf } from "@/lib/pig/engine";
+import Workspace, { Kpi, type PageLink, type Section } from "@/components/dash/Workspace";
+import LinkColumns from "@/components/dash/LinkColumns";
+import { owed, vnd } from "@/lib/fees";
+import { addDays, asSkill, longDay, mondayOf, SKILL_HEX } from "@/lib/report/types";
+import { vnDay } from "@/lib/pig/engine";
+
 import { publishedPosts } from "@/lib/content/cache";
 import { requireRole } from "@/lib/auth";
 import { firstName, fmtDate, levelsCovered, relTime, SKILL_COLOR, SKILL_LABEL, youtubeEmbed } from "@/lib/format";
@@ -195,7 +201,6 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
     .map((a) => ({ a, s: subBy.get(a.id)! }))
     .sort((x, y) => String(y.s.graded_at ?? y.s.submitted_at).localeCompare(String(x.s.graded_at ?? x.s.submitted_at)));
   const waiting = handedIn.filter((h) => !h.s.graded_at && h.a.ielts_kind !== "lesson").length;
-  const feedbackCount = handedIn.filter((h) => h.s.graded_at).length;
 
   // "Today": a lesson to study (not started yet, at the student's level if known).
   const started = new Set(lessons.map((l) => l.slug));
@@ -232,170 +237,130 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
     shown: [...(classes.length ? [] : forYou.list.map((x) => x.p.slug)), ...(suggested ? [suggested.slug] : [])],
   });
 
-  return (
-    <>
-      <AppHeader name={profile.full_name} role={profile.role} />
-      <main className="container-x space-y-8 py-8 sm:py-10">
-        {/* Greeting, then the teacher's tasks first (Vu, 14 Dec 2026), then Today. */}
-        <header className="flex flex-wrap items-end justify-between gap-4" data-greeting>
-            <div>
-              <p className="font-hand text-2xl text-brand-600">{greeting()},</p>
-              <h1 className="font-display text-4xl font-bold tracking-tight sm:text-5xl">{firstName(profile.full_name)}!</h1>
-              <p className="mt-2 max-w-xl text-ink-2">
-                {classes.length
-                  ? todo.length
-                    ? `You have ${todo.length} task${todo.length > 1 ? "s" : ""} to do.${streak > 1 ? ` ${streak} weeks in a row of handing in work!` : ""}`
-                    : "You're all caught up with your class work."
-                  : <>{forYou.newCount > 0 && <><Link href="/student#new-lessons" className="font-bold text-brand-600 underline">{forYou.newCount} new News Lesson{forYou.newCount > 1 ? "s" : ""}</Link> waiting for you. </>}{waitingApproval ? "Welcome! News Lessons, the level check and Aenglish points are open to you now." : <>You&apos;re a free learner: every lesson, IELTS practice and game is open to you. Got a class code from a teacher? <Link href="/student#join" className="font-bold text-brand-600 underline">Join a class</Link>.</>}</>}
-              </p>
-            </div>
-            <div className="flex flex-wrap gap-2">
-              {classes.map((c) => (
-                <span key={c.id} className="chip bg-paper-2">{c.name} · {isCourseCode(c.course) ? courseOfLevel(c.course)?.short ?? c.course : c.level}</span>
-              ))}
-              {levelCheck && <span className="chip bg-sky-100">My level: {levelCheck.level}</span>}
-            </div>
-        </header>
+  const assessedRows = await assessed;
+  const withCourse = courseFilter ? `&course=${courseFilter}` : "";
+  const pages: PageLink[] = TABS.map(([t, label, icon]) => ({ href: t === "today" && !withCourse ? "/student" : `/student?tab=${t}${withCourse}`, label, icon, active: t === tab, badge: t === "today" ? todayBadge : null }));
+  const week7 = stats.weekDays.map((n, i) => ({ day: addDays(mondayOf(vnDay()), i), n: Number(n) }));
+  const part = (on: unknown, id: string, label: string, icon: string, body: () => React.ReactNode, badge?: number | null): Section[] => (on ? [{ id, label, icon, badge, body: body() }] : []);
+  let sections: Section[] = [];
 
-        <LevelSync />
-
-        {!waitingApproval && myCourses.length > 0 && (
-          <section className="space-y-3" id="my-courses" data-my-courses>
-            <div className="flex flex-wrap items-end justify-between gap-3">
-              <h2 className="h2 text-2xl">{myCourses.length > 1 ? "My courses" : "My course"}</h2>
-              {myCourses.length > 1 && (
-                <nav aria-label="Show one course" className="flex flex-wrap gap-2" data-course-filter>
-                  <Link href={`/student?tab=${tab}`} className={`chip ${!courseFilter ? "bg-ink text-white" : "bg-white"}`} aria-current={!courseFilter ? "page" : undefined}>All my courses</Link>
-                  {myCourses.map((code) => (
-                    <Link key={code} href={`/student?tab=${tab}&course=${code}`} className={`chip ${courseFilter === code ? "bg-ink text-white" : "bg-white"}`} aria-current={courseFilter === code ? "page" : undefined}>
-                      {code.startsWith("I") ? `IELTS ${courseOfLevel(code)?.short ?? code}` : courseOfLevel(code)?.series === "core" ? `Core English ${code}` : (courseOfLevel(code)?.name ?? dsatName(code) ?? code)}
+  if (tab === "today") {
+    const openBills = fees.enabled ? fees.bills.filter((b) => owed(b, fees.payments) > 0) : [];
+    const toPay = openBills.reduce((t, b) => t + owed(b, fees.payments), 0);
+    sections = [
+      ...part(true, "overview", "Overview", "🏠", () => (
+        <>
+          {emailReminder}
+          <nav aria-label="My progress in numbers" className="grid grid-cols-2 gap-3 sm:grid-cols-3 xl:grid-cols-6" data-progress-strip>
+            {classes.length > 0 ? <Kpi label="Tasks to do" value={todo.length} sub={waiting ? `${waiting} waiting for marking` : `${done} of ${current.length} handed in`} href="#my-tasks" tone={todo.some((a) => a.due_at && new Date(a.due_at).getTime() < now) ? "warn" : ""} /> : <Kpi label="New lessons" value={forYou.newCount} sub="free, with points" href="#for-you" />}
+            <Kpi label="Study streak" value={`${stats.streak} day${stats.streak === 1 ? "" : "s"}`} sub={stats.today ? "✓ you studied today" : "study today to keep going"} href="/student?tab=progress#report=study" />
+            <Kpi label="Average mark" value={avg == null ? "–" : `${avg}%`} sub={`in ${graded.length} marked task${graded.length === 1 ? "" : "s"}`} href="/student?tab=progress#report=marks" />
+            <Kpi label="IELTS answers marked" value={totals.writing + totals.speaking} sub="see my bands" href="/student?tab=progress#report=ielts" />
+            <Kpi label="Words to review" value={words.due} sub={words.total ? `${words.total} saved` : "save words from lessons"} href="/student/words" />
+            {toPay > 0 ? <Kpi label="Fees to pay" value={vnd(toPay)} sub="how to pay" href="#my-fees" tone="warn" /> : <Kpi label="Lessons" value={lessons.length} sub={`${lessonsFinished} finished`} href="/student?tab=progress#report=lessons" />}
+          </nav>
+          <div className="grid gap-3 lg:grid-cols-2 xl:grid-cols-[1.25fr_1fr_1fr] [&>*]:min-w-0" id="today" data-today>
+            <section className="card space-y-3">
+              {classes.length > 0 ? (
+                <>
+                  <div className="flex items-baseline justify-between gap-2">
+                    <h2 className="h2">To do</h2>
+                    <a href="#my-tasks" className="text-sm font-bold text-brand-600 hover:underline">{todo.length > 5 ? `All ${todo.length}` : "All my tasks"} ›</a>
+                  </div>
+                  {homeworkToday.length > 0 && (
+                    <div className="rounded-xl bg-lime-100 p-3 text-sm" data-homework-today>
+                      <p className="text-xs font-extrabold">Today&apos;s homework</p>
+                      {homeworkToday.map(({ a, line }) => (
+                        <Link key={a.id} href={`/student/assignments/${a.id}`} className="mt-0.5 block leading-5 hover:underline">
+                          <b>{a.title.replace(/^Weeks? [\d–]+ · /, "")}:</b> {line}
+                        </Link>
+                      ))}
+                    </div>
+                  )}
+                  <ul className="divide-y divide-line">
+                    {todo.slice(0, 5).map((a) => {
+                      const late = !!a.due_at && new Date(a.due_at).getTime() < now;
+                      return (
+                        <li key={a.id}>
+                          <Link href={`/student/assignments/${a.id}`} className="flex items-center gap-3 py-2 hover:text-brand-700" data-task-now>
+                            <span className={`badge shrink-0 ${SKILL_COLOR[a.skill][1]}`}>{SKILL_LABEL[a.skill]}</span>
+                            <span className="min-w-0 flex-1">
+                              <span className="block truncate text-sm font-bold">{a.title}</span>
+                              {inProgress(a) && <span className="block text-xs text-mute">{inProgress(a)}</span>}
+                            </span>
+                            {a.due_at && <span className={`shrink-0 text-xs font-bold ${late ? "text-rose-500" : "text-mute"}`}>{late ? `Late · ${relTime(a.due_at)}` : `Due ${relTime(a.due_at)}`}</span>}
+                          </Link>
+                        </li>
+                      );
+                    })}
+                    {!todo.length && <li className="rounded-xl bg-lime-100 p-3 text-sm font-semibold">Nothing to do right now. Great job! 🎉</li>}
+                  </ul>
+                </>
+              ) : (
+                <>
+                  <h2 className="h2">Start here</h2>
+                  <ul className="divide-y divide-line text-sm">
+                    <li><Link href={lastPlacement ? resultHref(lastPlacement.id) : "/level-test"} className="flex justify-between gap-3 py-2 font-bold hover:text-brand-700"><span>🎓 {lastPlacement ? placementLine(lastPlacement) : levelCheck ? `Your level: ${levelCheck.level}` : "Find your level"}</span><span aria-hidden="true">›</span></Link></li>
+                    <li><a href="#for-you" className="flex justify-between gap-3 py-2 font-bold hover:text-brand-700"><span>📰 News Lessons picked for you</span><span aria-hidden="true">›</span></a></li>
+                    <li><Link href="/student?tab=practice" className="flex justify-between gap-3 py-2 font-bold hover:text-brand-700"><span>🎯 IELTS practice, tests and games</span><span aria-hidden="true">›</span></Link></li>
+                    <li><a href="#class-code" className="flex justify-between gap-3 py-2 font-bold hover:text-brand-700"><span>🔑 Join a class with a code</span><span aria-hidden="true">›</span></a></li>
+                    <li><Link href="/courses" className="flex justify-between gap-3 py-2 font-bold hover:text-brand-700"><span>📘 See the courses</span><span aria-hidden="true">›</span></Link></li>
+                  </ul>
+                </>
+              )}
+              {suggested ? (
+                <Link href={`/library/${suggested.slug}`} className="group block rounded-xl bg-paper-2 p-3 text-sm hover:underline" data-today-lesson>
+                  <p className="text-xs font-bold text-mute"><span aria-hidden="true">📰</span> Suggested lesson{suggested.level ? ` · ${suggested.level}` : ""}</p>
+                  <p className="mt-1 line-clamp-1 font-bold">{suggested.title}</p>
+                  <p className="font-bold text-brand-600">Read, listen and take the quiz →</p>
+                </Link>
+              ) : (
+                <Link href="/library" className="block rounded-xl bg-paper-2 p-3 text-sm font-bold">📰 Find a lesson →</Link>
+              )}
+            </section>
+            <section className="card space-y-4">
+              <div>
+                <div className="flex items-baseline justify-between gap-2">
+                  <h2 className="h2">My week</h2>
+                  <Link href="/student?tab=progress" className="text-sm font-bold text-brand-600 hover:underline">Progress ›</Link>
+                </div>
+                <div className="mt-2 grid grid-cols-7 gap-1.5 text-center text-[11px] text-mute">
+                  {week7.map((d, i) => (
+                    <Link key={d.day} href={`/student?tab=progress#report=day.${d.day}`} prefetch={false} className="rp-mark block" aria-label={`${longDay(d.day)}: ${d.n ? "studied" : "no study"}. Open the report`}>
+                      <span className={`rp-fill mx-auto flex h-8 items-center justify-center rounded-lg font-bold ${d.n ? "bg-brand-600 text-white" : "bg-paper-2"}`}>{d.n ? "✓" : ""}</span>
+                      {"MTWTFSS"[i]}
                     </Link>
                   ))}
-                </nav>
-              )}
-            </div>
-            {courseFilter && <p className="text-sm text-ink-2">Showing only <b>{courseOfLevel(courseFilter)?.name}</b>: its tasks, homework, timetable and marks. <Link href={`/student?tab=${tab}`} className="font-bold text-brand-600 hover:underline">Show all my courses</Link></p>}
-            {tab === "today" && (
-              <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                {courseCards.filter((c) => !courseFilter || c.code === courseFilter).map((c) => (
-                  <div key={c.code} className="rounded-3xl border-2 border-ink bg-white p-5 shadow-[4px_4px_0_0_var(--color-ink)]" data-course-card={c.code}>
-                    <p className="text-xs font-extrabold tracking-[0.12em] text-mute uppercase">{c.classNames.join(" · ")}</p>
-                    <p className="mt-1 font-display text-xl font-bold">{courseOfLevel(c.code)?.name ?? dsatName(c.code) ?? c.code}</p>
-                    <div className="mt-3 h-2 overflow-hidden rounded-full bg-paper-2" aria-hidden="true">
-                      <div className="h-full bg-lime-300" style={{ width: `${Math.round((c.status.doneUnits / c.status.units.length) * 100)}%` }} />
-                    </div>
-                    <p className="mt-1 text-sm text-ink-2">
-                      {c.status.doneUnits} of {c.status.units.length} units done{c.status.test ? ` · final test ${c.status.test.pct}%` : ""}
-                    </p>
-                    <p className="mt-1 text-sm text-ink-2">
-                      {c.today ? `${c.today} homework for today` : "No homework for today"} · {c.todo ? `${c.todo} task${c.todo > 1 ? "s" : ""} to do` : "all tasks done"}
-                    </p>
-                    <div className="mt-3 flex flex-wrap gap-2">
-                      <Link href={`/course/${c.code.toLowerCase()}`} className="btn-soft">Open the units</Link>
-                      {myCourses.length > 1 && <Link href={`/student?tab=today&course=${c.code}`} className="btn-ghost">Only this course</Link>}
-                      {c.status.eligible && <Link href={`/course/${c.code.toLowerCase()}/certificate`} className="btn-ghost">🎓 Certificate</Link>}
-                    </div>
-                    <a href={`#materials-${c.code.toLowerCase()}`} className="mt-3 inline-block text-sm font-bold text-brand-600 hover:underline">All materials for this course ↓</a>
-                  </div>
-                ))}
-              </div>
-            )}
-            {tab === "today" && courseCards.filter((c) => !courseFilter || c.code === courseFilter).map((c) => (
-              <CourseGuide key={`g-${c.code}`} code={c.code} />
-            ))}
-            {tab === "today" && courseCards.filter((c) => !courseFilter || c.code === courseFilter).map((c) => (
-              <details key={`m-${c.code}`} id={`materials-${c.code.toLowerCase()}`} className="scroll-mt-24 rounded-3xl border border-line bg-white" data-student-materials={c.code}>
-                <summary className="cursor-pointer p-4 font-bold">📚 All materials for {courseOfLevel(c.code)?.name ?? dsatName(c.code) ?? c.code}: units, Listening, books, practice</summary>
-                <ClassCourseMaterials course={c.code} teacher={false} className="border-0 shadow-none" />
-              </details>
-            ))}
-          </section>
-        )}
-
-        {waitingApproval && (
-          <section className="rounded-3xl border-2 border-ink bg-butter-100 p-5 sm:p-6" data-waiting-approval>
-            <p className="font-display text-xl font-bold">Your sign-up is with Aenglish for approval</p>
-            <p className="mt-1 text-sm text-ink-2">
-              While you wait, study the News Lessons below (they count for Aenglish points) and take the level check, so your teacher can put you in the right class.
-              Classes, teacher marking, Writing and Speaking marking and the courses open once your account is approved. We&apos;ll email you.
-            </p>
-            <div className="mt-3 flex flex-wrap gap-2">
-              <Link href="/level-test" className="btn-soft">Take the level check</Link>
-              <Link href="/courses" className="btn-ghost">See the courses</Link>
-            </div>
-          </section>
-        )}
-
-        <ParentSavedNote />
-        {parent.state.required && (
-          <section id="parent-details" className="card-pop scroll-mt-24 space-y-4 border-tang-500 bg-tang-100 p-5 sm:p-6" data-parent-required>
-            <div>
-              <p className="font-display text-xl font-bold">One step before your class: your parent&apos;s details</p>
-              <p className="text-sm font-semibold text-ink-2">Một bước trước khi vào lớp: thông tin phụ huynh</p>
-              <p className="mt-2 text-sm text-ink-2">
-                You are in a paid class. Please give your date of birth. If you are under 18, we also need your parent&apos;s name, email and mobile, so the school can send
-                them your monthly report and important notices. Only you, your teachers and the school can see these details. Your class pages open as soon as you save.
-              </p>
-              <p className="mt-1 text-sm text-mute">
-                Bạn đang học lớp có đóng phí. Vui lòng nhập ngày sinh. Nếu bạn dưới 18 tuổi, cần thêm họ tên, email và số di động của phụ huynh để trường gửi báo cáo hằng
-                tháng và các thông báo quan trọng. Chỉ bạn, giáo viên và nhà trường xem được thông tin này. Trang lớp học sẽ mở ngay khi bạn lưu.
-              </p>
-            </div>
-            <ParentDetailsForm initial={parent.fields ?? { birth_date: null, parent_name: null, parent_email: null, parent_phone: null }} />
-          </section>
-        )}
-
-        {/* Four sections, each with its own address (works without JavaScript). */}
-        <nav aria-label="Dashboard sections" className="-mx-4 flex gap-2 overflow-x-auto border-b-2 border-ink px-4 pb-3 sm:mx-0 sm:px-0" data-tabs>
-          {TABS.map(([t, label, icon]) => (
-            <Link
-              key={t}
-              href={t === "today" ? "/student" : `/student?tab=${t}`}
-              scroll={false}
-              aria-current={tab === t ? "page" : undefined}
-              className={`shrink-0 rounded-full border-2 border-ink px-4 py-1.5 text-sm font-extrabold whitespace-nowrap transition ${tab === t ? "bg-ink text-paper" : "bg-paper hover:bg-butter-100"}`}
-            >
-              <span aria-hidden="true">{icon}</span> {label}
-              {t === "today" && todayBadge > 0 && <span className={`ml-1.5 rounded-full px-1.5 text-xs ${tab === t ? "bg-tang-500 text-ink" : "bg-tang-100"}`}>{todayBadge}</span>}
-            </Link>
-          ))}
-        </nav>
-
-        {tab === "today" && (
-          <div className="space-y-8" data-tab="today">
-            {emailReminder}
-            {fees.enabled && (
-              <StudentFees bills={fees.bills} payments={fees.payments} classNames={Object.fromEntries(classes.map((c) => [c.id, c.name]))} points={myPoints} howToPay={settings.fees.howToPay} />
-            )}
-
-            {!classes.length && (
-              <section className="card-pop space-y-4 bg-sky-100 p-6 sm:p-8" data-free-path>
-                <div>
-                  <p className="eyebrow">Your path</p>
-                  <h2 className="h2 mt-1 text-2xl">Free now, a full course when you are ready</h2>
                 </div>
-                <ol className="grid gap-3 sm:grid-cols-3">
-                  <li className="rounded-2xl border border-line bg-white p-4">
-                    <p className="text-xs font-extrabold text-mute uppercase">1 · Find your level</p>
-                    <p className="mt-1 font-bold">{lastPlacement ? placementLine(lastPlacement) : levelCheck ? `Your level: ${levelCheck.level}` : "English (A1 to C2) or IELTS: your level and the course for you"}</p>
-                    <Link href={lastPlacement ? resultHref(lastPlacement.id) : "/level-test"} className="mt-2 inline-block text-sm font-bold text-brand-600 hover:underline">{lastPlacement ? "Open my report →" : levelCheck ? "Take the full check →" : "Take a level check →"}</Link>
-                  </li>
-                  <li className="rounded-2xl border border-line bg-white p-4">
-                    <p className="text-xs font-extrabold text-mute uppercase">2 · Practise for free</p>
-                    <p className="mt-1 font-bold">News Lessons, IELTS practice, tests and games</p>
-                    <Link href="/student?tab=practice" className="mt-2 inline-block text-sm font-bold text-brand-600 hover:underline">Open Practice →</Link>
-                  </li>
-                  <li className="rounded-2xl border border-line bg-white p-4">
-                    <p className="text-xs font-extrabold text-mute uppercase">3 · Join a course</p>
-                    <p className="mt-1 font-bold">{myLevel && courseOfLevel(myLevel) ? courseOfLevel(myLevel)!.name : andList(SERIES.map((s) => s.tag), "or")}</p>
-                    <Link href={myLevel && courseOfLevel(myLevel) ? `/courses/${courseOfLevel(myLevel)!.slug}` : "/courses"} className="mt-2 inline-block text-sm font-bold text-brand-600 hover:underline">See the course →</Link>
-                  </li>
-                </ol>
-              </section>
-            )}
-            {!classes.length && <NewForYou items={forYou.list} />}
-            {!classes.length && <PickedForYou recs={recs} />}
-            {classes.length > 0 && (
+              </div>
+              <div>
+                <h3 className="text-sm font-bold">{graded.length ? "My last marks" : "Marks and feedback"}</h3>
+                {graded.length ? (
+                  <LinkColumns className="mt-1" max={100} cols={graded.slice(-8).map((g) => ({ key: g.a.id, value: g.pct, text: String(g.pct), tip: `${g.a.title}: ${g.pct}%`, href: `/student?tab=progress#report=task.${g.a.id}`, color: SKILL_HEX[asSkill(g.a.skill)] }))} />
+                ) : (
+                  <p className="mt-1 text-sm text-mute">Your marks appear here as a chart when your first task is marked.</p>
+                )}
+              </div>
+              {notes[0] && (
+                <a href="#from-teacher" className="block rounded-xl bg-butter-100 p-3 text-sm hover:underline">
+                  <span className="block text-xs font-bold text-mute">💌 {notes[0].author_name || "Your teacher"} · {fmtDate(notes[0].created_at)}</span>
+                  <span className="mt-0.5 line-clamp-2 leading-5">{notes[0].body}</span>
+                </a>
+              )}
+            </section>
+            <section className="space-y-3 lg:col-span-2 lg:grid lg:grid-cols-2 lg:gap-3 lg:space-y-0 xl:col-span-1 xl:block xl:space-y-3 [&_[data-next-lesson]]:!mt-0 [&_[data-next-lesson]]:!grid-cols-1">
+              {nextLesson}
+              {classes.length > 0 && !myCourses.length && (
+                <Link href={courseLevel ? `/course/${courseLevel.toLowerCase()}` : "/course"} className="block rounded-2xl border border-line bg-white p-4 text-sm font-bold hover:border-ink" data-today-course>
+                  <span aria-hidden="true">📘</span> My course: {courseLevel ? courseTitle(courseLevel) : "Aenglish Core English"} <span className="text-brand-600">· Open the units →</span>
+                </Link>
+              )}
+            </section>
+          </div>
+        </>
+      )),
+      ...part(classes.length, "my-tasks", "My tasks", "📝", () => (
+        <>
               <section className="card-pop scroll-mt-24 p-6 sm:p-8" id="tasks" data-teacher-tasks>
                 <div className="flex flex-wrap items-end justify-between gap-3">
                   <div>
@@ -471,63 +436,79 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                   <Link href="/student?tab=work" className="btn-ghost">All tasks and marks</Link>
                 </div>
               </section>
-            )}
-            {/* The live reports are one press away: each number opens its own report on the Progress tab. */}
-            <nav aria-label="My progress in numbers" className="grid grid-cols-2 gap-3 sm:grid-cols-4" data-progress-strip>
-              {([
-                ["study", "Study streak", `${stats.streak} day${stats.streak === 1 ? "" : "s"}`],
-                ["marks", "Average mark", avg == null ? "–" : `${avg}%`],
-                ["ielts", "IELTS answers marked", String(totals.writing + totals.speaking)],
-                ["lessons", "Lessons", String(lessons.length)],
-              ] as const).map(([report, label, value]) => (
-                <Link key={report} href={`/student?tab=progress#report=${report}`} className="rounded-2xl border border-line bg-white p-4 transition hover:border-ink">
-                  <span className="block text-sm font-bold text-ink-2">{label}</span>
-                  <span className="mt-1 block font-display text-2xl font-extrabold">{value}</span>
-                  <span className="mt-0.5 block text-xs font-bold text-brand-600">See the chart →</span>
-                </Link>
-              ))}
-            </nav>
-            {classes.length > 0 && <PickedForYou recs={recs} />}
-
-            {/* Today: what to do now. */}
-            <section className="card-pop p-6 sm:p-8" id="today" data-today>
-              <h2 className="text-xs font-extrabold tracking-[0.12em] text-mute uppercase">Today</h2>
-              <div className="mt-2 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-                <div className={`rounded-2xl border border-line p-4 ${stats.today ? "bg-lime-100" : "bg-tang-100"}`} data-today-streak>
-                  <p className="text-xs font-bold text-mute"><span aria-hidden="true">🔥</span> Study streak</p>
-                  <p className="mt-0.5 font-display text-3xl font-bold">{stats.streak} day{stats.streak === 1 ? "" : "s"}</p>
-                  <p className="mt-1 text-sm text-ink-2">{stats.today ? "✓ You studied today." : stats.streak ? "Study today to keep it going." : "Study today to start a streak."}</p>
-                </div>
-                <Link href="/student/words" className="group rounded-2xl border border-line bg-butter-100 p-4 transition hover:-translate-y-0.5" data-today-words>
-                  <p className="text-xs font-bold text-mute"><span aria-hidden="true">⭐</span> Words to review</p>
-                  <p className="mt-0.5 font-display text-3xl font-bold">{words.due}</p>
-                  <p className="mt-1 text-sm font-bold text-brand-600">
-                    {words.due ? "Review now" : words.total ? "My words" : "Save words from lessons"} <span className="inline-block transition group-hover:translate-x-1">→</span>
-                  </p>
-                </Link>
-                <Link href={classes.length ? "/student/work?tab=tasks" : "/student/work"} className="group rounded-2xl border border-line bg-sky-100 p-4 transition hover:-translate-y-0.5" data-today-work>
-                  <p className="text-xs font-bold text-mute"><span aria-hidden="true">📂</span> My work</p>
-                  <p className="mt-1 font-bold">{feedbackCount ? `${feedbackCount} marked task${feedbackCount > 1 ? "s" : ""} with feedback` : "Every answer you give is kept"}</p>
-                  <p className="mt-1 text-sm font-bold text-brand-600">Look back at my work <span className="inline-block transition group-hover:translate-x-1">→</span></p>
-                </Link>
-                {suggested ? (
-                  <Link href={`/library/${suggested.slug}`} className="group rounded-2xl border border-line bg-lime-300 p-4 transition hover:-translate-y-0.5" data-today-lesson>
-                    <p className="text-xs font-bold text-ink/70"><span aria-hidden="true">📰</span> Suggested lesson{suggested.level ? ` · ${suggested.level}` : ""}</p>
-                    <p className="mt-1 line-clamp-2 font-bold">{suggested.title}</p>
-                    <p className="mt-1 text-sm font-bold">Read, listen and take the quiz <span className="inline-block transition group-hover:translate-x-1">→</span></p>
-                  </Link>
-                ) : (
-                  <Link href="/library" className="rounded-2xl border border-line bg-lime-300 p-4 font-bold">📰 Find a lesson →</Link>
-                )}
+        </>
+      ), todo.length),
+      ...part(!waitingApproval && myCourses.length > 0, "courses", myCourses.length > 1 ? "My courses" : "My course", "📘", () => (
+        <div className="space-y-3" id="my-courses" data-my-courses>
+          <h2 className="h2">{myCourses.length > 1 ? "My courses" : "My course"}</h2>
+              <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                {courseCards.filter((c) => !courseFilter || c.code === courseFilter).map((c) => (
+                  <div key={c.code} className="rounded-3xl border-2 border-ink bg-white p-5 shadow-[4px_4px_0_0_var(--color-ink)]" data-course-card={c.code}>
+                    <p className="text-xs font-extrabold tracking-[0.12em] text-mute uppercase">{c.classNames.join(" · ")}</p>
+                    <p className="mt-1 font-display text-xl font-bold">{courseOfLevel(c.code)?.name ?? dsatName(c.code) ?? c.code}</p>
+                    <div className="mt-3 h-2 overflow-hidden rounded-full bg-paper-2" aria-hidden="true">
+                      <div className="h-full bg-lime-300" style={{ width: `${Math.round((c.status.doneUnits / c.status.units.length) * 100)}%` }} />
+                    </div>
+                    <p className="mt-1 text-sm text-ink-2">
+                      {c.status.doneUnits} of {c.status.units.length} units done{c.status.test ? ` · final test ${c.status.test.pct}%` : ""}
+                    </p>
+                    <p className="mt-1 text-sm text-ink-2">
+                      {c.today ? `${c.today} homework for today` : "No homework for today"} · {c.todo ? `${c.todo} task${c.todo > 1 ? "s" : ""} to do` : "all tasks done"}
+                    </p>
+                    <div className="mt-3 flex flex-wrap gap-2">
+                      <Link href={`/course/${c.code.toLowerCase()}`} className="btn-soft">Open the units</Link>
+                      {myCourses.length > 1 && <Link href={`/student?tab=today&course=${c.code}`} className="btn-ghost">Only this course</Link>}
+                      {c.status.eligible && <Link href={`/course/${c.code.toLowerCase()}/certificate`} className="btn-ghost">🎓 Certificate</Link>}
+                    </div>
+                    <a href={`#materials-${c.code.toLowerCase()}`} className="mt-3 inline-block text-sm font-bold text-brand-600 hover:underline">All materials for this course ↓</a>
+                  </div>
+                ))}
               </div>
-              {classes.length > 0 && !myCourses.length && (<Link href={courseLevel ? `/course/${courseLevel.toLowerCase()}` : "/course"} className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-line bg-white p-4 font-bold hover:bg-paper-2" data-today-course>
-                <span><span aria-hidden="true">📘</span> My course: {courseLevel ? courseTitle(courseLevel) : "Aenglish Core English"}</span>
-                <span className="text-sm text-brand-600">Open the units →</span>
-              </Link>)}
-              {nextLesson}
-            </section>
-
-            <section className="grid gap-6 lg:grid-cols-[1.5fr_1fr] [&>*]:min-w-0">
+            {courseCards.filter((c) => !courseFilter || c.code === courseFilter).map((c) => (
+              <CourseGuide key={`g-${c.code}`} code={c.code} />
+            ))}
+            {courseCards.filter((c) => !courseFilter || c.code === courseFilter).map((c) => (
+              <details key={`m-${c.code}`} id={`materials-${c.code.toLowerCase()}`} className="scroll-mt-24 rounded-3xl border border-line bg-white" data-student-materials={c.code}>
+                <summary className="cursor-pointer p-4 font-bold">📚 All materials for {courseOfLevel(c.code)?.name ?? dsatName(c.code) ?? c.code}: units, Listening, books, practice</summary>
+                <ClassCourseMaterials course={c.code} teacher={false} className="border-0 shadow-none" />
+              </details>
+            ))}
+        </div>
+      )),
+      ...part(true, "for-you", "Picked for you", "✨", () => (
+        <>
+            {!classes.length && (
+              <section className="card-pop space-y-4 bg-sky-100 p-6 sm:p-8" data-free-path>
+                <div>
+                  <p className="eyebrow">Your path</p>
+                  <h2 className="h2 mt-1 text-2xl">Free now, a full course when you are ready</h2>
+                </div>
+                <ol className="grid gap-3 sm:grid-cols-3">
+                  <li className="rounded-2xl border border-line bg-white p-4">
+                    <p className="text-xs font-extrabold text-mute uppercase">1 · Find your level</p>
+                    <p className="mt-1 font-bold">{lastPlacement ? placementLine(lastPlacement) : levelCheck ? `Your level: ${levelCheck.level}` : "English (A1 to C2) or IELTS: your level and the course for you"}</p>
+                    <Link href={lastPlacement ? resultHref(lastPlacement.id) : "/level-test"} className="mt-2 inline-block text-sm font-bold text-brand-600 hover:underline">{lastPlacement ? "Open my report →" : levelCheck ? "Take the full check →" : "Take a level check →"}</Link>
+                  </li>
+                  <li className="rounded-2xl border border-line bg-white p-4">
+                    <p className="text-xs font-extrabold text-mute uppercase">2 · Practise for free</p>
+                    <p className="mt-1 font-bold">News Lessons, IELTS practice, tests and games</p>
+                    <Link href="/student?tab=practice" className="mt-2 inline-block text-sm font-bold text-brand-600 hover:underline">Open Practice →</Link>
+                  </li>
+                  <li className="rounded-2xl border border-line bg-white p-4">
+                    <p className="text-xs font-extrabold text-mute uppercase">3 · Join a course</p>
+                    <p className="mt-1 font-bold">{myLevel && courseOfLevel(myLevel) ? courseOfLevel(myLevel)!.name : andList(SERIES.map((s) => s.tag), "or")}</p>
+                    <Link href={myLevel && courseOfLevel(myLevel) ? `/courses/${courseOfLevel(myLevel)!.slug}` : "/courses"} className="mt-2 inline-block text-sm font-bold text-brand-600 hover:underline">See the course →</Link>
+                  </li>
+                </ol>
+              </section>
+            )}
+          {!classes.length && <NewForYou items={forYou.list} />}
+          <PickedForYou recs={recs} />
+          {!classes.length && <CourseNudge level={myLevel} lessonsDone={lessonsFinished} checked={!!levelCheck} pricing={pricing} />}
+        </>
+      ), classes.length ? null : forYou.newCount),
+      ...part(classes.length || notes.length, "from-teacher", "From my teacher", "💌", () => (
+        <>
               <div className="rounded-3xl border border-line bg-butter-100 p-6">
                 <div className="flex items-center justify-between gap-3">
                   <h2 className="h2 text-2xl">From your teacher</h2>
@@ -542,18 +523,24 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                   ))}
                   {!notes.length && <li className="text-sm text-ink-2">Advice, reminders and encouragement from your teacher will appear here.</li>}
                 </ul>
-                {(await assessed).length > 0 && (
+                {assessedRows.length > 0 && (
                   <div className="mt-4 space-y-2">
                     <h3 className="font-bold">
                       Your teacher&apos;s assessments
                       <span className="block text-sm font-normal text-mute">Đánh giá của giáo viên</span>
                     </h3>
-                    <AssessmentList rows={await assessed} />
+                    <AssessmentList rows={assessedRows} />
                     <ScaleNote />
                   </div>
                 )}
               </div>
-              <div className="flex flex-col gap-6">
+        </>
+      )),
+      ...part(fees.enabled && fees.bills.length, "my-fees", "Fees", "💵", () => (
+        <StudentFees bills={fees.bills} payments={fees.payments} classNames={Object.fromEntries(classes.map((c) => [c.id, c.name]))} points={myPoints} howToPay={settings.fees.howToPay} />
+      ), openBills.length),
+      ...part(true, "class-code", "Join a class", "🔑", () => (
+        <>
                 <div className="scroll-mt-24 rounded-3xl border border-line bg-white p-6" id="join">
                   {waitingApproval ? (
                     <p className="text-sm text-ink-2"><span className="font-bold text-ink">Joining a class</span> opens once Aenglish approves your account. Then you can enter your teacher&apos;s 6-character class code here.</p>
@@ -561,14 +548,13 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                     <JoinClassForm />
                   )}
                 </div>
-              </div>
-            </section>
-            {!classes.length && <CourseNudge level={myLevel} lessonsDone={lessonsFinished} checked={!!levelCheck} pricing={pricing} />}
-          </div>
-        )}
-
-        {tab === "practice" && (
-          <div className="space-y-8" data-tab="practice">
+        </>
+      )),
+      ...part(true, "guide", "How to use", "🧭", () => <HowToUse role="student" free={!classes.length} open />),
+    ];
+  } else if (tab === "practice") {
+    sections = part(true, "practise", "Practice", "🎯", () => (
+      <>
             <section className="flex flex-wrap items-center gap-3 rounded-3xl border border-line bg-white p-5">
               <p className="min-w-0 flex-1 text-sm text-ink-2">
                 <span className="font-bold text-ink">Learn before you practise.</span> Free IELTS practice has a short lesson for every question type, then practice and full mock tests with an Aenglish Predicted Score Report.
@@ -676,13 +662,109 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                 <Link href="/student/plan" className="btn-ghost">My study plan</Link>
               </div>
             </section>
-
-          </div>
-        )}
-
-
-        {tab === "work" && (
-          <div className="space-y-8" data-tab="work">
+      </>
+    ));
+  } else if (tab === "progress") {
+    const report = await liveReport;
+    sections = [
+      ...part(report, "charts", "Charts", "📊", () => <StudentCharts r={report!} you />),
+      ...part(true, "week-level", "This week and level", "📆", () => (
+        <>
+            <section className="grid gap-6 lg:grid-cols-2 [&>*]:min-w-0" id="my-week">
+              <StudyWeekCard stats={stats} you level={levelCheck} />
+              <PlacementCard rows={placements} who="student" />
+            </section>
+        </>
+      )),
+      ...part(true, "ielts-summary", "IELTS summary", "🎓", () => (
+        <>
+            <nav aria-label="Progress pages" className="flex flex-wrap gap-2" data-progress-links>
+              <span className="text-sm font-bold text-mute">More detail:</span>
+              <Link href="/writing/progress" className="chip bg-sky-100 hover:bg-white">✍️ Writing bands</Link>
+              <Link href="/speaking/progress" className="chip bg-lime-100 hover:bg-white">🎤 Speaking bands</Link>
+              <Link href="/tests/progress" className="chip bg-butter-100 hover:bg-white">🎧 Test results</Link>
+              <Link href="/student/plan" className="chip bg-lilac-100 hover:bg-white">🗺️ My study plan</Link>
+              <Link href="/record" className="chip bg-rose-100 hover:bg-white">🖨️ My study record (print or PDF)</Link>
+            </nav>
+            <section id="progress">
+            <div className="card">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <h2 className="h2 text-2xl">My IELTS progress</h2>
+                {summaryRow && (
+                  <ActionForm action={refreshMySummary}><button className="btn-soft" title="Update the summary (once every 10 minutes)">↻ Update</button></ActionForm>
+                )}
+              </div>
+              <div className="mt-3">
+                <ProgressSummaryCard summary={(summaryRow?.summary as ProgressSummary) ?? null} engine={summaryRow?.engine} updatedAt={summaryRow?.updated_at}>
+                  {!summaryRow && (writing.length > 0 || speaking.length > 0) && (
+                    <ActionForm action={refreshMySummary} className="mt-3"><button className="btn-soft">Make my summary now</button></ActionForm>
+                  )}
+                </ProgressSummaryCard>
+              </div>
+            </div>
+            </section>
+        </>
+      )),
+      ...part(true, "results", "Lessons and ranking", "🏅", () => (
+        <>
+            <section className="grid gap-6 lg:grid-cols-[1.2fr_1fr] [&>*]:min-w-0">
+              <LessonResultsList rows={lessons} you limit={8} />
+              <section className="card-pop">
+                <div className="flex items-center justify-between">
+                  <h2 className="h2">Class leaderboard</h2>
+                  <span className="text-2xl" aria-hidden="true">🏆</span>
+                </div>
+                <p className="text-sm text-mute">{classes[0]?.name ?? "Join a class to see it"}</p>
+                <ol className="mt-4 space-y-2">
+                  {leaderboard.slice(0, 6).map((b, i) => {
+                    const me = b.student_id === user.id;
+                    return (
+                      <li key={b.student_id} className={`flex items-center gap-3 rounded-2xl px-3 py-2 ${me ? "border border-line bg-lime-100" : "bg-paper"}`}>
+                        <span className={`flex h-8 w-8 items-center justify-center rounded-full text-sm font-extrabold ${i < 3 ? ["bg-butter-300", "bg-line", "bg-tang-100"][i] : "bg-white"}`}>{i + 1}</span>
+                        <span className="flex-1 truncate font-semibold">{me ? "You" : b.display_name}</span>
+                        <span className="text-xs font-bold text-mute">{b.submitted} tasks</span>
+                        <span className="w-11 text-right font-display text-lg font-bold">{b.avg_pct == null ? "–" : `${b.avg_pct}%`}</span>
+                      </li>
+                    );
+                  })}
+                  {!leaderboard.length && <li className="text-sm text-mute">The leaderboard appears once your class has marked work.</li>}
+                </ol>
+              </section>
+            </section>
+        </>
+      )),
+      ...part(myPoints, "rewards", "Points", "⭐", () => (
+        <>
+            {myPoints && (
+              <section className="grid gap-6 lg:grid-cols-[1.3fr_1fr] [&>*]:min-w-0" id="points">
+                <PointsCard s={myPoints} />
+                <PointsBoard rows={pointsBoard ?? []} me={user.id} title="Points board this month" note="Only given names are shown. You can leave the board on the points page." />
+              </section>
+            )}
+        </>
+      )),
+      ...part(true, "badges", "Badges and certificate", "📜", () => (
+        <>
+            <section className="grid gap-6 lg:grid-cols-[1.2fr_1fr] [&>*]:min-w-0">
+              <BadgesCard {...badges} nextLimit={20} />
+              <div className="card-pop flex flex-col justify-between gap-4 bg-sky-100 p-6" data-certificate-card>
+                <div>
+                  <p className="text-3xl" aria-hidden="true">📜</p>
+                  <h2 className="h2 mt-2 text-2xl">My level certificate</h2>
+                  <p className="mt-1 text-sm text-ink-2">
+                    {levelCheck ? `A printable Aenglish certificate with your name and your level (${levelCheck.level}).` : "Take the free level check, then print an Aenglish certificate with your name and level."}
+                  </p>
+                </div>
+                <Link href={levelCheck ? "/student/certificate" : "/level-test"} className="btn self-start">{levelCheck ? "Open my certificate" : "Take the level check"}</Link>
+              </div>
+            </section>
+        </>
+      )),
+    ];
+  } else {
+    sections = [
+      ...part(true, "all-tasks", "Tasks and marks", "📝", () => (
+        <>
             <section className="grid grid-cols-2 gap-3 sm:grid-cols-4">
               {[
                 ["⭐", points.toLocaleString("en-GB"), "points"],
@@ -696,8 +778,7 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                 </div>
               ))}
             </section>
-            <div className="grid gap-8 lg:grid-cols-[1.5fr_1fr] [&>*]:min-w-0">
-              <div className="space-y-8">
+          <div className="grid gap-3 lg:grid-cols-2 [&>*]:min-w-0">
                 <section className="card">
                   <div className="flex items-center justify-between gap-3">
                     <h2 className="h2 text-2xl">Up next</h2>
@@ -747,9 +828,12 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                     {!all.length && <li className="py-3 text-mute">No tasks yet.</li>}
                   </ul>
                 </section>
-                <Link href="/student/work" className="btn-soft">My work: every answer and piece of writing →</Link>
-              </div>
-              <div className="space-y-8">
+          </div>
+          <Link href="/student/work" className="btn-soft self-start">My work: every answer and piece of writing →</Link>
+        </>
+      ), todo.length),
+      ...part(true, "feedback", "Feedback", "💬", () => (
+        <>
                 <section className="card">
                   <h2 className="h2">Latest feedback</h2>
                   <div className="mt-4 space-y-3">
@@ -765,6 +849,10 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                     {!feedback.length && <p className="text-sm text-mute">Your teacher&apos;s comments will appear here.</p>}
                   </div>
                 </section>
+        </>
+      )),
+      ...part(true, "files", "Class materials", "📎", () => (
+        <>
                 <section className="card">
                   <h2 className="h2">Class materials</h2>
                   <ul className="mt-4 space-y-2">
@@ -792,9 +880,10 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                     {!shownMaterials.length && <li className="text-sm text-mute">No materials yet.</li>}
                   </ul>
                 </section>
-              </div>
-            </div>
-            {/* Everything I did, my words, my certificate, weekly email */}
+        </>
+      )),
+      ...part(true, "settings", "My things and emails", "⚙️", () => (
+        <>
             <section className="grid gap-6 lg:grid-cols-[1fr_1fr] [&>*]:min-w-0">
               <div className="card space-y-3" data-quick-links>
                 <h2 className="h2 text-2xl">My things</h2>
@@ -825,90 +914,90 @@ export default async function StudentHome({ searchParams }: { searchParams: Prom
                 </section>
               )}
             </section>
-          </div>
-        )}
+        </>
+      )),
+    ];
+  }
 
-        {tab === "progress" && (
-          <div className="space-y-8" data-tab="progress">
-            <nav aria-label="Progress pages" className="flex flex-wrap gap-2" data-progress-links>
-              <span className="text-sm font-bold text-mute">More detail:</span>
-              <Link href="/writing/progress" className="chip bg-sky-100 hover:bg-white">✍️ Writing bands</Link>
-              <Link href="/speaking/progress" className="chip bg-lime-100 hover:bg-white">🎤 Speaking bands</Link>
-              <Link href="/tests/progress" className="chip bg-butter-100 hover:bg-white">🎧 Test results</Link>
-              <Link href="/student/plan" className="chip bg-lilac-100 hover:bg-white">🗺️ My study plan</Link>
-              <Link href="/record" className="chip bg-rose-100 hover:bg-white">🖨️ My study record (print or PDF)</Link>
-            </nav>
-            {liveReport && <StudentCharts r={await liveReport} you />}
-
-            <section className="grid gap-6 lg:grid-cols-2 [&>*]:min-w-0" id="my-week">
-              <StudyWeekCard stats={stats} you level={levelCheck} />
-              <PlacementCard rows={placements} who="student" />
-            </section>
-
-            {myPoints && (
-              <section className="grid gap-6 lg:grid-cols-[1.3fr_1fr] [&>*]:min-w-0" id="points">
-                <PointsCard s={myPoints} />
-                <PointsBoard rows={pointsBoard ?? []} me={user.id} title="Points board this month" note="Only given names are shown. You can leave the board on the points page." />
-              </section>
-            )}
-
-            <section id="progress">
-            <div className="card">
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <h2 className="h2 text-2xl">My IELTS progress</h2>
-                {summaryRow && (
-                  <ActionForm action={refreshMySummary}><button className="btn-soft" title="Update the summary (once every 10 minutes)">↻ Update</button></ActionForm>
-                )}
-              </div>
-              <div className="mt-3">
-                <ProgressSummaryCard summary={(summaryRow?.summary as ProgressSummary) ?? null} engine={summaryRow?.engine} updatedAt={summaryRow?.updated_at}>
-                  {!summaryRow && (writing.length > 0 || speaking.length > 0) && (
-                    <ActionForm action={refreshMySummary} className="mt-3"><button className="btn-soft">Make my summary now</button></ActionForm>
-                  )}
-                </ProgressSummaryCard>
-              </div>
-            </div>
-            </section>
-            <section className="grid gap-6 lg:grid-cols-[1.2fr_1fr] [&>*]:min-w-0">
-              <LessonResultsList rows={lessons} you limit={8} />
-              <section className="card-pop">
-                <div className="flex items-center justify-between">
-                  <h2 className="h2">Class leaderboard</h2>
-                  <span className="text-2xl" aria-hidden="true">🏆</span>
-                </div>
-                <p className="text-sm text-mute">{classes[0]?.name ?? "Join a class to see it"}</p>
-                <ol className="mt-4 space-y-2">
-                  {leaderboard.slice(0, 6).map((b, i) => {
-                    const me = b.student_id === user.id;
-                    return (
-                      <li key={b.student_id} className={`flex items-center gap-3 rounded-2xl px-3 py-2 ${me ? "border border-line bg-lime-100" : "bg-paper"}`}>
-                        <span className={`flex h-8 w-8 items-center justify-center rounded-full text-sm font-extrabold ${i < 3 ? ["bg-butter-300", "bg-line", "bg-tang-100"][i] : "bg-white"}`}>{i + 1}</span>
-                        <span className="flex-1 truncate font-semibold">{me ? "You" : b.display_name}</span>
-                        <span className="text-xs font-bold text-mute">{b.submitted} tasks</span>
-                        <span className="w-11 text-right font-display text-lg font-bold">{b.avg_pct == null ? "–" : `${b.avg_pct}%`}</span>
-                      </li>
-                    );
-                  })}
-                  {!leaderboard.length && <li className="text-sm text-mute">The leaderboard appears once your class has marked work.</li>}
-                </ol>
-              </section>
-            </section>
-            <section className="grid gap-6 lg:grid-cols-[1.2fr_1fr] [&>*]:min-w-0">
-              <BadgesCard {...badges} nextLimit={20} />
-              <div className="card-pop flex flex-col justify-between gap-4 bg-sky-100 p-6" data-certificate-card>
-                <div>
-                  <p className="text-3xl" aria-hidden="true">📜</p>
-                  <h2 className="h2 mt-2 text-2xl">My level certificate</h2>
-                  <p className="mt-1 text-sm text-ink-2">
-                    {levelCheck ? `A printable Aenglish certificate with your name and your level (${levelCheck.level}).` : "Take the free level check, then print an Aenglish certificate with your name and level."}
+  return (
+    <>
+      <AppHeader name={profile.full_name} role={profile.role} wide />
+      <main className="container-wide py-4 sm:py-5" data-tab={tab}>
+        <LevelSync />
+        <Workspace
+          label="Dashboard sections"
+          pages={pages}
+          sections={sections}
+          head={
+            <>
+              <header className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2" data-greeting>
+                <div className="min-w-0">
+                  <h1 className="h1">{greeting()}, {firstName(profile.full_name)}!</h1>
+                  <p className="mt-0.5 max-w-3xl text-sm text-ink-2">
+                {classes.length
+                  ? todo.length
+                    ? `You have ${todo.length} task${todo.length > 1 ? "s" : ""} to do.${streak > 1 ? ` ${streak} weeks in a row of handing in work!` : ""}`
+                    : "You're all caught up with your class work."
+                  : <>{forYou.newCount > 0 && <><Link href="/student#new-lessons" className="font-bold text-brand-600 underline">{forYou.newCount} new News Lesson{forYou.newCount > 1 ? "s" : ""}</Link> waiting for you. </>}{waitingApproval ? "Welcome! News Lessons, the level check and Aenglish points are open to you now." : <>You&apos;re a free learner: every lesson, IELTS practice and game is open to you. Got a class code from a teacher? <Link href="/student#join" className="font-bold text-brand-600 underline">Join a class</Link>.</>}</>}
                   </p>
                 </div>
-                <Link href={levelCheck ? "/student/certificate" : "/level-test"} className="btn self-start">{levelCheck ? "Open my certificate" : "Take the level check"}</Link>
-              </div>
-            </section>
-          </div>
+                <div className="flex flex-wrap items-center gap-2">
+              {myCourses.length > 1 && (
+                <nav aria-label="Show one course" className="flex flex-wrap gap-2" data-course-filter>
+                  <Link href={`/student?tab=${tab}`} className={`chip ${!courseFilter ? "bg-ink text-white" : "bg-white"}`} aria-current={!courseFilter ? "page" : undefined}>All my courses</Link>
+                  {myCourses.map((code) => (
+                    <Link key={code} href={`/student?tab=${tab}&course=${code}`} className={`chip ${courseFilter === code ? "bg-ink text-white" : "bg-white"}`} aria-current={courseFilter === code ? "page" : undefined}>
+                      {code.startsWith("I") ? `IELTS ${courseOfLevel(code)?.short ?? code}` : courseOfLevel(code)?.series === "core" ? `Core English ${code}` : (courseOfLevel(code)?.name ?? dsatName(code) ?? code)}
+                    </Link>
+                  ))}
+                </nav>
+              )}
+              {classes.map((c) => (
+                <span key={c.id} className="chip bg-paper-2">{c.name} · {isCourseCode(c.course) ? courseOfLevel(c.course)?.short ?? c.course : c.level}</span>
+              ))}
+              {levelCheck && <span className="chip bg-sky-100">My level: {levelCheck.level}</span>}
+                </div>
+              </header>
+            {courseFilter && <p className="text-sm text-ink-2">Showing only <b>{courseOfLevel(courseFilter)?.name}</b>: its tasks, homework, timetable and marks. <Link href={`/student?tab=${tab}`} className="font-bold text-brand-600 hover:underline">Show all my courses</Link></p>}
+        {waitingApproval && (
+          <section className="rounded-3xl border-2 border-ink bg-butter-100 p-5 sm:p-6" data-waiting-approval>
+            <p className="font-display text-xl font-bold">Your sign-up is with Aenglish for approval</p>
+            <p className="mt-1 text-sm text-ink-2">
+              While you wait, study the News Lessons below (they count for Aenglish points) and take the level check, so your teacher can put you in the right class.
+              Classes, teacher marking, Writing and Speaking marking and the courses open once your account is approved. We&apos;ll email you.
+            </p>
+            <div className="mt-3 flex flex-wrap gap-2">
+              <Link href="/level-test" className="btn-soft">Take the level check</Link>
+              <Link href="/courses" className="btn-ghost">See the courses</Link>
+            </div>
+          </section>
         )}
-        <HowToUse role="student" free={!classes.length} />
+        <ParentSavedNote />
+        {parent.state.required && (
+          <details id="parent-details" className="group scroll-mt-24 rounded-xl border-2 border-tang-500 bg-tang-100 px-4 py-2.5" data-parent-required>
+            <summary className="flex cursor-pointer list-none flex-wrap items-center justify-between gap-x-4 gap-y-2">
+              <span>
+                <span className="block font-bold">One step before your class: your parent&apos;s details</span>
+                <span className="block text-sm text-ink-2">Một bước trước khi vào lớp: thông tin phụ huynh</span>
+              </span>
+              <span className="btn btn-accent group-open:hidden">Fill in now / Điền ngay</span>
+            </summary>
+            <div className="pb-4">
+              <p className="mt-2 text-sm text-ink-2">
+                You are in a paid class. Please give your date of birth. If you are under 18, we also need your parent&apos;s name, email and mobile, so the school can send
+                them your monthly report and important notices. Only you, your teachers and the school can see these details. Your class pages open as soon as you save.
+              </p>
+              <p className="mt-1 text-sm text-mute">
+                Bạn đang học lớp có đóng phí. Vui lòng nhập ngày sinh. Nếu bạn dưới 18 tuổi, cần thêm họ tên, email và số di động của phụ huynh để trường gửi báo cáo hằng
+                tháng và các thông báo quan trọng. Chỉ bạn, giáo viên và nhà trường xem được thông tin này. Trang lớp học sẽ mở ngay khi bạn lưu.
+              </p>
+            </div>
+            <ParentDetailsForm initial={parent.fields ?? { birth_date: null, parent_name: null, parent_email: null, parent_phone: null }} />
+          </details>
+        )}
+            </>
+          }
+        />
       </main>
     </>
   );

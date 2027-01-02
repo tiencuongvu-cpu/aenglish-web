@@ -163,3 +163,13 @@ export const BINS: [string, number, number][] = [
 /** Initials for a student's dot: "Nguyễn Minh Anh" -> "MA" (the given name comes last). */
 export const initials = (name: string) =>
   name.trim().split(/\s+/).slice(-2).map((w) => [...w][0] ?? "").join("").toUpperCase();
+
+/** How many different students studied in each of the last eight weeks. */
+export function studyWeeks(log: { day: string; student_id: string }[], today: string, of: number) {
+  const seen = new Map<string, Set<string>>();
+  for (const r of log) {
+    const m = mondayOf(r.day);
+    (seen.get(m) ?? seen.set(m, new Set()).get(m)!).add(r.student_id);
+  }
+  return Array.from({ length: 8 }, (_, i) => addDays(mondayOf(today), (i - 7) * 7)).map((monday) => ({ monday, active: seen.get(monday)?.size ?? 0, of }));
+}

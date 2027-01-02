@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import AppHeader from "@/components/AppHeader";
+import Workspace, { type Section } from "@/components/dash/Workspace";
+import { classPages } from "@/lib/class-pages";
 import ClassCharts from "@/components/report/ClassCharts";
 import { PulseTable } from "@/components/progress/StudyCards";
 import { requireRole } from "@/lib/auth";
@@ -49,17 +51,10 @@ export default async function ClassDashboard({ params }: { params: Promise<{ id:
   const n = b.students.length;
   const attention = b.students.filter((s) => s.missing > 0 || (s.avgPct != null && s.avgPct < 60)).sort((a, c) => c.missing - a.missing);
 
-  return (
-    <>
-      <AppHeader name={profile.full_name} role={profile.role} />
-      <main className="container-x space-y-8 py-8 sm:py-10">
-        <div>
-          <Link href={profile.role === "admin" ? "/admin/classes" : "/teacher"} className="text-sm font-bold text-brand-600 hover:underline">← {profile.role === "admin" ? "All classes" : "My classes"}</Link>
-          <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <span className={`badge text-white ${col.solid}`}>{b.cls.level}</span>
-              <h1 className="h1 mt-2">{b.cls.name}: dashboard</h1>
-              <p className="mt-1 text-mute">{n} students · {b.tasks.length} tasks{b.cls.teacher ? ` · teacher ${b.cls.teacher}` : ""}</p>
+  const sections: Section[] = [
+    { id: "overview", label: "Charts", icon: "📈", body: <ClassCharts r={classReport(b)} toMark={b.totals.toMark} /> },
+    { id: "marks", label: "Marks table", icon: "🧮", body: (
+      <>
               {n > 0 && (
                 <p className="mt-1 text-sm" data-email-count>
                   ✉️ {n - noEmail.length}/{n} have an email for tasks
@@ -72,20 +67,9 @@ export default async function ClassDashboard({ params }: { params: Promise<{ id:
                   )}
                 </p>
               )}
-            </div>
-            <div className="flex flex-wrap gap-2">
-              <Link href={`/teacher/classes/${id}#tasks`} className="btn btn-accent">+ Set work</Link>
-              <Link href={`/teacher/classes/${id}`} className="btn-ghost">Open class</Link>
-              <a href={`/teacher/classes/${id}/dashboard/csv`} className="btn-soft">⬇ Marks (Excel/CSV)</a>
-            </div>
-          </div>
-        </div>
-
-        <ClassCharts r={classReport(b)} toMark={b.totals.toMark} />
-
         {attention.length > 0 && (
-          <section className="rounded-3xl border-2 border-ink bg-butter-100 p-5">
-            <h2 className="font-display text-xl font-bold">Needs attention</h2>
+          <section className="rounded-2xl bg-butter-100 p-4">
+            <h2 className="font-display font-bold">Needs attention</h2>
             <ul className="mt-3 flex flex-wrap gap-2">
               {attention.slice(0, 12).map((s) => (
                 <li key={s.id}>
@@ -145,7 +129,9 @@ export default async function ClassDashboard({ params }: { params: Promise<{ id:
           )}
         </section>
 
-        <div>
+      </>
+    ) },
+    { id: "latest", label: "Latest results", icon: "🕑", body: (
           <section className="card space-y-4">
             <h2 className="h2">Latest results</h2>
             <ul className="divide-y divide-line">
@@ -164,8 +150,8 @@ export default async function ClassDashboard({ params }: { params: Promise<{ id:
               {!b.recent.length && <li className="py-2 text-sm text-mute">Nothing handed in yet.</li>}
             </ul>
           </section>
-        </div>
-
+    ) },
+    { id: "ielts-bands", label: "IELTS bands", icon: "🎓", body: (
         <section className="card space-y-4">
           <div>
             <h2 className="h2">IELTS bands</h2>
@@ -196,7 +182,8 @@ export default async function ClassDashboard({ params }: { params: Promise<{ id:
             </table>
           </div>
         </section>
-
+    ) },
+    { id: "study", label: "Study this week", icon: "📆", body: (
         <section className="card space-y-4">
           <div>
             <h2 className="h2">Study this week</h2>
@@ -204,6 +191,30 @@ export default async function ClassDashboard({ params }: { params: Promise<{ id:
           </div>
           <PulseTable rows={b.pulse} />
         </section>
+    ) },
+  ];
+
+  return (
+    <>
+      <AppHeader name={profile.full_name} role={profile.role} wide />
+      <main className="container-wide py-4 sm:py-5">
+        <Workspace
+          label="Class menu"
+          pages={classPages(id, "dashboard")}
+          sections={sections}
+          head={
+            <header className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
+              <div>
+                <h1 className="h1"><Link href={profile.role === "admin" ? "/admin/classes" : "/teacher"} className="mr-2 text-mute hover:text-ink" aria-label={profile.role === "admin" ? "Back to all classes" : "Back to my classes"}>←</Link>{b.cls.name} <span className={`badge align-middle text-white ${col.solid}`}>{b.cls.level}</span></h1>
+                <p className="text-sm text-mute">{n} students · {b.tasks.length} tasks{b.cls.teacher ? ` · teacher ${b.cls.teacher}` : ""}</p>
+              </div>
+              <div className="flex flex-wrap gap-2">
+              <Link href={`/teacher/classes/${id}#set-work`} className="btn btn-accent">+ Set work</Link>
+              <a href={`/teacher/classes/${id}/dashboard/csv`} className="btn-soft">⬇ Marks (Excel/CSV)</a>
+              </div>
+            </header>
+          }
+        />
       </main>
     </>
   );

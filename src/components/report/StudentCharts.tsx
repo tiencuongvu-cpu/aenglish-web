@@ -350,12 +350,8 @@ export default function StudentCharts({ r, you, name = "" }: Props) {
   const quietDays = r.stats.lastDay ? daysBetween(r.stats.lastDay, r.today) : null;
 
   return (
-    <section className="space-y-4" id="bands" data-live-report>
-      <div>
-        <h2 className="h2 text-2xl">{you ? "My progress, live" : `${name}'s progress, live`}</h2>
-        <p className="text-sm text-mute">Press any number, bar, dot or day to open its report.</p>
-      </div>
-
+    <section className="space-y-3" id="bands" data-live-report>
+      <h2 className="sr-only">{you ? "My progress, live" : `${name}'s progress, live`}</h2>
       <div className="grid grid-cols-2 gap-3 lg:grid-cols-5">
         <Tile label="Study streak" value={many(r.stats.streak, "day")} sub={r.stats.streak ? `best run ${many(r.stats.best, "day")}` : quietDays == null ? "not started yet" : `last studied ${seen(r.stats.lastDay, r.today)}`} onOpen={() => open("study")} />
         <Tile label="IELTS" value={d.overall != null ? b1(d.overall) : lastBands.length ? b1(Math.max(...lastBands)) : "–"} sub={d.overall != null ? "estimated overall band" : lastBands.length ? `best of ${many(lastBands.length, "skill")} so far` : "no marked work yet"} onOpen={() => open("ielts")} />
@@ -364,75 +360,73 @@ export default function StudentCharts({ r, you, name = "" }: Props) {
         <div className="col-span-2 grid lg:col-span-1"><Tile label="Lessons" value={String(r.lessons.length)} sub={d.lessonAvg == null ? "none started yet" : `average score ${d.lessonAvg}%`} onOpen={() => open("lessons")} /></div>
       </div>
 
-      <div className="grid gap-4 lg:grid-cols-2">
+      <div className="grid gap-3 lg:grid-cols-[minmax(0,2.3fr)_minmax(0,1fr)]">
+        <ChartCard
+          title={d.overall != null ? `IELTS bands: estimated overall ${b1(d.overall)}` : "IELTS bands"}
+          sub={`Estimates, not official results.${you ? " Dashed line: your target." : ""}`}
+          side={you ? (
+            <label className="flex items-center gap-2 text-xs font-semibold">
+              My target
+              <select className="input w-auto !px-2 !py-0.5 !text-sm" value={target} onChange={(e) => {
+                setTarget(Number(e.target.value));
+                try { localStorage.setItem(KEY, e.target.value); } catch {}
+              }}>
+                {TARGETS.map((t) => <option key={t} value={t}>Band {b1(t)}</option>)}
+              </select>
+            </label>
+          ) : undefined}
+          onOpen={() => open("ielts")}
+        >
+          {noBands && !you ? <Empty>No marked IELTS practice yet.</Empty> : (
+            <div className="grid grid-cols-1 gap-x-6 gap-y-4 sm:grid-cols-2 xl:grid-cols-4">
+              {IELTS_SKILLS.map((s, i) => {
+                const now = d.latest[i];
+                const gap = now == null ? null : target - now;
+                return (
+                  <div key={s} className="min-w-0">
+                    <button type="button" onClick={() => open(`skill.${s}`)} className="rp-mark mb-1.5 flex w-full items-baseline justify-between gap-2 text-left hover:underline">
+                      <span className="flex items-center gap-2 text-sm font-bold"><span className="h-2.5 w-2.5 rounded-full" style={{ background: SKILL_HEX[s] }} aria-hidden="true" />{SKILL_NAME[s]}</span>
+                      <span className="font-display text-xl leading-6 font-extrabold">{now == null ? "–" : b1(now)}</span>
+                    </button>
+                    {now == null ? <div className="flex h-24 items-center justify-center rounded-xl bg-paper-2 text-sm text-mute">{you ? <Link href={PRACTISE[s]} className="font-bold text-brand-600 underline">Start {SKILL_NAME[s]}</Link> : "Nothing marked yet"}</div> : bandLine(s)}
+                    {you && gap != null && <p className="mt-1.5 text-xs font-semibold text-ink-2">{gap <= 0 ? "At or above your target" : `${b1(gap)} below your target`}</p>}
+                  </div>
+                );
+              })}
+            </div>
+          )}
+        </ChartCard>
         <ChartCard title="Study days" sub="The last 13 weeks. Darker means more." onOpen={() => open("study")}>
           <Calendar days={d.days} today={r.today} top={4} tip={(day, n) => [n ? many(n, "activity", "activities") : "No study", longDay(day)]} onOpen={(day) => open(`day.${day}`)} />
         </ChartCard>
-        <ChartCard title="Each week" sub="How many things were studied." onOpen={() => open(`week.${mondayOf(r.today)}`)}>{weekCols()}</ChartCard>
       </div>
 
-      <ChartCard
-        title={d.overall != null ? `IELTS bands: estimated overall ${b1(d.overall)}` : "IELTS bands"}
-        sub="The last eight marked answers or tests in each skill."
-        side={you ? (
-          <label className="flex items-center gap-2 text-sm font-semibold">
-            My target
-            <select className="input w-auto py-1" value={target} onChange={(e) => {
-              setTarget(Number(e.target.value));
-              try { localStorage.setItem(KEY, e.target.value); } catch {}
-            }}>
-              {TARGETS.map((t) => <option key={t} value={t}>Band {b1(t)}</option>)}
-            </select>
-          </label>
-        ) : undefined}
-        onOpen={() => open("ielts")}
-      >
-        {noBands && !you ? <Empty>No marked IELTS practice yet.</Empty> : (
-          <div className="grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-4">
-            {IELTS_SKILLS.map((s, i) => {
-              const now = d.latest[i];
-              const gap = now == null ? null : target - now;
-              return (
-                <div key={s} className="min-w-0">
-                  <button type="button" onClick={() => open(`skill.${s}`)} className="rp-mark mb-2 flex w-full items-baseline justify-between gap-2 text-left hover:underline">
-                    <span className="flex items-center gap-2 text-sm font-bold"><span className="h-2.5 w-2.5 rounded-full" style={{ background: SKILL_HEX[s] }} aria-hidden="true" />{SKILL_NAME[s]}</span>
-                    <span className="font-display text-2xl font-extrabold">{now == null ? "–" : b1(now)}</span>
-                  </button>
-                  {now == null ? <div className="flex h-24 items-center justify-center rounded-xl bg-paper-2 text-sm text-mute">{you ? <Link href={PRACTISE[s]} className="font-bold text-brand-600 underline">Start {SKILL_NAME[s]}</Link> : "Nothing marked yet"}</div> : bandLine(s)}
-                  {you && gap != null && <p className="mt-2 text-xs font-semibold text-ink-2">{gap <= 0 ? "At or above your target" : `${b1(gap)} below your target`}</p>}
-                </div>
-              );
-            })}
-          </div>
-        )}
-        <p className="text-xs text-mute">{you && "The dashed line is your target. "}Bands from practice and AI marking are estimates, not official IELTS results.</p>
-      </ChartCard>
-
-      {!quietTasks && (
-        <div className="grid gap-4 lg:grid-cols-[1.4fr_1fr]">
+      <div className={`grid gap-3 md:grid-cols-2 ${quietTasks ? "" : "xl:grid-cols-[1.35fr_1fr_1.15fr]"}`}>
+        {!quietTasks && (
           <ChartCard title="Class marks" sub="Every marked task, oldest to newest." onOpen={() => open("marks")}>
             {d.marked.length ? (
               <>
-                <Columns max={100} ticks={[0, 50, 100]} height={170} guide={{ at: d.avg!, name: `Average ${d.avg}%` }} cols={taskCols(d.marked.slice(-16))} />
+                <Columns max={100} ticks={[0, 50, 100]} height={112} guide={{ at: d.avg!, name: `Average ${d.avg}%` }} cols={taskCols(d.marked.slice(-16))} />
                 <Legend items={IELTS_SKILLS.filter((s) => d.marked.slice(-16).some((t) => t.skill === s)).map((s) => [SKILL_NAME[s], SKILL_HEX[s]])} />
               </>
             ) : <Empty>The first marked task appears here.</Empty>}
           </ChartCard>
-          <ChartCard title="Skills in class work" sub="The average mark in each skill."><Bars rows={skillBars} /></ChartCard>
-        </div>
-      )}
-
-      <div className="grid gap-4 lg:grid-cols-2">
-        {!quietTasks && (
-          <ChartCard title="Where the tasks stand" sub="Press a part to see its tasks." onOpen={() => open("tasks")}>
-            <Split parts={STATES.map((s) => ({ key: s, name: STATE_NAME[s], n: d.states[s].length, color: STATE_HEX[s] }))} onOpen={(k) => open(`tasks.${k}`)} />
-          </ChartCard>
         )}
-        <ChartCard title="Lesson scores" sub="The best score in each lesson, oldest to newest." onOpen={r.lessons.length ? () => open("lessons") : undefined} className={quietTasks ? "lg:col-span-2" : ""}>
-          {r.lessons.length ? <Columns max={100} ticks={[0, 50, 100]} height={120} cols={lessonCols(16)} /> : <Empty>{you ? <>Check a quiz in <Link href="/library" className="font-bold text-brand-600 underline">a lesson</Link> and your first bar appears here.</> : "No lesson exercises checked yet."}</Empty>}
-        </ChartCard>
+        {!quietTasks && <ChartCard title="Skills in class work" sub="The average mark in each skill."><Bars rows={skillBars} /></ChartCard>}
+        {quietTasks && <ChartCard title="Each week" sub="How many things were studied." onOpen={() => open(`week.${mondayOf(r.today)}`)}>{weekCols()}</ChartCard>}
+        <div className={`grid content-start gap-3 ${quietTasks ? "" : "md:col-span-2 md:grid-cols-2 xl:col-span-1 xl:grid-cols-1"}`}>
+          {!quietTasks && (
+            <ChartCard title="Where the tasks stand" onOpen={() => open("tasks")}>
+              <Split parts={STATES.map((s) => ({ key: s, name: STATE_NAME[s], n: d.states[s].length, color: STATE_HEX[s] }))} onOpen={(k) => open(`tasks.${k}`)} />
+            </ChartCard>
+          )}
+          <ChartCard title="Lesson scores" sub={quietTasks ? "The best score in each lesson, oldest to newest." : undefined} onOpen={r.lessons.length ? () => open("lessons") : undefined}>
+            {r.lessons.length ? <Columns max={100} ticks={[0, 100]} height={quietTasks ? 120 : 52} cols={lessonCols(16)} /> : <Empty>{you ? <>Check a quiz in <Link href="/library" className="font-bold text-brand-600 underline">a lesson</Link> and your first bar appears here.</> : "No lesson exercises checked yet."}</Empty>}
+          </ChartCard>
+        </div>
       </div>
 
+      <p className="text-xs text-mute">Press any number, bar, dot or day to open its report.</p>
       <Sheet view={view} onBack={back} onClose={close} eyebrow={shown?.eyebrow} title={shown?.title}>{shown?.body}</Sheet>
     </section>
   );

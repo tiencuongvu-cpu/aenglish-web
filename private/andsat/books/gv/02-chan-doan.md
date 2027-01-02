@@ -16,7 +16,7 @@ Học sinh làm **bài chẩn đoán** trên trang, đúng giờ, không trợ g
 > think Nghe học sinh nghĩ thành tiếng cho nhiều thông tin hơn mọi bảng điểm. Hai bạn cùng sai một câu có thể vì hai lý do khác hẳn: một bạn không biết từ, một bạn hiểu nhưng dính bẫy.
 ## Chọn khóa nào?
 | Điểm chẩn đoán | Nên học |
-| Dưới khoảng 1000 | **Chặng nền tảng** trên trang trước: 4 tuần tự học, miễn phí, mỗi ngày khoảng 45 phút. Xong thì vào khóa Basic 1450 |
+| Dưới khoảng 1000 | Học **chặng nền tảng** trên web ADSAT (4 tuần, miễn phí), rồi vào khóa Basic 1450 |
 | Khoảng 1000 đến 1350 | Khóa Basic 1450 |
 | Khoảng 1350 đến 1450 | Khóa Basic 1450, bắt đầu từ tuần 6, tự ôn các tuần trước |
 | Trên 1450 và vững | Khóa Intensive 1600 |

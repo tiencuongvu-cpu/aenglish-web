@@ -10,6 +10,8 @@ import ClassCourseFields from "@/components/course/ClassCourseFields";
 import Workspace, { Kpi, type PageLink, type Section } from "@/components/dash/Workspace";
 import { mondayOf, studyWeeks } from "@/lib/report/types";
 import HowToUse from "@/components/HowToUse";
+import LessonReminder from "@/components/schedule/LessonReminder";
+import { timetableLessons, type SessionRow } from "@/lib/course/timetable-data";
 import PointsBoardCard from "@/components/points/PointsBoardCard";
 import ActionForm from "@/components/ActionForm";
 import { allRows, loadStudyLog, statsFromLog } from "@/lib/progress/study";
@@ -68,7 +70,7 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
   const toMark = isAdmin && !showAll ? queueAll.length : (toMarkAll ?? 0);
   const ids = list.map((c) => c.id);
   // Who has been quiet for a week, what is overdue and which course each class studies (update 021), for "Needs you today".
-  const [{ members, study, log }, { data: courseRows }, fees, reviewQueue] = await Promise.all([
+  const [{ members, study, log }, { data: courseRows }, fees, reviewQueue, { sessionRows, taken }] = await Promise.all([
     (async () => {
       const { data } = ids.length ? await supabase.from("class_members").select("class_id, student_id, profiles(full_name)").in("class_id", ids) : { data: [] };
       const members = ((data ?? []) as unknown as { class_id: string; student_id: string; profiles: { full_name: string } | null }[]).map((m) => ({ class_id: m.class_id, student_id: m.student_id, name: m.profiles?.full_name || "Student" }));
@@ -79,11 +81,23 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
     ids.length ? supabase.from("classes").select("id, course, course_request").in("id", ids).then((r) => (r.error ? supabase.from("classes").select("id, course").in("id", ids) : r)) : Promise.resolve({ data: [] as { id: string; course: string | null }[] }),
     loadFees(supabase, { classIds: ids }),
     reviewP,
+    // Lessons around today, for the reminder: two weeks back (registers to take) and the next 60 days.
+    (async () => {
+      if (!ids.length) return { sessionRows: [] as SessionRow[], taken: new Set<string>() };
+      const at = (d: number) => new Date(Date.now() + d * 86_400_000).toISOString();
+      const { data } = await supabase.from("class_sessions").select("id, class_id, starts_at, minutes, topic, place").in("class_id", ids).gte("starts_at", at(-14)).lte("starts_at", at(60)).order("starts_at").limit(1000);
+      const sessionRows = (data ?? []) as SessionRow[];
+      const past = sessionRows.filter((r) => Date.parse(r.starts_at) + r.minutes * 60_000 < Date.now()).map((r) => r.id);
+      const { data: marks } = past.length ? await supabase.from("attendance").select("session_id, source").in("session_id", past).neq("source", "join") : { data: [] };
+      return { sessionRows, taken: new Set(((marks ?? []) as { session_id: string }[]).map((m) => m.session_id)) };
+    })(),
   ]);
   const toCheck = reviewQueue.length;
   const courseOf = new Map(((courseRows ?? []) as { id: string; course?: string | null }[]).map((c) => [c.id, c.course ?? null]));
   const requestOf = new Map(((courseRows ?? []) as { id: string; course_request?: string | null }[]).map((c) => [c.id, c.course_request ?? null]));
   const today = vnToday();
+  const around = timetableLessons(list.map((c) => ({ id: c.id, name: c.name, course: courseOf.get(c.id) })), sessionRows, { light: true, partOnly: true });
+  const registers = around.filter((l) => Date.parse(l.starts) + l.minutes * 60_000 < Date.now() && !taken.has(l.id) && members.some((m) => m.class_id === l.classId));
   const quietIn = (classId: string) =>
     members.filter((m) => m.class_id === classId && (() => {
       const last = study.get(m.student_id)?.lastDay;
@@ -115,6 +129,7 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
   const people = new Set(members.map((m) => m.student_id)).size;
   const pages: PageLink[] = [
     { href: showAll ? "/teacher?view=all" : "/teacher", label: showAll ? "All classes" : "My classes", icon: "🏫", active: true },
+    { href: `/teacher/timetable${showAll ? "?view=all" : ""}`, label: "Timetable", icon: "📅", badge: registers.length },
     { href: "/teacher/review", label: "AI marks to check", icon: "🎯", badge: toCheck },
     { href: "/teacher/fees", label: "Fees", icon: "💵", badge: money.overdueBills },
     { href: "/teacher/resources", label: "Resources", icon: "📘" },
@@ -125,6 +140,7 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
     { id: "overview", label: "Overview", icon: "📊", body: (
       <>
         {emailReminder}
+        <LessonReminder teacher lessons={around} registers={registers} href={`/teacher/timetable${showAll ? "?view=all" : ""}`} />
         <nav aria-label="My classes in numbers" className="grid grid-cols-2 gap-3 sm:grid-cols-3 xl:grid-cols-6" data-needs-you>
           <Kpi label="To mark" value={toMark} sub={toMark ? "answers waiting for you" : "everything is marked"} href="#needs-marking" tone={toMark ? "warn" : ""} />
           <Kpi label="AI marks to check" value={toCheck} sub="the AI examiners disagreed" href="/teacher/review" tone={toCheck ? "warn" : ""} />

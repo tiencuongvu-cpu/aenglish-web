@@ -142,7 +142,7 @@ P Before the lights go out, the guide in the cave asks visitors not to touch thr
 - things || Thiếu dấu để mở danh sách.
 E Mệnh đề trước đã trọn, sau là danh sách kể ra "three things": dấu hai chấm.
 #BOU H
-P The best flamenco singers do not warm up before a show, or so the young singer told ______ teacher, who was listening at the door, laughed so loudly that the interview had to stop. When it began again, the singer admitted that he practiced for two hours every morning.
+P The best flamenco singers do not warm up before a show, or so the young singer told ______ teacher, who was listening at the door, laughed so loudly that the interview had to stop. When it began again, the singer admitted that she practiced for two hours every morning.
 + reporters; her
 - reporters, her || Hai mệnh đề độc lập nối bằng phẩy: comma splice.
 - reporters her || Thiếu dấu câu.

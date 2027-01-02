@@ -19,6 +19,7 @@ import { coursePost } from "@/lib/course/online";
 import { findLessonPost } from "@/lib/course/lesson-source";
 import { getTest } from "@/lib/ielts-tests";
 import { readyListening } from "@/lib/ielts-tests/ready";
+import { realAuthEmail } from "@/lib/school-accounts";
 
 type Supa = Awaited<ReturnType<typeof createClient>>;
 
@@ -31,7 +32,7 @@ async function teacherCtx() {
   if (!user) throw new Error("You are not signed in.");
   const { data: p } = await supabase.from("profiles").select("role, status, full_name").eq("id", user.id).single();
   if (!p || !["teacher", "admin"].includes(p.role) || p.status !== "active") throw new Error("Only approved teachers can do this.");
-  return { supabase, userId: user.id, email: user.email ?? "", name: String(p.full_name ?? ""), isAdmin: p.role === "admin" };
+  return { supabase, userId: user.id, email: realAuthEmail(user.email), name: String(p.full_name ?? ""), isAdmin: p.role === "admin" };
 }
 
 /** The class, if the caller manages it (main teacher, full-rights teacher or admin; not "marking only"). */

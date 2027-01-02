@@ -4,10 +4,11 @@
  * Every class email (task notices, reminders, feedback, the weekly story, approval notes) goes to
  * ONE address per person, worked out here:
  *   1. profiles.contact_email, if the person (or their teacher, or the admin) saved one;
- *   2. else their sign-in email, if it is a real address (people who signed up on /join or /teach);
+ *   2. else the real address they signed up with (on either platform, see school-accounts.ts);
  *   3. else nothing (username accounts: <username>@STUDENT_EMAIL_DOMAIN is not a real mailbox).
  * contact_email never changes how anyone signs in.
  */
+import { isInternal, realAuthEmail } from "@/lib/school-accounts";
 import { createAdminClient } from "@/lib/supabase/server";
 
 const STUDENT_DOMAIN = (process.env.STUDENT_EMAIL_DOMAIN || "students.aenglish.online").toLowerCase();
@@ -26,7 +27,7 @@ export function cleanEmail(raw: unknown): { email: string | null; error?: undefi
   if (!v) return { email: null };
   if (v.length > 254) return { error: "That email address is too long." };
   if (!PATTERN.test(v)) return { error: `"${v.slice(0, 80)}" is not a valid email address. It should look like name@example.com.` };
-  if (v.endsWith(`@${STUDENT_DOMAIN}`)) return { error: "That is the website's internal sign-in address, not a real mailbox. Please type an email address you can open." };
+  if (v.endsWith(`@${STUDENT_DOMAIN}`) || isInternal(v)) return { error: "That is the website's internal sign-in address, not a real mailbox. Please type an email address you can open." };
   return { email: v };
 }
 
@@ -34,7 +35,8 @@ export function cleanEmail(raw: unknown): { email: string | null; error?: undefi
 export function contactEmailOf(profile: { contact_email?: string | null } | null | undefined, authEmail: string | null | undefined): string | null {
   const own = profile?.contact_email?.trim();
   if (own) return own;
-  return isRealEmail(authEmail) ? authEmail!.toLowerCase() : null;
+  const signIn = realAuthEmail(authEmail);
+  return isRealEmail(signIn) ? signIn.toLowerCase() : null;
 }
 
 export type EmailInfo = { email: string | null; source: "contact" | "signin" | null };
@@ -73,8 +75,8 @@ export async function loadContactEmails(ids: string[]): Promise<Map<string, Emai
     await Promise.all(
       rest.slice(i, i + 10).map(async (id) => {
         const { data } = await admin.auth.admin.getUserById(id);
-        const e = data?.user?.email;
-        out.set(id, isRealEmail(e) ? { email: e!.toLowerCase(), source: "signin" } : { email: null, source: null });
+        const e = contactEmailOf(null, data?.user?.email);
+        out.set(id, e ? { email: e, source: "signin" } : { email: null, source: null });
       }),
     );
   }

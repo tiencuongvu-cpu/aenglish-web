@@ -122,9 +122,9 @@ const TIPS = [
 ['l', ['**15 phút**: xem báo cáo, ghi ba kỹ năng yếu nhất.', '**45 phút**: làm lại mọi câu sai mà KHÔNG xem đáp án. Làm được: lỗi thời gian hoặc cẩu thả. Không làm được: lỗi kiến thức.', '**40 phút**: đọc lời chữa, viết quy tắc "khi thấy... thì...".', '**20 phút**: câu đúng nhưng chậm hoặc đoán.', '**14 phút**: chọn bài luyện cho tuần tới.']]] }
 ];
 
-/* ADSAT Basic 1400 (class code S15): twelve weeks through all 30 skills. mock: a class task the teacher can set that week ("full:1"). */
+/* ADSAT Basic 1450 (class code S15): twelve weeks through all 30 skills. mock: a class task the teacher can set that week ("full:1"). */
 const COURSE15 = {
- intro: 'Khóa nền tảng đầy đủ cho người mới bắt đầu hoặc đang dưới 1400, đích là 1400. Mười hai tuần đi hết 30 kỹ năng, mỗi tuần hai mảng Reading and Writing và Math, bốn mock test, và sổ lỗi được ôn đều mỗi ngày.',
+ intro: 'Khóa nền tảng đầy đủ cho người mới bắt đầu hoặc đang dưới 1450, đích là 1450. Mười hai tuần đi hết 30 kỹ năng, mỗi tuần hai mảng Reading and Writing và Math, bốn mock test, và sổ lỗi được ôn đều mỗi ngày.',
  gate: ['Đã làm bài chẩn đoán trên ADSAT', 'Học được khoảng 60 phút mỗi ngày, năm ngày một tuần', 'Chấp nhận làm lại câu sai trước khi làm câu mới'],
  method: [
   ['1. Học', 'Đọc bài học của kỹ năng, tự làm hai câu mẫu trước khi mở lời chữa.'],
@@ -146,15 +146,15 @@ const COURSE15 = {
   { t: 'Tuần 12: Tổng duyệt', goal: 'Giữ phong độ, không học kiến thức mới', rw: ['WIC', 'COQ', 'TRA'], m: ['EQV', 'PCT', 'TRI'], think: 'Tuần này chỉ ôn sổ lỗi và ngủ đủ. Làm một đề đúng giờ thi thật, đúng thứ tự làm bài của mình.', task: 'Mock test 4 đúng giờ, sau đó một đề chính thức trên Bluebook', mock: 'full:4' }]
 };
 const COURSE = {
- intro: 'Khóa dành cho người đã ổn định từ khoảng 1400. Từ 1400 lên 1600 ngày càng ít là học thêm kiến thức, và ngày càng nhiều là không để mất câu nào vì đọc vội, chọn cách dài, hoặc dính bẫy tinh vi.',
- gate: ['Mock test gần nhất từ 1400 trở lên', 'Mọi kỹ năng Toán đạt mức Khá trên bản đồ kỹ năng', 'Có sổ lỗi và đã ôn ít nhất hai tuần'],
+ intro: 'Khóa dành cho người đã ổn định từ khoảng 1450. Từ 1450 lên 1600 ngày càng ít là học thêm kiến thức, và ngày càng nhiều là không để mất câu nào vì đọc vội, chọn cách dài, hoặc dính bẫy tinh vi.',
+ gate: ['Mock test gần nhất từ 1450 trở lên', 'Mọi kỹ năng Toán đạt mức Khá trên bản đồ kỹ năng', 'Có sổ lỗi và đã ôn ít nhất hai tuần'],
  method: [
   ['1. Dừng', 'Đọc câu hỏi trước. Nói lại bằng lời mình: đề hỏi gì, có mấy điều kiện.'],
   ['2. Dạng', 'Đặt tên dạng câu và cái bẫy quen thuộc của dạng đó.'],
   ['3. Dự đoán', 'Tự nghĩ ra đáp án hoặc bước đầu tiên trước khi nhìn bốn lựa chọn.'],
   ['4. Đối chứng', 'Chọn xong, nói được vì sao BA đáp án kia sai. Chưa nói được là chưa xong.']],
  weeks: [
-  { t: 'Tuần 1: Định vị', goal: 'Biết chính xác mình mất điểm ở đâu', rw: ['WIC', 'INF'], m: ['NLE', 'EQV'], think: 'Ở mức 1400 trở lên, phần lớn câu sai không phải vì không biết. Tuần này chỉ quan sát: mỗi câu sai thuộc loại nào trong sáu nguyên nhân?', task: 'Mock test 1 đúng giờ, chữa trong hai buổi', mock: 'full:1' },
+  { t: 'Tuần 1: Định vị', goal: 'Biết chính xác mình mất điểm ở đâu', rw: ['WIC', 'INF'], m: ['NLE', 'EQV'], think: 'Ở mức 1450 trở lên, phần lớn câu sai không phải vì không biết. Tuần này chỉ quan sát: mỗi câu sai thuộc loại nào trong sáu nguyên nhân?', task: 'Mock test 1 đúng giờ, chữa trong hai buổi', mock: 'full:1' },
   { t: 'Tuần 2: Tham số', goal: 'Không còn sợ câu có k, a, b, c', rw: ['TSP'], m: ['SYS', 'LE1', 'NLE'], think: 'Câu tham số không hỏi "x bằng mấy" mà hỏi "khi nào". Dịch ngay điều kiện: vô nghiệm, một nghiệm, vô số nghiệm thành phương trình của tham số.', task: 'Luyện 20 câu cực khó nhóm Algebra và Advanced Math' },
   { t: 'Tuần 3: Chuỗi lập luận', goal: 'Suy luận và bằng chứng không sai câu nào', rw: ['COT', 'INF', 'COQ'], m: ['DAT1', 'PRB'], think: 'Viết giả thuyết thành mũi tên X → Y. Bằng chứng mạnh nhất vừa ủng hộ mũi tên, vừa chặn mũi tên khác.', task: 'Với mỗi câu, viết một câu giải thích vì sao đáp án á quân thua' },
   { t: 'Tuần 4: Dấu câu tầng sâu', goal: 'Ngữ pháp đạt 100%', rw: ['BOU', 'FSS'], m: ['NLF', 'LF'], think: 'Câu dài chỉ là câu ngắn có vật cản. Gạch phần chen, tìm chủ ngữ và động từ chính, rồi mới nhìn dấu câu.', task: 'Mock test 2 đúng giờ, chữa trong hai buổi', mock: 'full:2' },

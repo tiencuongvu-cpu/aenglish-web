@@ -6,7 +6,7 @@ import { A } from "@/lib/andsat/site";
 import type { DsatCourse } from "@/lib/class-course";
 import { vndVi } from "@/lib/fees";
 
-export const metadata = { title: { absolute: "Đăng ký học · ADSAT" }, description: "Đăng ký khóa Digital SAT: ADSAT Basic 1400 hoặc ADSAT Intensive 1600." };
+export const metadata = { title: { absolute: "Đăng ký học · ADSAT" }, description: "Đăng ký khóa Digital SAT: ADSAT Basic 1450 hoặc ADSAT Intensive 1600." };
 
 export default async function Register({ searchParams }: { searchParams: Promise<{ khoa?: string }> }) {
   const words = await getAdsat(), pick = (await searchParams).khoa === "1600" ? "S16" : "S15";
@@ -20,7 +20,7 @@ export default async function Register({ searchParams }: { searchParams: Promise
           <p className="mt-4 leading-7">Chưa biết mình ở mức nào thì làm <a href={A("chan-doan")} className="font-bold text-brand-700 underline">bài chẩn đoán</a> trước, rồi ghi điểm vào đơn.</p>
         </div>
         <VForm action={registerDsat} label="Gửi đăng ký" busyLabel="Đang gửi…" button="btn btn-accent btn-lg" className="card grid gap-4 sm:grid-cols-2">
-          <fieldset className="grid gap-3 sm:col-span-2 sm:grid-cols-2"><legend className="label">Khóa</legend>{[["S15", "ADSAT Basic 1400", "12 tuần, đủ 30 kỹ năng"], ["S16", "ADSAT Intensive 1600", "8 tuần, câu khó và cực khó"]].map(([v, t, d]) => <label key={v} className="flex cursor-pointer gap-3 rounded-2xl border-2 border-line p-4 has-[:checked]:border-ink has-[:checked]:bg-butter-100"><input type="radio" name="course" value={v} defaultChecked={v === pick} className="mt-1 h-5 w-5 shrink-0 accent-[#121117]" /><span><b>{t}</b><span className="block text-sm text-ink-2">{d}</span>{(() => { const p = priceOf(words, v as DsatCourse); return p && <span className="mt-1 block text-sm font-bold">{p.pct > 0 && <s className="mr-1.5 font-normal text-mute">{vndVi(p.list)}</s>}{vndVi(p.now)}</span>; })()}</span></label>)}</fieldset>
+          <fieldset className="grid gap-3 sm:col-span-2 sm:grid-cols-2"><legend className="label">Khóa</legend>{[["S15", "ADSAT Basic 1450", "12 tuần, đủ 30 kỹ năng"], ["S16", "ADSAT Intensive 1600", "8 tuần, câu khó và cực khó"]].map(([v, t, d]) => <label key={v} className="flex cursor-pointer gap-3 rounded-2xl border-2 border-line p-4 has-[:checked]:border-ink has-[:checked]:bg-butter-100"><input type="radio" name="course" value={v} defaultChecked={v === pick} className="mt-1 h-5 w-5 shrink-0 accent-[#121117]" /><span><b>{t}</b><span className="block text-sm text-ink-2">{d}</span>{(() => { const p = priceOf(words, v as DsatCourse); return p && <span className="mt-1 block text-sm font-bold">{p.pct > 0 && <s className="mr-1.5 font-normal text-mute">{vndVi(p.list)}</s>}{vndVi(p.now)}</span>; })()}</span></label>)}</fieldset>
           <label><span className="label">Họ tên người liên hệ</span><input name="name" className="input" required maxLength={120} autoComplete="name" /></label>
           <label><span className="label">Họ tên người học (nếu khác)</span><input name="learner" className="input" maxLength={120} /></label>
           <label><span className="label">Số di động</span><input name="phone" type="tel" className="input" required autoComplete="tel" /></label>

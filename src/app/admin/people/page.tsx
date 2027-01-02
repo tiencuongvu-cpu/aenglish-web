@@ -10,6 +10,7 @@ import { createAdminClient } from "@/lib/supabase/server";
 import { setTeacherStatus } from "../actions";
 import TestAccountsCard from "@/components/admin/TestAccountsCard";
 import ActionForm from "@/components/ActionForm";
+import { realAuthEmail } from "@/lib/school-accounts";
 
 export const metadata = { title: "People" };
 
@@ -55,7 +56,7 @@ export default async function People({ searchParams }: { searchParams: Promise<{
         latestPlacements(supabase, waitingStudents.map((p) => p.id)),
         (async () => {
           const admin = createAdminClient();
-          return Promise.all([...waitingStudents, ...pending].map(async (p) => [p.id, (await admin.auth.admin.getUserById(p.id)).data?.user?.email ?? ""] as [string, string]));
+          return Promise.all([...waitingStudents, ...pending].map(async (p) => [p.id, realAuthEmail((await admin.auth.admin.getUserById(p.id)).data?.user?.email)] as [string, string]));
         })(),
       ])
     : [[], new Map<string, PlacementRow>(), []];

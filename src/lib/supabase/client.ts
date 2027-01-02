@@ -1,7 +1,19 @@
 import { createBrowserClient } from "@supabase/ssr";
+import { sessionCookie } from "@/lib/school-accounts";
+import { schoolOfPath } from "@/lib/school-path";
+
+const made = new Map<string, ReturnType<typeof make>>();
+const make = (name: string) =>
+  createBrowserClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!, { cookieOptions: { name }, isSingleton: false });
 
 function browserClient() {
-  return createBrowserClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!);
+  // One client per session cookie: Aenglish and ADSAT pages have their own (src/lib/school-accounts.ts).
+  const page = typeof window !== "undefined";
+  const names = page ? document.cookie.split(";").map((c) => c.split("=")[0].trim()) : [];
+  const name = sessionCookie(names, schoolOfPath(page ? location.pathname : "/"));
+  if (!page) return make(name);
+  if (!made.has(name)) made.set(name, make(name));
+  return made.get(name)!;
 }
 
 export function createClient() {

@@ -42,7 +42,7 @@ Q Which choice best describes the overall structure of the text?
 - It presents a question that troubled the narrator and then offers her answer to it. || Không có câu hỏi nào được nêu.
 E Trước: sợ bò rừng, sợ người săn. Sau "Finding my apprehensions unfounded": bình tâm, rồi suy nghĩ trở lại.
 #TSP M
-P Inside a mountain on the Norwegian island of Spitsbergen, more than a million packets of seeds are kept at eighteen degrees below zero. The vault is often called a doomsday bank, as though it waited for the end of the world. **Its first withdrawal was more ordinary.** In 2015, scientists whose own seed collection in Syria had been cut off by war asked for some of the duplicates that they had stored there. They planted them, harvested new seeds, and in time sent a fresh set back to the mountain. The rooms in the mountain were opened, the boxes were carried out, and the door was shut again.
+P Inside a mountain on the Norwegian island of Spitsbergen, more than a million packets of seeds are kept at eighteen degrees below zero. The vault is often called a doomsday bank, as though it waited for the end of the world. **Its first withdrawal was more ordinary.** In 2015, scientists whose own seed collection in Syria had been cut off by war asked for some of the duplicates that they had stored there. They planted them, harvested new seeds, and in time sent a fresh set back to the mountain.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It leads into an actual event that contrasts with a popular image of the vault.
 - It suggests that the seeds in the vault are less valuable than is often supposed. || "Ordinary" nói về lần rút hạt, không hạ giá trị của hạt.

@@ -60,7 +60,7 @@ Q Based on the texts, the author of Text 2 would most likely offer which advice 
 - Avoid murals that tell stories, since residents seldom agree about local history. || Đi quá xa: Text 2 chỉ muốn người dân được góp ý.
 E Text 1 chỉ bàn lợi ích. Text 2 thêm điều Text 1 bỏ qua: ai được tham gia lên kế hoạch.
 #CID E
-P Most frogs lay their eggs in water, but the female of one small species found in Ecuador carries her eggs on her back, in a pouch of skin. The pouch keeps the eggs damp and hides them from the fish and insects that would otherwise eat them. When the young are ready, she finds a pool and releases them into it. Most of them leave her as tadpoles, which finish growing in the water. She does not stay to look after them, and by the next rainy season she may be carrying another group. Nobody has seen one take any interest in tadpoles that she has already let go.
+P Most frogs lay their eggs in water, but the female of one small species found in Ecuador carries her eggs on her back, in a pouch of skin. The pouch keeps the eggs damp and hides them from the fish and insects that would otherwise eat them. When the young are ready, she finds a pool and releases them into it. Most of them leave her as tadpoles, which finish growing in the water. She does not stay to look after them, and by the next rainy season she may be carrying another group.
 Q According to the text, what is one advantage of the female frog's pouch?
 + It protects the eggs from animals that would eat them.
 - It allows the female to lay more eggs than other frogs do. || Không có thông tin về số lượng trứng.
@@ -107,7 +107,7 @@ Q Which choice most effectively uses data from the graph to complete the example
 - the group that avoided screens after 9 p.m. fell asleep 11 minutes faster in week 4 than in week 1, a greater gain than any other group had. || Sai: nhóm làm cả hai giảm 16 phút.
 E Kết luận cần so sánh "cả hai" với "từng cái một". Đáp án đúng đặt 15 cạnh 21 và 24.
 #INF M
-P Water is not the only thing that is hard to find in a dry place. Plants there grow far apart, and a grain of pollen may have a long way to travel. A flower that opens in a desert has two problems: it must find a visitor to carry its pollen, and it must not dry out while it waits. Some desert plants open their flowers only at night. Daytime heat would cause the flowers to lose a great deal of water. In addition, the moths and bats that carry pollen for these plants are active after dark. It is reasonable to conclude, then, that by blooming at night these plants ______
+P Water is not the only thing that is hard to find in a dry place. Plants there grow far apart, and a grain of pollen may have a long way to travel. Some desert plants open their flowers only at night. Daytime heat would cause the flowers to lose a great deal of water. In addition, the moths and bats that carry pollen for these plants are active after dark. It is reasonable to conclude, then, that by blooming at night these plants ______
 + save water while still being visited by the animals they need.
 - attract more kinds of insects than plants that bloom during the day. || Không có so sánh số loài.
 - are able to grow in deserts where no rain falls at all. || Đi quá xa.

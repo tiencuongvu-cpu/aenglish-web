@@ -112,7 +112,7 @@ P The ink on certain medieval manuscripts has eaten small holes in the page. Che
 - can be removed by moving a manuscript to a dry room. || Đoạn không nói axit có thể bị loại bỏ.
 E Cùng mực, chỉ khác khô và ẩm, mà chỉ bản ở nơi ẩm bị thủng: axit cần độ ẩm để gây hại.
 #INF H
-P A small card with ten empty squares on it costs a shop almost nothing to print. Economists studying a chain of coffee shops noticed that customers who paid with a stamp card, which offered the tenth cup free, bought coffee more often as the card filled up. In a second trial, some customers received a card requiring twelve stamps on which two had already been marked. These customers needed ten more purchases, exactly as many as customers with an empty ten-stamp card did, yet they filled their cards sooner. What spurs customers, the economists concluded, is not only how much remains to be done but also ______
+P Economists studying a chain of coffee shops noticed that customers who paid with a stamp card, which offered the tenth cup free, bought coffee more often as the card filled up. In a second trial, some customers received a card requiring twelve stamps on which two had already been marked. These customers needed ten more purchases, exactly as many as customers with an empty ten-stamp card did, yet they filled their cards sooner. What spurs customers, the economists concluded, is not only how much remains to be done but also ______
 + the impression that they have already made a start.
 - the size of the reward that is waiting for them at the end. || Phần thưởng như nhau.
 - the number of purchases that they have made in the past. || Hai dấu là tặng sẵn, không phải mua trước đó.

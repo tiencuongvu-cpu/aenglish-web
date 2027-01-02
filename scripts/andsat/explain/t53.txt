@@ -328,7 +328,7 @@ D Dễ học hay không là như nhau với mọi cửa hàng trong cùng thị 
 M Khi người ta đổi hành vi, hãy tìm điều gì vừa thay đổi ngay trước đó. Đáp án phải dùng tới thay đổi ấy.
 @t53e.15 4ba1d5
 S Chuông reo khi nào? Nó "hangs on the door" và reo khi có người vào, tức là khi cánh cửa chuyển động.
-S Ngày ấm, cửa để mở sẵn, chim bay vào "without touching it". Cửa không động đậy thì chuông không kêu.
+S Ngày ấm, cửa thường "left open", chim cứ thế bay vào. Cửa không động đậy thì chuông không kêu.
 S Bà không nghe thấy gì vì không ai làm cửa chuyển động.
 B Chuông quá to thì bà càng phải nghe thấy. Câu này còn ngược với "She had heard nothing".
 C Bà "had been listening all the time", nên bà có ở đó, không đi mua bột.

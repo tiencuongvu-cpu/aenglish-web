@@ -105,7 +105,7 @@ Q Which choice most effectively uses data from the table to complete the example
 - they sold 34 glasses on Wednesday and 21 glasses on Tuesday. || Không nhắc nhiệt độ.
 E Trời nóng hơn → bán nhiều hơn: 68°F = 12 ly, 90°F = 51 ly.
 #INF E
-P A falafel shop near the station sells only one thing. There is no soup, no fish, and no cake. The line outside is often twenty people long, but it moves quickly, because nobody has to choose, and the cook is never waiting for something to come out of the oven. People have their money ready in their hands before they reach the door. The restaurant next door has a menu of ninety dishes. There, people sit for a long time before they eat. Having less to offer may be one reason the shop can ______
+P A falafel shop near the station sells only one thing. There is no soup, no fish, and no cake. The line outside is often twenty people long, and yet nobody in it seems to mind. There is nothing to choose, and the cook is never waiting for something to come out of the oven. People have their money ready in their hands before they reach the door. The restaurant next door has a menu of ninety dishes. There, people sit for a long time before they eat. Having less to offer may be one reason the shop can ______
 Q Which choice most logically completes the text?
 + serve its customers so quickly.
 - sell so many kinds of food. || Ngược: chỉ bán một món.

@@ -105,7 +105,7 @@ Q Which choice most effectively uses data from the graph to complete the example
 - 9.2 hours on weeknights, compared with 9.6 for the youngest group, but 6.9 hours on weekends, compared with 9.1. || Đảo ngược hai cột.
 E Nhận định so lớn với nhỏ ở CẢ hai loại đêm: ngày thường cách 2,2 giờ, cuối tuần chỉ cách 0,4 giờ.
 #INF M
-P Some birds that live on remote islands show no fear of people. When a visitor walks up to them, they do not fly away. Sailors used to write home about it with astonishment. One of them claimed that a bird had sat on his hat for most of an afternoon, and that he had found it rather good company. Birds of closely related species on the mainland, where foxes and cats are common, fly off as soon as anyone comes near. The islands where the fearless birds live have never had any large animals that hunt birds. It is likely, therefore, that the island birds ______
+P Some birds that live on remote islands show no fear of people. When a visitor walks up to them, they do not fly away. Sailors used to write home about it with astonishment. Birds of closely related species on the mainland, where foxes and cats are common, fly off as soon as anyone comes near. The islands where the fearless birds live have never had any large animals that hunt birds. It is likely, therefore, that the island birds ______
 Q Which choice most logically completes the text?
 + never needed to develop the habit of fleeing.
 - have learned that people will bring them food. || Không nói tới việc cho ăn.

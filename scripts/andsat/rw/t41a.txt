@@ -75,7 +75,7 @@ Q Based on the text, what is a result of pumping water out of the land?
 - The soil becomes wetter, so that engines must replace windmills. || Bơm làm đất KHÔ hơn.
 E Bơm → đất khô, co lại, lún → phải bơm mạnh hơn: vòng luẩn quẩn.
 #COT M
-P Some of the acacia trees on the plains of East Africa are home to small ants, which live inside the thorns. The thorns alone do not stop an elephant, which will eat almost any tree that it can reach. Ecologist Siv Aaltonen claims that the ants protect the trees from being eaten by elephants. The idea has its doubters. An elephant weighs several tons, they point out, and an ant weighs next to nothing. But the inside of the trunk is soft, and the ants go straight for it. A driver who once leaned against one of the trees told Aaltonen that he would not do so a second time.
+P Some of the acacia trees on the plains of East Africa are home to small ants, which live inside the thorns. The thorns alone do not stop an elephant, which will eat almost any tree that it can reach. Ecologist Siv Aaltonen claims that the ants protect the trees from being eaten by elephants. The idea has its doubters. An elephant weighs several tons, they point out, and an ant weighs next to nothing. But the inside of an elephant's trunk is soft, and the ants go straight for it. A driver who once leaned against one of the trees told Aaltonen that he would not do so a second time.
 Q Which finding, if true, would most directly support Aaltonen's claim?
 + When the ants were removed from some of the trees, elephants ate far more from those trees than from others nearby.
 - When the ants were removed from some of the trees, elephants ate equally from those trees and from others nearby. || Có kiến hay không cũng như nhau: bác giả thuyết.

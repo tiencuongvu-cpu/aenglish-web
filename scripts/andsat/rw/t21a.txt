@@ -105,7 +105,7 @@ Q Which choice most effectively uses data from the graph to complete the text?
 - she sells more fried noodles than cold noodles in cool weather, and more cold noodles than hot soup in hot weather. || So giữa các món, không cho thấy món nào không đổi.
 E Món không cần xem thời tiết là món bán gần như đều: 60, 62, 58.
 #INF M
-P Pelicans that dive for fish close their eyes under the water and scoop up whatever is in front of them. Fishers in one bay noticed that the birds almost never dived near the boats that threw out scraps of dead fish, though the scraps drew crowds of gulls. The gulls fought over every piece, and the noise could be heard from the shore. When the fishers threw out live fish from a bucket, the pelicans came at once. The birds could see the scraps quite well from above. It seems, then, that the pelicans ______
+P Pelicans that dive for fish close their eyes under the water and scoop up whatever is in front of them. Fishers in one bay noticed that the birds almost never dived near the boats that threw out scraps of dead fish, though the scraps drew crowds of gulls. Even on mornings when there were no gulls about, the pelicans flew over and went on. When the fishers threw out live fish from a bucket, the pelicans came at once. The birds could see the scraps quite well from above. It seems, then, that the pelicans ______
 Q Which choice most logically completes the text?
 + prefer fish that move to fish that do not.
 - cannot see fish that are close to a boat. || "could see the scraps quite well".

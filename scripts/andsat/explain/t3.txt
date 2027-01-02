@@ -107,14 +107,14 @@ C Con số 11 phút đúng, nhưng "a greater gain than any other group" thì sa
 D Số liệu đúng, nhưng tuần 1 là trước khi thay đổi. Nó không cho thấy thay đổi nào có tác dụng.
 M Đáp án có so sánh nhất (greater than any other) phải kiểm tra với mọi nhóm. Một nhóm trái lại là đủ loại.
 @t3a.14 f9b8a3
-S Đoạn nêu hai vấn đề: phải có con vật tới mang phấn, và không được khô trong lúc chờ.
+S Cây sa mạc cần hai thứ khó kiếm: nước, và con vật chịu mang phấn đi "a long way".
 S Nở ban đêm giải quyết vấn đề khô: nóng ban ngày làm mất nhiều nước.
 S Nở ban đêm cũng giải quyết vấn đề kia: bướm đêm và dơi hoạt động sau khi trời tối.
 S Kết luận phải gom cả hai: giữ được nước mà vẫn được thụ phấn.
 B Bài không đếm số loài tới thăm, cũng không so với cây nở ban ngày.
 C Bài nói tiết kiệm nước, không nói sống được ở nơi không hề có mưa.
 D Ở đây dơi mang phấn hoa cho cây. Cây cần được dơi thấy, không phải trốn dơi.
-M Bài mở bằng "two problems" thì kết luận phải trả lời cả hai. Đáp án chỉ trả lời một, hoặc thêm vấn đề thứ ba, là sai.
+M Bài đưa ra hai lý do, nối bằng "In addition", thì kết luận phải gom cả hai. Đáp án chỉ trả lời một, hoặc thêm vấn đề thứ ba, là sai.
 @t3a.15 6a6920
 S Quy tắc đầu bài: thợ chép để trống khi chữ trong bản gốc "was illegible", không đọc được.
 S Mười một bản trống ở cùng một chỗ, còn chữ hai bên đều rõ. Trùng hợp như vậy chỉ có thể do cùng một bản nguồn bị mờ đúng chỗ đó.

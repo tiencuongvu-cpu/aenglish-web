@@ -1,6 +1,6 @@
 /** Checks the rules behind the live reports. Run: npx jiti scripts/check-reports.ts */
 import assert from "node:assert/strict";
-import { addDays, BINS, critAverages, CRITERIA, dm, initials, longDay, lowest, meanPct, mondayOf, seen, studyWeeks, sumTypes, taskState, type Attempt } from "../src/lib/report/types";
+import { addDays, attendancePct, BINS, critAverages, CRITERIA, dm, dueTasks, handedPct, initials, longDay, lowest, meanPct, mondayOf, seen, studyWeeks, sumTypes, taskState, type Attempt, type ClassReport } from "../src/lib/report/types";
 
 // Every mark from 0 to 100, and a bonus above it, falls in exactly one column.
 for (let p = 0; p <= 110; p++) assert.equal(BINS.filter(([, lo, hi]) => p >= lo && p < hi).length, 1, `mark ${p}`);
@@ -35,4 +35,17 @@ assert.deepEqual(sumTypes([a([{ label: "x", right: 1, total: 4 }, { label: "y", 
 const wk = studyWeeks([{ day: "2026-12-28", student_id: "a" }, { day: "2027-01-02", student_id: "a" }, { day: "2027-01-02", student_id: "b" }, { day: "2026-12-27", student_id: "b" }], "2027-01-02", 3);
 assert.equal(wk.length, 8);
 assert.deepEqual(wk.slice(-2), [{ monday: "2026-12-21", active: 1, of: 3 }, { monday: "2026-12-28", active: 2, of: 3 }], "each student counts once a week");
+
+assert.equal(attendancePct([]), null, "no register is not 0%");
+assert.equal(attendancePct([{ status: "excused" }]), null);
+assert.equal(attendancePct([{ status: "present" }, { status: "late" }, { status: "absent" }, { status: "excused" }]), 67, "late counts as here, excused lessons do not count");
+
+const room = {
+  today: "2027-01-02",
+  tasks: [{ id: "a", due: "2027-01-01" }, { id: "b", due: "2027-01-05" }, { id: "c", due: null }, { id: "d", due: "2026-12-20" }],
+  students: [{ cells: { a: { s: "marked", p: 80 }, b: { s: "marked", p: 90 }, d: { s: "waiting", p: null } } }, { cells: { a: { s: "missing", p: null }, b: { s: "todo", p: null }, d: { s: "missing", p: null } } }],
+} as unknown as ClassReport;
+assert.deepEqual(dueTasks(room), ["a", "d"], "only work past its deadline");
+assert.equal(handedPct(room.students, dueTasks(room)), 50);
+assert.equal(handedPct(room.students, []), null);
 console.log("Live reports: all checks passed.");

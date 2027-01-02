@@ -26,7 +26,7 @@ export function Tile({ label, value, sub, onOpen }: { label: string; value: stri
     <button type="button" onClick={onOpen} className="rp-mark group min-w-0 !rounded-xl border border-line bg-white px-3.5 py-2.5 text-left transition hover:border-ink">
       <span className="block text-xs font-bold text-ink-2">{label}</span>
       <span className="mt-0.5 block font-display text-2xl leading-7 font-extrabold">{value}</span>
-      <span className="line-clamp-1 text-xs text-mute" title={sub}>{sub}</span>
+      <span className="line-clamp-2 text-xs text-mute" title={sub}>{sub}</span>
     </button>
   );
 }

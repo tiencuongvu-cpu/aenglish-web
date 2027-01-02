@@ -53,7 +53,7 @@ export default function RecordCharts({ r, today, work, you = false, both = false
     </div>
   );
   const registerSplit = <Split parts={REGISTER.map((s) => ({ key: s, name: t(...HERE[s]), n: count(s), color: REGISTER_HEX[s] }))} onOpen={(s) => open(`rec.register.${s}`)} />;
-  const lessonLines = (rows: Records["register"]) => <Lines rows={[...rows].reverse().map((x) => ({ key: x.id, title: x.topic || x.cls || t("Lesson", "Buổi học"), sub: [day(x.at), x.topic ? x.cls : ""].filter(Boolean).join(" · "), value: HERE[x.status][0], color: REGISTER_HEX[x.status], onOpen: () => open(`rec.lesson.${x.id}`) }))} empty={t("No lessons here.", "Chưa có buổi nào.")} />;
+  const lessonLines = (rows: Records["register"]) => <Lines rows={[...rows].reverse().map((x) => ({ key: x.id, title: x.topic || x.cls || t("Lesson", "Buổi học"), sub: [day(x.at), x.topic ? x.cls : ""].filter(Boolean).join(" · "), value: t(...HERE[x.status]), color: REGISTER_HEX[x.status], onOpen: () => open(`rec.lesson.${x.id}`) }))} empty={t("No lessons here.", "Chưa có buổi nào.")} />;
   const levelCols = (height: number) => (
     <Columns max={6} height={height} cols={r.checks.slice(-8).map((c) => ({ key: c.id, label: day(c.at).split(" · ").at(-1), value: CEFR_ORDER.indexOf(c.level) + 1, text: c.level, color: BLUE, tip: [c.line, day(c.at)], onOpen: () => open("rec.levels") }))} />
   );
@@ -199,7 +199,7 @@ export default function RecordCharts({ r, today, work, you = false, both = false
   return (
     <section className="space-y-3" data-live-report="rec">
       <div className="grid grid-cols-2 gap-3 md:grid-cols-3 xl:grid-cols-6">
-        <Tile label={t("Course units", "Bài trong khóa")} value={course ? `${course.done}/${course.total}` : "–"} sub={course?.title ?? t("no course yet", "chưa học khóa nào")} onOpen={() => open("rec.courses")} />
+        <Tile label={t("Course units", "Bài trong khóa")} value={course ? `${course.done}/${course.total}` : "–"} sub={course?.title.replace(/( [ABC][12]) .*/, "$1") ?? t("no course yet", "chưa học khóa nào")} onOpen={() => open("rec.courses")} />
         <Tile label={t("Attendance", "Chuyên cần")} value={here == null ? "–" : `${here}%`} sub={r.register.length ? t(`${many(r.register.length, "lesson")} so far`, `${r.register.length} buổi`) : t("no register yet", "chưa điểm danh")} onOpen={() => open("rec.register")} />
         <Tile label={t("Level", "Trình độ")} value={level?.level ?? "–"} sub={level ? t(`checked ${dm(level.at)}`, "lần gần nhất") : t("not checked yet", "chưa kiểm tra")} onOpen={() => open("rec.levels")} />
         <Tile label={t("Words mastered", "Từ đã thuộc")} value={String(r.words.mastered)} sub={t(`of ${r.words.total} saved`, `trên ${r.words.total} từ`)} onOpen={() => open("rec.words")} />

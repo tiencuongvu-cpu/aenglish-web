@@ -12,6 +12,7 @@
  * Students turn them off on their dashboard, parents on their private page (email_prefs).
  * Parents get emails only when they have a private parent link, so every email can carry a stop link.
  */
+import { isPlanTask } from "@/lib/course/homework-plan";
 import { adsatLateList, adsatNotice, BRAND } from "@/lib/andsat/mail";
 import { isDsat } from "@/lib/class-course";
 import { DEMO } from "@/lib/demo/mode";
@@ -124,11 +125,12 @@ export async function collectNotices(cfg: NoticeConfig, now = Date.now()): Promi
   if (cfg.homework) {
     const { data: tasks } = await db
       .from("assignments")
-      .select("id, title, class_id, due_at")
+      .select("id, title, class_id, due_at, ielts_item, instructions")
       .lt("due_at", new Date(now).toISOString())
       .gt("due_at", new Date(now - 7 * DAY).toISOString())
       .limit(500);
-    const ts = (tasks ?? []) as { id: string; title: string; class_id: string; due_at: string }[];
+    // The Before class and Extra practice sheets set with a timetable are extra work: no "late" email to the family for them.
+    const ts = ((tasks ?? []) as { id: string; title: string; class_id: string; due_at: string; ielts_item: string | null; instructions: string | null }[]).filter((t) => !(isPlanTask(t.instructions) && /-(prep|extra)$/.test(t.ielts_item ?? "")));
     if (ts.length) {
       const classIds = [...new Set(ts.map((t) => t.class_id))];
       const [{ data: members }, { data: subs }, { data: classes }] = await Promise.all([

@@ -574,7 +574,7 @@ C Ngược: hai từ ấy chỉ giống nhau trong tiếng của giáo sư.
 D Họ phải nhìn lên buồng phiên dịch để nghe.
 M Hỏi vì sao khách cười, không hỏi vì sao giáo sư vui. Ông tin một điều, còn khách biết một điều khác.
 
-@t76h.11 2fa6f6
+@t76h.11 995d4a
 S Ý cần minh họa: việc lớn và việc nhỏ được kể cùng một hơi.
 S "Counsel" là bàn việc nước, "tea" là uống trà.
 S Một động từ dùng cho cả hai, ngang nhau → B.

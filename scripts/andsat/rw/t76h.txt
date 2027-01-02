@@ -90,7 +90,7 @@ Q Based on the text, why did the guests laugh when they did?
 E Cô không dịch câu đùa mà nói "Please laugh" → khách cười vì được nhờ, không phải vì hiểu.
 K Đoạn giấu thông tin quyết định tới câu cuối. Đọc xong câu ấy thì quay lại đọc tiếng cười bằng mắt khác.
 #COT X
-P Alexander Pope's 1714 poem "The Rape of the Lock" makes fun of life at the court of Queen Anne. A student claims that in the poem Pope mocks this world by naming great matters and small ones in the same breath, as if it could not tell them apart.
+P Alexander Pope's poem "The Rape of the Lock" makes fun of life at the court of Queen Anne. A student claims that in the poem Pope mocks this world by naming great matters and small ones in the same breath, as if it could not tell them apart.
 Q Which quotation from "The Rape of the Lock" most effectively illustrates the claim?
 + "Here thou, great ANNA! whom three realms obey, / Dost sometimes counsel take—and sometimes tea."
 - "Where wigs with wigs, with sword-knots sword-knots strive, / Beaux banish beaux, and coaches coaches drive." || Á quân: có giễu giới ăn chơi, nhưng cả hai dòng chỉ kể toàn chuyện nhỏ, không có việc lớn nào đứng cạnh.

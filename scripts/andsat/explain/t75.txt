@@ -385,14 +385,14 @@ B "Then" không phải liên từ nối câu; vẫn là lỗi nối hai câu b�
 C Hai câu đủ không nối được chỉ bằng dấu phẩy.
 M "Then" và "they" không nối được hai câu. Chỉ and, but, or, so, yet, for, nor mới nối được sau dấu phẩy.
 
-@t75e.17 da8a41
+@t75e.17 54ee88
 S Câu một: "Far fewer can use either hand equally well."
 S Câu hai: "of those who can, many were left-handed children..."
 S Hai câu đủ nối bằng dấu phẩy + "and" → D.
 A Hai câu đủ không nối được chỉ bằng dấu phẩy. Đáp án á quân.
 B Dấu chấm phẩy đứng sau "and" cắt liên từ khỏi câu mà nó mở ra.
-C Dấu phẩy phải đứng trước "and", không phải sau nó.
-M Dấu phẩy đứng TRƯỚC "and" khi "and" nối hai câu; đặt sau "and" là dấu phẩy lạc chỗ.
+C Thiếu dấu và thiếu từ nối thì hai câu đủ chạy liền vào nhau.
+M Nối hai câu đủ cần ĐỦ hai thứ: dấu phẩy và "and". Chỉ có dấu phẩy, hoặc không có gì, đều sai.
 
 @t75e.18 faffbc
 S "The American chemist": có rất nhiều nhà hóa học Mỹ.

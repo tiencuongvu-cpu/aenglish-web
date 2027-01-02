@@ -137,7 +137,7 @@ E "...because it stuck to everything that it touched" hết câu một; "They pu
 P About one person in ten prefers to use the left hand. Far fewer can use either hand equally ______ of those who can, many were left-handed children who had been made to hold the pen in the other hand at school. What looks like a gift was sometimes only an old quarrel with a teacher.
 Q Which choice completes the text so that it conforms to the conventions of Standard English?
 + well, and
-- well and, || Dấu phẩy phải đứng trước "and", không phải sau nó.
+- well || Thiếu dấu và thiếu từ nối thì hai câu đủ chạy liền vào nhau.
 - well, || Hai câu đủ không nối được chỉ bằng dấu phẩy.
 - well and; || Dấu chấm phẩy đứng sau "and" cắt liên từ khỏi câu mà nó mở ra.
 E Hai câu đủ ("Far fewer can use..." và "many were left-handed children...") nối bằng dấu phẩy + "and".

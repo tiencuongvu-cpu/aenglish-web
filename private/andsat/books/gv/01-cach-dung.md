@@ -2,7 +2,7 @@
 % part: Phần 1: Trước khi vào lớp
 % desc: Khung một buổi 90 phút, và ba nguyên tắc giữ cho lớp học thật sự làm việc
 > en The student who does the thinking does the learning. Plan every lesson so that the students talk about their reasons.
-Cuốn này có giáo án cho hai khóa: **Basic 1450** (12 tuần) và **Intensive 1600** (8 tuần), mỗi tuần hai buổi 90 phút: buổi 1 Reading and Writing, buổi 2 Math. Tên tuần và kỹ năng khớp với phần giao bài theo tuần trên trang, nên thầy cô có thể giao bài đúng tuần chỉ bằng một lần bấm.
+Cuốn này có giáo án cho hai khóa: **Basic 1450** (12 tuần) và **Intensive 1600** (8 tuần), mỗi tuần hai buổi 90 phút: buổi 1 Reading and Writing, buổi 2 Math. Tên tuần, kỹ năng và bài về nhà khớp với phần giao bài theo tuần trên trang, nên thầy cô có thể giao bài đúng tuần chỉ bằng một lần bấm.
 ## Khung một buổi 90 phút
 | Phút | Phần | Làm gì |
 | 10 | Ôn sổ lỗi | Mỗi bạn chọn một câu sai trong tuần, nói **killer word** (từ làm đáp án sai) trong 30 giây |

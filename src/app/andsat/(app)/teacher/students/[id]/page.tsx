@@ -69,7 +69,7 @@ export default async function StudentPage({ params, searchParams }: { params: Pr
   const road = courseProgress([{ id, name: s.full_name, prog: steps }], keys.length || Object.keys(steps ?? {}).length ? keys : ["n"]), r0 = road[0], em0 = r0.people[0], at0 = whereIs(em0, r0.weeks);
   const tabs: DeskTab[] = [
     { id: "diem", label: "Điểm", value: sc?.total ?? "Chưa thi", note: st.plan?.goal ? `mục tiêu ${st.plan.goal}` : "trên 1600", view: "score" },
-    { id: "luyen-tap", label: "Luyện tập", value: `${w.n} câu`, note: `7 ngày qua, học ${w.days} ngày`, view: "study" },
+    { id: "luyen-tap", label: "Luyện tập", value: `${w.n} câu`, note: `học ${w.days}/7 ngày qua`, view: "study" },
     { id: "ky-nang", label: "Kỹ năng", value: `${good}/30`, note: "khá hoặc vững", view: "skill" },
     { id: "so-loi", label: "Sổ lỗi", value: open.length, note: st.due ? `${st.due} câu tới hạn` : "câu đang sửa", alert: !!st.due, view: "err" },
     { id: "giao-trinh", label: "Giáo trình", value: at0.end ? "Xong" : at0.started ? `Tuần ${at0.at + 1}/${r0.weeks.length}` : "Chưa có", note: at0.stopped ? `dừng ${em0.quiet} ngày` : at0.started && !at0.end ? (sayQuiet(em0) || `còn ${at0.left} việc`) : sayWhere(em0, r0.weeks).toLowerCase(), alert: at0.stopped, body: <CourseMap courses={road} /> },
@@ -101,7 +101,7 @@ export default async function StudentPage({ params, searchParams }: { params: Pr
         </section>
       </div>
     ) },
-    { id: "phu-huynh", label: "Phụ huynh", value: link ? "Có link" : "Chưa có", note: letters.some((x) => x.sent) ? "đã gửi thư tháng" : "link xem và thư tháng", body: (
+    { id: "phu-huynh", label: "Phụ huynh", value: link ? "Có link" : "Chưa có", note: letters.some((x) => x.sent) ? "đã gửi thư tháng" : "link, thư tháng", body: (
       <div className="dgr">
         <section className="dcd"><h2>Thư tháng</h2><p className="text-sm text-mute">Soạn từ số liệu của tháng, sửa lại theo ý bạn, rồi lưu hoặc gửi. Phụ huynh nhận cả tiếng Việt và tiếng Anh.</p><LetterForm studentId={id} months={letters} email={s.parent_email ?? null} /></section>
         <section className="dcd"><h2>Trang xem và liên hệ</h2><div className="grid gap-6">
@@ -130,7 +130,7 @@ export default async function StudentPage({ params, searchParams }: { params: Pr
           )}</section>
       </div>
     ) },
-    { id: "ho-so", label: "Hồ sơ", value: results.length, note: `bài đã làm${points ? `, ${points.balance} điểm thưởng` : ""}`, body: (
+    { id: "ho-so", label: "Hồ sơ", value: results.length, note: points ? `bài, ${points.balance} điểm` : "bài đã làm", body: (
       <div className="dgr">
         <section className="dcd"><h2>Các bài đã làm</h2>{results.length ? <><ResultTable list={results.slice(0, 15)} /><p className="mt-3"><Link href={`/andsat/teacher/students/${id}/bai-lam`} className="font-bold text-brand-700 underline">Xem mọi bài đã làm</Link></p></> : <p>Chưa có bài nào.</p>}</section>
         {facts.classes.length > 0 && (

@@ -1,0 +1,422 @@
+@p12.1 010d38
+S Trước chỗ trống: "The town's oldest tree is an oak that stands beside the library". Đủ câu.
+S Sau chỗ trống: "it was planted in 1790...". Có it, có was, cũng đủ câu.
+S Hai câu đủ, không liên từ: "library;".
+B Không dấu gì, hai câu dính vào nhau.
+C Một dấu phẩy không giữ nổi hai câu. Đáp án á quân, vì khi đọc ta chỉ nghỉ một nhịp ngắn.
+D Chữ and thì được, nhưng phẩy phải đứng TRƯỚC nó, không đứng sau.
+M Thấy it, they, he, she ngay sau chỗ trống: khả năng cao là câu mới bắt đầu ở đó. Kiểm động từ rồi chọn chấm hoặc chấm phẩy.
+
+@p12.2 941a7f
+S "The class needed only four ingredients" là câu đủ.
+S Phần sau chỉ là tên bốn thứ, không có động từ.
+S Câu đủ + danh sách làm rõ: "ingredients:".
+A Không dấu thì đọc thành "four ingredients flour, water", lộn xộn.
+B Chấm câu xong thì danh sách đứng trơ một mình, không thành câu.
+D Chấm phẩy cần một câu đủ ở bên PHẢI, mà đây chỉ là danh sách. Đáp án á quân.
+M Con số (four ingredients, two reasons) + danh sách: hai chấm. Điều kiện duy nhất là bên TRÁI phải đủ câu.
+
+@p12.3 b2decb
+S "WHEN the last bus had left the station" là mệnh đề phụ, chưa trọn ý.
+S Mệnh đề chính bắt đầu ở "the driver turned off the lights".
+S Mệnh đề phụ đứng trước thì đóng bằng phẩy: "station,".
+A Dấu chấm bỏ lại một câu cụt mở bằng When.
+B Chấm phẩy cũng đòi câu đủ ở bên trái. Đáp án á quân.
+C Thiếu phẩy, mắt đọc nhầm thành "the station the driver".
+M When, because, although, if, after đứng đầu câu: tìm chỗ mệnh đề phụ hết, đặt MỘT dấu phẩy ở đó.
+
+@p12.4 8878df
+S Phẩy sau uncle mở lời chen: "a retired pilot".
+S Gạch lời chen: "My uncle still wakes at five". Trọn câu.
+S Mở bằng phẩy thì đóng bằng phẩy: "pilot,".
+A Dấu chấm để lại "My uncle, a retired pilot." không có động từ.
+C Chấm phẩy tách uncle khỏi động từ wakes.
+D Mở mà quên đóng. Đáp án á quân, vì đọc lướt không thấy thiếu.
+M Lời chen như cái ngoặc: phẩy với phẩy, gạch ngang với gạch ngang. Gạch nó đi, phần còn lại phải là câu lành lặn.
+
+@p12.5 f4c615
+S Bên trái: "The storm knocked down power lines". Đủ.
+S Bên phải: "thousands of people spent the night". Cũng đủ.
+S Nối bằng phẩy + and: "valley, and".
+A Dấu phẩy đứng nhầm phía sau and. Đáp án á quân, vì đủ cả hai thứ mà sai thứ tự.
+B Hai câu dính liền không dấu.
+D Chỉ có phẩy, thiếu liên từ.
+M Ba cách nối hai câu đủ: dấu chấm, chấm phẩy, hoặc PHẨY + and, but, so. Phẩy luôn ở trước liên từ.
+
+@p12.6 d13b4c
+S "Who arrived late" cho biết học sinh NÀO phải đứng. Bỏ đi thì thành mọi học sinh.
+S Thông tin cần thiết thì không có phẩy.
+S Chủ ngữ dài "The students who arrived late" đi thẳng vào "had": "late".
+A Phẩy lẻ chen giữa chủ ngữ và động từ. Đáp án á quân, vì sau chủ ngữ dài ta hay muốn nghỉ hơi.
+C Chấm phẩy cũng cắt chủ ngữ khỏi had.
+D Hai chấm cần câu đủ ở trước, mà trước nó mới có chủ ngữ.
+M Một dấu phẩy không bao giờ được đứng giữa chủ ngữ và động từ. Hoặc có đủ hai dấu bao lời chen, hoặc không dấu nào.
+
+@p12.7 7c3b52
+S Câu chính là lời KỂ: "One scientist played... and measured...".
+S "Which way their roots grew" nằm bên trong, theo trật tự chủ ngữ rồi động từ, nên không phải câu hỏi.
+S Câu sau viết hoa The: "grew.".
+B Phẩy nối hai câu đủ là sai, lại đứng trước chữ viết hoa.
+C Không dấu thì hai câu dính nhau.
+D Dấu hỏi chỉ dành cho câu hỏi trực tiếp, như câu đầu đoạn. Đáp án á quân.
+M Câu hỏi trực tiếp: Which way DID the roots grow? Câu hỏi gián tiếp: measured which way the roots grew, kết thúc bằng dấu chấm.
+
+@p12.8 fe0611
+S Trước: "it takes time", đủ câu. Sau: "the dough has to rest overnight", cũng đủ.
+S Câu sau cho biết VÌ SAO tốn thời gian.
+S Hai chấm mở lời giải thích: "time:".
+A Dấu phẩy thừa ngay sau and.
+B Phẩy trơ giữa hai câu đủ. Đáp án á quân, vì trong câu đã có phẩy trước but nên trông quen.
+C Hai câu dính liền.
+M Sau hai chấm có thể là danh sách, một cụm từ, hoặc cả một CÂU ĐỦ. Thử thay hai chấm bằng vì: nghe xuôi là được.
+
+@p12.9 cc6dbd
+S Ba người hoặc nhóm được cảm ơn: "her mother", "her teacher", "and the three friends".
+S Danh sách ba mục ngăn bằng phẩy.
+S "Mother,".
+B Thiếu phẩy, đọc thành mẹ của cô giáo của cô.
+C Hai chấm biến cô giáo và bạn bè thành lời giải thích cho mẹ.
+D Chấm phẩy chỉ dùng khi trong từng mục đã có phẩy. Ở đây không mục nào có. Đáp án á quân.
+M Câu cuối "The FIVE of them" giúp đếm: mẹ 1, cô giáo 1, bạn 3. Đúng là ba mục riêng.
+
+@p12.10 703d3a
+S Câu một: "A blue whale's heart is about the size of a small piano".
+S Câu hai: "It beats only a few times a minute".
+S Tách bằng dấu chấm và viết hoa: "piano. It".
+A Viết hoa giữa câu sau dấu phẩy, sai cả hai chỗ.
+B Không dấu, hai câu dính nhau.
+D Phẩy một mình giữa hai câu đủ. Đáp án á quân vì hai câu cùng nói về quả tim.
+M Cùng chủ đề không có nghĩa là cùng một câu. It là chủ ngữ mới, nên cần dấu chấm, chấm phẩy, hoặc phẩy + liên từ.
+
+@p12.11 c8b5e0
+S Trước: "engineers... found a moth... giving wrong answers". Đủ câu.
+S Sau: "they taped the insect". Đủ câu.
+S Không có liên từ, vậy dùng "answers;".
+A Hai câu dính vào nhau.
+B Phẩy quá yếu để ngăn hai câu.
+C Which muốn làm chủ ngữ hoặc tân ngữ, mà sau đó đã có đủ "they taped the insect". Đáp án á quân.
+M Khi đáp án thêm which, đọc tiếp: which + they taped the insect thì which không có việc gì để làm. Vậy là thừa.
+
+@p12.12 f2451e
+S "Whose calculations helped send astronauts to the Moon and BACK," kết thúc bằng phẩy. Đó là dấu đóng.
+S Gạch lời chen: "Mathematician Katherine Johnson checked the computer's numbers".
+S Đóng bằng phẩy thì mở cũng bằng phẩy: "Johnson,".
+A Chấm phẩy bỏ lại cái tên không có động từ.
+C Có đóng mà không có mở.
+D Mở bằng gạch ngang mà đóng bằng phẩy thì lệch cặp. Đáp án á quân.
+M Chỗ trống có thể là dấu MỞ. Khi đó nhìn về bên PHẢI tìm dấu đóng rồi chọn cho cùng loại.
+
+@p12.13 cdd7af
+S Trước: các bảo vệ biết khách sẽ hỏi bức nào đầu tiên. Đủ câu, và gây tò mò.
+S Sau: "a small portrait near the stairs" trả lời bức nào. Chỉ là cụm danh từ.
+S Câu đủ + câu trả lời: "first:".
+A Chấm phẩy cần câu đủ ở bên phải. Động từ appears nằm trong mệnh đề that, không phải động từ chính. Đáp án á quân.
+C Không có dấu, lời giải thích dính vào first.
+D Phần sau thành câu cụt.
+M Cụm danh từ kèm that appears... vẫn chưa phải câu. Hỏi: portrait LÀM gì trong mệnh đề chính? Không có thì chưa phải câu.
+
+@p12.14 fae7cd
+S "Some deserts are cold" ngắn nhưng đã đủ câu.
+S "Antarctica... is the largest desert on Earth" cũng đủ.
+S Tách: "cold.".
+B Hai chấm rồi and: hai cách nối chồng lên nhau.
+C Dính liền, đọc thành "cold Antarctica".
+D Một phẩy giữa hai câu đủ. Đáp án á quân, vì sau đó còn hai dấu phẩy nữa làm nó trông bình thường.
+M Câu ngắn bốn chữ vẫn là câu. Khi bên phải có lời chen giữa hai phẩy, gạch đi để thấy động từ: Antarctica is.
+
+@p12.15 c5fc41
+S "Since March," có phẩy đóng của lời chen "which had been closed...".
+S Gạch đi: "the café did not open at all".
+S Cần phẩy mở: "café,".
+A Trước hai chấm chỉ có "the café", chưa thành câu. Chấm phẩy đầu câu đã mở một câu mới rồi.
+B Chấm phẩy tách café khỏi "did not open".
+D Có phẩy đóng mà thiếu phẩy mở. Đáp án á quân.
+M , which ... , là cặp cố định khi which thêm thông tin phụ. Thấy một dấu thì tìm dấu kia.
+
+@p12.16 5d6b0b
+S "The poet Ocean Vuong": từ chỉ nghề đứng ngay trước tên, đọc liền một hơi.
+S Cả cụm là chủ ngữ của "was born".
+S Không dấu: "Vuong".
+A Hai chấm cần câu đủ ở trước.
+B Chấm phẩy cắt chủ ngữ khỏi was.
+C Phẩy lẻ sau tên. Chỉ đúng nếu trước tên cũng có phẩy. Đáp án á quân.
+M The poet X was...: không phẩy. X, a poet, was...: hai phẩy. Không có trường hợp một phẩy.
+
+@p12.17 137807
+S "Beavers do not eat fish, as many people believe" đã trọn câu.
+S "They live on bark, leaves, and water plants" là câu khác.
+S Ngăn bằng "believe;".
+A Một phẩy không đủ. Đáp án á quân, vì "as many people believe" trông như lời chen cần phẩy đóng.
+B Đọc thành nhiều người tin hải ly sống bằng vỏ cây. Ngược ý.
+C Phẩy đứng sau but là sai.
+M Lời chen ở CUỐI câu được đóng bằng chính dấu kết câu. Ở đây dấu chấm phẩy làm luôn việc đó.
+
+@p12.18 bd058e
+S "Volunteers finished copying every word... by hand" đủ câu.
+S "A project that had taken eleven years" chỉ là cụm danh từ tả việc ấy.
+S Lời chú thêm ở cuối câu: "hand, a".
+A Sau dấu chấm không có động từ chính: câu cụt.
+B Chấm phẩy cũng đòi câu đủ. Had taken thuộc về that, không phải động từ chính. Đáp án á quân.
+D Thiếu dấu ngăn, đọc thành "by hand a project".
+M Câu đủ + phẩy + a/the + danh từ: cách SAT rất hay dùng để chú thêm cho cả ý trước.
+
+@p12.19 8b22ec
+S Mỗi mục có phẩy bên trong: "Turin, Italy" và "Porto, Portugal".
+S Giữa mục hai và mục ba đã dùng chấm phẩy: "Italy;".
+S Giữa mục một và mục hai phải giống thế: "France;".
+B Hai chấm đã dùng một lần để mở danh sách.
+C Dùng phẩy thì Turin trông như một phần của Lyon, France. Đáp án á quân vì danh sách thường ngăn bằng phẩy.
+D Không dấu, hai thành phố dính nhau.
+M Danh sách thành phố + nước, người + chức vụ, ngày + năm: mục nào cũng có phẩy thì ngăn mục bằng chấm phẩy. Nhìn dấu đã có ở giữa hai mục khác mà làm theo.
+
+@p12.20 56dc06
+S Câu một là lời kể: "Researchers asked WHETHER...".
+S Sau chỗ trống có and + câu đủ: "the answer... was yes".
+S Phẩy + and: "grapes,".
+A Hai câu đủ nối bằng and mà thiếu phẩy. Đáp án á quân.
+C Hai chấm không đi chung với and.
+D Asked whether là câu hỏi gián tiếp, không có dấu hỏi, và câu vẫn đang chạy tiếp.
+M And nối hai CÂU thì có phẩy, nối hai từ thì không. Trong câu này có cả hai kiểu: "two and three" không phẩy, and sau grapes có phẩy.
+
+@p12.21 92b214
+S Trước: "The bridge was meant to last for fifty years". Đủ câu.
+S Sau: "HOWEVER, engineers now think...". However là trạng từ, không nối được hai câu.
+S "Years;".
+A Không dấu ngăn nào giữa hai câu.
+B Phẩy, however, phẩy: chỉ đúng khi however chen giữa MỘT câu. Đáp án á quân.
+C But và however cùng nghĩa, dùng cả hai là thừa.
+M Kiểm however: trước và sau nó có phải hai câu đủ không? Phải thì ; however, còn nếu nó chen giữa một câu thì , however,.
+
+@p12.22 2922e3
+S Câu một khẳng định: sét nóng hơn bề mặt Mặt Trời. Đủ câu.
+S Câu hai cho con số: gần 30.000 độ. Cũng đủ câu ("it can heat").
+S Câu sau chứng minh câu trước: "Sun:".
+A Phẩy giữa hai câu đủ. Đáp án á quân, vì "in a fraction of a second," có phẩy riêng làm rối mắt.
+C Dính liền, không rõ "in a fraction of a second" thuộc câu nào.
+D Dấu phẩy đứng nhầm sau and.
+M Câu thứ hai có thể mở bằng cụm giới từ (in a fraction of a second). Bỏ qua cụm ấy, tìm chủ ngữ và động từ: it can heat.
+
+@p12.23 d406c6
+S Chủ ngữ: "The orchestra's youngest violinist". Động từ: "joined".
+S Giữa hai thứ ấy không có lời chen nào.
+S Không dấu: "violinist".
+B Gạch ngang lẻ, không có cái thứ hai để đóng.
+C Phẩy lẻ chen giữa chủ ngữ và động từ. Cặp phẩy "forty years later" ở phía sau là của chỗ khác. Đáp án á quân.
+D Chấm phẩy cần câu đủ ở trước.
+M Đừng ghép dấu ở chỗ trống với một cặp phẩy không liên quan ở xa. Mỗi lời chen chỉ có đúng hai dấu.
+
+@p12.24 d283af
+S "Most of the island's roads are too narrow for cars": đủ câu.
+S "SO residents get around on small electric carts": so là liên từ, sau nó là câu đủ.
+S Phẩy + so: "cars,".
+A Chấm câu rồi thì So phải viết hoa, mà ở đây viết thường.
+B Hai chấm không đi với so.
+D Thiếu phẩy trước so. Đáp án á quân, vì so that (để mà) thì không cần phẩy.
+M So = vì vậy: có phẩy. So that = để: không phẩy. Thử thay bằng for that reason: nghe xuôi là nghĩa vì vậy.
+
+@p12.25 d91d58
+S "The archive holds one letter that everyone asks to see": đủ câu, chưa nói thư gì.
+S "A short note in which the queen complains" trả lời. Chỉ là cụm danh từ.
+S "See: a".
+A Chấm phẩy đòi câu đủ. Động từ complains nằm trong "in which". Đáp án á quân.
+B Câu sau không có động từ chính.
+C Đọc thành mọi người xin xem một mẩu ghi chú, và "one letter that" bị bỏ lửng.
+M One thing, one letter, one problem ở câu trước thường được gọi tên ngay sau hai chấm.
+
+@p12.26 078536
+S Tiểu thuyết CỦA ai? Của Jane Austen, một người.
+S Sở hữu số ít: thêm 's.
+S Từ sở hữu đi liền với danh từ: "Austen's novel".
+A Austens là nhiều người họ Austen, không có nghĩa sở hữu.
+B Austens' là của nhiều người họ Austen. Đoạn có nhắc anh trai Henry, nhưng ông không viết sách. Đáp án á quân.
+D Phẩy chen giữa từ sở hữu và novel.
+M Hỏi hai câu: có CỦA không? mấy người? Một người: 's. Nhiều người tận cùng bằng s: s'.
+
+@p12.27 81f8b7
+S "Working from old drawings" chưa có chủ ngữ: cụm mở đầu.
+S Câu chính: "a team of carpenters has rebuilt the ship".
+S Ngăn bằng phẩy: "drawings,".
+B Chấm phẩy đòi câu đủ ở trái.
+C Không phẩy thì đọc thành "old drawings a team". Đáp án á quân.
+D Dấu chấm bỏ lại một câu cụt.
+M Cụm V-ing mở đầu + phẩy + người làm việc ấy. Ở đây cũng kiểm luôn: ai working? A team of carpenters, đúng.
+
+@p12.28 8793ef
+S Expect đi theo khuôn: expect AI + TO làm gì.
+S "Expected the smallest of the four telescopes TO BE the first".
+S Một khối liền, không dấu.
+A Chấm phẩy cắt đôi khuôn, bên phải không thành câu.
+C Hai chấm cần câu đủ ở trước, mà "Nobody expected the smallest of the four telescopes" chưa trọn.
+D Phẩy chen giữa tân ngữ và "to be". Đáp án á quân, vì tân ngữ dài làm ta muốn nghỉ.
+M Có khi đáp án đúng là KHÔNG dấu. Nhận ra khuôn expect, allow, cause, enable + ai + to V thì để liền.
+
+@p12.29 7e92b6
+S Lời chen mở bằng gạch ngang: "The fox—thin, gray, ...".
+S Gạch đi: "The fox sat down in the middle of the road".
+S Đóng bằng gạch ngang: "us—".
+A Mở mà không đóng.
+B Chấm phẩy tách fox khỏi sat.
+D Phẩy không đóng được gạch ngang. Đáp án á quân vì bên trong có nhiều phẩy.
+M Khi lời chen chứa sẵn dấu phẩy, người viết dùng gạch ngang để bao nó. Tìm dấu MỞ rồi chép lại ở chỗ đóng.
+
+@p12.30 048124
+S Trước: "the hawk sanctuary... was drawing a steady stream of visitors". Đủ câu.
+S Sau: "among them, in 1945, WAS the biologist RACHEL CARSON". Câu đảo: động từ was, chủ ngữ Rachel Carson. Cũng đủ.
+S Hai câu đủ: "visitors;".
+A Dễ tưởng among them là cụm phụ nên chỉ đặt phẩy. Nhưng có was, nó là câu. Đáp án á quân.
+B Hai câu dính nhau.
+C Hai chấm và and không đi chung.
+M Among them was X là câu đủ. Among them X (không có was) mới là cụm chen. Tìm động từ rồi hãy quyết.
+
+@p12.31 95ecf7
+S Chủ ngữ: "The library's COLLECTION of sheet music". Động từ: "has been scanned".
+S Giữa chúng là lời chen, mở bằng phẩy: ", much of it handwritten and nearly all of it donated...".
+S Đóng lời chen rồi tới động từ: "musicians, has".
+A Chấm phẩy để chủ ngữ lại một mình.
+C Quên phẩy đóng. Đáp án á quân, vì lời chen dài nên dễ quên nó đã mở.
+D Thêm it thành hai chủ ngữ cho một động từ.
+M Câu dài: gạch chủ ngữ, gạch động từ, phần ở giữa phải có đủ dấu mở và dấu đóng. Much of it + V3 (không có was) là lời chen, không phải câu.
+
+@p12.32 ee9ec5
+S Khung: "What the inventor wanted... WAS neither fame nor the fortune...".
+S Chen vào giữa: ", she told the reporters who had gathered outside her workshop".
+S Đóng lời chen rồi tới was: "workshop, was".
+B Hai chấm đứng giữa chủ ngữ và động từ.
+C Trước dấu chấm chưa có động từ chính. Sau dấu chấm thành câu hỏi què.
+D Có phẩy mở trước she mà không có phẩy đóng. Đáp án á quân.
+M What someone wanted có thể làm CHỦ NGỮ. She told, he said, they believe chen giữa câu thì có phẩy hai bên.
+
+@p12.33 73bfff
+S "Snow muffles sound for a simple reason": đủ câu, và hứa sẽ nói lý do.
+S "The countless gaps... trap sound waves": đủ câu, chính là lý do.
+S "Reason:".
+B Hai câu dính nhau.
+C Phẩy giữa hai câu đủ. Đáp án á quân.
+D Sau chấm phẩy mà mở bằng that thì không đứng thành câu.
+M For a simple reason, one thing is clear, the answer is this: câu trước hứa, hai chấm, câu sau trả lời.
+
+@p12.34 6d337c
+S Khung: "they invited the architect Ilse Marquardt... TO PROPOSE a redesign".
+S Chen giữa: "whose concert halls are admired...", đóng bằng phẩy sau "look,".
+S Mở bằng phẩy: "Marquardt,".
+A Có đóng mà không mở. Đáp án á quân.
+B Chấm phẩy cắt khuôn invite ai to làm gì.
+C Hai chấm không ghép cặp với phẩy.
+M Hai việc khác nhau trong một câu: the architect Ilse Marquardt không phẩy ở giữa (nghề đứng trước tên), nhưng whose... sau tên thì có cặp phẩy.
+
+@p12.35 120be5
+S Câu một: "a few of the oldest villagers could still follow a conversation in the old language".
+S Câu hai, gạch các lời chen: "most of their neighbors... KNEW it only from the names".
+S Hai câu đủ, không liên từ: "language;".
+A With + danh từ thì không có động từ chia, mà sau đó có knew.
+C Hai câu dính nhau.
+D Chỉ có phẩy. However nằm giữa câu hai nên không nối được. Đáp án á quân.
+M However đứng xa chỗ trống vẫn là trạng từ. Most of their neighbors KNEW là câu, most of WHOM knew mới là mệnh đề phụ đi sau phẩy.
+
+@p12.36 310fc4
+S Câu mở bằng "BECAUSE they were written in pencil": mệnh đề phụ, kéo tới hết danh sách.
+S Danh sách: "bills, theater programs, and envelopes". Hết mệnh đề phụ.
+S Câu chính: "the sketches... were twice taken for trash". Ngăn bằng "envelopes,".
+A Thiếu phẩy, đọc thành "envelopes the sketches". Đáp án á quân.
+B Chấm phẩy cần câu đủ ở trái, mà Because thì chưa đủ.
+D Dấu chấm bỏ lại câu cụt.
+M Danh sách nằm trong mệnh đề phụ dễ làm lạc. Hỏi: mệnh đề Because hết ở đâu, chủ ngữ của câu chính bắt đầu ở đâu? Phẩy đứng đúng chỗ giáp đó.
+
+@p12.37 8d892b
+S Chủ ngữ: "only ONE". Động từ: "SURVIVES". Liền nhau.
+S Lời chú "a narrow stone footbridge" đứng sau survives và đã có hai chấm riêng.
+S Không dấu: "one".
+A Gạch ngang lẻ cắt chủ ngữ khỏi động từ.
+B Hai chấm khi trước nó chưa đủ câu. Câu này đã có hai chấm đúng chỗ rồi. Đáp án á quân.
+D Phẩy lẻ trước động từ.
+M Chủ ngữ chỉ một chữ vẫn là chủ ngữ. Đọc hai chữ hai bên chỗ trống: one survives. Chúng cần nhau thì đừng chen gì vào.
+
+@p12.38 930c3f
+S "She applied a SIMPLE TEST to every new result": đủ câu, chưa nói thử thế nào.
+S Sau đó là chính bài thử: "if a colleague... could not repeat it, she did not yet believe it". Đủ câu.
+S "Result:".
+A Hai câu dính nhau.
+C Phẩy giữa hai câu đủ. Mệnh đề if làm nó trông như phần phụ của câu trước. Đáp án á quân.
+D That if không có động từ nào đứng trước để nối vào.
+M A simple test, a rule, a habit ở cuối câu trước: hai chấm rồi nêu nội dung. Câu sau mở bằng if vẫn là câu đủ nếu có mệnh đề chính.
+
+@p12.39 3fc6ce
+S Lời chen mở bằng phẩy: ", a flute carved some 40,000 years ago from the wing bone of a vulture".
+S Gạch đi: "The oldest of the instruments... still PLAYS... five clear notes".
+S Đóng bằng phẩy: "vulture,".
+A Chấm phẩy tách chủ ngữ khỏi plays.
+B Gạch ngang không đóng được phẩy. Đáp án á quân.
+C Quên đóng lời chen.
+M Một câu có thể có HAI lời chen (a flute... và now that its twelve pieces have been joined). Ghép cặp phẩy từng lời chen một.
+
+@p12.40 db2fc8
+S "THREE explanations have been proposed for the journey": đủ câu.
+S Sau đó là ba mệnh đề that, ngăn nhau bằng chấm phẩy.
+S Mở danh sách bằng hai chấm: "journey:".
+B Phẩy không mở nổi một danh sách mà bên trong dùng chấm phẩy.
+C Đọc thành "the journey that warm water helps", sai nghĩa.
+D Chấm phẩy đang ngăn các MỤC với nhau. Trước danh sách cần dấu khác. Đáp án á quân.
+M Đếm khớp: three explanations và ba chữ that. Câu đủ + con số + danh sách = hai chấm.
+
+@p12.41 7b895b
+S Câu chính là lời kể: "the mayor WOULD NOT SAY...".
+S Ba điều ông không nói: whether, when, who. Tất cả là câu hỏi gián tiếp.
+S Câu sau mở bằng She viết hoa: "it.".
+A Hai câu dính nhau.
+B Phẩy trước She viết hoa là sai.
+C "Who would pay for it" đứng riêng thì là câu hỏi, nhưng ở đây nằm trong lời kể. Đáp án á quân.
+M Dấu cuối câu do mệnh đề CHÍNH quyết định. Would not say là kể, nên dấu chấm, dù bên trong có bao nhiêu who, when, whether.
+
+@p12.42 3698d4
+S "Glass... is the most honest of materials": đủ câu.
+S "It hides nothing": đủ câu, cho biết vì sao honest.
+S Hai chấm mở lời giải thích: "materials: it".
+A Một phẩy giữa hai câu đủ. Đáp án á quân.
+C Hai câu dính nhau.
+D Which không mở được câu sau chấm phẩy.
+M Một nhận xét lạ (thủy tinh trung thực) thường được hai chấm giải thích ngay. Chấm phẩy + it cũng đúng ngữ pháp, nhưng đáp án D lại dùng which.
+
+@p12.43 658a2b
+S Nhà có BỐN chị em gái ("the only one of the four girls").
+S Nói "her sister" thì chưa biết ai. Tên "Lucille" cho biết, nên là thông tin cần thiết.
+S Cần thiết thì không phẩy: "sister".
+A Chấm phẩy cắt tên khỏi danh từ nó gọi tên.
+B Who cần động từ riêng, mà sau đó chỉ có tên.
+D Hai chấm và who was không ghép được. Nếu chỉ có một người chị thì cần phẩy, nên nhiều bạn phân vân chỗ này.
+M Her sister Lucille (có nhiều chị em): không phẩy. Her husband, Tom, (chỉ một chồng): có phẩy. Tìm trong đoạn xem có mấy người.
+
+@p12.44 82b37b
+S Câu một: "Maps printed before 1850 show... a lake at the center of the continent".
+S Câu hai: "LATER ONES... show nothing there but sand". Chủ ngữ ones, động từ show.
+S Hai câu đối nhau: "continent;".
+B Phẩy giữa hai câu đủ. Lời chen "drawn after..." làm khó thấy động từ show thứ hai. Đáp án á quân.
+C Đọc thành "the continent later ones".
+D While hợp nghĩa, nhưng dấu phẩy ngay sau nó thì sai.
+M Maps before... show..., later ones show...: hai khuôn giống nhau là hai câu. Đáp án có đúng từ nối mà sai dấu phẩy vẫn là sai.
+
+@p12.45 aabe0e
+S "The gardener kept a record of every plant that had died": đủ câu.
+S "BELIEVING... that failures teach more": V-ing tả người làm vườn, không phải câu.
+S Ngăn bằng phẩy: "died,".
+A Sau dấu chấm chỉ còn một cụm V-ing.
+B Chấm phẩy cũng vậy. Explained và do có chia thì, nhưng nằm trong as và that. Đáp án á quân.
+C Không phẩy thì believing dính vào cây: cây chết vì tin.
+M Câu đủ, V-ing...: phẩy cho biết V-ing tả CHỦ NGỮ ở đầu câu. Hỏi ai believing? Người làm vườn.
+
+@p12.46 30657e
+S Cả cụm "WHETHER the statue was moved to protect it... or simply... to make room for a parking lot" là CHỦ NGỮ.
+S Động từ của nó: "IS a question".
+S Chủ ngữ đi thẳng vào động từ: "lot is".
+A Chấm phẩy bỏ lại chủ ngữ không động từ.
+B Thêm it thành hai chủ ngữ.
+D Phẩy trước is. Câu dài tới ba dòng nên rất muốn nghỉ hơi. Đáp án á quân.
+M Chủ ngữ dài bao nhiêu cũng không có phẩy trước động từ. Cặp phẩy "as the sculptor's family has always maintained" đã đóng xong, không dính tới chỗ này.
+
+@p12.47 ef09c7
+S Câu một: "the new alloy... does not RUST". Trọn ý ở rust.
+S Câu hai: "boats made of it MAY therefore LAST for a century". Đủ câu.
+S "Rust;".
+A Đọc thành hợp kim không làm gỉ thuyền (rust boats), lạc nghĩa.
+C Phẩy giữa hai câu đủ. Therefore nằm giữa câu hai và chỉ là trạng từ. Đáp án á quân.
+D Phẩy ngay sau so that là thừa.
+M Rust có thể là động từ kèm tân ngữ, nên câu bẫy mắt. Đọc thử dừng ở rust: trọn ý chưa? Rồi đọc phần sau: có chủ ngữ và động từ riêng chưa?

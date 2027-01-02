@@ -388,7 +388,7 @@ export const L68: ListeningTest = {
               {
                 n: 23,
                 text: "What was the main reason students gave for using the library's silent floor?",
-                options: ["to use the books there", "to avoid noise at home", "to be among other people who are working"],
+                options: ["to use the books there", "to get away from the noise at home", "to be among other people who are working"],
                 answer: "C",
                 why: "The biggest reason was that seeing other people working made students work harder themselves.",
                 quote: "the biggest reason by far was that seeing other people working made them work harder themselves",

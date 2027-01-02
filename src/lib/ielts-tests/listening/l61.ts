@@ -435,10 +435,10 @@ export const L61: ListeningTest = {
                 "text": "What happens to the whey now?",
                 "options": [
                   "It is spread on the fields.",
-                  "It is used to feed animals.",
-                  "It is sold to other cheese makers."
+                  "It is sold to other cheese makers.",
+                  "It is used to feed animals."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "All the whey now goes to a nearby pig farm, where it is mixed into the pigs' feed.",
                 "quote": "now all of it goes to a pig farm about two miles away",
                 "para": "\"used to feed animals\" = \"mixed into the pigs' feed\"",
@@ -449,11 +449,11 @@ export const L61: ListeningTest = {
                 "n": 14,
                 "text": "Visitors must wear white coats in the dairy in order to",
                 "options": [
-                  "protect their clothes.",
                   "keep the dairy clean.",
+                  "protect their clothes.",
                   "show they are part of the tour."
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "The coats and hairnets are worn because the dairy has to be kept extremely clean.",
                 "quote": "It's because the dairy has to be kept extremely clean",
                 "para": "\"in order to\" = \"It's because\"",
@@ -465,10 +465,10 @@ export const L61: ListeningTest = {
                 "text": "The farm won a national award for its",
                 "options": [
                   "blue cheese.",
-                  "smoked cheese.",
-                  "soft cheese."
+                  "soft cheese.",
+                  "smoked cheese."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "The award was for the smoked cheese, smoked over apple wood on the farm.",
                 "quote": "the award was for our smoked cheese",
                 "para": "\"won a national award\" = \"won a national prize\"",

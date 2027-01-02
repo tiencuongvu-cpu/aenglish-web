@@ -399,10 +399,10 @@ export const L21: ListeningTest = {
                 "text": "How is the physic garden arranged?",
                 "options": [
                   "by country of origin",
-                  "by the illnesses the plants treated",
-                  "by the colour of the flowers"
+                  "by the colour of the flowers",
+                  "by the illnesses the plants treated"
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "The physic garden is still arranged by the illnesses its plants were once used to treat.",
                 "quote": "is still arranged by the illnesses the plants were once used to treat",
                 "para": "\"by the illnesses the plants treated\" = \"by the illnesses the plants were once used to treat\"",
@@ -429,7 +429,7 @@ export const L21: ListeningTest = {
                 "text": "Why should visitors not touch the seed bank window?",
                 "options": [
                   "It is very cold.",
-                  "It could break.",
+                  "It could break very easily.",
                   "It will set off an alarm."
                 ],
                 "answer": "C",
@@ -699,29 +699,29 @@ export const L21: ListeningTest = {
                 "text": "Why do the researchers think the podcast group did better?",
                 "options": [
                   "They were more interested in the subject.",
-                  "They took more notes.",
-                  "They studied for longer."
+                  "They studied for longer.",
+                  "They took more notes."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "The researchers think the podcast group did better mainly because they took more notes, pausing and replaying hard parts.",
                 "quote": "The researchers think it's mainly because the podcast listeners took more notes.",
                 "para": "\"Why do the researchers think\" = \"The researchers think it's mainly because\"",
-                "trap": "Pausing and replaying might suggest more study time (option C), but the main reason the researchers give is note-taking. Interest in the subject is not mentioned.",
+                "trap": "Pausing and replaying might suggest more study time (option B), but the main reason the researchers give is note-taking. Interest in the subject is not mentioned.",
                 "tip": "Make sure you answer whose opinion is asked: here the researchers', not Ben's or Aisha's."
               },
               {
                 "n": 23,
                 "text": "What is Ben's main criticism of the study?",
                 "options": [
-                  "The test was too easy.",
                   "The sample was limited.",
+                  "The test was too easy.",
                   "The lecture was too short."
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "Aisha says the sample was small and from one university; Ben agrees this is the main criticism, because results from one place and one course may not be true for everyone.",
                 "quote": "That's my main criticism too.",
                 "para": "\"The sample was limited\" = \"quite small ... all from one university\"; Ben: \"That's my main criticism too.\"",
-                "trap": "The test is criticised next, but for its timing, not for being easy, so option A is wrong. The length of the lecture is never discussed.",
+                "trap": "The test is criticised next, but for its timing, not for being easy, so option B is wrong. The length of the lecture is never discussed.",
                 "tip": "\"Too\" in \"my main criticism too\" points back to the other speaker, so you may need both turns to find the answer."
               },
               {

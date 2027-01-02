@@ -396,11 +396,11 @@ export const L44: ListeningTest = {
                 "n": 11,
                 "text": "Sports Week was first organised in order to",
                 "options": [
-                  "raise money for a local charity.",
                   "encourage students who do little sport to try one.",
+                  "raise money for a local charity.",
                   "celebrate the opening of a new sports centre."
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "The original idea was to get students who had never done sport, or had given up, to try something.",
                 "quote": "The original idea was to get students who'd never really done any sport",
                 "para": "\"first organised in order to\" = \"The original idea was\"",
@@ -427,10 +427,10 @@ export const L44: ListeningTest = {
                 "text": "To take part in most activities, students need to",
                 "options": [
                   "book a place online.",
-                  "show their student card.",
-                  "pay a small charge."
+                  "pay a small charge.",
+                  "show their student card."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "For almost everything, students just turn up and show their student card.",
                 "quote": "you just turn up and show your student card at the door",
                 "para": "\"most activities\" = \"almost everything\"",
@@ -471,7 +471,7 @@ export const L44: ListeningTest = {
                 "n": 16,
                 "text": "What will the winning college receive?",
                 "options": [
-                  "a silver cup",
+                  "a large silver cup",
                   "money for sports equipment",
                   "a pizza night"
                 ],

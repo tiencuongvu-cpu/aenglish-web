@@ -45,9 +45,9 @@ Câu hỏi về nhân vật không hỏi bạn tưởng tượng. Mỗi tính t�
 :::
 %end
 @drill Ý chính bằng một câu tiếng Việt
-- Ice floats, which seems ordinary. But if ice sank, lakes would freeze from the bottom up, and few fish would survive the winter. => Việc băng nổi giúp cá sống qua mùa đông
-- Early reviewers called the building ugly. Within ten years, it was on the city's postcards. => Thái độ với tòa nhà đổi từ chê sang tự hào
-- The device was meant to measure earthquakes. It proved far better at detecting passing trains. => Thiết bị hữu ích theo cách ngoài dự tính
+- Ice floats, which seems ordinary. But if ice sank, lakes would freeze from the bottom up, and few fish would survive the winter. => Việc băng nổi giúp cá sống qua mùa đông || Câu đầu chỉ mở bài; *But* dẫn tới điều tác giả muốn nói.
+- Early reviewers called the building ugly. Within ten years, it was on the city's postcards. => Thái độ với tòa nhà đổi từ chê sang tự hào || Ý chính phải chứa cả **trước** và **sau** mười năm.
+- The device was meant to measure earthquakes. It proved far better at detecting passing trains. => Thiết bị hữu ích theo cách ngoài dự tính || *Was meant to* rồi *proved far better at*: khác với dự định.
 ## Câu mẫu
 @ex r.p1.15
 @ex r.b1.9

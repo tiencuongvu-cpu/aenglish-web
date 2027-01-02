@@ -407,7 +407,7 @@ export const L39: ListeningTest = {
                 "options": [
                   "The council has sold part of the site.",
                   "Many new gardeners found a full plot too much work.",
-                  "The waiting list had become very long."
+                  "The waiting list had become very long last year."
                 ],
                 "answer": "B",
                 "why": "New gardeners kept giving up because full plots were far too much work, so plots were halved.",

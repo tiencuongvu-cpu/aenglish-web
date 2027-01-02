@@ -50,7 +50,7 @@ Evidence supports a|Bằng chứng chỉ ủng hộ một luận điểm khi l�
 When the usual|Khi không có từ nối quen thuộc, hỏi người viết cảm thấy thế nào về câu thứ hai.
 Strip the images|Gỡ hết hình ảnh, nói lại ý bằng lời thường. Đáp án đúng nghe cũng rất bình thường.
 Most wrong choices|Phần lớn đáp án sai báo đúng số liệu. Chúng sai vì không đỡ cho ý cần nói.
-At 1400 you|Ở mức 1400 bạn đã biết gần hết kiến thức. 200 điểm cuối đến từ sự chính xác: thấy rõ vì sao đáp án đứng thứ hai vẫn thua.
+At 1450 you|Ở mức 1450 bạn đã biết gần hết kiến thức. 150 điểm cuối đến từ sự chính xác: thấy rõ vì sao đáp án đứng thứ hai vẫn thua.
 Cover the choices|Che đáp án. Gọi tên quan hệ giữa hai câu trước, rồi mới tìm từ hợp với nó.
 One hour a|Mỗi ngày một giờ. Một nửa dành để hiểu lỗi của mình.
 The central idea|Ý chính phủ cả đoạn. Câu hỏi chi tiết thì trả lời đúng điều được hỏi, theo lời của đoạn.
@@ -88,3 +88,5 @@ After recommend, suggest|Sau các động từ yêu cầu, đề nghị + that, 
 Grammar questions test|Câu ngữ pháp chỉ hỏi một danh sách quy tắc ngắn và cố định. Thuộc danh sách là lấy điểm như phản xạ.
 An independent clause|Mệnh đề độc lập đứng một mình thành câu được. Mệnh đề phụ thì không, dù cũng có chủ ngữ và động từ.
 Match the verb|Chia động từ theo chủ ngữ thật, đừng theo danh từ đứng gần nhất.
+A literary passage|Đoạn văn chương không lập luận. Nó cho thấy một con người trong một khoảnh khắc. Hãy hỏi khoảnh khắc ấy lộ ra điều gì.
+A graph can support|Một biểu đồ đỡ được rất nhiều câu đúng. Đề chỉ hỏi câu làm đúng việc được giao.

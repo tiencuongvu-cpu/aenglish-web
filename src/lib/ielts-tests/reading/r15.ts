@@ -152,8 +152,8 @@ export const R15: ReadingTest = {
               {
                 n: 27,
                 text: "In the first paragraph, the writer suggests that",
-                options: ["children today have too few organised activities.", "free time with nothing to do has become uncommon.", "parents rarely hear children say they are bored.", "screens are mainly used for schoolwork."],
-                answer: "B",
+                options: ["children today have too few organised activities.", "screens are mainly used for schoolwork.", "parents rarely hear children say they are bored.", "free time with nothing to do has become uncommon."],
+                answer: "D",
                 why: "The writer says moments with nothing to do have become rare, which means such free time is now uncommon.",
                 quote: "Moments with nothing to do have become rare",
                 para: "\"free time with nothing to do has become uncommon\" = \"Moments with nothing to do have become rare\"",
@@ -185,8 +185,8 @@ export const R15: ReadingTest = {
               {
                 n: 30,
                 text: "What point is made about the cardboard castle?",
-                options: ["It is an example of wasted time.", "It teaches skills that are hard to teach in a structured lesson.", "It should be supervised by an adult.", "It is more suitable for older children."],
-                answer: "B",
+                options: ["It is an example of wasted time.", "It is more suitable for older children.", "It should be supervised by an adult who can offer some help.", "It teaches skills that are hard to teach in a structured lesson."],
+                answer: "D",
                 why: "The writer says a child making a cardboard castle is learning skills that a structured lesson cannot easily teach.",
                 quote: "learning skills that a structured lesson cannot easily teach",
                 para: "\"skills that are hard to teach in a structured lesson\" = \"skills that a structured lesson cannot easily teach\"",

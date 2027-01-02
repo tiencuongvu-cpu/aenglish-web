@@ -32,7 +32,7 @@ export default function TeacherBook({ level, units, checks }: { level: string; u
       <section className="bk-chapter bk-newpage" style={{ page: pageName("intro") }}>
         <h2 className="bk-ch-title bk-ch-title-plain" id="intro">How to use this teacher&apos;s book</h2>
         <p>
-          {course.name}: {plan.aim} The course has {ielts || exam ? "a Starter unit in week 1, then 12 units" : `${unitCountOf(level)} units`}, two reviews and a final test{exam ? ", plus six full mock exams in weeks 8, 10, 12, 14, 15 and 16" : ""}, {exam ? `one unit a week with two classes of ${course.classMinutes} minutes` : ielts ? "one unit a week with two classes of 120 minutes" : `one unit every two weeks with two classes a week of ${course.classMinutes} minutes`}. Every unit has the same parts, so students always know where they are.
+          {course.name}: {plan.aim} The course has {ielts || exam ? "a Starter unit in week 1, then 12 units" : `${unitCountOf(level)} units`}, two reviews and a final test{exam ? ", plus 20 full mock exams (1 to 6 in weeks 8, 10, 12, 14, 15 and 16, 7 to 20 for extra practice)" : ""}, {exam ? `one unit a week with two classes of ${course.classMinutes} minutes` : ielts ? "one unit a week with two classes of 120 minutes" : `one unit every two weeks with two classes a week of ${course.classMinutes} minutes`}. Every unit has the same parts, so students always know where they are.
         </p>
         <Panel tone="plan" title="For each unit">
           <ul className="bk-bullets">
@@ -47,7 +47,7 @@ export default function TeacherBook({ level, units, checks }: { level: string; u
           <ul className="bk-bullets">
             <li><b>The standard:</b> {exam ? `the Hà Nội Grade 10 entrance paper in English: 40 multiple-choice questions in 60 minutes, 0.25 points each; the lower secondary programme (CEFR ${t.cefr}) for writing and speaking in class.` : ielts ? `the public Academic IELTS band descriptors (Writing Task 1 and 2, Speaking) and band scores for Reading and Listening; the band counted as "met" rises through the course to ${t.bandLabel}.` : t.exam ? `the CEFR ${t.cefr} can-do statements, and the Cambridge ${t.exam} assessment scales for writing and speaking.` : `the CEFR ${t.cefr} can-do statements for each skill.`} Entry: {t.entry}. Exit: {t.exit}.</li>
             <li><b>Every class</b> has a session form: 3 to 6 criteria, each with what &quot;developing&quot;, &quot;met&quot; and &quot;above&quot; look like and the evidence to look at, and a 2-minute exit check.</li>
-            <li><b>Every unit</b> ends with a unit form (all skills, the unit goals, study habits, next step). <b>Review 1</b> is the mid-course assessment, <b>Review 2</b> the second, and the <b>final test</b> gives the {exam ? "exam score out of 10 and the score in each question type; the six mock exams track the score week by week" : ielts ? "band for each skill" : "level reached"}.</li>
+            <li><b>Every unit</b> ends with a unit form (all skills, the unit goals, study habits, next step). <b>Review 1</b> is the mid-course assessment, <b>Review 2</b> the second, and the <b>final test</b> gives the {exam ? "exam score out of 10 and the score in each question type; the mock exams track the score week by week" : ielts ? "band for each skill" : "level reached"}.</li>
             <li><b>The scale</b> is the same everywhere: {SCALE.map((x) => `${x.score} ${x.label}`).join(", ")}. Score what you saw today, not what the student usually does.</li>
           </ul>
         </Panel>

@@ -543,7 +543,7 @@ export const R93: ReadingTest = {
                 n: 35,
                 text: "What point does the writer make about Sweden?",
                 options: [
-                  "It was the first country to adopt digital textbooks.",
+                  "It was the first country in Europe to adopt digital textbooks.",
                   "It has banned tablets from its classrooms.",
                   "It has partly turned back from its earlier move to digital materials.",
                   "It has proved that digital books improve results.",

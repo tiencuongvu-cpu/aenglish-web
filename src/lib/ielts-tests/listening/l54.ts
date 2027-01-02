@@ -390,7 +390,7 @@ export const L54: ListeningTest = {
                 "n": 11,
                 "text": "What is the main reason for the changes?",
                 "options": [
-                  "to save the council money",
+                  "to save the council some money",
                   "to meet a new national law",
                   "to reduce contamination of recycling"
                 ],
@@ -450,7 +450,7 @@ export const L54: ListeningTest = {
                 "n": 15,
                 "text": "What does the speaker say about plastic bags and film?",
                 "options": [
-                  "They can go in the blue bin from March.",
+                  "They can go in the blue recycling bin from March.",
                   "They should be taken to supermarket collection points.",
                   "They should be put in the grey bin."
                 ],
@@ -686,7 +686,7 @@ export const L54: ListeningTest = {
                 "options": [
                   "Most of them listened to podcasts at a faster speed.",
                   "They all studied psychology.",
-                  "Few of them had used podcasts before."
+                  "Few of them had used podcasts before the study."
                 ],
                 "answer": "A",
                 "why": "Josh was surprised that nearly two-thirds usually play podcasts at one and a half times normal speed or faster.",

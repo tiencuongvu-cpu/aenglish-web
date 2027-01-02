@@ -480,16 +480,16 @@ export const R56: ReadingTest = {
                 "n": 27,
                 "text": "The writer mentions suitcases, key boxes and changing neighbours in order to",
                 "options": [
-                  "show how the sharing economy benefits travellers.",
                   "illustrate the complaints that residents now make.",
+                  "show how the sharing economy benefits travellers.",
                   "explain why hotels oppose holiday lets.",
                   "suggest that tourists behave badly in every city."
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "These details are examples of what residents complain about now that enthusiasm for holiday lets has disappeared.",
                 "quote": "Residents complain of suitcases rattling over the pavement at midnight, key boxes fixed to railings and neighbours who change every few days.",
                 "para": "\"the complaints that residents now make\" = \"Residents complain of\"",
-                "trap": "A describes the early enthusiasm in the sentences before; the examples come after the change of mood.",
+                "trap": "B describes the early enthusiasm in the sentences before; the examples come after the change of mood.",
                 "tip": "For \"in order to\" questions, ask what job the example does in the paragraph, not what it literally describes."
               },
               {

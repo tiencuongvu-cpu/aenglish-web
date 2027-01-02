@@ -388,7 +388,7 @@ export const L04: ListeningTest = {
                 "options": [
                   "people going to work",
                   "students",
-                  "tourists"
+                  "tourists from abroad"
                 ],
                 "answer": "A",
                 "why": "Council figures show commuters travelling to work are the biggest group, making about sixty per cent of trips.",
@@ -690,7 +690,7 @@ export const L04: ListeningTest = {
                 "options": [
                   "the connection between noise and heart problems",
                   "how many people live near airports",
-                  "how quickly people get used to noise"
+                  "how quickly most people get used to noise"
                 ],
                 "answer": "A",
                 "why": "Kofi was most surprised by the link between long-term traffic noise and heart disease and higher blood pressure.",

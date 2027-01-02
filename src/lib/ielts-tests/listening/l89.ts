@@ -403,7 +403,7 @@ export const L89: ListeningTest = {
               {
                 n: 21,
                 text: "What first made the students interested in the topic?",
-                options: ["a lecture on food psychology", "a conversation with a restaurant owner", "an article in a magazine"],
+                options: ["a lecture on the psychology of food", "a conversation with a restaurant owner", "an article in a magazine"],
                 answer: "B",
                 why: "A restaurant owner Owen interviewed said her customers left food after she changed her plates to dark blue.",
                 quote: "it really started with that restaurant owner I interviewed",
@@ -425,7 +425,7 @@ export const L89: ListeningTest = {
               {
                 n: 23,
                 text: "What will participants be told about the study?",
-                options: ["that it is about plate colour", "that it is a test of memory", "that they are rating the taste of a snack"],
+                options: ["that it is about plate colour", "that it is a test of their memory", "that they are rating the taste of a snack"],
                 answer: "C",
                 why: "They will be asked to try a new cracker and rate its flavour, so they do not know the real aim.",
                 quote: "We ask them to try a new kind of cracker and rate the flavour.",
@@ -436,8 +436,8 @@ export const L89: ListeningTest = {
               {
                 n: 24,
                 text: "Why did the students reject popcorn?",
-                options: ["It is too messy.", "It is too light to weigh accurately.", "Not everyone enjoys it."],
-                answer: "B",
+                options: ["It is too messy.", "Not everyone enjoys eating it.", "It is too light to weigh accurately."],
+                answer: "C",
                 why: "Popcorn weighs only a few grams and the lab scales measure to the nearest gram, so differences would not show.",
                 quote: "The problem is it hardly weighs anything.",
                 para: "\"too light to weigh accurately\" = \"hardly weighs anything ... only measure to the nearest gram\"",

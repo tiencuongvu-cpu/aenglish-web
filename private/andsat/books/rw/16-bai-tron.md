@@ -10,7 +10,7 @@
 ## Đọc kết quả
 | Đúng | Nghĩa là | Việc tiếp theo |
 | 25 đến 27 | Sẵn sàng cho module khó | Chuyển sang sách Intensive 1600 |
-| 21 đến 24 | Trong tầm khóa Basic 1400 | Chữa kỹ, làm lại chương của dạng sai nhiều nhất |
+| 21 đến 24 | Trong tầm khóa Basic 1450 | Chữa kỹ, làm lại chương của dạng sai nhiều nhất |
 | 16 đến 20 | Vững nền, còn dính bẫy | Ôn năm kiểu đáp án sai ở chương 1, rồi chương 7 đến 10 |
 | Dưới 16 | Nền chưa chắc | Quay lại chương 2, 3 và sách Ngữ pháp trước khi làm thêm đề |
 > tip Bài này nghiêng về khó. Quan trọng hơn con số là **dạng nào** bạn sai. Ghi lại, và tuần sau chỉ luyện hai dạng yếu nhất.

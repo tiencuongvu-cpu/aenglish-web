@@ -736,10 +736,10 @@ export const L48: ListeningTest = {
                 "text": "What does the tutor see as the main weakness of the draft?",
                 "options": [
                   "The survey sample is too small.",
-                  "The literature review is too long.",
-                  "The conclusions are not supported by the data."
+                  "The conclusions are not supported by the data.",
+                  "The literature review is too long."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "The tutor says the literature review is about twice as long as it should be.",
                 "quote": "the literature review is about twice as long as it should be",
                 "para": "\"main weakness\" = \"my main concern\"",
@@ -751,7 +751,7 @@ export const L48: ListeningTest = {
                 "text": "What does the tutor suggest the students should do?",
                 "options": [
                   "compare Westgate with another library",
-                  "interview the architect",
+                  "interview the architect of the library",
                   "take more photographs"
                 ],
                 "answer": "A",

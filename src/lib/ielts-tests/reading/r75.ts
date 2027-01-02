@@ -531,7 +531,7 @@ export const R75: ReadingTest = {
                 n: 36,
                 text: "What is the writer's overall conclusion?",
                 options: [
-                  "Uniforms should be abolished gradually over several years.",
+                  "Uniforms should be abolished gradually, over a period of several years.",
                   "Uniforms should be defended in their present form.",
                   "Each school should let its pupils vote on the question.",
                   "Uniforms should be kept, but made simpler, cheaper and more practical.",

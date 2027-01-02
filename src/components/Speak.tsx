@@ -89,9 +89,18 @@ function loadRecorded() {
       .catch(() => void (recorded = new Set()));
   return loadingRecorded ?? Promise.resolve();
 }
-if (typeof window !== "undefined") {
-  const w = window as Window & { requestIdleCallback?: (cb: () => void) => void };
-  (w.requestIdleCallback ?? ((cb: () => void) => setTimeout(cb, 1500)))(() => void loadRecorded());
+/**
+ * Every component with a listening button calls this, so the list (about 115 KB) is ready before the first tap,
+ * and pages with nothing to listen to never download it.
+ */
+let warmed = false;
+export function useRecordedVoices() {
+  useEffect(() => {
+    if (warmed) return;
+    warmed = true;
+    const w = window as Window & { requestIdleCallback?: (cb: () => void) => void };
+    (w.requestIdleCallback ?? ((cb: () => void) => setTimeout(cb, 1500)))(() => void loadRecorded());
+  }, []);
 }
 
 /** Whether a text has a natural recording (waits for the list of recordings the first time). */
@@ -174,6 +183,7 @@ export function stopSpeaking() {
 
 /** Small round button that says one word or phrase. */
 export function SayButton({ text, label, accent, small }: { text: string; label?: string; accent?: "en-GB" | "en-US"; small?: boolean }) {
+  useRecordedVoices();
   return (
     <button
       type="button"
@@ -193,6 +203,7 @@ export function SayButton({ text, label, accent, small }: { text: string; label?
 
 /** "Listen to this story" player with speed and accent controls. */
 export function ListenBar({ text }: { text: string }) {
+  useRecordedVoices();
   const [playing, setPlaying] = useState(false);
   const [rate, setRate] = useState(1);
   const [accent, setAccent] = useState<"en-GB" | "en-US">("en-GB");

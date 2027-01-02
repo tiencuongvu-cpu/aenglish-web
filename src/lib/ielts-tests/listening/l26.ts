@@ -266,10 +266,10 @@ export const L26: ListeningTest = {
                 "text": "What must Tom bring to collect his race number?",
                 "options": [
                   "a printed confirmation",
-                  "photo identification",
-                  "his club membership card"
+                  "his club membership card",
+                  "photo identification"
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "He doesn't need the email or the club card; he just needs photo ID.",
                 "quote": "Just bring some photo ID, like a driving licence or a passport.",
                 "para": "\"photo identification\" = \"photo ID\"",
@@ -280,11 +280,11 @@ export const L26: ListeningTest = {
                 "n": 10,
                 "text": "How can Tom change his distance?",
                 "options": [
-                  "by phoning the organisers",
                   "online before the end of the month",
+                  "by phoning the organisers this week",
                   "at the desk on race day"
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "Changes must be made online through his account page by the end of the month.",
                 "quote": "you'll need to do it online, through your account page, by the end of this month",
                 "para": "\"online before the end of the month\" = \"online ... by the end of this month\"",
@@ -769,7 +769,7 @@ export const L26: ListeningTest = {
                 "n": 21,
                 "text": "Why did Daniel choose Kerbside for his case study?",
                 "options": [
-                  "He had used its service himself.",
+                  "He had used its delivery service himself.",
                   "Information about it was easy to find.",
                   "It goes against a common belief about tech companies."
                 ],
@@ -784,11 +784,11 @@ export const L26: ListeningTest = {
                 "n": 22,
                 "text": "What does the tutor say about Daniel's introduction?",
                 "options": [
-                  "It is too long.",
                   "It does not state a clear research question.",
-                  "It contains too many figures."
+                  "It is too long.",
+                  "It contains far too many figures."
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "The tutor says the length and figures are fine, but a clear question is missing.",
                 "quote": "What's missing is a clear question.",
                 "para": "\"does not state a clear research question\" = \"What's missing is a clear question\"",

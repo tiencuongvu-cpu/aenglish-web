@@ -526,7 +526,7 @@ export const R86: ReadingTest = {
                 options: [
                   "poorer families rarely enjoy visits to museums.",
                   "a charge discourages people who are unsure whether a visit is worthwhile.",
-                  "museums should offer cheaper tickets to families.",
+                  "museums should offer much cheaper tickets to families with children.",
                   "free entry guarantees that new visitors will come.",
                 ],
                 answer: "B",
@@ -542,7 +542,7 @@ export const R86: ReadingTest = {
                 options: [
                   "Most visitors would refuse to pay the full price.",
                   "Collecting fees costs money, and fewer visitors would spend less in other ways.",
-                  "Governments would reduce grants to museums that charge.",
+                  "Governments would immediately reduce the grants that they give to museums that charge.",
                   "Museum shops and cafés would have to lower their prices.",
                 ],
                 answer: "B",
@@ -556,12 +556,12 @@ export const R86: ReadingTest = {
                 n: 35,
                 text: "What is the writer's opinion of charging tourists but not residents?",
                 options: [
-                  "It is fair because tourists do not pay local taxes.",
-                  "It would raise too little money to be worthwhile.",
                   "It would be unwelcoming and unfair to some people.",
+                  "It would raise too little money to be worthwhile.",
+                  "It is fair because tourists do not pay local taxes.",
                   "It should be tried only in the busiest cities.",
                 ],
-                answer: "C",
+                answer: "A",
                 why: "The writer is not convinced, saying document checks would create an unwelcoming atmosphere and treat some residents, students and workers with suspicion.",
                 quote: "would create queues and an unwelcoming atmosphere",
                 para: "\"unwelcoming\" = \"an unwelcoming atmosphere\"; \"unfair to some people\" = \"treat some long-term residents, foreign students and workers with suspicion\"",
@@ -573,7 +573,7 @@ export const R86: ReadingTest = {
                 text: "What does the writer mean by saying that free admission \"is the open door\"?",
                 options: [
                   "Museums should provide more entrances for visitors.",
-                  "Temporary exhibitions should also be free to enter.",
+                  "Temporary exhibitions should also be free to enter, like the main collections.",
                   "Free entry has had no effect on who visits museums.",
                   "Free entry makes visits possible but does not on its own attract new visitors.",
                 ],

@@ -436,6 +436,16 @@ export const L14: ListeningTest = {
             "items": [
               {
                 "n": 15,
+                "text": "self-service machines",
+                "answer": "B",
+                "why": "The ground floor holds the help desk, the self-service machines and the café.",
+                "quote": "The ground floor has the help desk, the self-service machines and the café.",
+                "para": "\"self-service machines\" = \"the self-service machines\" on \"The ground floor\"",
+                "trap": "The machines are first mentioned with the opening hours, where no floor is given, so you must wait for the floor tour.",
+                "tip": "If a letter can be used more than once, do not rule it out just because you have already used it."
+              },
+              {
+                "n": 16,
                 "text": "a place where food is allowed",
                 "answer": "B",
                 "why": "The ground floor has the café and is the only floor where people can eat.",
@@ -445,7 +455,7 @@ export const L14: ListeningTest = {
                 "tip": "In matching tasks about floors or places, note each feature as you hear it, because the places are described in order."
               },
               {
-                "n": 16,
+                "n": 17,
                 "text": "rooms with large screens for groups",
                 "answer": "C",
                 "why": "The first floor is the group study area, with rooms with large screens that groups can book online.",
@@ -455,7 +465,7 @@ export const L14: ListeningTest = {
                 "tip": "When the same word (\"room\") appears on two floors, compare the details that go with it."
               },
               {
-                "n": 17,
+                "n": 18,
                 "text": "complete silence",
                 "answer": "D",
                 "why": "The second floor is the quiet floor, where there is no talking and no phone calls at all.",
@@ -465,7 +475,7 @@ export const L14: ListeningTest = {
                 "tip": "Labels in matching tasks are often paraphrased, so listen for the idea (\"no talking at all\") rather than the exact word."
               },
               {
-                "n": 18,
+                "n": 19,
                 "text": "old maps",
                 "answer": "E",
                 "why": "The special collections on the third floor include old maps and rare books.",
@@ -475,7 +485,7 @@ export const L14: ListeningTest = {
                 "tip": "Listen for \"including\" or \"such as\" after a general term; the examples are often the item in the question."
               },
               {
-                "n": 19,
+                "n": 20,
                 "text": "a room for recording presentations",
                 "answer": "A",
                 "why": "The basement has printers, scanners and a small room where students can record presentations.",
@@ -483,16 +493,6 @@ export const L14: ListeningTest = {
                 "para": "\"a room for recording presentations\" = \"a small room where you can record presentations\"",
                 "trap": "Group project rooms on the first floor may seem right for presentations, but recording happens only in the basement.",
                 "tip": "A noun in the question (\"recording\") may be a verb in the talk (\"record\"); listen for changes of word form."
-              },
-              {
-                "n": 20,
-                "text": "self-service machines",
-                "answer": "B",
-                "why": "The ground floor holds the help desk, the self-service machines and the café.",
-                "quote": "The ground floor has the help desk, the self-service machines and the café.",
-                "para": "\"self-service machines\" = \"the self-service machines\" on \"The ground floor\"",
-                "trap": "The machines are first mentioned with the opening hours, where no floor is given, so you must wait for the floor tour.",
-                "tip": "If a letter can be used more than once, do not rule it out just because you have already used it."
               }
             ]
           }
@@ -631,7 +631,7 @@ export const L14: ListeningTest = {
                 "options": [
                   "They gave out paper forms.",
                   "They used the student union newsletter.",
-                  "They offered a prize."
+                  "They offered everyone a prize."
                 ],
                 "answer": "B",
                 "why": "Leo says that sending the survey link through the student union newsletter really helped.",
@@ -661,7 +661,7 @@ export const L14: ListeningTest = {
                 "options": [
                   "how many students used phones in bed",
                   "how few students thought phones affected their sleep",
-                  "how much students slept at weekends"
+                  "how much longer students slept at weekends"
                 ],
                 "answer": "B",
                 "why": "Leo was not surprised by phone use in bed; he was surprised that only a quarter thought phones affected their sleep.",

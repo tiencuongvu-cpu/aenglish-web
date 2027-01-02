@@ -204,8 +204,8 @@ export const L79: ListeningTest = {
               {
                 n: 11,
                 text: "The villa was discovered",
-                options: ["by archaeologists searching the area.", "while a ditch was being dug.", "by someone using a metal detector."],
-                answer: "B",
+                options: ["while a ditch was being dug.", "by archaeologists searching the area.", "by someone using a metal detector."],
+                answer: "A",
                 why: "In 1958 a farmer digging a ditch to drain a field hit part of a mosaic floor with his spade.",
                 quote: "when a farmer was digging a ditch to drain one of his fields",
                 para: "\"while a ditch was being dug\" = \"a farmer was digging a ditch\"",
@@ -448,8 +448,8 @@ export const L79: ListeningTest = {
               {
                 n: 25,
                 text: "What did their tutor suggest for the next stage?",
-                options: ["repeating the tests in a humid room", "comparing two cottons with different weaves", "testing clothes made for sport"],
-                answer: "B",
+                options: ["repeating the tests in a humid room", "testing clothes made for sport", "comparing two cottons with different weaves"],
+                answer: "C",
                 why: "Dr Patel suggested two cottons of the same weight but with tight and loose weaves.",
                 quote: "taking two cottons with exactly the same weight but a different weave",
                 para: "\"comparing two cottons with different weaves\" = \"two cottons ... a different weave, one tight and one loose\"",

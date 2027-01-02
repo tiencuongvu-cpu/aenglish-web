@@ -57,11 +57,11 @@ $\frac{\text{mới} - \text{cũ}}{\text{cũ}} \cdot 100$. Mẫu số luôn là s
 > desmos Gõ `15% of 240` được luôn: Desmos hiểu chữ *of* sau dấu phần trăm.
 %end
 @drill Tính nhanh
-- 45 là bao nhiêu phần trăm của 180? => 25%
-- Tăng 10% rồi giảm 10% => Giảm 1%
-- Sau khi tăng 25%, giá là 75. Giá cũ? => 60
-- Từ 80 lên 100, tăng mấy phần trăm? Từ 100 về 80? => Tăng 25%, giảm 20%
-- x bằng 60% của y. y bằng bao nhiêu phần trăm của x? => Khoảng 166,7%
+- 45 là bao nhiêu phần trăm của 180? => 25% || $\frac{45}{180} = \frac{1}{4}$.
+- Tăng 10% rồi giảm 10% => Giảm 1% || $1{,}1 \cdot 0{,}9 = 0{,}99$: lần giảm tính trên số đã lớn hơn.
+- Sau khi tăng 25%, giá là 75. Giá cũ? => 60 || Đi ngược thì chia: $75 \div 1{,}25$.
+- Từ 80 lên 100, tăng mấy phần trăm? Từ 100 về 80? => Tăng 25%, giảm 20% || Cùng chênh 20, nhưng chia cho 80 rồi chia cho 100: gốc khác nhau.
+- x bằng 60% của y. y bằng bao nhiêu phần trăm của x? => Khoảng 166,7% || $y = \frac{x}{0{,}6} \approx 1{,}667x$.
 @ex r.ma.19
 @ex r.ma.20
 %deep

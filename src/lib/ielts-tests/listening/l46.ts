@@ -426,11 +426,11 @@ export const L46: ListeningTest = {
                 "n": 12,
                 "text": "Why is there a speed limit on the canal?",
                 "options": [
-                  "to protect water birds",
                   "to prevent damage to the banks",
+                  "to protect water birds",
                   "to keep walkers on the towpath safe"
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "Waves from fast boats wash away the earth along the banks, which is expensive to repair.",
                 "quote": "But the real reason is the banks.",
                 "para": "\"prevent damage to the banks\" = \"waves wash away the earth along the edges\"",
@@ -442,7 +442,7 @@ export const L46: ListeningTest = {
                 "text": "What must passengers do in the tunnel?",
                 "options": [
                   "use a torch",
-                  "stay in their seats",
+                  "stay in their seats at all times",
                   "keep their arms inside the boat"
                 ],
                 "answer": "C",

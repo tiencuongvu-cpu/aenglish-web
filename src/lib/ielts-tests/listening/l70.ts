@@ -207,8 +207,8 @@ export const L70: ListeningTest = {
               {
                 n: 11,
                 text: "The museum building was originally built as",
-                options: ["a railway station.", "a tram depot.", "a bus garage."],
-                answer: "B",
+                options: ["a tram depot.", "a railway station.", "a bus garage."],
+                answer: "A",
                 why: "Helen says the building was put up as a depot where the town's trams were kept and repaired.",
                 quote: "This building was put up as a depot for the town's trams",
                 para: "\"originally built as\" = \"was put up as\"",
@@ -430,7 +430,7 @@ export const L70: ListeningTest = {
               {
                 n: 23,
                 text: "What does the tutor say about the visitor figures?",
-                options: ["They probably show fewer visitors than there really are.", "They include people who live in the town.", "They are too old to be useful."],
+                options: ["They probably show fewer visitors than there really are.", "They include a large number of people who live in town.", "They are too old to be useful."],
                 answer: "A",
                 why: "Many visitors never enter the information centre, so the real numbers are probably much higher.",
                 quote: "So the real numbers are probably a lot higher than the figures you've got.",

@@ -207,8 +207,8 @@ export const L86: ListeningTest = {
               {
                 n: 11,
                 text: "The barn was originally built to store",
-                options: ["wool from local sheep.", "grain given to the church.", "hay and farm machinery."],
-                answer: "B",
+                options: ["wool from local sheep.", "hay and farm machinery.", "grain given to the church."],
+                answer: "C",
                 why: "The monks built it to store the grain that local farmers handed over as their tithe to the church.",
                 quote: "its job was to store the grain that local farmers handed over as their tithe",
                 para: "\"originally built to store\" = \"its job was to store\"; \"given to the church\" = \"had to give it to the church\"",
@@ -427,7 +427,7 @@ export const L86: ListeningTest = {
               {
                 n: 23,
                 text: "What was the problem with the pilot questionnaire?",
-                options: ["It took too long to complete.", "Too few people tried it.", "One question was understood in different ways."],
+                options: ["It took most people too long to complete.", "Too few people tried it.", "One question was understood in different ways."],
                 answer: "C",
                 why: "People read \"rely on\" in question four in two different ways, so it was split into two questions.",
                 quote: "No, the issue was the wording.",

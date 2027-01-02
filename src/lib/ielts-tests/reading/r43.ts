@@ -481,7 +481,7 @@ export const R43: ReadingTest = {
                 "n": 28,
                 "text": "What impresses the writer most about successful deposit schemes?",
                 "options": [
-                  "the amount of money that is refunded",
+                  "the total amount of money that is refunded each year",
                   "the number of countries that use them",
                   "how easy it is for people to get their money back",
                   "how well supermarkets advertise them"

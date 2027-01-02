@@ -4,7 +4,7 @@ import { saveMockPart } from "@/lib/ielts-tests/mock-store";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { speak, speakParts, stopSpeaking } from "@/components/Speak";
+import { speak, speakParts, stopSpeaking, useRecordedVoices } from "@/components/Speak";
 import { part2Intro, START_LONG_TURN } from "@/lib/speaking/examiner";
 import { useLongRecorder, type Recording } from "./useLongRecorder";
 import { sendForMarking } from "@/lib/marking-client";
@@ -23,6 +23,7 @@ const PART_NAME = { 1: "Part 1 · Interview", 2: "Part 2 · Long turn", 3: "Part
 
 export default function SpeakingRoom({ mode, setId, steps, signedIn, assignmentId = null, loginHref, mockTest }: { mode: "part1" | "part23" | "mock"; setId: string; steps: RoomStep[]; signedIn: boolean; assignmentId?: string | null; loginHref: string; mockTest?: string }) {
   const router = useRouter();
+  useRecordedVoices();
   const [started, setStarted] = useState(false);
   const [i, setI] = useState(0);
   const [answers, setAnswers] = useState<(Answer | null)[]>(() => steps.map(() => null));

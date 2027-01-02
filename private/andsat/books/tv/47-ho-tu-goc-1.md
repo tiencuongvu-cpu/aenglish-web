@@ -107,9 +107,9 @@ Mỗi gia đình dưới đây có một **gốc** và một hình ảnh. Nhớ 
 - a climate conducive to farming => thuận lợi cho trồng trọt || duc = dẫn.
 - an introspective poem => bài thơ hướng vào nội tâm || intro = vào trong, spec = nhìn.
 @drill Chọn đúng thành viên của gia đình
-- The new data ______ the old theory. (contradict / dictate) => contradict
+- The new data ______ the old theory. (contradict / dictate) => contradict || *contra* là chống, *dict* là nói. *Dictate* là ra lệnh.
 - The river ______ after the storm, leaving mud on the fields. (conceded / receded) => receded || re = lùi lại.
-- From the tracks, the team ______ that the animal was limping. (inferred / deferred) => inferred
-- Contact was ______, a few letters each decade. (intermittent / omitted) => intermittent
+- From the tracks, the team ______ that the animal was limping. (inferred / deferred) => inferred || *Infer*: suy ra từ dấu vết. *Defer*: hoãn lại.
+- Contact was ______, a few letters each decade. (intermittent / omitted) => intermittent || *inter* là ở giữa: ngắt quãng. *Omitted* là bị bỏ sót.
 - Her praise was ______; three pages without a single criticism. (profuse / diffuse) => profuse || Diffuse là lan rộng, loãng.
-- The error was ______: no one had meant to skip the page. (adverse / inadvertent) => inadvertent
+- The error was ______: no one had meant to skip the page. (adverse / inadvertent) => inadvertent || *in-* là không, *advert* là để ý: vô ý. *Adverse* là bất lợi.

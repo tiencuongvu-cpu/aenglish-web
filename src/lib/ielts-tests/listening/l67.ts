@@ -215,8 +215,8 @@ export const L67: ListeningTest = {
               {
                 n: 12,
                 text: "The money for the original building came from",
-                options: ["a family who owned a mill.", "the people of the town.", "the national government."],
-                answer: "B",
+                options: ["the people of the town.", "a family who owned a mill.", "the national government."],
+                answer: "A",
                 why: "Ordinary people in the town gave small amounts over about ten years.",
                 quote: "The money actually came from ordinary people in the town",
                 para: "\"the people of the town\" = \"ordinary people in the town\"",
@@ -443,8 +443,8 @@ export const L67: ListeningTest = {
               {
                 n: 25,
                 text: "What will the students do next?",
-                options: ["interview shop owners", "visit squares in the evening", "get visitor figures from the council"],
-                answer: "B",
+                options: ["interview shop owners", "get visitor figures from the council", "visit squares in the evening"],
+                answer: "C",
                 why: "Their tutor said the real gap is the evening, so they decide to make evening visits first.",
                 quote: "Evening visits first.",
                 para: "\"visit squares in the evening\" = \"go back to some of them in the evening\"",

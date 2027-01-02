@@ -249,8 +249,8 @@ export const L73: ListeningTest = {
               {
                 n: 15,
                 text: "Since the river route opened, the number of cyclists using it has",
-                options: ["almost doubled.", "risen by about a third.", "risen by about a quarter."],
-                answer: "B",
+                options: ["almost doubled.", "risen by about a quarter.", "risen by about a third."],
+                answer: "C",
                 why: "Over the full three months since opening, cycling on the river route has gone up by about a third.",
                 quote: "Looking at the full three months since it opened, the increase is about a third.",
                 para: "\"Since the river route opened\" = \"the full three months since it opened\"; \"risen\" = \"the increase\"",

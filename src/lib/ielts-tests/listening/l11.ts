@@ -399,14 +399,14 @@ export const L11: ListeningTest = {
                 "text": "Millbank Park was built on the site of",
                 "options": [
                   "an old factory.",
-                  "former railway yards.",
-                  "a public car park."
+                  "a public car park.",
+                  "former railway yards."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "The speaker says Millbank Park opened last spring on the site of the old railway yards.",
                 "quote": "on the site of the old railway yards",
                 "para": "\"former railway yards\" = \"the old railway yards\"",
-                "trap": "A factory (A) and a car park (C) are possible uses of old city land, but neither is ever mentioned.",
+                "trap": "A factory (A) and a car park (B) are possible uses of old city land, but neither is ever mentioned.",
                 "tip": "\"former\" = \"old\" = \"previous\": expect these paraphrases about the past use of a place."
               },
               {
@@ -458,15 +458,15 @@ export const L11: ListeningTest = {
                 "n": 15,
                 "text": "Volunteers are asked to bring",
                 "options": [
-                  "their own gloves.",
                   "strong shoes or boots.",
+                  "their own gloves.",
                   "their own tools."
                 ],
-                "answer": "B",
+                "answer": "A",
                 "why": "The park provides gloves and all the tools, so volunteers only need to wear strong shoes or boots.",
                 "quote": "please wear strong shoes or boots",
                 "para": "\"asked to bring\" = \"please wear strong shoes or boots\"",
-                "trap": "Gloves (A) and tools (C) are mentioned, but the park provides them, so volunteers don't bring their own.",
+                "trap": "Gloves (B) and tools (C) are mentioned, but the park provides them, so volunteers don't bring their own.",
                 "tip": "When a speaker says \"we provide\", remove those items from the list of things visitors bring."
               }
             ]
@@ -750,10 +750,10 @@ export const L11: ListeningTest = {
                 "text": "Why did they collect data for only four weeks?",
                 "options": [
                   "They ran out of time.",
-                  "The canteen closed for repairs.",
-                  "The kitchen staff stopped helping."
+                  "The kitchen staff stopped helping.",
+                  "The canteen closed for repairs."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "They planned six weeks of data, but the canteen closed for a week for repairs, so they had to stop after four.",
                 "quote": "the canteen closed for a week because of repairs",
                 "para": "\"Why ... only four weeks?\" = \"We'd planned to do six, but the canteen closed for a week because of repairs\"",

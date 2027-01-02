@@ -26,7 +26,7 @@ export default function CourseGuide({ code }: { code: string }) {
   const steps: Step[] = [
     {
       title: "What is in the course",
-      text: `${ielts || exam ? `A Starter unit in week 1 ${exam ? "(the exam paper and how to study for it)" : "(the grammar map and how to use the Grammar and Vocabulary books)"}, then 12 units` : `${unitCountOf(c.level)} units`}, two reviews${exam ? ", six full mock exams" : ""} and an end-of-course test: ${c.classes} live classes of ${c.classMinutes} minutes (${hours} hours) over ${c.weeks} weeks, plus ${c.onlineHours} online.`,
+      text: `${ielts || exam ? `A Starter unit in week 1 ${exam ? "(the exam paper and how to study for it)" : "(the grammar map and how to use the Grammar and Vocabulary books)"}, then 12 units` : `${unitCountOf(c.level)} units`}, two reviews${exam ? ", 20 full mock exams" : ""} and an end-of-course test: ${c.classes} live classes of ${c.classMinutes} minutes (${hours} hours) over ${c.weeks} weeks, plus ${c.onlineHours} online.`,
       viTitle: "Khóa học gồm những gì",
       vi: `${exam ? "Bài khởi động (Starter unit) ở tuần 1 (cấu trúc đề thi và cách ôn), sau đó 12 bài (unit)" : ielts ? "Bài khởi động (Starter unit) ở tuần 1 (bản đồ ngữ pháp và cách dùng sách Grammar, Vocabulary), sau đó 12 bài (unit)" : `${unitCountOf(c.level)} bài (unit)`}, hai bài ôn tập${exam ? ", sáu đề thi thử trọn bộ" : ""} và một bài kiểm tra cuối khóa: ${c.classes} buổi học trực tiếp, mỗi buổi ${c.classMinutes} phút (${hours} giờ), trong ${c.weeks} tuần, cùng ${c.onlineHours.replace("about", "khoảng").replace("hours a week", "giờ mỗi tuần")} học trực tuyến.`,
       href: `/course/${lv}`,
@@ -47,7 +47,7 @@ export default function CourseGuide({ code }: { code: string }) {
     {
       title: "Reviews and the final test",
       text: exam
-        ? "Review 1 comes after Unit 6 and Review 2 after Unit 12. Six full mock exams (40 questions, 60 minutes, timed like the real paper) come in weeks 8, 10, 12, 14, 15 and 16, each with answers and explanations. The end-of-course test is a full paper too."
+        ? "Review 1 comes after Unit 6 and Review 2 after Unit 12. There are 20 full mock exams (40 questions, 60 minutes, timed like the real paper), each with every answer explained: mocks 1 to 6 are set in weeks 8, 10, 12, 14, 15 and 16, and mocks 7 to 20 are for extra practice up to exam day. The end-of-course test is a full paper too."
         : `Review 1 comes after Unit 6 and Review 2 after Unit ${lastUnitOf(c.level)}. The end-of-course test comes last, with a written report on each skill.`,
       viTitle: exam ? "Ôn tập, đề thi thử và bài kiểm tra cuối khóa" : "Ôn tập và bài kiểm tra cuối khóa",
       vi: exam

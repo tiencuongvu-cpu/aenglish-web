@@ -485,7 +485,7 @@ export const R72: ReadingTest = {
                 n: 33,
                 text: "Why does the writer think it is unfair to expect celebrities to be role models?",
                 options: [
-                  "Most celebrities have never asked to become famous.",
+                  "Most celebrities have never asked the public to treat them as famous.",
                   "Young people rarely admire famous people.",
                   "The reasons people become famous are often unrelated to moral character.",
                   "Celebrities are criticised more harshly than ordinary people.",
@@ -517,7 +517,7 @@ export const R72: ReadingTest = {
                 n: 35,
                 text: "What is the writer's main purpose in the passage?",
                 options: [
-                  "to show that celebrities have no duties towards young people",
+                  "to show that celebrities have no duties at all towards the young people who admire them",
                   "to review the research on how children imitate adults",
                   "to defend the behaviour of famous athletes",
                   "to argue that the debate should focus on teaching young people how to admire",

@@ -596,10 +596,10 @@ function examCheckForm(c: CourseCheck, kind: StageKind, week: number[], pct: num
         {
           id: "units-done",
           skill: "Study",
-          label: final ? "All 12 units and the six mock exams done online" : `Units of ${c.covers} done online`,
+          label: final ? "All 12 units and mock exams 1 to 6 done online" : `Units of ${c.covers} done online`,
           ref: "Course record",
           developing: final ? "One or two units or mock exams not finished." : "One or two units not finished.",
-          met: final ? "Every unit and every mock exam finished, each mock in one 60-minute sitting." : "Every unit finished online.",
+          met: final ? "Every unit and mock exams 1 to 6 finished, each mock in one 60-minute sitting." : "Every unit finished online.",
           above: `Every unit finished, plus ${SHEET_NAME.extra} for most units.`,
           evidence: "Course progress and mock exam scores on the class page.",
         },
@@ -618,7 +618,7 @@ function examCheckForm(c: CourseCheck, kind: StageKind, week: number[], pct: num
     canDo: [`Entry level: ${t.entry}`, `Now: choose what the evidence shows (${options.join(" · ")})`],
     overall: { label: "Exam score now (out of 10)", options },
     next: final
-      ? ["Ready for the exam: one mock exam a week until exam day", "Practise the two weakest question types for four more weeks", "Go over the units of the weakest question types with the teacher"]
+      ? ["Ready for the exam: one or two mock exams a week (7 to 20) until exam day", "Practise the two weakest question types for four more weeks", "Go over the units of the weakest question types with the teacher"]
       : ["On track: carry on", "On track, with extra practice on one question type", "Not yet on track: agree a catch-up plan with the student and parents"],
     rules: final ? ["Certificate: all 12 units done online and 60% or more in the final test.", "The report gives the exam score out of 10 and the score in each question type, with the mock exam scores."] : undefined,
     comment: final ? "Three lines for the report: progress since the starter check, strengths, and the question types to practise before exam day." : "Two lines for the student and parents: progress so far and the plan for the next six units.",

@@ -545,7 +545,7 @@ export const R65: ReadingTest = {
                 n: 33,
                 text: "The writer's deepest objection to machine marking is that",
                 options: [
-                  "machines can easily be tricked by long essays.",
+                  "machines can easily be tricked by essays that are long but empty.",
                   "students may stop feeling that they are writing for a real reader.",
                   "newer systems are as easy to fool as older ones.",
                   "machines cannot recognise correct grammar.",

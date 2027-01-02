@@ -42,11 +42,11 @@ Bốn lựa chọn: *turtle's eggs development*, *turtles' eggs' development*, *
 :::
 %end
 @drill Viết lại cho đúng
-- the (notebooks of the scientist) => the scientist's notebooks
-- the (notebooks of the scientists) => the scientists' notebooks
-- the (toys of the children) => the children's toys
-- the (roofs of the two houses) => the two houses' roofs
-- the (journey of six days) => the six days' journey
+- the (notebooks of the scientist) => the scientist's notebooks || Một nhà khoa học: *scientist* + *'s*.
+- the (notebooks of the scientists) => the scientists' notebooks || Nhiều nhà khoa học: đã có *s*, chỉ thêm dấu phẩy trên.
+- the (toys of the children) => the children's toys || *Children* là số nhiều không có *s*, nên thêm *'s*.
+- the (roofs of the two houses) => the two houses' roofs || Nhiều nhà: viết *houses* trước, rồi thêm dấu phẩy trên.
+- the (work of two weeks) => the two weeks' work || Nhiều tuần: viết *weeks* trước, rồi thêm dấu phẩy trên.
 - The (dogs / dog's / dogs') barked all night. => dogs || Không sở hữu gì, barked là động từ.
 ## Câu mẫu
 @ex r.g13.3

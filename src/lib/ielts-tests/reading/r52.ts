@@ -505,7 +505,7 @@ export const R52: ReadingTest = {
                 "options": [
                   "have little first-hand knowledge of the problems robots are meant to solve.",
                   "have not read the studies about residents with dementia.",
-                  "are mainly concerned about the cost of the machines.",
+                  "are mainly concerned about the cost of buying and repairing the machines.",
                   "fail to see that older people prefer machines to humans."
                 ],
                 "answer": "A",

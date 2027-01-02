@@ -57,9 +57,9 @@ Luận điểm thường có **hai ý** nối bằng *and, but, even though*. C�
 :::
 %end
 @drill Nếu giả thuyết đúng thì ta sẽ thấy gì?
-- Ants find their way home by counting steps. => Kiến bị nối dài chân sẽ đi quá tổ
-- Customers buy more when slow music plays. => Cùng cửa hàng, ngày mở nhạc chậm bán được nhiều hơn
-- The author revised the novel after the war. => Bản thảo trước chiến tranh khác bản in
+- Ants find their way home by counting steps. => Kiến bị nối dài chân sẽ đi quá tổ || Cùng số bước, mỗi bước dài hơn thì đi quá xa.
+- Customers buy more when slow music plays. => Cùng cửa hàng, ngày mở nhạc chậm bán được nhiều hơn || Chỉ một thứ được khác nhau, là nhạc; nếu không thì không biết do đâu.
+- The author revised the novel after the war. => Bản thảo trước chiến tranh khác bản in || Nếu hai bản giống hệt nhau thì không có sửa đổi nào.
 - Plants near the road grow poorly because of salt, not noise. => Bỏ muối mà vẫn ồn thì cây lớn tốt || Phải tách được hai nguyên nhân.
 ## Câu mẫu
 @ex r.p1.18

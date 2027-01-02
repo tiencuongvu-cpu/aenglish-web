@@ -60,9 +60,9 @@ Bảng công thức có sẵn trong phần mềm thi. Vẫn nên thuộc để k
 %end
 @drill Tính nhanh
 - Trụ có đường kính 6, cao 10. Thể tích? => $90\pi$ || Bán kính 3.
-- Cầu bán kính 3. Thể tích? => $36\pi$
+- Cầu bán kính 3. Thể tích? => $36\pi$ || $\frac{4}{3}\pi \cdot 27$.
 - Lập phương có thể tích 64. Diện tích toàn phần? => 96 || Cạnh 4, $6 \cdot 16$.
-- Hai hình đồng dạng, diện tích tỉ lệ 4 to 25. Cạnh tỉ lệ? => 2 to 5
+- Hai hình đồng dạng, diện tích tỉ lệ 4 to 25. Cạnh tỉ lệ? => 2 to 5 || Lấy căn bậc hai của từng số.
 @ex r.ma.31
 @ex r.ma.32
 %deep

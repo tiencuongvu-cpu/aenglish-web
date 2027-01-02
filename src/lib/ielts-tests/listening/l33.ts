@@ -691,10 +691,10 @@ export const L33: ListeningTest = {
                 "text": "What problem did they have on their second visit?",
                 "options": [
                   "Some equipment was missing.",
-                  "The river was unsafe to enter.",
-                  "They could not find any animals."
+                  "They could not find any animals.",
+                  "The river was unsafe to enter."
                 ],
-                "answer": "B",
+                "answer": "C",
                 "why": "After heavy rain, the water was too high and fast to stand in safely.",
                 "quote": "the water was too high and fast to stand in safely",
                 "para": "\"unsafe to enter\" = \"too high and fast to stand in safely\"",

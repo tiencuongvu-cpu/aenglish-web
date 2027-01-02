@@ -1,4 +1,4 @@
-/* Writes the teacher's book data/books/gv: lesson plans for Basic 1400 (12 weeks) and Intensive 1600 (8 weeks), two 90-minute lessons a week.
+/* Writes the teacher's book data/books/gv: lesson plans for Basic 1450 (12 weeks) and Intensive 1600 (8 weeks), two 90-minute lessons a week.
    Weeks follow the two courses of the site; the lesson texts are in teacher-lessons.js; class questions are ones that no other book uses. */
 /* Book chapters are live and class tasks use them (js/long.js), so their math stays on bank release 3. */
 const BOOK = new Set(require('./bank.json')[2].math);
@@ -45,7 +45,7 @@ const DEEP = JSON.parse(fs.readFileSync(D + '/words.json')), CV = require('../..
 const warm = (wk, i, key) => { const m = /Từ vựng bài (\d+) đến (\d+)/.exec(wk.hw.join(' ')), a = m ? +m[1] : 1 + (i * 5) % 36, b = m ? +m[2] : a + 4, per = CV.filter(v => v.u >= a && v.u <= b), out = [];
   for (let k = 0; out.length < 10 && k < per.length; k++) { const v = per[(k * 17 + i * 3) % per.length], x = (DEEP[v.w] || {}).x || '', re = new RegExp('\\b' + v.w + '\\b', 'i'); if (re.test(x) && !/ /.test(v.w) && !out.some(o => o.w === v.w)) out.push({ w: v.w, t: `- ${x.replace(re, v.w[0] + '_____')} => ${v.w} || ${v.m.replace(/^\(.*?\) /, '')}` }); }
   return `## Khởi động từ vựng, 5 phút\nDùng ở đầu buổi 1 tuần sau, để kiểm tra từ của tuần này. Đọc to câu, cả lớp gõ từ cùng lúc, rồi hỏi thêm **trái nghĩa** và một từ **cùng họ**.\n@drill Mười từ từ bài ${a} đến ${b}\n${out.map(o => o.t).join('\n')}\n`; };
-for (const [key, name, part, arr] of [['k1400', 'Basic 1400', 'Phần 2: Khóa Basic 1400, 12 tuần', L.c1400], ['k1600', 'Intensive 1600', 'Phần 3: Khóa Intensive 1600, 8 tuần', L.c1600]]) arr.forEach((wk, i) => w(`${key}-tuan-${i + 1}`, `# ${name}, tuần ${i + 1}: ${wk.t}
+for (const [key, name, part, arr] of [['k1400', 'Basic 1450', 'Phần 2: Khóa Basic 1450, 12 tuần', L.c1400], ['k1600', 'Intensive 1600', 'Phần 3: Khóa Intensive 1600, 8 tuần', L.c1600]]) arr.forEach((wk, i) => w(`${key}-tuan-${i + 1}`, `# ${name}, tuần ${i + 1}: ${wk.t}
 % part: ${part}
 % desc: ${wk.d}
 > en ${wk.en}

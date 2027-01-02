@@ -62,11 +62,11 @@ $\sin x^\circ = \cos(90 - x)^\circ$. Trong tam giác vuông tại $C$: $\sin A =
 > desmos Máy tính Desmos trong phòng thi có hai chế độ. Trước khi gõ `sin(60)`, bấm cờ lê và chọn **Degrees**. Để Radians thì mọi kết quả đều sai.
 %end
 @drill Tính nhanh
-- Hai cạnh góc vuông 9 và 12. Cạnh huyền? => 15
-- $\sin 20^\circ = \cos ?$ => 70°
-- $\tan A = \frac{5}{12}$, $A$ nhọn. $\cos A$? => $\frac{12}{13}$
-- Tam giác 30-60-90 có cạnh huyền 10. Cạnh đối góc 60°? => $5\sqrt{3}$
-- Đường chéo hình vuông cạnh 6? => $6\sqrt{2}$
+- Hai cạnh góc vuông 9 và 12. Cạnh huyền? => 15 || Bộ 3-4-5 nhân 3.
+- $\sin 20^\circ = \cos ?$ => 70° || Hai góc phụ nhau: $90 - 20$.
+- $\tan A = \frac{5}{12}$, $A$ nhọn. $\cos A$? => $\frac{12}{13}$ || Đối 5, kề 12, huyền 13; cos là kề trên huyền.
+- Tam giác 30-60-90 có cạnh huyền 10. Cạnh đối góc 60°? => $5\sqrt{3}$ || Cạnh ngắn bằng nửa huyền là 5, đối 60° là $5\sqrt{3}$.
+- Đường chéo hình vuông cạnh 6? => $6\sqrt{2}$ || Hai cạnh và đường chéo tạo tam giác 45-45-90.
 @ex r.ma.35
 @ex r.ma.36
 %deep

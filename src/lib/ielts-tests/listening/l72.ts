@@ -393,8 +393,8 @@ export const L72: ListeningTest = {
               {
                 n: 21,
                 text: "Why did the students choose this topic?",
-                options: ["Their tutor suggested it.", "A cinema in Leah's hometown closed.", "Tom works at a cinema."],
-                answer: "B",
+                options: ["Their tutor suggested it to them.", "Tom works at a cinema.", "A cinema in Leah's hometown closed."],
+                answer: "C",
                 why: "The closure of the Picture House in Leah's hometown, with no clear reason, is what got them started.",
                 quote: "What really got us started was the Picture House in my hometown.",
                 para: "\"choose this topic\" = \"why we picked this topic\"; \"closed\" = \"shut down last spring\"",

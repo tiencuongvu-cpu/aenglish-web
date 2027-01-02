@@ -34,8 +34,8 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
   // Read at the same time as the rest, not after the page is drawn.
   const emailReminder = EmailReminderCard();
   const pointsBoard = PointsBoardCard();
-  const [reviewQueue, { data: classes }, { data: queueRows, count: toMarkAll }, { data: assignments }, { data: subs }, { data: me }, { data: coRows }] = await Promise.all([
-    loadReviewQueue(supabase, user.id, 100),
+  const reviewP = loadReviewQueue(supabase, user.id, 100);
+  const [{ data: classes }, { data: queueRows, count: toMarkAll }, { data: assignments }, { data: subs }, { data: me }, { data: coRows }] = await Promise.all([
     supabase
       .from("classes")
       .select("id, name, level, description, join_code, teacher_id, class_members(count), assignments(count)")
@@ -51,7 +51,6 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
     supabase.from("profiles").select("can_create_classes").eq("id", profile.id).maybeSingle(),
     supabase.from("class_teachers").select("class_id, role").eq("teacher_id", profile.id),
   ]);
-  const toCheck = reviewQueue.length;
   // Classes the admin added this teacher to (not their own): show how they help there.
   const coRole = new Map((coRows ?? []).map((r) => [r.class_id as string, r.role as "full" | "marking"]));
   const canCreate = profile.role === "admin" || (me as { can_create_classes?: boolean } | null)?.can_create_classes !== false;
@@ -65,7 +64,7 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
   const toMark = isAdmin && !showAll ? queueAll.length : (toMarkAll ?? 0);
   const ids = list.map((c) => c.id);
   // Who has been quiet for a week, what is overdue and which course each class studies (update 021), for "Needs you today".
-  const [{ members, study }, { data: courseRows }, fees] = await Promise.all([
+  const [{ members, study }, { data: courseRows }, fees, reviewQueue] = await Promise.all([
     (async () => {
       const { data } = ids.length ? await supabase.from("class_members").select("class_id, student_id").in("class_id", ids) : { data: [] };
       const members = (data ?? []) as { class_id: string; student_id: string }[];
@@ -73,7 +72,9 @@ export default async function TeacherHome({ searchParams }: { searchParams: Prom
     })(),
     ids.length ? supabase.from("classes").select("id, course, course_request").in("id", ids).then((r) => (r.error ? supabase.from("classes").select("id, course").in("id", ids) : r)) : Promise.resolve({ data: [] as { id: string; course: string | null }[] }),
     loadFees(supabase, { classIds: ids }),
+    reviewP,
   ]);
+  const toCheck = reviewQueue.length;
   const courseOf = new Map(((courseRows ?? []) as { id: string; course?: string | null }[]).map((c) => [c.id, c.course ?? null]));
   const requestOf = new Map(((courseRows ?? []) as { id: string; course_request?: string | null }[]).map((c) => [c.id, c.course_request ?? null]));
   const today = vnToday();

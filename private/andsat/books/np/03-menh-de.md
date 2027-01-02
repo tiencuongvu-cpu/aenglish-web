@@ -8,7 +8,7 @@ Mọi câu hỏi dấu câu đều quy về một phép thử: phần bên trái
 2. Không bị một **từ phụ thuộc** đứng đầu biến thành mệnh đề phụ.
 ## Từ phụ thuộc: chỉ một từ là đổi thân phận cả câu
 | Nhóm | Từ |
-| Nguyên nhân | because, since, as |
+| Nguyên nhân | because, since, as (*since* và *as* còn chỉ thời gian: "từ khi", "trong lúc") |
 | Tương phản | although, though, even though, while, whereas |
 | Thời gian | when, while, before, after, until, once, as soon as |
 | Điều kiện | if, unless, provided that |
@@ -56,12 +56,12 @@ Bước quyết định: gạch từ *whose* tới *nature*. Còn "The physicist
 %end
 @drill Câu đủ hay chưa đủ?
 - Because the archive burned in 1870. => Chưa đủ || Because biến cả câu thành mệnh đề phụ.
-- The archive burned in 1870. => Đủ
+- The archive burned in 1870. => Đủ || Có chủ ngữ *archive*, động từ *burned*, không có từ phụ thuộc mở đầu.
 - The archive that burned in 1870. => Chưa đủ || Burned thuộc mệnh đề that, archive chưa có động từ.
 - Few of the letters survived. => Đủ || Few là chủ ngữ.
 - Having survived the fire, the letters. => Chưa đủ || Letters chưa có động từ.
 - However, the letters survived. => Đủ || However là trạng từ, không phải từ phụ thuộc.
-- Although only a few of the letters survived the fire. => Chưa đủ
+- Although only a few of the letters survived the fire. => Chưa đủ || *Although* biến cả câu thành phụ thuộc; còn thiếu mệnh đề chính.
 - What the fire spared was a box of letters. => Đủ || Chủ ngữ là What the fire spared.
 ## Câu mẫu
 @ex r.g03.2

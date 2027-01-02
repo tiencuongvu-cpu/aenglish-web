@@ -66,8 +66,8 @@
 | not drawn to scale | hình không đúng tỉ lệ, đừng đo bằng mắt |
 > tip Che cột phải và tự viết lại, hai ngày một lần, cho tới khi viết đủ trong 4 phút. Lúc đó hai trang này đã nằm trong đầu và bạn không cần mang theo nữa.
 @drill Đổi sang ký hiệu
-- Seven less than three times a number is 20. => $3x - 7 = 20$, nên $x = 9$
+- Seven less than three times a number is 20. => $3x - 7 = 20$, nên $x = 9$ || *Less than* viết ngược: số 7 đứng sau $3x$.
 - There are four times as many students as teachers. => $s = 4t$ || Bẫy: $t = 4s$.
-- The sum of two consecutive odd integers is 56. => $n + (n + 2) = 56$, nên $n = 27$
-- The width is at most half the length. => $w \le \frac{l}{2}$
-- $p$ exceeds $q$ by 30%. => $p = 1.3q$
+- The sum of two consecutive odd integers is 56. => $n + (n + 2) = 56$, nên $n = 27$ || Hai số lẻ liên tiếp cách nhau 2; kiểm tra $27 + 29 = 56$.
+- The width is at most half the length. => $w \le \frac{l}{2}$ || *At most* là $\le$.
+- $p$ exceeds $q$ by 30%. => $p = 1.3q$ || Hơn 30% là nhân 1,3. Nếu đề viết *by 30* mới là $q + 30$.

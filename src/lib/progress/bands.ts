@@ -1,6 +1,7 @@
-/** Recent IELTS bands per skill for the student's band tracker (oldest first, last 8). */
+/** Recent IELTS bands per skill for the advice on the student's dashboard (oldest first, last 8). */
 import type { SupabaseClient } from "@supabase/supabase-js";
-import type { SkillSeries } from "@/components/ielts/BandTracker";
+
+export type SkillSeries = { skill: "listening" | "reading" | "writing" | "speaking"; bands: number[]; href: string };
 
 const last8 = (xs: number[]) => xs.slice(0, 8).reverse();
 

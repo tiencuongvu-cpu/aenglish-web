@@ -1,0 +1,648 @@
+@t58a.1 db125d
+S Cái tên strangler, kẻ siết cổ, "suggests a murder". Chữ But ngay sau đó báo sẽ có bằng chứng ngược lại.
+S Sau cơn bão, cây có sung quấn quanh "had been blown down far less often than their neighbors".
+S Vòng siết ấy đã giữ cho cây chủ đứng vững: protective.
+A Fatal = gây chết. Câu hai có nói cây bên trong "may die", nên đây là bẫy. Nhưng câu cuối nói về "some hosts" sống sót qua bão.
+C Invisible = không thấy được. Du khách còn vào trong chụp ảnh cái tháp rễ.
+D Gradual = từ từ. Đúng với cách rễ mọc, nhưng số liệu sau bão không nói gì về nhanh hay chậm.
+M "The name suggests X. But..." thì chỗ trống là điều trái với X. Lấy bằng chứng ở câu có số liệu hoặc so sánh.
+@t58a.2 02147e
+S Đất sét chỉ phơi nắng thì "slowly turns back into mud". Đất sét qua lửa thì "will last forever".
+S Thư viện gồm ba mươi nghìn mảnh đất sét, và kẻ địch đã đốt cung điện.
+S Họ muốn hủy mà lại nung cứng nó. "In effect" nghĩa là xét theo kết quả: preserved.
+A Emptied = dọn sạch. Các mảnh vẫn nằm lại trong đống đổ nát, nhờ thế ta còn đọc được.
+B Translated = dịch. Lửa làm cứng đất, không đổi chữ trên đó.
+C Plundered = cướp phá. Nghe hợp với quân xâm lược, nhưng đoạn chỉ kể họ "burned it". Từ này cũng không giải thích vì sao có câu về đất sét qua lửa.
+M "The men who meant to destroy... had, in effect, ___": meant to báo kết quả ngược với ý định.
+@t58a.3 1e35ab
+S Tem in sai đắt vì hiếm: tờ in ngược "may be worth a house".
+S Năm 1962, bưu điện in thêm "forty million more with the same error" để không ai kiếm lời. Lỗi không còn hiếm.
+S Con tem vẫn sai, nhưng không còn đáng tiền: valuable.
+A Upside down = lộn ngược. Đó là ví dụ về những con tem khác ở câu hai. Tờ năm 1962 chỉ được tả là "printed wrongly".
+B Genuine = thật. Tem do chính bưu điện in ra, nên ai cũng phải nhận là thật.
+D Misprinted = in sai. Câu cuối vừa xác nhận "still wrong", vậy chẳng ai thôi nghĩ nó in sai.
+M "Still X, but nobody has ever again thought it Y": X còn, Y mất. Hai thứ này lúc đầu đi cùng nhau, tìm thứ bị tách ra.
+@t58a.4 7dde33
+S Người ngoài tưởng tai hoàn hảo là niềm vui. Nghệ sĩ violin này tả nó như "being unable to stop reading".
+S Ấm nước, thang máy, máy khoan đều thành nốt nhạc. Bà thèm được như người "can sit in a kitchen and hear nothing".
+S Điều bà thiếu là khả năng không nghe thấy. Nói đùa thì đó là "a failure of deafness".
+B Courage = can đảm. Âm thanh làm bà mệt, nhưng không có nỗi sợ nào ở đây.
+C Practice = luyện tập. Bà có khả năng này từ bốn tuổi và nó tự chạy, không cần tập.
+D Memory = trí nhớ. Bẫy khá khéo, vì gọi tên nốt cần nhớ. Nhưng trí nhớ của bà quá tốt, không hề hỏng.
+M "A failure of ___" với một khả năng quá mạnh: hỏi thứ gì đáng lẽ phải CHẶN nó lại mà không chặn. Đáp án nghe ngược tai là bình thường.
+@t58a.5 6684ae
+S Mười một năm ông chủ tịch "had never used" cái búa. Chỉ cần ông nhìn nó là mọi người dừng nói.
+S Gõ một lần thì im. Lần sau phải gõ hai lần, rồi chẳng ai để ý. Cất vào hộp cũng hết tác dụng.
+S Vậy quyền lực nằm ở tiếng búa chưa vang lên: a sound that nobody had heard.
+B Forgotten = quên. Muốn quên thì phải từng biết tiếng ấy.
+C Feared = sợ. Bẫy chính, vì họ dừng nói là do nể cái búa. "Nobody had feared" sẽ nói rằng không ai nể cả.
+D Obeyed = vâng theo. Cũng ngược: suốt mười một năm họ nghe lời ngay khi ông nhìn vào búa.
+M Câu có "nobody had ___" thì đọc cả phủ định. Dịch trọn cụm rồi mới so với đoạn, nếu không sẽ chọn đúng từ mà sai chiều.
+@t58a.6 04bf63
+S Câu đầu dựng cảnh: người kể còn nhỏ, ông lão mặc quần chẽn kiểu cũ và chống gậy.
+S Câu hai liệt kê sự yếu: lưng còng, gối mỏi. Rồi chữ but: "but he was still hale, and was much respected".
+S Phần sau but là phần tác giả muốn ta nhớ. Người yếu đi mà vẫn được kính trọng: câu C.
+A Cậu bé nhớ rất rõ ông lão, nhưng không có chữ nào về sợ. "Much respected" còn nghiêng về phía ngược lại.
+B Ai cũng thấy tóc bạc, lưng còng. Không có chuyện dân làng nhận ra chậm.
+D Quần áo nằm ở câu đầu, sự kính trọng nằm ở cuối câu hai. Không có từ nào nối hai điều thành nguyên nhân và kết quả.
+M Trong đoạn tả người, gạch dưới but. Mục đích thường là giữ cả hai phía của but trong một câu.
+@t58a.7 479e72
+S Trước câu in đậm, bà ĐỌC TO sách và cười đến phải tháo kính. Ta tưởng bà chỉ coi chúng là trò vui.
+S Câu in đậm: bà lại giữ hết, và gấp góc "certain pages". Người ta gấp góc trang mình cần.
+S Trang được đánh dấu dạy cách gấp khăn một mình, kèm năm người cháu rời nhà. Bà đã cần tới nó mà không nói. Chọn B.
+A Số cách gấp, hai hay mười một, là câu đùa lúc đầu. Ngày tháng trên trang sách nói về nỗi cô đơn, không về việc đếm cách gấp.
+C Người kể tìm thấy trang sách sau khi bà mất. Đoạn không nói người ấy học gấp khăn từ đó.
+D Nếu chỉ là lời khuyên ngớ ngẩn thì bà chẳng cần ghi ngày bên cạnh.
+M Chữ also và một hành động trái với vẻ ngoài là dấu hiệu hé lộ. Đọc chi tiết cuối đoạn để biết nó hé lộ điều gì.
+@t58a.8 977754
+S Câu cuối của Text 1: chỉ cần "a single honest count of who lived and who died" là chấm dứt được việc trích máu.
+S Text 2: thầy thuốc ĐÃ ghi chép thật thà, và đa số bệnh nhân khỏi, "as most sick people do". Đếm như vậy thì trích máu trông có vẻ hiệu nghiệm.
+S Họ thiếu "somebody to compare with", người ốm như vậy mà không bị trích máu. Không có nhóm ấy thì đếm thật vẫn sai: câu D.
+A "They wrote it down honestly" cho thấy có ghi chép. Thứ thiếu là nhóm so sánh.
+B Bẫy khéo nhất. Đếm thật đúng là thấy đa số khỏi, nhưng Text 2 nói họ khỏi vì người ốm thường tự khỏi, không phải nhờ trích máu.
+C "Too vain" là giọng của Text 1. Text 2 nói rõ "What they lacked was not honesty".
+M Tìm thứ mà Text 2 nói là THIẾU. Câu trả lời gần như luôn xoay quanh nó, ở đây là nhóm để so sánh.
+@t58a.9 b2aa99
+S Meredith nói hài kịch diễn ra "in the drawing-room", trong phòng khách.
+S Ở đó không có bụi bặm, bùn lầy hay "violent crashes". Những thứ này vốn có tác dụng gì? "To make the correctness of the representation convincing", làm cho câu chuyện đáng tin.
+S Vậy hài kịch phải thuyết phục khán giả mà không có những trợ giúp ấy: câu B.
+A "Civilized men and women" là người được viết trong kịch. Khán giả không được nhắc tới.
+C Đoạn mô tả hài kịch đang như thế nào. Không có "should", nên không có lời khuyên.
+D Á quân, vì có chữ "correctness". Nhưng ông nói thiếu thứ giúp nó TRÔNG đáng tin. Kém thuyết phục bề ngoài khác với kém sự thật.
+M Cụm "to make X convincing" ở cuối câu dài cho biết mục đích của cả danh sách. Gắn nó lại với "we have no" rồi mới hiểu ý.
+@t58a.10 7bf513
+S Các luật sư nhớ là mình đoán gần đúng, "and most had not been". Vậy họ nhớ sai. Câu hỏi là sai vì đâu.
+S Hứa thưởng tiền thì họ "did no better". Muốn nhớ đúng mà vẫn không nhớ được, nên lỗi không phải do lười hay do cố nói cho đẹp mặt.
+S Nhóm được xem lại lý do cũ thì nhớ tốt. Ý cũ vẫn còn, chỉ là "hard to find". Câu A gói cả hai điều này.
+B Đảo ngược dữ kiện. Họ tin mình đoán giỏi hơn sự thật, không phải kém hơn.
+C Nhóm nhớ đúng khác ở chỗ đã viết lý do lúc dự đoán. Đoạn không chia ai theo dõi vụ án nhiều hay ít.
+D Đây là lời giải thích mà phần thưởng đã loại. Nếu chỉ thiếu cố gắng thì có tiền họ phải nhớ khá hơn.
+M Trong đoạn kể nghiên cứu, mỗi phép thử loại một lời giải thích. Ghi ra: thử gì, kết quả nào, loại được ý nào.
+@t58a.11 614c5c
+S Hai cách giải thích: thuốc làm môi hơi sưng, hoặc môi không đổi mà não phóng to nó trên bản đồ cơ thể.
+S Muốn ủng hộ Lindqvist thì phải có hai điều cùng lúc: người ta CẢM THẤY môi to, và môi thật KHÔNG to ra.
+S Câu C có cả hai: chọn hình cái miệng quá lớn, trong khi "measurements showed no swelling".
+A Nói ngọng vì tê. Cả hai cách giải thích đều cho phép điều này.
+B Liều cao thì tê lâu. Nó nói về thời gian, không nói về kích thước.
+D Người ngã có môi sưng thật. Trường hợp này trộn hai nguyên nhân với nhau, nên không phân biệt được gì.
+M Khi có hai lời giải thích đối nhau, bằng chứng tốt phải loại được lời kia. Ở đây, "no swelling" làm việc đó.
+@t58a.12 4c1f63
+S Nhận định có hai nửa: ở ĐÂY cố gắng trông vô ích, và ở NƠI KHÁC thành công đang tới mà không ai thấy.
+S Nửa đầu: "Seem here no painful inch to gain", sóng vỗ mãi mà không tiến được.
+S Nửa sau: "Far back... / Comes silent, flooding in, the main", ở phía sau biển đang lặng lẽ tràn vào. Chọn D.
+A Hai câu mở đầu bảo đừng nói là vô ích. Chưa có nơi nào khác để hy vọng.
+B Đây là lời chán nản mà bài thơ bảo người ta đừng nói. Trích nó thì thành ra ngược ý.
+C Nói hy vọng có thể lừa ta, thì nỗi sợ cũng vậy. Có an ủi, nhưng không có "here" và "far back".
+M Nhận định dạng "not by X but by Y": câu trích phải có cả X lẫn Y. Tìm cặp từ chỉ nơi chốn hay thời gian đối nhau.
+@t58a.13 dd4e02
+S Kế toán hỏi: khoảng cách giữa hai nhóm có "begun to grow faster" không. Phải tính khoảng cách ở từng cột.
+S 40 trừ 36 là 4. 50 trừ 38 là 12. 60 trừ 40 là 20. Mỗi năm rộng thêm đúng 8.
+S Trước và sau khi đổi giờ đều thêm 8, nên nó không nhanh hơn. Câu B có đủ hai mức tăng.
+A Cho thấy nhóm tự chọn vốn giỏi hơn. Đó là một nửa lý lẽ của cô, nhưng không nói về tốc độ.
+C Cộng 10 so với cộng 2 nghe rất ấn tượng. Nhưng năm trước đó cũng đúng là cộng 10 và cộng 2, và câu này giấu điều ấy đi.
+D Chỉ cho khoảng cách cuối cùng. Một con số đơn lẻ không cho biết nhanh hay chậm.
+M "Grow faster" là so mức TĂNG với mức TĂNG. Cần ít nhất ba mốc thời gian, lựa chọn nào có ít hơn thì loại.
+@t58a.14 3856d1
+S Ai cũng đổ cho dê. Nhưng trong khu có rào, cây con ngoài đất trống "died in any case, in their first dry season".
+S Những cây sống sót đều "growing beneath an old tree". Cây già lại hứng nước từ sương, nhỏ xuống đất.
+S Vậy thứ cây con cần là nước do cây già hứng. Mất cây già thì rào cũng vô ích: câu D.
+A Trái với bằng chứng: cây con sống được chính là ở dưới tán cây già.
+B Trong khu thử nghiệm, rào vẫn chặn được dê. Cây con chết vì khô.
+C Đoạn không nói về hạt. Hạt có mọc thành cây con, rồi cây con mới chết.
+M Một chi tiết ở câu đầu mà chưa được dùng (ở đây là nước từ sương) thường quay lại làm chìa khóa ở câu cuối.
+@t58a.15 d83380
+S Sử gia tìm thấy: "Most of them... had praised the speech warmly". Chỉ hai bài chê, và cả hai của kẻ thù chính trị.
+S Nhưng sách lại in lại đúng hai bài ấy, vì chuyện "genius goes unrecognized" kể nghe hay hơn.
+S Hay hơn so với chuyện nào? Chuyện có thật: người ta nhận ra cái hay ngay và nói ra. Chọn A.
+B Không có nhà phê bình nào bị phạt. Câu này chỉ hợp nếu đoạn kể chuyện về sau của họ.
+C Đây là sự thật về hai bài chê, nên dễ chọn. Nhưng vế cần điền phải là mặt trái của "goes unrecognized".
+D Đây là việc của chính bà sử gia. Người viết sách không hề đứng trước lựa chọn ấy.
+M "More agreeable to tell than one in which ___": chỗ trống là điều NGƯỢC với câu chuyện vừa nêu, và phải khớp với sự thật đã tìm ra.
+@t58a.16 ef8d46
+S Câu một nói bộ luật có gần ba trăm vụ. Câu hai kể ba vụ: thợ xây, người lái đò, thợ cạo.
+S Mỗi vụ là một câu đủ. Giữa vụ hai và vụ ba đã có chấm phẩy: "pay for it; and a barber".
+S Dùng đúng dấu ấy giữa vụ một và vụ hai: death;
+A Thiếu dấu thì người đọc gặp "put to death a boatman", tức là xử tử người lái đò.
+B Hai chấm báo vụ sau giải thích vụ trước. Người lái đò không liên quan gì tới người thợ xây.
+D Dấu phẩy không nối được hai câu đủ, và cũng lệch với dấu chấm phẩy phía sau.
+M Danh sách nhiều vế mà đã thấy một chấm phẩy trước "and" thì các chỗ ngắt còn lại cũng là chấm phẩy.
+@t58a.17 896e59
+S "What the others lacked was not an ear" mở cặp not... but.
+S Sau but là "the habit of listening to their own voices", một cụm danh từ. Nó ngang hàng với "an ear".
+S Hai nửa của cặp đứng liền nhau, không dấu: ear but
+A "But the habit of listening to their own voices while they sang." đứng riêng thì không có động từ chính.
+B Chấm phẩy đòi câu đủ phía sau. Cụm này chỉ có "they sang" trong mệnh đề while.
+D Hai phẩy quanh "but" coi nó như chữ however. Bỏ nó đi thì câu còn "not an ear the habit", đọc không được.
+M Ba dấu câu khác nhau đều là bẫy nếu sau but chỉ là danh từ. Kiểm tra động từ trước, dấu sau.
+@t58a.18 87091d
+S Chủ ngữ: "The women who worked at the Bryant and May factory in London".
+S Phần "and who were fined for talking, for dropping matches, and for having dirty feet" chen vào, mở bằng phẩy sau "London".
+S Đóng phần chen rồi tới động từ chính: feet, walked out.
+A Bên trái chấm phẩy chưa có động từ chính, nên chưa phải câu.
+C Ba cụm for làm ta quên rằng có một dấu phẩy đang chờ đóng. Thiếu nó thì "dirty feet walked out", như thể đôi chân tự đi ra.
+D "And walked" nối tiếp "were fined", đều sau who. Cả câu khi đó chỉ là một chủ ngữ rất dài.
+M Bỏ hết phần sau who: "The women... walked out". Động từ chính vừa tìm ra phải đứng ngay sau dấu phẩy đóng.
+@t58a.19 cd13f0
+S Câu một trọn vẹn ở "recorded it".
+S Câu hai có chủ ngữ là cả mệnh đề "That they did so in verse" và động từ "has cost". Cụm "as was usual" chen giữa.
+S Hai câu đủ, không liên từ: dùng dấu chấm, it. That
+B Dấu phẩy giữa hai câu đủ là comma splice. Nó còn khiến "that" trông như đại từ quan hệ của "it".
+C Chấm phẩy thì được, nhưng "and that," có dấu phẩy thừa. Dấu ấy tách that khỏi mệnh đề của nó.
+D "Recorded it that they did so" gộp hai câu, và "has cost" không còn chủ ngữ.
+M Thấy một động từ lẻ ở xa phía sau (has cost) thì hỏi: cái gì đã gây tốn công? Câu trả lời là cả mệnh đề That.
+@t58a.20 9ffe80
+S Khuôn câu: "Neither the farmers... nor the town itself ___ able".
+S Với neither... nor, động từ theo chủ ngữ đứng GẦN nó hơn: "the town itself", số ít.
+S Chuyện xảy ra khi chàm "began to arrive", nên dùng quá khứ: was.
+A "Were" theo "the farmers", chủ ngữ ở xa. Đây là lỗi thường gặp nhất với cấu trúc này.
+B "Have been" vừa số nhiều vừa là hiện tại hoàn thành, lệch với "began".
+C "Being able" chưa chia, câu mất động từ chính.
+M Either... or và neither... nor: che hết phần trước or/nor, rồi chia động từ theo phần còn lại.
+@t58a.21 1569db
+S "Discovered in 1862 by a telescope maker" tả một thứ được tìm thấy, tức là ngôi sao.
+S Sau dấu phẩy phải là ngôi sao. Câu A mở bằng "the nearest of them", chữ them là white dwarfs.
+S Câu kế tiếp, "It had been sitting beside Sirius", cũng cần ngôi sao ấy làm gốc cho chữ It.
+B Chủ ngữ "astronomers". Theo ngữ pháp, chính các nhà thiên văn được phát hiện năm 1862.
+C "There was" không đưa ra danh từ nào để cụm mở đầu bám vào. Ngôi sao có mặt nhưng nằm quá sâu.
+D Chủ ngữ "a simple reason". Lý do thì không ai tìm thấy bằng ống kính mới.
+M Cụm mở đầu dạng bị động (Discovered, Built, Known): hỏi "cái gì được...?", và câu trả lời phải đứng ngay sau dấu phẩy.
+@t58a.22 c23c37
+S Câu mở bằng nơi chốn: "Among the gardens of a quiet suburb of Tunis". Trong câu đảo ngữ này, chủ ngữ đứng sau động từ.
+S Chủ ngữ là "two ponds", số nhiều. Đảo lại: two ponds were among the gardens.
+S Cả đoạn ở quá khứ, nên chọn were.
+A "Being" không làm động từ chính được, mà câu không còn động từ nào khác ngoài mệnh đề where.
+B "Has been" là số ít, và cũng không hợp với mạch quá khứ.
+D "Was" bị chữ "one of them round" phía sau và "a quiet suburb" phía trước đánh lừa. Cả hai đều không phải chủ ngữ.
+M Câu mở bằng Among, Under, Behind: có thể là đảo ngữ. Đi qua động từ để tìm chủ ngữ rồi lật câu lại.
+@t58a.23 09cc82
+S Khách than đường dây chết vì không có tiếng ù. Kỹ sư "explained this for some months".
+S Giải thích mãi không xong, họ thu một tiếng ù giả và phát nó.
+S Sau một quá trình dài là bước chịu thua cuối cùng: In the end.
+A In particular đưa ra một chi tiết của việc giải thích. Thu tiếng ù lại là một việc khác thay cho giải thích.
+B At the same time cần hai việc song song. Ở đây việc này kết thúc rồi việc kia mới bắt đầu.
+C For this purpose nói họ thu âm để giải thích. Họ thu âm vì đã thôi giải thích.
+M Cụm "for some months" ở câu trước là dấu hiệu quá trình. Câu sau kể một hành động dứt điểm thì chọn In the end, Finally.
+@t58a.24 7ec0a3
+S Ta phát âm được phần lớn Linear A nhờ Linear B. Nhưng "They are not Greek", và không giống tiếng nào ta biết.
+S Câu sau gói lại: "we are in the odd position" đọc được thành tiếng mà không hiểu.
+S Đây là tình trạng lúc này, chưa biết về sau ra sao: As matters stand.
+A By the same token = theo cùng lý lẽ. Cần một lập luận thứ hai song song, mà ở đây chỉ có kết luận.
+C All the same = dù vậy. Câu sau không đi ngược, nó tóm lại hai điều vừa nói.
+D Before long = chẳng bao lâu nữa. Câu sau dùng "we are", tức là bây giờ.
+M Câu sau tóm tình trạng hiện tại bằng thì hiện tại: As matters stand, As things are. Nhìn thì của động từ trước khi chọn.
+@t58a.25 99a622
+S Các ủy viên tuyên bố thư nặc danh là đáng khinh và sẽ đốt mà không đọc.
+S Rồi lúc mặc áo ra về, họ mới hỏi cậu con trai được điểm bao nhiêu. Đúng điều lá thư tố cáo.
+S Cấu trúc nhấn vào thời điểm muộn màng ấy: "It was only then that they asked".
+A "It had long been known that" biến câu hỏi thành chuyện cũ ai cũng biết. Nhưng nó vừa xảy ra, "as they were putting on their coats".
+C "It is not recorded whether" nói không rõ họ có hỏi không. Người kể lại tả được cả lúc hỏi.
+D "It was for this reason that" biến lời khinh bỉ thành lý do để hỏi điểm. Hai điều ấy trái nhau, và chính vì thế đoạn mới buồn cười.
+M Cấu trúc nhấn It was ___ that: hỏi câu đang nhấn điều gì, thời gian, lý do hay người. Chi tiết "putting on their coats" chỉ thời gian.
+@t58a.26 82a7d4
+S Mục tiêu: vì sao CHUYỂN ĐỘNG của nó khó hiểu. Khó hiểu là khi điều thấy được trái với lời giải thích thường dùng.
+S Nó tăng tốc như sao chổi, mà sao chổi tăng tốc nhờ khí phun ra. Nhưng "no gas or dust was seen".
+S Câu A đặt hai điều này cạnh nhau bằng chữ yet.
+B Là vật đầu tiên đến từ hệ sao khác thì đáng chú ý. Nhưng đó là nguồn gốc, không phải chuyển động.
+C Có chuyển động "sped up slightly", nhưng chưa có lý do nào để thấy lạ. Người đọc sẽ hỏi: thì sao?
+D Giải thích sao chổi rất tốt, nhưng không nhắc tới Oumuamua.
+M "Puzzling" cần hai phần: điều ta mong đợi và điều không khớp. Tìm câu có yet, but hoặc although nối đúng hai phần ấy.
+@t58a.27 c17f20
+S Đề có hai đòi hỏi: bằng chứng phải "about the land itself", và câu phải lập luận rằng chuyện muối khó đúng.
+S Bằng chứng về đất nằm ở ghi chú bốn: dân Rome về sau canh tác chính vùng đó, và nó thành nguồn lúa mì lớn.
+S Câu C có cả kết luận "can hardly have been covered with salt" lẫn bằng chứng về đất.
+A Có kết luận, nhưng bằng chứng là muối đắt và cần rất nhiều. Đó là chuyện tiền bạc, không phải chuyện đất.
+B Có đúng bằng chứng về đất, nhưng không nhắc tới muối. Thiếu phần lập luận.
+D Có kết luận và lý lẽ khá mạnh, nhưng bằng chứng là sự im lặng của sách cổ.
+M Khi ba lựa chọn cùng mở đầu giống nhau, khác biệt nằm ở phần sau since. So riêng phần ấy với chữ bị giới hạn trong đề.
+@t58e.1 4b4c12
+S Cả buổi tối, người ta đứng ngoài hàng rào xem vòng quay chạy "with empty seats". Ai cũng muốn nhưng chưa ai dám.
+S Bà cụ tám mươi mốt tuổi trèo lên. "After that, there was a line", ngay sau đó có cả hàng người.
+S Vậy điều họ chờ là có người làm trước: first.
+A Paid = được trả tiền. Chữ paid có trong đoạn, nhưng ở đó bà cụ TRẢ mười xu.
+B Careful = cẩn thận. Người xem đã quá cẩn thận rồi. Họ chờ điều ngược lại, một người dám thử.
+C Late = muộn. Không có giờ hẹn nào, và mọi người đều ở đó từ đầu.
+M Một việc xảy ra xong thì mọi thứ đổi hẳn: chỗ trống thường gọi tên đúng cái mà việc ấy mang lại.
+@t58e.2 8f26be
+S Trước kia: "Nobody thought much about the sacks themselves". Chúng bị ném vào góc.
+S Nay: người mua túi "run their fingers over it and ask what it is". Họ nhìn, sờ và hỏi.
+S Thứ từng bị bỏ qua nay được để ý: noticeable.
+A Cheap = rẻ. Đay rẻ từ đầu, câu hai đã nói. Chữ "has become" cần một điều mới.
+B Useful = có ích. Nó có ích suốt một trăm năm làm bao tải. Cái đổi là ánh nhìn của người ta.
+D Empty = rỗng. Từ này bắt chữ "emptied" ở phía trên, nhưng chủ ngữ bây giờ là tấm vải.
+M "It has become ___" là so trước với sau. Viết hai cột rồi lấy điều chỉ có ở cột sau.
+@t58e.3 b66b99
+S Người nghe sonar giỏi thuộc mọi âm thanh ở vùng biển của mình: tôm, mưa, chiếc thuyền chân vịt cong.
+S Vì thế âm thanh lạ hiện ra ngay, như "a stranger in the kitchen".
+S Một người lạ trong bếp nhà mình thì ta thấy liền: conspicuous, nổi bật.
+B Welcome = được chào đón. Hình ảnh người lạ ở đây nói về việc nhận ra, không nói về mến hay ghét.
+C Familiar = quen thuộc. Bẫy cho ai chỉ nhớ câu "he knows the sounds". Cái ông quen là nền, còn âm mới thì không.
+D Silent = im lặng. Ông đang nghe thấy nó, "beneath all of these, something else".
+M So sánh "as ___ as" thì hỏi: hình ảnh phía sau nổi tiếng về điều gì? Người lạ trong bếp nổi ở chỗ khó mà không thấy.
+@t58e.4 b072cb
+S Bà cô dán vé, lá dương xỉ, nửa cái khăn giấy, và chỉ ghi ngày. Bà nhớ chuyện nên tưởng không cần viết.
+S "The memory was not in the book": ký ức không nằm trong sách, và bà thì không còn.
+S Các kỷ vật là "answers", còn câu hỏi, tức câu chuyện đằng sau, đã lost.
+A Answered = đã trả lời. Câu này đã gọi kỷ vật là lời đáp. Nếu câu hỏi cũng "được trả lời" thì con cháu đã hiểu, trái với ý đoạn.
+C Dated = ghi ngày. Ngày được ghi dưới từng món đồ, không phải dưới câu hỏi.
+D Repeated = lặp lại. Không câu hỏi nào còn lại để mà lặp.
+M "To her... To us..." là thế đối. Bà có cả câu chuyện, ta chỉ có đồ vật. Từ cần điền nói về phần ta thiếu.
+@t58e.5 dcbe18
+S Nút bấm không điều khiển đèn. Nhưng khi bỏ nút ở ba ngã tư, "more people stepped out against the light".
+S Lý do: "A person who has pressed a button... is willing to wait for it".
+S Nút không điều khiển xe nhưng giữ người đi bộ đứng lại: restrain, kìm lại.
+A Hurry = thúc nhanh lên. Ngược chiều: có nút thì người ta chịu đứng chờ, bỏ nút thì họ mới vội bước ra.
+B Endanger = gây nguy hiểm. Kết quả thử nghiệm ngược lại: bỏ nút thì nguy hiểm hơn.
+C Count = đếm. Không có thiết bị đếm người nào được nhắc.
+M "X do not control A. They do, however, ___ B" đòi một động từ cùng loại với control. Restrain cũng là một kiểu điều khiển.
+@t58e.6 3ece9d
+S Trước câu in đậm: Martha là con bồ câu cuối cùng, trong khi loài này từng che kín mặt trời.
+S Câu in đậm: khách ném cát để nó chịu nhúc nhích. Một cách đối xử rất tệ với con vật hiếm nhất đời.
+S Sau khi chết, nó được đưa tới Washington, dựng lại "with the greatest care" và có tủ kính riêng. Câu in đậm cho thấy lúc sống nó bị coi thường: câu B.
+A Ném cát vào một con chim trong lồng không làm loài này biến mất. Nó đã là con cuối cùng rồi.
+C Nó được chuyển đi vì đã chết, "her body was frozen in a block of ice and sent".
+D Đoạn kể khách làm gì, không kể họ tin hay không tin.
+M Câu in đậm tả một hành động thì so với cách đối xử ở cuối đoạn. Sự tương phản ấy chính là chức năng của nó.
+@t58e.7 5e3ba5
+S Câu trước: tàu Cassini bay xuyên qua đám nước phun từ Enceladus.
+S Câu in đậm: "It had not been built to do this". Nghe vậy ta chờ xem nó làm được gì và không làm được gì.
+S Câu sau có đủ hai phía: "could weigh the grains of ice... but they could not look for life". Chọn C.
+A Không có thiết bị nào hỏng. Tàu còn cân và đọc được hóa chất sau khi bay qua.
+B "Nobody had imagined that there would be any reason to" là lời bênh, không phải lời trách.
+D Việc nước phun được kể như điều đã biết. Con tàu còn bay vào giữa nó.
+M Câu in đậm có đại từ this thì nhìn ra sau. Nó thường mở cho phần giải thích đi liền theo.
+@t58e.8 d37429
+S Text 1 kết luận: mười lăm giây đầu quyết định hết, nên bốn mươi phút còn lại vô nghĩa.
+S Text 2 nhận dữ kiện: "It is true that most interviewers make up their minds early". Nhưng quyết sớm khác với quyết đúng.
+S Nếu hỏi mọi người cùng câu hỏi và chấm từng câu, người được chọn làm tốt hơn. Vậy Text 1 tả thực tế, chưa tả khả năng: câu A.
+B Text 2 khen đúng việc hỏi cùng một bộ câu hỏi, vì nó giúp chọn được người giỏi hơn.
+C Không đoạn nào nhắc tới ứng viên run. Đây là điều người đọc tự thêm từ đời thật.
+D Text 2 không chê nghiên cứu về mười lăm giây. Người viết nhận kết quả rồi bác kết luận.
+M "It is true that... But..." ở đầu Text 2: phần trước But là chỗ đồng ý, phần sau là chỗ phản đối. Câu đúng giữ cả hai.
+@t58e.9 bf6a50
+S Câu hỏi: những tấm ảnh giúp giải thích điều gì. Tìm điều còn bí ẩn trước khi có ảnh.
+S "Nobody could say how pieces of Vesta had got loose". Rồi "Then, in 2011" con tàu gửi ảnh về.
+S Ảnh cho thấy hố rộng năm trăm cây số, nơi một vụ va chạm "threw a great part of it into space". Chọn D.
+A Cách phản chiếu ánh sáng đã biết từ trước, và là lý do người ta đoán đá đến từ Vesta.
+B Không có mốc thời gian nào về lúc đá rơi xuống. Năm 2011 là năm tàu tới nơi.
+C "One in every twenty" là tỉ lệ. Nó nằm ở câu đầu và không đến từ ảnh.
+M Câu có "nobody could say how" chính là câu hỏi của đoạn. Đáp án chép lại điều ấy bằng lời khác.
+@t58e.10 8abc47
+S "They" là các ý tưởng của Lapham. Chúng làm kiến trúc sư rùng mình, nhưng ông "was able to conceal the shudder". Vậy ông chê mà giấu.
+S Ông "skilful... in playing upon that simple instrument Man". Con người được ví với một cây đàn.
+S "He began to touch Colonel Lapham's stops": ông bắt đầu bấm phím, tức là khéo léo lái ý Lapham. Chọn A.
+B "Simple" tả cây đàn, tức là con người dễ bị lay chuyển. Nó không tả ý tưởng về ngôi nhà, và tiền bạc không được nhắc.
+C "Shudder" là rùng mình vì ghê. Người thán phục thì không rùng mình rồi giấu đi.
+D "Conceal" là che giấu. Ông không thú nhận gì, và còn bắt tay vào việc ngay.
+M Gặp ẩn dụ kéo dài (instrument, playing, stops) thì xác định ai là người chơi, ai là cây đàn. Ý của câu nằm trong quan hệ ấy.
+@t58e.11 300315
+S Em trai bà chủ nói khách khuya trẻ và thiếu ý thức. Bà nói họ "see nowhere to put it".
+S Buổi chiều có cậu bé cầm thùng rác đứng ở cửa, buổi khuya thì không. Đó là điều khác nhau mà bà chỉ ra.
+S Muốn kiểm tra, giữ nguyên khách khuya và thêm thùng rác. Câu B làm vậy, và rác giảm bằng buổi chiều.
+A Bà có nhắc ánh đèn, nhưng câu này chỉ đo tốc độ ra về. Không có con số nào về rác.
+C Khách trẻ hơn thì nhiều rác hơn. Kết quả này đứng về phía người em.
+D Họ không để ý thấy rác. Điều đó không cho biết họ thiếu thùng hay thiếu ý thức.
+M Với lời giải thích về nguyên nhân, bằng chứng tốt đổi đúng nguyên nhân ấy và giữ yên mọi thứ khác.
+@t58e.12 587904
+S Quispe tin các bình được thổi CÙNG NHAU trong nghi lễ. Cơ sở: hai nốt gần giống nhau vang cùng lúc thì tạo tiếng rung trong tai.
+S Nếu đúng vậy, những bình thuộc về cùng một bộ phải có nốt sát nhau.
+S Câu C: bình chôn cùng mộ được chỉnh "very close to one another", bình khác mộ thì không. Đó là dấu vết của một bộ dùng chung.
+A Hình chim cho thấy bình nào trang trọng hơn. Nó chưa nói gì về việc thổi chung.
+B Nhiều nốt khác nhau trong cùng thung lũng thì ngược với điều bà cần, là hai nốt "almost the same".
+D Khó làm và đắt tiền thì đồ chơi quý hay đồ lễ đều được.
+M Tìm chi tiết kỹ thuật riêng của giả thuyết (ở đây là hai nốt gần nhau). Bằng chứng đúng phải chạm vào chi tiết ấy.
+@t58e.13 0b365a
+S Hướng dẫn viên nói khách quay lại "had tried the one and now wanted the other". Họ đã ĐỔI từ máy sang người.
+S Muốn thấy sự đổi thì cần cả hai loại, ở cả hai lần ghé.
+S Biểu đồ: hướng dẫn viên từ 21 lên 52, máy từ 48 xuống 19. Câu D có đủ bốn con số.
+A Chỉ có lần ghé thứ hai. Không biết lần đầu ra sao thì chưa gọi là đổi.
+B Nhóm đi tự do gần như đứng yên. Nhóm này không nói gì về chuyện bỏ máy chọn người.
+C Đây là số liệu lần đầu, chính con số khiến bà giám đốc định cho hướng dẫn viên nghỉ.
+M Lời nói có "had tried... and now" là so hai thời điểm. Đếm xem lựa chọn nào có đủ hai thời điểm cho cả hai thứ.
+@t58e.14 978cd3
+S Lá cây nhọn cứng và "costly for a tree to grow". Cây không giữ một thứ vũ khí mà nó không cần.
+S Nhưng ngày nay không con vật nào với tới cành trên. Vậy vũ khí này có từ thời khác.
+S Họ cây này đã đứng ở đó từ hai trăm triệu năm trước. Lúc ấy phải có loài ăn lá với tới được cành cao: câu B.
+A Nếu xưa kia lá mềm hơn thì câu đố còn khó hơn. Ta cần lý do khiến lá cứng.
+C Hươu "far too short". Nhiều hươu thì vẫn không con nào với tới.
+D Chim ngày nay cũng "do not try" ăn lá. Chuyện làm tổ không liên quan tới việc ăn.
+M Một đặc điểm vô dụng ở hiện tại thường là dấu vết của quá khứ. Hỏi: nó từng chống lại ai?
+@t58e.15 41fad0
+S Chìa khóa nặng nên khách để lại quầy khi ra ngoài. Nhờ vậy nhân viên "had known at a glance which rooms were empty".
+S Với thẻ nhựa, "Nobody leaves a card at the desk". Thông tin ấy mất luôn.
+S Khi cháy, điều cần nhất là biết ai còn bên trong, và nay không biết được nữa. Chọn C.
+A Khách là người mang chìa. Bớt được việc nặng cũng là điều tốt, trong khi câu đang nêu một mối lo.
+B Việc mở cửa không được nhắc. Chìa treo ở quầy giúp BIẾT phòng nào trống.
+D Lời phàn nàn đã hết từ khi đổi thẻ, và nó không liên quan gì tới đám cháy.
+M "So did something else" báo có một thứ nữa cũng mất theo. Tìm xem thứ đó là gì rồi đặt nó vào tình huống cuối.
+@t58e.16 252432
+S Trước chỗ trống: "Bacteria inside their bodies make food for them", một câu đủ. Sau: "the worms bring the bacteria the chemicals", cũng câu đủ.
+S Hai câu đủ nối bằng and thì cần dấu phẩy TRƯỚC and.
+S "In return" chen giữa and và "the worms". Phẩy đóng đã có, nên cần phẩy mở: them, and,
+B Thiếu cả phẩy trước and lẫn phẩy mở cho "in return". Dấu phẩy phía sau thành ra lẻ cặp.
+C Bỏ and thì chỉ còn dấu phẩy giữa hai câu đủ.
+D Có phẩy mở cho "in return", nhưng thiếu phẩy trước and để ngăn hai câu.
+M Làm hai việc tách nhau: một dấu cho chỗ nối hai câu, một cặp dấu cho cụm chen. Đừng để dấu này làm hộ dấu kia.
+@t58e.17 94c2c5
+S Lõi câu: "Her husband was sure that she would be a great artist".
+S "Who was a painter himself and a much more successful one" chen giữa, mở bằng phẩy sau "husband".
+S Đóng phẩy ngay trước động từ chính: one, was sure
+B Chấm phẩy bắt "Her husband, who was..." đứng một mình, mà nó chưa có động từ chính.
+C Thiếu phẩy đóng. Người đọc gặp "one was sure" và tưởng one là chủ ngữ mới.
+D "And was sure" nối với "was a painter" trong mệnh đề who. "Her husband" không còn động từ của mình.
+M Trong mệnh đề who có "and" thì dễ kéo luôn động từ chính vào chuỗi. Hỏi: ai chắc chắn? Trả lời bằng chủ ngữ gốc.
+@t58e.18 9a2c9b
+S "He knew the names of two hundred toys" là câu đủ.
+S Phần sau: "when he was sent..., he brought back the only thing" cũng là câu đủ, có mệnh đề when đứng đầu.
+S Hai câu đủ: dấu phẩy rồi and. Chọn toys, and
+A Chỉ có phẩy, không có liên từ: comma splice. Mệnh đề when chen ở giữa làm lỗi này khó thấy.
+B Phẩy đặt sau and thì sai chỗ. Nó tách liên từ khỏi vế được nối.
+D Không dấu, không liên từ. "Two hundred toys when he was sent" đọc như thể chỉ lúc được sai đi nó mới biết tên.
+M Sau chỗ trống là when, if, although thì đọc tiếp tới chủ ngữ chính rồi mới kết luận đó là câu đủ.
+@t58e.19 b03f9a
+S Chủ ngữ "They", các thợ vẽ bảng hiệu. Họ stood back, closed one eye, and began...
+S "Worked outward" là việc tiếp theo của chính họ. Sau chỗ trống không có chủ ngữ mới.
+S Hai động từ cùng chủ ngữ nối bằng and, không cần dấu: word and
+A "And worked outward from it to both ends." không có chủ ngữ, nên là câu cụt.
+C Chấm phẩy cũng cần chủ ngữ ở vế sau.
+D Hai phẩy quanh and biến nó thành phần chen, mà and ở đây phải nối hai động từ.
+M Nhìn ngay sau chỗ trống: có chủ ngữ mới không? Không có thì gần như chắc chắn không cần dấu.
+@t58e.20 dd8816
+S Bỏ mệnh đề "which were carried up from the coast in large quantities". Còn "The remains of anchovies ___ that".
+S "Remains" là số nhiều, và đứng trước of.
+S Câu nói về điều dấu vết cho thấy hôm nay, nên dùng hiện tại: suggest.
+A "Suggests" hợp với số ít. Chữ "coast" gần đó là số ít nên dễ bị kéo theo.
+B "Suggesting" không chia, câu không có động từ chính. Động từ "were carried" thuộc mệnh đề which.
+C "Has suggested" cũng là số ít.
+M Gạch bỏ mọi thứ giữa hai dấu phẩy, rồi gạch tiếp cụm of. Chữ còn lại mới quyết định động từ.
+@t58e.21 3e35db
+S Câu kể chuyện đã qua, và có mốc "by then", tính tới lúc nhạc công tới.
+S Sự im lặng biến thành bạn diễn TRƯỚC mốc ấy, trong sáu tuần tập.
+S Việc xong trước một mốc quá khứ: had become.
+A "Becomes" là hiện tại, lệch với "complained" và "could no longer".
+B "Has become" nối quá khứ với bây giờ. Mốc ở đây là "by then", không phải by now.
+D "Becoming" không chia, "The silence" mất động từ chính.
+M By then, by the time + quá khứ: nghĩ tới had + V3. By now: nghĩ tới has hoặc have.
+@t58e.22 b5394a
+S Chỗ trống chỉ sở hữu: cuộc đời của ai? Của "it", tức là "A brown dwarf".
+S Đó là một vật, số ít. Câu đã gọi nó là it hai lần.
+S Sở hữu của it là its, không có dấu phẩy trên.
+A "Their" chỉ nhiều vật. Đoạn chỉ nói về một loại, dùng "a" và "it".
+C "It's life" = it is life, tức là "nó là cuộc đời". Đọc đầy đủ ra là thấy sai ngay.
+D "They're" = they are. Vừa sai loại từ vừa sai số.
+M Với its hay it's: thử đọc thành "it is". Nếu câu hỏng thì chọn its.
+@t58e.23 87cc97
+S Quạ gọi bầy tới chia mồi. Tác giả nhận xét: "This looks generous", trông thì hào phóng.
+S Câu sau cho thấy lý do thật: quạ non gọi đồng bọn vì một mình sẽ bị cặp quạ chủ đuổi.
+S Từ "trông như" tới "thật ra" là tương phản: However.
+B Similarly cần một việc tương tự, mà câu sau lại đổi cách nhìn về cùng một việc.
+C As a result nói vì chúng trông hào phóng nên chúng là chim non. Không có nhân quả như vậy.
+D For example cần một ví dụ về lòng tốt. Câu sau cho thấy chúng tính toán.
+M Động từ look, seem, appear ở câu trước là lời hẹn: câu sau sẽ nói sự thật khác đi.
+@t58e.24 5b67cf
+S Cân hai đĩa so bột với quả cân, nên trái đất kéo mạnh hay yếu cũng như nhau.
+S Cân lò xo thì bột ép lò xo xuống. Lực ép ấy tùy vào sức hút.
+S Trên mặt trăng sức hút yếu hơn, VÌ THẾ số trên cân lò xo sẽ khác: For this reason.
+A In other words nói lại cùng một ý. Câu trước tả cái lò xo, câu sau đưa ra một hệ quả trên mặt trăng.
+B Even so báo điều trái mong đợi. Nhưng biết cân dựa vào lò xo thì ta đoán được kết quả này.
+C Meanwhile dùng cho hai việc cùng lúc. Đây là một suy luận, không phải hai sự kiện.
+M Câu sau có "would" và một tình huống giả định thì nó thường là kết luận rút ra từ nguyên lý ở câu trước.
+@t58e.25 13df21
+S Vở opera bị gỡ sau bốn đêm, nhà soạn nhạc bỏ nghề. Tưởng như câu chuyện đã hết.
+S Câu sau kể chuyện về sau: một bài hát trong đó "was being whistled by delivery boys all over the city".
+S Cần một cụm đưa ta đi tới thời điểm sau đó: Within a year.
+A "For that reason" nói bài hát nổi tiếng vì ông bỏ nghề. Hai chuyện không gây ra nhau.
+B "In the same way" cần hai số phận giống nhau. Vở diễn chết, còn bài hát thì sống.
+D "To begin with" mở đầu một chuỗi, trong khi câu này là cái kết.
+M Không phải từ nối nào cũng là but hay so. Khi hai câu chỉ cách nhau về thời gian, hãy tìm cụm chỉ thời gian.
+@t58e.26 d21990
+S Mục tiêu hỏi VÌ SAO đội đầu tiên được lập.
+S Ghi chú ba có mục đích: "to entertain the crowd during breaks in hockey games".
+S Câu D nêu người lập và lý do, bằng chữ "so that".
+A Nói về giải vô địch thế giới, tức là chuyện hơn bốn mươi năm sau.
+B Có người lập và năm, nhưng dừng ở hai mốc thời gian. Người đọc chưa biết ông lập để làm gì.
+C Cho biết ở đâu và khi nào. Chữ why vẫn chưa được trả lời.
+M Đề hỏi why thì câu đúng thường có to, so that hoặc because. Dò các chữ ấy trước khi đọc kỹ.
+@t58e.27 54d1b2
+S Mục tiêu: tương phản giữa công việc ĐẦU TIÊN bà làm cho Pickering và điều bà đạt được VỀ SAU.
+S Đầu tiên: "a maid in the house of Edward Pickering". Về sau: phân loại hơn mười nghìn ngôi sao theo cách của riêng bà.
+S Câu B có đủ hai đầu, nối bằng "went on to".
+A Hai thành tựu lớn, nhưng người đọc không biết bà bắt đầu từ đâu. Thiếu một phía.
+C Có phía đầu, nhưng dừng lại ở việc bà được nhận vào đài thiên văn. Chưa có thành tựu nào.
+D Nơi sinh, năm sinh và năm được nhận. Không có chữ maid, cũng không có công trình.
+M "Contrast between X and Y": đánh dấu X và Y vào từng lựa chọn. Chỉ giữ câu có cả hai dấu.
+@t58h.1 6b3abf
+S Người ta coi "not even wrong" là lời thô lỗ. Tác giả nói nó còn "exact", chính xác.
+S Một lý thuyết sai "has said something definite", và nhờ thế "We know more than we did before". Lý thuyết mơ hồ thì không dám rủi ro như vậy.
+S Vậy được gọi là sai nghĩa là ý tưởng ấy đã nói được điều rõ ràng. Đó là một lời khen: compliment.
+B Guess = phỏng đoán. Thế giới đã "answered no", tức là đã kiểm tra rồi.
+C Insult = lời xúc phạm. Đây là cách hiểu thông thường mà cả đoạn đang lật lại. Chữ "thus" cho biết câu cuối theo lập luận vừa nêu.
+D Joke = câu đùa. Chữ "exact" cho thấy tác giả coi lời này là nghiêm túc.
+M Đoạn mở bằng cách hiểu thông thường rồi có But thì từ cuối thường nghe ngược tai. Đừng ngại chọn nó nếu lập luận dẫn tới.
+@t58h.2 50508e
+S Hợp âm chói tai từng "made everybody wince", làm ai cũng nhăn mặt. Họ quen với nó nhiều năm.
+S Nay bản nhạc đã được sửa, chỗ ấy không còn chói. Nhưng người hát lâu năm vẫn phản ứng "just before the place".
+S Phản ứng TRƯỚC khi chuyện khó chịu tới là gồng mình chờ: brace themselves.
+A Applaud politely = vỗ tay lịch sự. Họ là người đang hát, và ngay trước chỗ đó không có gì để khen.
+C Lose their place = lạc chỗ. Họ thuộc bài tới mức nhớ đúng vị trí của hợp âm cũ.
+D Sing more loudly = hát to lên. Nghe có lý nếu họ tự hào về chỗ ấy, nhưng chi tiết được cho là nhăn mặt.
+M Giới từ thời gian rất đáng giá: "just before" cho biết đây là phản ứng đón trước, không phải phản ứng sau khi nghe.
+@t58h.3 2abd70
+S Điểm mù "sees nothing" và khá lớn, vậy mà "hardly anybody has ever noticed it".
+S Não lấy các sọc ở mép rồi kéo ngang qua. Đồng xu biến mất, và ta thấy sọc chứ không thấy cái lỗ.
+S Nhiều vật che thứ ở sau nó. Điểm mù còn che cả chính mình: conceals itself.
+A Moves = di chuyển. Nó nằm ở chỗ dây thần kinh rời khỏi mắt, một vị trí cố định.
+B Repeats = lặp lại. Thứ được kéo dài là các sọc trên tấm vải. Điểm mù thì mỗi mắt chỉ có một.
+D Reveals = để lộ. Nếu nó tự để lộ thì ai cũng biết mình có điểm mù, trái với câu thứ hai và thứ ba.
+M Chữ also báo hai việc cùng loại. Việc thứ nhất là hide, nên việc thứ hai cũng là giấu, chỉ khác đối tượng.
+@t58h.4 2c68cd
+S Đối thủ đoán: nhận lỗi thì độc giả mất tin. Nhưng "The readers seem to have reasoned otherwise".
+S Họ nghĩ báo nào cũng đầy lỗi, "and here was one that could count its own". Tờ nhận lỗi lại đáng tin hơn.
+S Vậy bản danh sách là nền của niềm tin: what the confidence rested on.
+A Suffered from = chịu hại vì. Đó là điều "ought by rights" phải xảy ra, và câu vừa nói là nó không xảy ra.
+B Resulted in = dẫn tới. Chiều đúng là danh sách sinh ra niềm tin. Cụm này nói niềm tin sinh ra danh sách.
+C Did without = không cần tới. Độc giả tin vì có danh sách, nên họ cần nó.
+M Với cụm động từ có giới từ, viết lại thành câu thường: "the confidence rested on the list". Đọc xuôi như vậy mới thấy ai dựa vào ai.
+@t58h.5 45e487
+S Mỗi tài xế "takes the road that is quickest for him". Xét riêng từng người thì đó là tính đúng.
+S Con đường mới lôi kéo quá đông nên ai cũng tới muộn, mà một mình quay lại đường cũ thì chẳng lợi gì.
+S "Nobody has been foolish, and nobody has been misled". Cái bẫy gồm toàn lựa chọn hợp lý: sensible.
+A Forced = bị ép. Mỗi người tự chọn đường. Họ kẹt trong kết quả, nhưng không ai bắt họ chọn.
+B Careless = bất cẩn. Chữ "trap" làm ta nghĩ có người dại dột, nhưng câu ngay trước đã bác điều đó.
+C Unpopular = ít người ưa. Con đường mới đông chính vì quá nhiều người thích nó.
+M Câu kết nghịch lý: từ cần điền trái với cảm giác mà chữ "trap" gợi ra. Dùng câu phủ định ngay trước để biết nên đi hướng nào.
+@t58h.6 f9f1ca
+S "This is written from memory, unfortunately". Người kể tiếc ngay từ câu đầu.
+S Ông liệt kê thứ đã mất: sổ ghi chép, bản sao tài liệu, hình ảnh. Có chúng thì "this would be a very different story".
+S Ông đang báo trước rằng câu chuyện sắp kể thiếu bằng chứng: câu C.
+A Hai lần có chữ "carefully", nên ông không cẩu thả khi thu thập. Đoạn nói về mất mát.
+B Tài liệu đã mất, nên câu chuyện không dựa trên chúng. Cách ông ghi chép cũng không được tả.
+D Ngược với "unfortunately". Ông mong có tài liệu hơn là phải dựa vào trí nhớ.
+M Trong lời mở đầu, hãy tìm thái độ của người kể với câu chuyện của chính mình. Một trạng từ như unfortunately đã đủ cho ta biết.
+@t58h.7 4322cb
+S Người anh viết: lấy làm tiếc "that I had been upset". Câu ấy không nói ai đã làm chị buồn.
+S Câu in đậm: chị "looked for him in that sentence". Chị tìm phần lỗi của anh trong lời xin lỗi, như thể đi tìm một người.
+S Câu sau xác nhận: "there was nobody in it but me". Vậy câu in đậm diễn tả việc chị nhận ra anh bỏ phần mình ra ngoài: câu B.
+A Hiểu theo mặt chữ. "In that sentence" cho biết chị tìm trong câu văn, không tìm nhà anh.
+C "For a long time" cho thấy chị đọc rất kỹ. Lỗi nằm ở cách viết của anh.
+D Câu cuối mỉa mai: gộp lại thì thành tiểu sử của "a remarkably upset woman". Chị chưa hề nguôi.
+M Câu in đậm nói bóng thì lựa chọn hiểu theo nghĩa đen gần như luôn sai. Tìm câu giải nghĩa nó ở ngay phía sau.
+@t58h.8 4697f0
+S Text 1 thương hại người xưa: họ thà thêm vòng tròn còn hơn bỏ một sai lầm.
+S Text 2: các vòng tròn ấy "worked". Năm 1400, họ đoán vị trí sao Hỏa giỏi ngang Copernicus.
+S Họ thiếu "a reason to change", vì hệ mới "was no better at the one task" mà người ta cần. Câu A nói đúng điều này.
+B "About as well as" là ngang nhau. Câu này đẩy lên thành giỏi hơn, rồi còn bảo hệ cũ đúng.
+C Text 2 không tranh cãi về số vòng tròn. Con số tám mươi chỉ có ở Text 1.
+D "What he lacked was not courage". Họ cũng không hề biết sự thật rồi giấu đi.
+M Đo mức độ của từng lựa chọn. Đề khó hay đặt bẫy đúng chiều mà quá một bậc: as well as bị đổi thành better than.
+@t58h.9 a3c0a2
+S Bà Luna giải thích chữ "about ten": Olive nói vậy vì "not ten exactly, but either nine or eleven". Cô chính xác tới từng phút.
+S Olive không nhắn là rất vui được gặp, "because she doesn't know whether she is or not".
+S Cô sợ nói dối dù là câu xã giao, nên nghe hơi lạnh. Đó là câu A.
+B "She wouldn't for the world expose herself to telling a fib": cô không đời nào nói dối, dù chỉ là chuyện nhỏ.
+C Cô CHƯA biết mình có vui hay không. Câu này biến chưa biết thành đã ghét.
+D Cô có báo giờ hẳn hoi. Chữ "about" là vì cẩn thận, không phải vì bận.
+M Khi một nhân vật nói về người khác, tìm chỗ có because. Lý do được nêu ra chính là nét tính cách cần chọn.
+@t58h.10 fbeddc
+S Khách thành phố cười vì người đánh chuông báo cháy lại điếc. Người kể cho thấy việc nào của ông cũng không cần tai: lên dây cót lúc năm giờ, leo thang, ngửi khói.
+S Vậy dân làng hiểu ông làm được việc.
+S Mỗi năm vào sinh nhật, có người leo lên "tell him that it was still very loud". Đó là sự dịu dàng với điều ông không nghe được. Câu B có cả hai ý.
+A Người cười là khách thành phố. Dân làng "did not explain it" vì thấy không cần, không phải vì giấu chuyện đùa.
+C Việc "no one else would climb" là cái thang, không phải giờ giấc. Và không ai tỏ ý muốn thay ông.
+D Ông phải "take on trust" tiếng chuông, tức là tin lời người khác. Ông điếc thật.
+M Lựa chọn có hai vế nối bằng and thì kiểm tra từng vế với một chi tiết riêng. Một vế thiếu bằng chứng là loại cả câu.
+@t58h.11 7aaa7f
+S Nhận định có ba phần: liên hệ với điều đã thấy, mong sự mãn nguyện mình chưa có, và chưa hiểu vì sao.
+S "When I shall be / As happy as Cliff Klingenhagen is": người kể chưa được hạnh phúc như Cliff và mong được vậy.
+S "Long time a-wondering": ông vẫn thắc mắc từ sau bữa ăn. Câu C có đủ ba phần.
+A Cảnh bữa ăn lúc đầu. Hai cái ly còn chưa xuất hiện.
+B Ly rượu và ly ngải đắng chỉ là việc xảy ra. Chưa có suy nghĩ nào của người kể.
+D Á quân. Có sự khó hiểu, có nụ cười của Cliff. Nhưng người kể chưa so mình với ông ấy, nên thiếu phần mong mỏi.
+M Nhận định dài thì đánh số từng phần. Câu trích á quân thường đúng hai phần và hụt đúng phần quan trọng nhất.
+@t58h.12 32cca0
+S Lukic cho rằng ong theo dõi điệu nhảy chỉ học được MÙI, rồi bay về "places that they already know". Chúng bỏ qua góc nhảy.
+S Bằng chứng cần tách hai điều: bay về chỗ quen có mùi ấy, và chỗ ấy KHÔNG nằm theo hướng điệu nhảy chỉ.
+S Câu D: bay tới ruộng oải hương từng ghé, "which lay in another direction". Đủ cả hai.
+A Xem lâu thì bay nhanh hơn. Tốc độ không cho biết chúng bay đi đâu.
+B Không có mùi thì ở lại tổ. Điều này hợp với việc mùi quan trọng, nhưng chưa nói gì về chỗ quen.
+C Bay theo góc nhảy là cách hiểu mà Lukic đang phản đối.
+M Lời phản biện đúng cần một trường hợp mà hai thuyết đoán KHÁC nhau. Ở đây là khi chỗ quen và hướng nhảy lệch nhau.
+@t58h.13 f17d42
+S Nhà nghiên cứu nói em nào đi học đều thì dùng thẻ đều. Vậy nhóm "used it every day" vốn đã chăm, không so được.
+S Phép so công bằng: "everyone who had been offered a pass and everyone who had not". Trong bảng đó là hàng "Offered a pass, all" và "Not offered a pass".
+S 89% và 88%, gần như bằng nhau. Câu C.
+A Lấy nhóm dùng ít hoặc không dùng, 86%. Cũng là một phần tự chọn, chỉ lệch theo chiều ngược lại.
+B 96% so với 88% là phép so của bà thị trưởng, đúng thứ mà nhà nghiên cứu xin bỏ đi.
+D 300 và 700 đúng, nhưng chỉ cho biết thẻ được dùng nhiều hay ít. Không có nhóm không được phát để so.
+M Trong thử nghiệm bốc thăm, chỉ so TRỌN nhóm với TRỌN nhóm. Nhóm nhỏ chia theo hành vi của người tham gia thì luôn lệch.
+@t58h.14 46e9af
+S Nhóm một viết báo cáo dài, kể hết sự cố. Nhóm hai viết một trang rưỡi và không nhắc khó khăn nào.
+S Ông thanh tra đã tới cả hai nơi và "had seen a crane in the water at each". Nhóm hai cũng gặp sự cố.
+S Vậy báo cáo ngắn chỉ chứng tỏ họ không viết ra: câu B.
+A Hai cầu xây cùng năm. Báo cáo ngắn không cho biết thi công nhanh.
+C Cả hai nhóm đều làm rơi cần cẩu, nên không nhóm nào tỏ ra cẩn thận hơn.
+D Cùng một con sông và cùng một kiểu tai nạn. Không có dấu hiệu nơi này nguy hiểm hơn nơi kia.
+M "Was evidence only that" nghĩa là bằng chứng ấy cho thấy ÍT hơn ta tưởng. Chọn điều nhỏ nhất mà nó thật sự chứng minh.
+@t58h.15 7f0f09
+S Lần đầu, vẹt chọn sáu hạt to thay vì tám hạt nhỏ. Hai lời giải thích: nó nhìn kích thước đống, hoặc nó biết đếm mà thích hạt to.
+S Câu cuối giả định lời thứ hai: "able to count and had merely liked large seeds better".
+S Khi xếp thành hàng, hạt vẫn to như cũ. Con vẹt ấy phải "gone on taking the six". Nó đã không làm vậy, nên lời thứ hai sai. Chọn D.
+A "Gone on" nghĩa là tiếp tục. Trước đó nó chưa chọn tám hạt lần nào.
+B Đây là điều ĐÃ xảy ra thật. "It would have" lại hỏi điều đáng lẽ xảy ra, và phải khác với sự thật thì lập luận mới có lực.
+C Hàng dài hay ngắn chỉ có nghĩa với con chim nhìn kích thước. Giả định đang nói về con chim thích hạt to.
+M Câu "If it had been..., it would have..." bác một giả thuyết bằng cách cho thấy điều nó đoán đã KHÔNG xảy ra. Đáp án phải trái với kết quả thật.
+@t58h.16 f25776
+S Sau dấu hai chấm là ba mục: the river, King Attalus, the marble workers. Mục nào cũng có mệnh đề which hoặc who với dấu phẩy bên trong.
+S Vì thế các mục ngăn nhau bằng chấm phẩy. Mục đầu đã làm mẫu: "filled it with mud;".
+S Kết thúc mục hai cũng vậy: narrowed;
+B Hai chấm báo lời giải thích. Mục thứ ba không giải thích cho mục thứ hai.
+C Dấu phẩy không phân biệt được ranh giới giữa các mục với dấu phẩy bên trong mục.
+D Không có dấu thì "to be narrowed and the marble workers" đọc dính vào nhau.
+M Trong danh sách phức tạp, dấu đầu tiên giữa hai mục là luật cho cả danh sách. Tìm nó trước.
+@t58h.17 c4a511
+S "Bear her out" là cụm động từ: chứng thực lời bà. Lõi câu: "The notebooks bear her out".
+S "Forty-one of them in a trunk under the stairs" là phần chen, mở bằng phẩy sau "death".
+S Đóng phẩy rồi tới động từ: stairs, bear
+A Chấm phẩy để lại "The notebooks that were found after her death" chưa có động từ chính.
+B Thiếu phẩy đóng. Tệ hơn, "stairs bear" dễ làm ta đọc bear thành con gấu.
+C "And bear" cần một động từ đi trước để nối, mà "The notebooks" chưa có. "Were found" thuộc mệnh đề that.
+M Gặp một từ vừa là danh từ vừa là động từ (bear) thì hỏi câu đã có động từ chính chưa. Nếu chưa thì đó là nó.
+@t58h.18 44f2a6
+S Chủ ngữ: "What the jury had not been told", điều bồi thẩm đoàn chưa được biết.
+S Phần chen: "and what the judge... was forbidden by law to tell them". Mở bằng phẩy sau "told".
+S Đóng phẩy rồi tới động từ chính: them, was that the witness had been paid.
+A Hai bên chấm phẩy đều không thành câu. Bên trái chỉ có chủ ngữ, bên phải chỉ có động từ.
+C Thêm "it" thành hai chủ ngữ cho một động từ.
+D Thiếu phẩy đóng cho phần chen đã mở từ sau "told".
+M Trong câu dài có hai chữ was, hỏi mỗi chữ thuộc về ai. "Was forbidden" là của the judge, chữ was ở chỗ trống là của mệnh đề What.
+@t58h.19 8a9fd5
+S Câu một: "the men had read every book on the ship". Cụm "the captain's book of sermons included" nghĩa là kể cả cuốn bài giảng.
+S Câu hai: "they had begun... to read one another's letters". Có chủ ngữ và động từ riêng.
+S Cụm included khép câu một lại, rồi chấm phẩy: included;
+A Không dấu thì "included they had begun" dính liền, không biết câu một hết ở đâu.
+B Phẩy trước and thì đúng, nhưng phẩy SAU and thì thừa. Ngay sau nó là chủ ngữ "they", không có cụm chen.
+D Chỉ dấu phẩy thì không nối được hai câu đủ.
+M "X included" đứng cuối câu là cách nói gọn của including X. Đừng nhầm included với động từ chính.
+@t58h.20 bf02b6
+S Chủ ngữ là "The magnetism", số ít. "Of a magnetar" bổ nghĩa cho nó.
+S "Unlike the fainter fields of most other dead stars" là phần so sánh nằm giữa hai phẩy, bỏ qua được.
+S Nói về một quy luật chung nên dùng hiện tại đơn: fades.
+B "Fading" không chia, câu mất động từ chính.
+C "Fade" bị hai danh từ số nhiều đứng gần kéo theo: fields và stars.
+D "Have faded" là số nhiều, và lại kể việc đã xong thay vì một quy luật.
+M Cụm unlike, like, along with đứng giữa hai phẩy không bao giờ đổi số của chủ ngữ.
+@t58h.21 9db5e3
+S "Replaced by buttons in 1971": ai bị thay bằng nút bấm? Các nhân viên điều khiển thang máy ở câu trước.
+S Danh từ hoặc đại từ chỉ họ phải đứng ngay sau dấu phẩy.
+S Câu B mở bằng "they", chỉ "The elevator operators".
+A Chủ ngữ "the management". Câu thành ra ban giám đốc bị thay bằng nút bấm, khá buồn cười.
+C Bẫy khéo nhất, vì có chữ "their" chỉ đúng người. Nhưng chủ ngữ là "absence", và sự vắng mặt không bị ai thay thế.
+D "There were" không đưa ra người nào để cụm mở đầu bám vào.
+M Their + danh từ: danh từ mới là chủ ngữ. Gạch chữ their đi rồi kiểm tra lại với cụm mở đầu.
+@t58h.22 b6b19d
+S "Each of the folds": chủ ngữ là each, số ít. "Folds" đứng sau of.
+S Câu nói về cách kiểu gấp này luôn hoạt động, nên dùng hiện tại đơn.
+S Each of the folds depends on all of the others.
+A "Depend" theo "folds", danh từ đứng sát chỗ trống nhưng không phải chủ ngữ.
+B "Have depended" cũng theo số nhiều, và còn làm quy luật thành chuyện đã qua.
+C "Depending" không chia. "Bears" chỉ là động từ của mệnh đề that, nên câu vẫn thiếu động từ chính.
+M Each, every, either, neither luôn là số ít, dù sau of có bao nhiêu thứ.
+@t58h.23 9a635e
+S Hai đề nghị trái nhau, rồi "They argued until two in the morning".
+S Câu sau: họ đồng ý một cách thứ ba. Cuộc tranh cãi khép lại ở đó.
+S Kết cục của một quá trình dài: Finally.
+B Even so nói dù cãi nhau vẫn đồng ý. Nghe tạm được, nhưng câu trước chỉ kể thời gian cãi kéo dài, và cách thứ ba là điều nó dẫn tới.
+C In particular cần một chi tiết của cuộc cãi. Thỏa thuận là lúc cuộc cãi chấm dứt.
+D Likewise cần điều tương tự. Cách thứ ba khác cả hai cách trước.
+M "Until two in the morning" là mốc kết thúc. Câu ngay sau mốc ấy thường mở bằng Finally, At last hoặc In the end.
+@t58h.24 0e6841
+S Đàn chơi nhiều năm thì gỗ "answers at once". Đàn được nâng niu, ít chơi, thì "as stiff as on the day it was made".
+S Suy ra cây đàn còn đẹp nhất lại là cây kém nhất về tiếng. Vì thế ông thương chúng nhất.
+S Câu sau vừa là kết luận (then) vừa nghe ngược đời (Oddly enough).
+A On the other hand đưa ra một mặt khác để cân lại. Câu sau không cân lại, nó rút ra từ lời ông.
+B To be fair mở một lời nói giúp cho bên bị chê. Không có bên nào đang được bênh.
+D By way of example cần một cây đàn cụ thể. Câu sau nói về cả loại đàn còn đẹp.
+M Khi câu sau vừa hợp lý vừa gây ngạc nhiên, chọn cụm có cả hai nghĩa. Cụm chỉ có một nghĩa là á quân.
+@t58h.25 4c6297
+S Người ta tưởng ảnh vệ tinh sẽ dứt được tranh cãi biên giới. Nhưng sông thì đổi dòng, và hiệp ước không ghi theo năm nào.
+S Câu sau đi xa hơn: ảnh càng rõ thì "the more exactly each side could show that it was right". Ảnh còn làm cuộc cãi khó dứt hơn.
+S Từ nối đẩy ý thêm một bước: In fact.
+A "Until then" cần một mốc mà sau đó mọi thứ đổi. Không có mốc nào như vậy.
+B "For instance" cần một con sông hay hai nước cụ thể. Câu sau nói chung cho mọi trường hợp.
+D "Nevertheless" báo điều trái với câu trước. Câu trước đã nói ảnh không giúp được, và câu sau cùng chiều với nó.
+M In fact có hai việc: sửa một điều lầm, hoặc nhấn mạnh thêm điều vừa nói. Kiểm tra hai câu cùng chiều hay ngược chiều.
+@t58h.26 4d8930
+S Đề đòi hai thứ: bằng chứng từ gỗ, và hạn chế của bằng chứng ấy.
+S Bằng chứng: gỗ đến từ cây đốn trong những năm 1400, trước chuyến thăm năm 1770. Hạn chế: gỗ có thể được giữ lâu "before it is carved".
+S Câu B nối cả hai bằng "but the signs may have been carved on it much later".
+A Có hạn chế, nhưng không nói gỗ này bao nhiêu tuổi. Người đọc không biết nó hạn chế điều gì.
+C Hạn chế được nêu là chưa ai đọc được chữ. Đề hỏi về bằng chứng từ GỖ.
+D Có bằng chứng, rồi viết "which proves". Đó là nói quá, trái hẳn với việc chỉ ra hạn chế.
+M "While pointing out its limitation" thì câu đúng phải có chữ giữ chừng như may, but, although. Thấy proves là loại.
+@t58h.27 25268b
+S Lời phản bác: bình kín không có giòi vì "had lacked fresh air", không phải vì thiếu ruồi.
+S Lần hai Redi dùng vải mỏng, "which let in air but kept out flies". Không khí đã có, mà vẫn không có giòi trên thịt.
+S Vậy không thể đổ cho thiếu không khí nữa. Câu A nối thí nghiệm với đúng lời phản bác.
+B Á quân. Câu này kể đúng kết quả lần hai: vải, trứng ruồi, không có giòi. Nhưng nó không nhắc tới không khí, nên chưa trả lời ai cả.
+C Kể ông dùng hai loại bình. Không có kết quả và không có lời phản bác.
+D Dừng lại ở thí nghiệm đầu và lời phản bác. Phần đáp lại còn chưa bắt đầu.
+M "Answered the objection": tìm từ khóa của lời phản bác (air) trong từng lựa chọn. Thiếu từ khóa ấy thì câu chỉ kể chuyện.

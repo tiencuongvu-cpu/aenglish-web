@@ -1,0 +1,238 @@
+#WIC H
+P A strangler fig begins life as a seed that a bird has dropped high in the branches of another tree. Its roots grow down the trunk, join one another, and thicken. In time, the tree inside may die and rot away, leaving a hollow tower of roots that visitors photograph from within. The name suggests a murder. But foresters in Queensland who went out after a cyclone found that trees wrapped in figs had been blown down far less often than their neighbors. For some hosts at least, the grip had been ______.
++ protective
+- gradual || Rễ cây đúng là mọc từ từ, nhưng câu cuối tóm lại chuyện bão: cây có sung bám ít bị đổ hơn.
+- fatal || Đây là điều cái tên gợi ra, còn chữ "But" và số liệu sau bão kéo về phía ngược lại.
+- invisible || Khách còn chụp ảnh cái tháp rễ, nên vòng siết này ai cũng nhìn thấy.
+E "The name suggests a murder. But..." → số liệu sau bão cho thấy vòng rễ ôm đã CHE CHỞ cho cây chủ (protective).
+#WIC H
+P Ashurbanipal, who ruled Assyria in the 600s BCE, boasted that he could read tablets written before the Flood, and he sent agents through his empire to collect every text that could be found. Thirty thousand pieces of clay stood in his palace at Nineveh when enemies burned it in 612 BCE. Paper or leather would have been lost that night. Clay that has been dried only in the sun slowly turns back into mud, but clay that has been through a fire will last forever. The men who meant to destroy the library had, in effect, ______ it.
++ preserved
+- plundered || Đoạn kể họ đốt cung điện; không có chi tiết nào về việc mang các tấm đất sét đi.
+- translated || Kẻ địch phóng hỏa chứ không đọc; chữ nghĩa trên đất sét không đổi.
+- emptied || Ba mươi nghìn mảnh vẫn nằm đó qua đám cháy, nhờ vậy còn tới ngày nay.
+E Đất phơi nắng thì tan, đất qua lửa thì bền mãi → đám cháy định hủy lại GIỮ GÌN thư viện (preserved).
+#WIC X
+P Collectors of stamps will pay a great deal for a mistake. A sheet that was printed with its picture upside down may be worth a house, and the same sheet with the picture the right way up may be had for the price of a lunch. Post offices have noticed. In 1962, when a few yellow sheets were printed wrongly and a collector announced his good luck, the head of the American post office ordered forty million more with the same error. He explained that he did not intend to let anyone profit from a blunder. The stamp is still wrong, but nobody has ever again thought it ______.
++ valuable
+- genuine || Bốn mươi triệu tem ấy do chính bưu điện in ra, nên chúng hoàn toàn là tem thật.
+- upside down || Hình lộn ngược là chuyện của những con tem khác; với tờ màu vàng năm 1962, câu cuối nói về giá trị.
+- misprinted || Câu cuối đã nhận "The stamp is still wrong"; lỗi in vẫn còn, chỉ giá trị là mất.
+E Lỗi chỉ đắt vì HIẾM. In thêm bốn mươi triệu tờ cùng lỗi thì tem vẫn sai mà không còn QUÝ (valuable).
+K "still wrong, but..." tách hai thứ vốn đi cùng nhau: cái sai và cái giá. Chỗ trống là thứ đã mất, không phải thứ còn lại.
+#WIC X
+P About one musician in ten thousand has perfect pitch and can name any note that is struck. People who lack the gift imagine that it must be a joy. A violinist of my acquaintance, who has had it since she was four, describes it as being unable to stop reading. The kettle is a flat B. The elevator and the neighbor's drill are never quite in the same key. When an orchestra tunes a shade higher than usual, as orchestras do now, she hears a symphony that she loves in what is, for her, a foreign language. She envies anyone who can sit in a kitchen and hear nothing. What others admire as a skill, she has come to think of as a failure of ______.
++ deafness
+- memory || Bà nhớ tên mọi nốt từ năm bốn tuổi; trí nhớ quá tốt chứ không hỏng.
+- practice || Khả năng này có từ nhỏ và tự chạy, nên không liên quan tới việc tập ít hay nhiều.
+- courage || Đoạn nói về những âm thanh không tắt đi được, không nói về nỗi sợ nào.
+E Bà "unable to stop reading": tai không chịu BỎ QUA âm nào. Gọi đùa là thiếu khả năng điếc (a failure of deafness).
+K Câu này cố ý lạ tai. Hỏi: bà ước mình làm được điều gì mà người khác làm được? Không nghe thấy cái ấm nước.
+#WIC X
+P The chairman of our society has a gavel, and for eleven years he had never used it. Members spoke in turn, more or less, and stopped when they saw him look at it. Last autumn, in the middle of a dispute about the tea, he picked it up and struck the table. Everybody fell silent. At the next meeting, he had to strike twice, and by spring people were talking straight through the noise. He has put it back in its box, he tells me, but he knows that it is of no use there either. For eleven years, he had been governing by means of a sound that nobody had ______.
++ heard
+- obeyed || Trong mười một năm ấy ai cũng ngừng nói khi ông nhìn cái búa, tức là họ rất nghe lời.
+- feared || Chính vì hơi e ngại tiếng búa chưa từng gõ mà họ tự dừng; từ này nói ngược lại.
+- forgotten || Một âm thanh chưa bao giờ vang lên thì không có gì để quên hay nhớ.
+E Cái búa có tác dụng khi CHƯA gõ; gõ rồi thì hết thiêng → ông cai quản bằng một âm thanh chưa ai từng NGHE (heard).
+K Mốc "For eleven years" chỉ giai đoạn trước khi ông gõ lần đầu. Điều gì đúng về tiếng búa trong riêng giai đoạn đó?
+#TSP H
+P The following text is from Samuel Butler's 1903 novel "The Way of All Flesh." When I was a small boy at the beginning of the century I remember an old man who wore knee-breeches and worsted stockings, and who used to hobble about the street of our village with the help of a stick. A few white locks hung about his ears, his shoulders were bent and his knees feeble, but he was still hale, and was much respected in our little world of Paleham.
+Q Which choice best states the main purpose of the text?
++ To introduce a man whose weak body did not lessen the regard in which he was held
+- To introduce a man who was respected in his village because of the clothes that he wore || Quần áo cũ chỉ là nét tả; đoạn không bảo ông được kính trọng nhờ chúng.
+- To suggest that the narrator was frightened as a child by an old man in his village || Người kể nhớ lại bằng giọng trìu mến, không có chi tiết nào về sợ hãi.
+- To suggest that the people of a small village are slow to notice how others grow old || Cả làng thấy rõ ông già yếu; không ai chậm nhận ra điều gì.
+E Tả lưng còng, gối yếu, rồi "but he was still hale, and was much respected" → thân yếu mà vẫn được KÍNH TRỌNG.
+#TSP X
+P My grandmother was a laundress, and she taught me that there were two ways to fold a sheet. Books of household advice, which she enjoyed, listed eleven. She would read them aloud to me in the evening and laugh until she had to take off her glasses. **She also kept them, every one, with the corners of certain pages turned down.** I found them after she died. On one of the marked pages, beside a method for folding a sheet alone when there is nobody to hold the other end, she had written a date, and it was the year in which I left home.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It hints at a private use of the books that the grandmother's laughter had kept from the narrator.
+- It gives a further example of the advice in the books that the grandmother had thought foolish. || Các trang được gấp góc là trang bà DÙNG tới, không phải trang bà chê.
+- It shows that the grandmother had changed her mind about how many ways there are to fold a sheet. || Số cách gấp chỉ là câu đùa mở đầu; điều lộ ra là bà đã phải gấp một mình.
+- It explains how the narrator learned the method of folding that is described at the end of the text. || Người kể tìm thấy trang sách, nhưng đoạn không nói học cách gấp từ đó.
+E Trước: bà cười sách. In đậm: bà lại giữ hết và gấp góc trang. Sau: ngày tháng cho thấy bà đã lặng lẽ cần tới nó khi cháu đi xa.
+K Chữ "also" đặt câu này nghiêng khỏi tiếng cười. Đọc chi tiết cuối (ngày cháu rời nhà) rồi quay lại hỏi: câu in đậm đã hé ra điều gì?
+#CTC X
+P1 Bloodletting was practiced for two thousand years, although it weakened nearly everyone on whom it was tried. This can be explained only by the vanity of physicians, who did not care to see what was in front of them. A single honest count of who lived and who died would have ended it.
+P2 Most patients who were bled got better, as most sick people do. The physicians saw this with their own eyes, and they wrote it down honestly. What they lacked was not honesty but somebody to compare with: a patient just as sick who had been left alone. It did not occur to them that they needed one. I am not sure that it would have occurred to us.
+Q Based on the texts, how would the author of Text 2 most likely respond to the final sentence of Text 1?
++ By arguing that an honest count would have misled them unless it had included patients who were not bled
+- By arguing that an honest count would have been impossible because most physicians kept no written records || Text 2 nói họ "wrote it down honestly", tức là có ghi chép.
+- By arguing that an honest count would have shown that bleeding did help most of the patients who were sick || Bệnh nhân khỏi vì đa số người ốm tự khỏi; Text 2 không cho rằng trích máu có ích.
+- By arguing that an honest count was often made but was hidden by physicians who were too vain to admit it || Đây là giọng của Text 1; Text 2 gạt lý do kiêu ngạo và không nói ai giấu gì.
+E Text 1: chỉ cần đếm thật thà. Text 2: họ ĐÃ thật thà, mà vẫn sai vì thiếu nhóm để so sánh.
+K Text 2 không cãi về kết luận (trích máu có hại) mà về cách phát hiện ra nó. Điều kiện còn thiếu nằm ở "somebody to compare with".
+#CID H
+P The following text is from George Meredith's 1879 novel "The Egoist." Comedy is a game played to throw reflections upon social life, and it deals with human nature in the drawing-room of civilized men and women, where we have no dust of the struggling outer world, no mire, no violent crashes, to make the correctness of the representation convincing.
+Q Based on the text, what does the narrator suggest about comedy?
++ It must persuade its audience without the help of dramatic outward events.
+- It is less truthful than other kinds of writing because it leaves out hardship. || Người kể nói hài kịch thiếu những thứ giúp nó TRÔNG thật, không nói nó kém chân thật.
+- It is enjoyed mainly by people who have never known the struggles of the world. || "Civilized men and women" là nhân vật của hài kịch, không phải khán giả của nó.
+- It should give up the drawing-room and deal with the troubles of the outer world. || Ông mô tả hài kịch là như vậy, không khuyên nó đổi bối cảnh.
+E Hài kịch ở trong phòng khách, không bụi bặm, không va chạm dữ dội "to make... convincing" → phải thuyết phục mà thiếu những trợ giúp ấy.
+#CID X
+P Before a court announced its ruling in a famous case, legal scholar Ines Varga asked two hundred lawyers to predict it, and she kept their answers. A month after the ruling, she asked them what they had predicted. Most remembered having been nearly right, and most had not been. They did no better when she offered money for an accurate answer. The one group that remembered well had been asked, at the time of the prediction, to write down a reason for it, and was shown that reason now. Knowing how a thing turned out, Varga concludes, does not make us dishonest about what we used to think. It makes what we used to think hard to find.
+Q Based on the text, what do Varga's findings suggest about the errors that most of the lawyers made?
++ They came from a loss of access to an earlier opinion and not from a wish to appear wise.
+- They came from a lack of effort that could be overcome by the promise of a reward. || Hứa thưởng tiền thì họ "did no better", nên lỗi không phải do lười nhớ.
+- They were made mainly by lawyers who had not followed the case before the ruling. || Đoạn không chia luật sư theo mức theo dõi vụ án; nhóm nhớ đúng khác ở chỗ có lý do viết sẵn.
+- They show that the lawyers had been better at predicting the ruling than they believed. || Ngược lại: họ nhớ là mình gần đúng, "and most had not been".
+E Thưởng tiền không giúp, mà được xem lại lý do cũ thì nhớ đúng → ý cũ bị KHUẤT, không phải họ nói dối cho đẹp mặt.
+K Hai kết quả loại hai lời giải thích: tiền không có tác dụng (không phải thiếu cố gắng), lý do cũ có tác dụng (cần lối vào trí nhớ). Câu kết chỉ nói lại điều đó.
+#COT H
+P People who are given a local anesthetic by a dentist often report that the numbed lip feels enormous. Most suppose that the drug causes a little swelling. Neurologist Farah Lindqvist thinks that nothing has happened to the lip itself. The brain keeps a map of the body, she argues, and when signals from one part stop, the brain enlarges that part on the map.
+Q Which finding, if true, would most directly support Lindqvist's explanation?
++ People whose lips had been numbed chose a drawing of a mouth that was too large, although measurements showed no swelling.
+- People whose lips had been numbed spoke less clearly than usual until the drug had completely stopped working. || Nói khó vì môi tê; điều này không cho biết não có phóng to môi hay không.
+- People who were given a larger amount of the drug said that the numb feeling lasted for a longer time. || Liều nhiều thì tê lâu, không liên quan tới cảm giác môi to.
+- People whose lips were slightly swollen after a fall said that their lips felt larger than they really were. || Ở đây môi có SƯNG thật, nên không tách được hai cách giải thích.
+E Cần cả hai: cảm giác môi TO và môi thật KHÔNG sưng → cái thay đổi nằm ở bản đồ trong não.
+#COT X
+P "Say Not the Struggle Nought Availeth" is a nineteenth-century poem by Arthur Hugh Clough. In an essay, a student claims that the poem offers hope not by denying that effort seems useless where it is being made but by suggesting that its success is arriving somewhere else, unseen by those who struggle.
+Q Which quotation from the poem most effectively illustrates the student's claim?
++ "For while the tired waves, vainly breaking, / Seem here no painful inch to gain, / Far back, through creeks and inlets making, / Comes silent, flooding in, the main."
+- "Say not the struggle nought availeth, / The labour and the wounds are vain," || Khuyên đừng nói là vô ích, nhưng chưa nói thành công đang tới ở nơi nào.
+- "The enemy faints not, nor faileth, / And as things have been they remain." || Đây là lời của người nản lòng, điều mà bài thơ bảo đừng nói.
+- "If hopes were dupes, fears may be liars;" || Nói rằng nỗi sợ cũng có thể sai; không có hình ảnh về nơi này và nơi khác.
+E Cần HAI nửa: ở ĐÂY sóng như không tiến được ("Seem here no painful inch to gain") và ở XA nước đang lặng lẽ tràn vào.
+K Nhận định dạng "not by A but by B": câu trích phải giữ cả vẻ vô ích tại chỗ lẫn thành công ở nơi khác, có chữ "here" và "Far back".
+#COQ X
+P A company let half of its staff choose their own working hours and reported that the sales of those who chose had risen by a fifth. Its directors were delighted. An accountant on the staff was not so sure. The workers had not been divided by chance, she pointed out: those with the best records had been allowed to choose first. Their sales had been rising for some time before the change. To see whether the new hours had done anything, she said, one should ask whether the gap between the groups had begun to grow faster. It had not, for ______
+T Average Monthly Sales per Worker (thousands of dollars)
+R Workers | Two years before | Year before | Year after
+R Chose their hours | 40 | 50 | 60
+R Kept fixed hours | 36 | 38 | 40
+Q Which choice most effectively uses data from the table to complete the text?
++ it widened by 8 in the year before the change and by 8 again in the year after it, from 4 to 12 and then to 20.
+- it stood at 20 in the year after the change, when those who chose their hours sold 60 and the others sold only 40. || Cho biết khoảng cách CUỐI, không cho biết nó có lớn nhanh hơn trước hay không.
+- those who chose their hours had already sold 50 in the year before the change, which was more than the others ever sold. || Cho thấy nhóm này giỏi sẵn, nhưng chưa nói về TỐC ĐỘ khoảng cách lớn lên.
+- those who chose their hours sold 10 more in the year after the change, whereas those who kept fixed hours sold 2 more. || Số này làm người đọc tưởng giờ tự chọn có tác dụng, vì thiếu mức tăng của năm trước đó.
+E Khoảng cách: 40-36 = 4, 50-38 = 12, 60-40 = 20. Mỗi năm rộng thêm 8, trước và sau đều vậy → không nhanh hơn.
+K Câu hỏi của kế toán là "faster", nên cần HAI mức tăng của khoảng cách, không phải một khoảng cách. Tự trừ trước khi đọc lựa chọn.
+#INF H
+P Dragon trees on the island of Socotra look like umbrellas, and they gather water from fog, which drips from their leaves to the ground. The youngest trees on the island are, in most places, several hundred years old. Goats eat the seedlings, and for a long time goats were given all of the blame. But ecologists who fenced off a hillside from goats found that seedlings on bare ground there died in any case, in their first dry season. A few lived. Every one of these was growing beneath an old tree. If the old trees are lost, therefore, a fence will not be enough to bring the forest back, since ______
+Q Which choice most logically completes the text?
++ seedlings need the water that older trees collect for them.
+- goats will find a way into any place that has been fenced. || Trong sườn đồi có rào, cây con vẫn chết mà không cần có con dê nào.
+- seedlings cannot grow in the shade that older trees make. || Những cây con sống sót lại chính là cây mọc dưới tán cây già.
+- older trees produce more seeds when there are no goats. || Vấn đề là cây con chết khô, không phải thiếu hạt giống.
+E Hết dê, cây con ngoài đất trống vẫn chết khô; chỉ cây dưới tán cây già sống → chúng cần NƯỚC cây già hứng từ sương.
+#INF X
+P A speech that is famous today was badly reviewed on the day after it was given, and teachers are fond of reading the reviews aloud to their classes as a warning to critics. A historian has lately gone through the papers of that week. Most of them, she found, had praised the speech warmly. Two had attacked it, and both belonged to the speaker's political enemies, who attacked everything that he said. It was these two that were reprinted, fifty years later, in a book that schools still use. She does not think that the author of the book meant to deceive anyone. A story in which genius goes unrecognized is simply more agreeable to tell than one in which ______
+Q Which choice most logically completes the text?
++ people saw at once what was good and said so.
+- critics were punished for a mistake that they had made. || Không tờ báo nào bị phạt; câu cần mặt trái của "thiên tài không được nhận ra".
+- a speaker was attacked by people who were his enemies. || Đó chính là phần có thật trong hai bài chê, không phải câu chuyện kém thú vị bị bỏ qua.
+- a historian discovers what had been forgotten for years. || Đây là việc của bà sử gia, không phải câu chuyện mà tác giả sách đã tránh kể.
+E Sự thật: đa số báo KHEN ngay. Câu chuyện hấp dẫn hơn: thiên tài bị chê → vế còn thiếu là chuyện ai cũng nhận ra cái hay ngay lập tức.
+K "more agreeable to tell than one in which ___": chỗ trống là câu chuyện THẬT mà sách đã bỏ. Tìm nó ở câu "Most of them, she found...".
+#BOU H
+P The Code of Hammurabi, which was carved on a black stone in about 1750 BCE, sets out nearly three hundred cases. A builder whose house fell and killed its owner was to be put to ______ a boatman who sank another man's boat had to pay for it; and a barber who cut off the mark of a slave without permission could lose his hand.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ death;
+- death, || Hai vụ sau được ngăn bằng chấm phẩy trước "and", nên vụ đầu cũng phải dùng chấm phẩy.
+- death || Thiếu dấu thì "put to death a boatman" đổi hẳn nghĩa: người lái đò bị xử tử.
+- death: || Vụ người lái đò không giải thích vụ người thợ xây; ba vụ ngang hàng nhau.
+E Ba vụ, mỗi vụ là một câu đủ, ngăn nhau bằng CHẤM PHẨY; dấu trước "and a barber" là dấu làm mẫu.
+#BOU H
+P A tone-deaf man is not deaf, and most people who say that they are tone-deaf are merely out of practice. In a test given to two hundred of them in Montreal, only a handful could not tell a wrong note from a right one. What the others lacked was not an ______ the habit of listening to their own voices while they sang.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ ear but
+- ear, but, || Hai dấu phẩy quanh "but" coi nó là từ bỏ đi được, trong khi nó thuộc cặp not... but.
+- ear; but || Sau "but" chỉ có cụm danh từ "the habit of listening...", nên không dùng chấm phẩy.
+- ear. But || Câu tách ra không có động từ chính cho "the habit".
+E "was NOT an ear BUT the habit": hai cụm danh từ ngang hàng, không có cụm chen → không cần dấu nào.
+#BOU X
+P Matchboxes from the 1880s are collected for their pictures. Those who made them are seldom mentioned. The women who worked at the Bryant and May factory in London, and who were fined for talking, for dropping matches, and for having dirty ______ out in the summer of 1888, fourteen hundred of them, and won.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ feet, walked
+- feet walked || Mệnh đề "and who were fined..." mở bằng dấu phẩy sau "London" nên phải đóng lại trước động từ chính.
+- feet; walked || Chấm phẩy cắt chủ ngữ "The women" khỏi động từ "walked".
+- feet, and walked || "And" nối "walked" vào chuỗi trong mệnh đề phụ, và "The women" không còn động từ chính.
+E Lõi câu: "The women ... walked out". Mệnh đề "and who were fined..." chen giữa, đóng bằng dấu phẩy ngay trước "walked".
+K Danh sách "for talking, for dropping matches, and for having dirty feet" nằm TRONG cụm chen. Dấu phẩy cần tìm không thuộc danh sách mà thuộc cụm chen.
+#BOU X
+P Madhava of Kerala found, some two and a half centuries before anyone in Europe, that the number pi can be reached by adding and subtracting fractions without end. His own writings on the subject are lost. We know of the discovery because his pupils' pupils recorded ______ they did so in verse, as was usual, has cost historians a certain amount of trouble.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ it. That
+- it that || Thiếu chỗ ngắt: "recorded it that they did so" không đọc được và câu sau mất chủ ngữ.
+- it, that || Dấu phẩy không nối được câu đủ thứ nhất với câu thứ hai, có chủ ngữ là cả mệnh đề "That they did so in verse".
+- it; and that, || Dấu phẩy sau "that" cắt từ này khỏi mệnh đề mà nó mở ra.
+E Câu hai: chủ ngữ là mệnh đề "That they did so in verse", động từ là "has cost" → phải bắt đầu một câu mới.
+K Thấy "has cost" mà chưa biết cái gì "has cost"? Đi ngược lại tìm chủ ngữ: cả cụm "That they did so in verse". Trước nó phải là dấu chấm.
+#FSS H
+P Woad is a yellow flower whose leaves give a blue dye. In 1585, so much English land was being planted with it that Queen Elizabeth I forbade anyone to sow it within eight miles of her houses. Neither the farmers of Toulouse, who had built palaces on the profits of woad, nor the town itself ______ able to compete when indigo, which was stronger and cheaper, began to arrive by sea.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ was
+- were || Với "neither... nor", động từ theo chủ ngữ GẦN hơn: "the town itself", số ít.
+- have been || Là số nhiều, lại lệch thời với "began".
+- being || Không chia nên mệnh đề chính không có động từ.
+E Neither A nor B: động từ chia theo B. B là "the town itself", số ít, chuyện quá khứ → was.
+#FSS H
+P White dwarfs are what stars like the sun become when their fuel has been used up. They are as small as the earth and so dense that a teaspoon of one would weigh five tons. Discovered in 1862 by a telescope maker who was testing a new lens, ______ It had been sitting beside Sirius, the brightest star in the night sky, and had been lost in the glare.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ the nearest of them had gone unnoticed for a simple reason.
+- there was a simple reason why the nearest of them had gone unnoticed. || Ngay sau dấu phẩy là "there", không phải ngôi sao được phát hiện.
+- astronomers had failed to notice the nearest of them for a simple reason. || Theo ngữ pháp thì các nhà thiên văn được phát hiện năm 1862.
+- a simple reason explained why the nearest of them had gone unnoticed. || Chủ ngữ là "a simple reason", mà lý do thì không được phát hiện bằng ống kính.
+E "Discovered in 1862..." tả NGÔI SAO → chủ ngữ ngay sau dấu phẩy: "the nearest of them".
+#FSS X
+P The ruins of Carthage were searched for decades by people who hoped to find the harbor from which Hannibal's navy had sailed. It had been described by ancient writers as a perfect circle with an island in the middle. Among the gardens of a quiet suburb of Tunis, where children were sailing paper boats, ______ two ponds, one of them round, with a small island in it.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ were
+- was || Chủ ngữ đứng sau: "two ponds", số nhiều; "one of them round" chỉ là phần thêm vào.
+- has been || Số ít và sai thời so với "were sailing".
+- being || Không chia nên câu không có động từ chính.
+E Câu đảo ngữ: "Among the gardens... were two ponds". Chủ ngữ thật là "two ponds" → số nhiều.
+K Chữ "one of them round, with a small island" nằm sau chủ ngữ để kéo bạn về số ít. Dừng lại ở danh từ đầu tiên sau chỗ trống.
+#TRA H
+P Engineers who designed the first digital telephones removed the dial tone, since a digital line has nothing to announce. Callers complained that the line was dead. They hung up, tried again, and telephoned the company from a neighbor's house. The engineers, who knew that nothing was the matter, explained this for some months. ______ they recorded a hum and played it down the line whenever anyone picked up the receiver.
+Q Which choice completes the text with the most logical transition?
++ In the end,
+- For this purpose, || Giải thích không nhằm mục đích thu tiếng ù; họ thu vì giải thích không có kết quả.
+- In particular, || Việc thu tiếng ù không phải là một ví dụ cụ thể của việc giải thích.
+- At the same time, || Họ giải thích "for some months" trước đã, rồi mới chịu thua; hai việc không song song.
+E Khách chê, kỹ sư giải thích mấy tháng không xong → CUỐI CÙNG (In the end) họ làm tiếng ù giả.
+#TRA H
+P Nobody can read Linear A, the script of ancient Crete. Its signs look much like those of Linear B, which was read in 1952 and turned out to be Greek, and we can therefore pronounce most of the words with some confidence. They are not Greek. They resemble no language that we know. ______ we are in the odd position of being able to read a letter aloud to the person for whom it was meant, had she lived, without understanding a word of it.
+Q Which choice completes the text with the most logical transition?
++ As matters stand,
+- Before long, || Câu sau tả tình trạng HIỆN NAY ("we are"), không đoán điều sắp xảy ra.
+- All the same, || Câu sau gói lại tình trạng vừa kể chứ không đi ngược lại nó.
+- By the same token, || Không có lý lẽ thứ hai nào giống lý lẽ thứ nhất; chỉ có một kết luận về tình trạng.
+E Phát âm được, không hiểu được → câu sau tổng kết tình trạng hiện thời: NHƯ HIỆN NAY (As matters stand).
+#TRA X
+P The letter was not signed, and it accused the headmaster of favoring his own son. Everyone agreed that nothing could be done about a charge that nobody would put a name to. The governors said so at some length. They recorded that they deplored letters of this kind and would in future burn them unread. ______ they asked, as they were putting on their coats, whether anyone happened to know what marks the boy had been getting.
+Q Which choice completes the text with the most logical transition?
++ It was only then that
+- It was for this reason that || Lời tuyên bố đốt thư không phải là LÝ DO để hỏi điểm; nó trái với việc hỏi điểm.
+- It had long been known that || Câu sau kể một việc xảy ra đúng lúc họ mặc áo ra về, không phải chuyện ai cũng biết từ lâu.
+- It is not recorded whether || Người kể khẳng định họ có hỏi và tả cả lúc hỏi, nên không có gì là không rõ.
+E Họ tuyên bố xong xuôi, lúc ra về mới lộ điều thật sự muốn biết → MÃI TỚI LÚC ĐÓ (It was only then that).
+K "as they were putting on their coats" là chi tiết thời gian. Trò mỉa nằm ở chỗ câu hỏi thật tới sau mọi lời tuyên bố, nên cụm nối phải chỉ sự muộn.
+#SYN H
+N Oumuamua, discovered in 2017, was the first object from another star system to be seen passing through ours.
+N As it moved away from the sun, it sped up slightly.
+N Comets speed up in this way when the sun's heat turns their ice to gas, which pushes them like a small rocket.
+N No gas or dust was seen around Oumuamua.
+N It was too far away to be studied further after only a few weeks.
+Q The student wants to explain why the motion of Oumuamua was puzzling. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Oumuamua sped up as a comet does when gas streams from it, yet no gas or dust could be seen around it.
+- Oumuamua, which was discovered in 2017, was the first object from another star system to be seen passing through ours. || Nói nó đặc biệt vì nguồn gốc, không nói chuyển động có gì khó hiểu.
+- Oumuamua sped up slightly as it moved away from the sun, and within a few weeks it was too far away to be studied. || Có chuyển động, nhưng chưa nói vì sao việc tăng tốc ấy LẠ.
+- Comets speed up when the sun's heat turns their ice to gas, which pushes them in the same way as a small rocket. || Giải thích sao chổi; Oumuamua không có mặt trong câu.
+E Lạ ở chỗ: tăng tốc NHƯ sao chổi mà KHÔNG thấy khí, thứ làm sao chổi tăng tốc.
+#SYN X
+N Many people believe that Carthage was destroyed so completely in 146 BCE that the Romans covered its fields with salt.
+N Ancient writers describe the destruction of the city in detail, and none of them mentions salt.
+N Salt was expensive, and a great deal of it would have been needed.
+N Rome later sent settlers to farm the same land, and it became one of the empire's main sources of grain.
+N The story of the salt first appears in histories written in the 1800s.
+Q The student wants to argue, using evidence about the land itself, that the story of the salt is unlikely to be true. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The fields of Carthage can hardly have been covered with salt, since Roman settlers later farmed them and they supplied much of the empire's grain.
+- The fields of Carthage can hardly have been covered with salt, since no ancient writer who describes the destruction of the city mentions it. || Lập luận hay, nhưng bằng chứng là SÁCH cổ, không phải đất đai.
+- The fields of Carthage can hardly have been covered with salt, since salt was expensive and a very great deal of it would have been needed. || Bằng chứng về GIÁ muối, không phải về mảnh đất.
+- The fields of Carthage became one of the empire's main sources of grain after Rome had sent settlers to farm them. || Dùng đúng bằng chứng về đất nhưng không nối với chuyện muối, nên chưa thành lập luận.
+E Cần HAI phần: bằng chứng về chính mảnh đất (về sau trồng lúa tốt) và kết luận rằng chuyện rắc muối khó đúng.
+K Ba lựa chọn mở đầu giống hệt nhau; khác nhau ở loại bằng chứng sau "since". Đề giới hạn: "evidence about the land itself".

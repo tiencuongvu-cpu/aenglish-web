@@ -1,0 +1,239 @@
+#WIC H
+P Mapmakers used to draw a street that did not exist, or to misspell the name of a small one, so that they could prove in court that a rival had copied their work. Most of these "trap streets" did no harm. But in the 1930s, two men in New York invented a town called Agloe and placed it at a crossroads in the hills. A shopkeeper who saw the name on a map put it on the front of his store. When a rival map showed Agloe as well, its makers pointed to the store. By then, the lie had become ______.
++ accurate
+- obvious || Nếu ai cũng thấy đó là lời nói dối thì đối thủ đã không thắng lý nhờ cửa tiệm có thật.
+- illegal || Cái bẫy được đặt ra để dùng trước tòa; đoạn không nói việc bịa tên bị cấm.
+- pointless || Với hai người vẽ thì cái bẫy hỏng thật, nhưng chữ "By then" gắn với việc cửa tiệm mang tên đó đã có mặt.
+E Thị trấn bịa, rồi có cửa tiệm thật mang tên ấy đúng chỗ ấy → điều bịa đã thành ĐÚNG SỰ THẬT (accurate).
+#WIC H
+P In the 1930s, fifteen graduate schools refused to give Gertrude Elion the money to study, and a laboratory would not hire her because, it explained, a woman would distract the men. She taught high school, tested the color of mayonnaise for a grocery company, and studied chemistry at night. The drugs that she later helped to design made it possible to treat leukemia in children and to transplant a kidney. She shared a Nobel Prize in 1988. She never did complete the doctoral degree, a fact that reporters found astonishing and that she herself seems to have regarded as ______.
++ immaterial
+- humiliating || Không có dấu hiệu bà xấu hổ; câu đặt thái độ của bà ĐỐI LẠI với sự kinh ngạc của phóng viên.
+- remarkable || Từ này giống "astonishing", tức là thái độ của phóng viên chứ không phải của bà.
+- temporary || Bà "never did complete" bằng ấy, nên việc thiếu bằng kéo dài cả đời.
+E Phóng viên thấy "astonishing", còn bà thì ngược lại: việc thiếu bằng KHÔNG QUAN TRỌNG (immaterial).
+#WIC X
+P In the opera houses of Paris in the 1830s, a singer could hire a claque, a group of men who sat in different parts of the hall and clapped at agreed moments. Some laughed, and some, who were paid more, could weep. Managers found them useful. Critics, naturally, called for them to be thrown out, and by the end of the century most houses had done so. What surprised everyone was how quiet the halls became. It turned out that the rest of the audience had been enjoying the music all along but had been waiting to be ______.
++ prompted
+- paid || Chỉ nhóm vỗ tay thuê mới được trả tiền; khán giả thường mua vé vào vì thích nhạc.
+- amused || Họ "had been enjoying the music all along", nên không phải ngồi chờ ai làm cho vui.
+- silenced || Khi đội vỗ tay thuê đi rồi, khán phòng im lặng; không ai chờ được bảo im cả.
+E Hết người vỗ tay thuê thì cả phòng im, dù khán giả vẫn thích nhạc → trước nay họ chờ có người RA HIỆU để vỗ tay (prompted).
+K Hỏi: bỏ nhóm vỗ tay thuê đi thì mất thứ gì? Không mất niềm vui, chỉ mất tín hiệu "bây giờ vỗ tay được rồi".
+#WIC X
+P The notary who drew up my grandmother's will read it aloud to us in a voice without any color at all. My uncle, who got the piano, wanted to know whether there had been some message with it. There had not. Was the notary perhaps surprised, my aunt asked, that the house had gone to a cousin? He said that it was a large house. I have sometimes thought since that we were angry with him for the one service that only he was able to do us. Everybody else in the room had an opinion. He alone could be relied upon to ______ his.
++ withhold
+- defend || Ông không tranh luận với ai; khi bị hỏi ý kiến, ông chỉ đáp "it was a large house".
+- change || Muốn đổi ý thì trước hết phải nói ra ý kiến; ông chưa hề cho ai biết mình nghĩ gì.
+- share || Cả nhà bực chính vì ông KHÔNG chia sẻ; từ này lật ngược cảnh được tả.
+E Giọng "without any color", câu trả lời né ý kiến → điều ông làm được cho gia đình là GIỮ LẠI ý kiến của mình (withhold).
+K "Everybody else in the room had an opinion. He alone..." báo thế đối lập. Ông cũng có thể có ý kiến; khác ở chỗ ông không nói ra.
+#WIC X
+P The strongest players of go can often say at once that a move is bad, and then take an hour to find out why. Computers have beaten them since 2016, and the young ones now study with a machine that will give the best move at any point but no reasons. Some of the old masters say that this has ruined the game. I asked one of them how he had learned. His teacher, he said, had sat across from him for seven years and had now and then, without a word, picked up the stone that he had just put down and set it somewhere else. He did not appear to notice that he had ______ the machine.
++ described
+- refused || Ông đang kể về người thầy của mình; đoạn không nói ông từ chối dùng máy.
+- defeated || Máy đã thắng các kỳ thủ mạnh nhất từ năm 2016, và câu chuyện không kể ván đấu nào.
+- misunderstood || Chuyện ông kể khớp với máy từng chi tiết; cái ông không nhận ra là sự giống nhau ấy.
+E Người thầy chỉ ra nước đúng mà không nói một lời; máy cũng đưa nước hay nhất "but no reasons" → ông vừa TẢ đúng cái máy (described).
+K Đặt hai câu cạnh nhau: máy "the best move... but no reasons" và thầy "without a word... set it somewhere else". Chúng là một.
+#TSP H
+P The following text is from Mary E. Wilkins Freeman's 1891 story "A New England Nun." Louisa lives alone. After the currants were picked she sat on the back door-step and stemmed them, collecting the stems carefully in her apron, and afterwards throwing them into the hen-coop. She looked sharply at the grass beside the step to see if any had fallen there.
+Q Which choice best states the main purpose of the text?
++ To suggest, through a small task, how much a character cares about order
+- To suggest, through a small task, how lonely a character is in her own house || Louisa ở một mình, nhưng các chi tiết được chọn đều về sự ngăn nắp, không về nỗi buồn.
+- To show that a character is worried because her garden has produced little fruit || Không có chi tiết nào về số quả nhiều hay ít.
+- To show that a character takes better care of her animals than of herself || Cuống quả ném vào chuồng gà là để cho gọn; đoạn không so cách chăm gà với cách chăm mình.
+E "carefully", "looked sharply... to see if any had fallen" → một việc nhặt cuống quả cho thấy bà gọn gàng tới từng cọng.
+#TSP X
+P When a committee was formed to choose a new word for the museum's "visitors," who had complained of being treated as strangers, it sat for a year. "Guests" was thought to promise dinner. "Customers" offended the curators, and "friends" the accountants. **A child who had come in out of the rain was asked what she would call herself.** "Wet," she said. The committee's report, which runs to ninety pages, prints this remark in a footnote, where it is described as not helpful. I have read the report twice and can remember nothing else in it.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It prepares for a plain answer that the author finds more memorable than all of the committee's work.
+- It prepares for a plain answer that leads the committee to drop its search for a better word. || Báo cáo gọi câu trả lời là "not helpful" và vẫn dài chín mươi trang; ủy ban không đổi hướng.
+- It introduces an example of the kind of visitor who had complained of being treated as a stranger. || Cô bé vào để tránh mưa; không có chi tiết nào cho thấy em từng phàn nàn.
+- It introduces evidence that children are better than adults at judging how a museum is run. || Tác giả chỉ kể một câu nói đáng nhớ, không rút ra kết luận chung về trẻ em.
+E Sau câu in đậm: "Wet," she said. Cuối đoạn: "can remember nothing else in it" → câu này mở đường cho câu trả lời giản dị đáng nhớ hơn cả bản báo cáo.
+K Giọng mỉa của tác giả nằm ở câu CUỐI. Chức năng của câu in đậm phải khớp với điều câu cuối đánh giá, không dừng ở cảnh em bé.
+#CTC X
+P1 People who find a message in a bottle have often been moved to answer it, and I understand why. Somebody wrote without knowing who would read. There is no address on such a letter and therefore no flattery in it, and so it must be the most honest kind of letter that there is.
+P2 I have read six hundred messages that were found in bottles. Most give the writer's name, height, and charming smile. Nearly all of them have been written by someone who pictured a reader, usually a beautiful one, on a beach. To write to nobody in particular is not to write to nobody. It leaves one free to imagine exactly the reader one would like to please.
+Q Based on the texts, how would the author of Text 2 most likely respond to the reasoning in Text 1?
++ By arguing that a writer who does not know the reader may be more tempted to flatter and not less
+- By arguing that people who find such messages seldom answer them in an honest way || Text 2 nói về người VIẾT; cách người nhặt được trả lời không được nhắc tới.
+- By arguing that most of the messages give an address to which the reader can write || Text 2 kể tên, chiều cao, nụ cười, không kể địa chỉ.
+- By arguing that such messages are honest only when they are written to a real person || Text 2 không đưa ra điều kiện nào để thư thành thật.
+E Text 1: không biết người đọc → không nịnh → thành thật. Text 2: không biết thì càng TỰ VẼ ra người đọc để làm vừa lòng.
+K Câu chốt "To write to nobody in particular is not to write to nobody" đánh đúng vào chữ "therefore" của Text 1. Tìm lựa chọn lật ngược suy luận đó.
+#CID H
+P The following text is from William James's 1890 book "The Principles of Psychology." Habit is thus the enormous fly-wheel of society, its most precious conservative agent. It alone is what keeps us all within the bounds of ordinance, and saves the children of fortune from the envious uprisings of the poor.
+Q According to the text, what does habit do for society?
++ It keeps society steady by leading people to go on living as they have lived.
+- It helps poor people to improve their lives by teaching them to work without rest. || James nói thói quen ngăn người nghèo NỔI DẬY, không nói nó giúp họ khá lên.
+- It makes society less fair by leading wealthy people to forget how others live. || Ông không bàn tới việc người giàu quên hay nhớ gì về người khác.
+- It weakens the laws of a society by leading people to obey them without thought. || Nó "keeps us all within the bounds of ordinance", tức là giúp luật lệ được giữ.
+E Bánh đà giữ cho máy chạy đều; "conservative agent", "keeps us all within the bounds" → thói quen giữ xã hội ỔN ĐỊNH.
+#CID X
+P My neighbor writes obituaries for a newspaper. She keeps about two hundred of them ready, for people who are still alive, and brings them up to date each spring. I asked whether this did not make her gloomy. On the contrary, she said; it was the living who wrote badly about their lives. They put in their prizes. She telephones a sister or an old friend and asks what the person was like to share a kitchen with. It is surprising, she told me, how seldom the prizes come up, and how often a way of laughing does, and she has begun to notice which of her own friends she would be able to describe.
+Q Based on the text, what has the neighbor learned from her work?
++ What people remember about a person is often not what that person would think worth recording.
+- What people say about a person after death is usually kinder than what they said before. || Những người bà gọi điện nói về người còn SỐNG, và không có phép so nào về sự tử tế.
+- People who have won many prizes are often described by their friends as hard to live with. || Câu hỏi về căn bếp không kèm lời chê nào; giải thưởng chỉ là ít được nhắc tới.
+- People who are still alive would rather not know that their obituaries have been written. || Bà có sẵn hai trăm bài, nhưng đoạn không kể ai phản ứng ra sao.
+E Người sống tự kể: "They put in their prizes". Người thân kể: cách cười. Hai thứ không trùng nhau → đó là điều bà học được.
+K Gom hai vế đối nhau ở giữa đoạn (prizes và a way of laughing) thành một câu. Lựa chọn nào chỉ có một vế là thiếu.
+#COT X
+P Sprites are red flashes that appear for a few thousandths of a second high above large thunderstorms. Physicist Amara Dietz holds that a sprite is set off by the lightning stroke below it, provided that the stroke carries a great deal of charge to the ground. Her colleague Jonas Pell agrees that the two occur together but thinks that neither causes the other. Both, he suggests, are set off by something else, perhaps a shower of particles from space.
+Q Which finding, if true, would most strongly favor Dietz's view over Pell's?
++ Sprites never came before the strokes that they occurred with, and the delay was shorter when the stroke had carried more charge.
+- Sprites were seen above most of the storms in which showers of particles from space had been recorded on the same night. || Gắn sprite với hạt từ vũ trụ, tức là nghiêng về phía Pell.
+- Sprites were seen more often above storms with many strokes of lightning than above storms in which there were only a few. || Pell cũng đoán như vậy: hai thứ cùng do một nguyên nhân nên cùng nhiều cùng ít.
+- Sprites were redder and lasted longer above the sea than above the land, although strokes carried equal charge in both places. || Nói về màu và độ dài, không cho biết cái nào gây ra cái nào.
+E Cần phân biệt "sét GÂY RA sprite" với "cả hai do thứ khác": sprite luôn đến SAU, và sét mạnh hơn thì sprite đến nhanh hơn.
+K Hai bên đều nhận là chúng xảy ra cùng nhau. Bằng chứng "cùng xuất hiện" vì thế vô dụng; cần trật tự thời gian và liều lượng.
+#COT H
+P "Margaritae Sorori" is a poem by W. E. Henley in which the speaker watches evening come down over an old city. A student claims that the speaker hopes that his own death will be like the peaceful end of a day on which the work has been finished.
+Q Which quotation from "Margaritae Sorori" most effectively illustrates the student's claim?
++ "So be my passing! / My task accomplish'd and the long day done,"
+- "A late lark twitters from the quiet skies;" || Một chi tiết yên bình của buổi chiều, chưa nối với cái chết của người nói.
+- "The smoke ascends / In a rosy-and-golden haze." || Tả cảnh khói chiều; không có ước mong nào của người nói.
+- "Sinks, and the darkening air / Thrills with a sense of the triumphing night—" || Ngày kết thúc thật, nhưng người nói chưa so mình với nó, cũng chưa nhắc việc đã xong.
+E Cần HAI ý: ước về cái chết của mình ("So be my passing!") và việc đã xong, ngày đã hết ("My task accomplish'd").
+#COQ X
+P A hotel put a card in every room that asked guests to report anything that had displeased them, and the share of guests who complained rose from 12 percent to 18 percent. The owner wanted the cards taken away, since they were plainly making people harder to please. The woman at the front desk asked him to wait. She had telephoned guests a month after their visits, both before the cards and since. Many of those who had been unhappy, she said, used to pay their bills, smile, and never come back. The hotel was not displeasing more people than before; it was hearing from more of those whom it displeased, since ______
+T Guests by What They Later Said of Their Stay (percent)
+R Answer | Before the cards | With the cards
+R Was satisfied | 74 | 75
+R Was unhappy and complained at the hotel | 12 | 18
+R Was unhappy but said nothing at the hotel | 14 | 7
+Q Which choice most effectively uses data from the table to complete the statement?
++ the share that was unhappy but said nothing fell from 14 to 7 percent, which more than accounts for the rise in complaints.
+- the share that complained at the hotel rose from 12 to 18 percent, while the share that was satisfied rose only from 74 to 75 percent. || Nhắc lại con số làm ông chủ lo; người đọc chưa thấy nhóm IM LẶNG giảm đi.
+- the share that complained at the hotel with the cards was 18 percent, more than twice the share that was unhappy but said nothing. || So hai hàng của cùng một giai đoạn, không so trước với sau khi có tấm thẻ.
+- the share that was satisfied was above 70 percent in both periods, so that the cards had made hardly any difference to it. || Đúng, nhưng chỉ lo được vế đầu (không làm ai khó chịu thêm), chưa cho thấy khách sạn NGHE được nhiều hơn.
+E "hearing from more of those whom it displeased" → nhìn hàng "unhappy but said nothing": 14 xuống 7. Mức giảm 7 điểm lớn hơn mức tăng 6 điểm của số người phàn nàn.
+K Số lời phàn nàn tăng có thể là tin TỐT: những người từng im lặng bỏ đi nay chịu nói ra. Xem họ đến từ hàng nào trong bảng.
+#INF H
+P Ships once carried carved figures at the bow, and sailors believed that a ship without one would sink. In 1857, an insurance company in Liverpool, whose clerks believed nothing of the kind, began to charge less for ships that had figureheads. The clerks had gone through the losses of thirty years and had found that such ships were in fact lost less often. They did not suppose that the wood did any good. A figure cost a good deal to carve and had to be painted every year, and an owner who would pay for that, they reasoned, was likely to be an owner who ______
+Q Which choice most logically completes the text?
++ spent what was needed on the rest of the ship as well.
+- believed that a ship without a figure was going to sink. || Niềm tin không làm tàu an toàn hơn; các thư ký đang tìm một lý do thực tế.
+- had lost a ship that did not have a figure in the past. || Không có chi tiết nào trong đoạn về tai nạn trước đó của chủ tàu.
+- would not be able to pay for insurance at a higher price. || Chủ tàu chịu chi cho tượng thì khó là người thiếu tiền.
+E Tượng gỗ không cứu tàu, nhưng tốn tiền và phải chăm hằng năm → chủ chịu chi như vậy cũng CHĂM cả phần còn lại của con tàu.
+#INF X
+P For a year, a town kept a suggestion box at the door of its hall, and at the end of it the clerk reported that the people were content, as only nine suggestions had been put in. A schoolteacher asked to see the key. It had been lost since March. When the box was forced, it was found to hold the nine suggestions that the clerk had mentioned, all from January and February, and beneath them nothing at all. One of the nine, dated the twentieth of February, asked when the other eight were going to be answered. The teacher did not dispute that the box had been nearly empty. She thought only that the clerk had been mistaken about ______
+Q Which choice most logically completes the text?
++ why it was that the people had stopped writing suggestions.
+- how many suggestions had been put in the box that year. || Trong hộp có đúng chín tờ; con số của thư ký không sai.
+- who had written the suggestions that were put in the box. || Không ai bàn tới tên người viết; điều đáng nói là chúng không được trả lời.
+- when it was that the key to the box had been lost. || Ngày mất chìa khóa không phải điều thư ký dùng để kết luận dân hài lòng.
+E Thư ký: ít góp ý vì dân hài lòng. Tờ ngày 20 tháng Hai: tám tờ trước chưa được trả lời → dân thôi viết vì hết hy vọng ĐƯỢC NGHE, không phải vì hết điều muốn đổi.
+K Sự im lặng có hai cách hiểu: không còn gì để phàn nàn, hoặc không còn tin có ai nghe. Tờ thứ chín cho biết cách nào đúng.
+#BOU H
+P In croquet, a player whose ball strikes another may place the two balls side by side and, with a foot on one, drive the other off the lawn. Visitors to English gardens in the 1860s were shocked to see how the game changed their ______ quiet aunts, they reported, became ruthless, and clergymen were seen to move the balls when nobody was looking.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ hosts:
+- hosts || Hai câu đủ dính vào nhau: "...changed their hosts quiet aunts... became ruthless".
+- hosts, || Dấu phẩy một mình không nối được hai mệnh đề độc lập.
+- hosts, when || "When" biến việc các bà dì hóa dữ thành thời điểm khách bị sốc, và phá lời kể "they reported".
+E Câu đủ nêu ý chung ("how the game changed their hosts") + ví dụ giải thích → dấu HAI CHẤM.
+#BOU H
+P Sleet and freezing rain are often confused, although the difference between them can be heard. Sleet is rain that has frozen on the way down, and it rattles on a window. Freezing rain, which is still liquid when it ______ no sound of its own; it turns to ice on whatever it touches, and by morning it may have brought down every branch on the street.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ lands, makes
+- lands makes || Mệnh đề "which..." mở bằng dấu phẩy sau "rain" nên phải đóng bằng dấu phẩy.
+- lands; makes || Chấm phẩy cắt chủ ngữ "Freezing rain" khỏi động từ "makes".
+- lands, and makes || "And" nối "makes" vào "lands" trong mệnh đề phụ, và câu mất động từ chính.
+E Lõi câu: "Freezing rain ... makes no sound". Mệnh đề "which..." chen giữa có dấu phẩy ở CẢ HAI đầu.
+#BOU X
+P Of the seventy-eight cards in the oldest tarot pack that survives nearly whole, which was painted for the Duke of Milan in about 1450, four are missing. That the Devil and the Tower should be two of the ______ has encouraged a good many stories, most of which overlook the fact that the other two are the Three of Swords and the Knight of Coins.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ four
+- four, || Dấu phẩy lẻ cắt chủ ngữ dài "That the Devil and the Tower should be two of the four" khỏi động từ "has".
+- four; || Phía trước chỉ là một mệnh đề danh từ làm chủ ngữ, chưa phải câu đủ.
+- four, it || Thêm "it" là lặp chủ ngữ: cả mệnh đề "That..." đã là chủ ngữ của "has encouraged".
+E Cả mệnh đề "That the Devil and the Tower should be two of the four" là CHỦ NGỮ của "has encouraged" → không chen dấu.
+K Câu mở bằng "That + mệnh đề" rồi tới động từ số ít: mệnh đề ấy chính là chủ ngữ. Thử thay cả cụm bằng "This".
+#BOU X
+P Squash is played in a closed room, and the two players share the floor. Courtesy is therefore part of the rules. A player who is in the way must move; one who cannot move in time must say so; and one who has been struck by the ______ as sometimes happens even between friends, is expected to ask first whether the other player saw it land.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ ball,
+- ball || Cụm chen "as sometimes happens even between friends" đóng bằng dấu phẩy nên phải mở bằng dấu phẩy.
+- ball; || Chấm phẩy ở đoạn này chỉ ngăn ba vế "one who..."; đặt ở đây là cắt đôi vế thứ ba.
+- ball: || Trước dấu hai chấm phải là câu đủ, mà "one who has been struck by the ball" chưa có động từ chính.
+E Vế ba: "one who has been struck by the ball ... is expected to ask". Cụm "as sometimes happens..." chen giữa → dấu phẩy hai đầu.
+K Đoạn có hai cấp dấu: chấm phẩy giữa ba vế, dấu phẩy quanh cụm chen bên trong một vế. Xác định bạn đang ở cấp nào.
+#FSS H
+P Speaking tubes were fitted in large houses and on ships long before there were telephones. One blew into the tube, a whistle sounded at the other end, and somebody came to listen. The device needed no power and hardly ever broke, and on some warships one set of brass tubes ______ kept beside the electronic system until the 1990s in case the lights should go out.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ was
+- were || "Tubes" nằm trong cụm "of brass tubes"; chủ ngữ là "one set", số ít.
+- being || Không chia nên mệnh đề sau "and" không có động từ chính.
+- have been || Vừa là số nhiều vừa không hợp với "until the 1990s", một khoảng thời gian đã khép.
+E Chủ ngữ "one set (of brass tubes)" số ít, thời gian đã qua → was kept.
+#FSS X
+P Trained from the age of six to sing, to fence, and to bow in four different ways, ______ On the night of her first large role, she walked to the front of the stage, looked at two thousand people, and could not remember a word. The prompter whispered the line. She thanked him aloud, to great applause, and said afterward that it was the only thing she did all evening that nobody had taught her.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ the actress had been prepared for everything except stage fright.
+- nothing had prepared the actress for stage fright. || Chủ ngữ là "nothing"; "không gì cả" thì không thể được dạy hát từ năm sáu tuổi.
+- stage fright was the one thing for which the actress was not prepared. || Chủ ngữ là "stage fright", thành ra nỗi sợ sân khấu được dạy đấu kiếm.
+- the actress's teachers had prepared her for everything except stage fright. || Chủ ngữ là "teachers"; đọc theo ngữ pháp thì các thầy cô được rèn từ năm sáu tuổi.
+E "Trained from the age of six..." tả NGƯỜI được rèn → ngay sau dấu phẩy phải là "the actress", không phải "the actress's teachers".
+K Bẫy khó nhất là sở hữu cách: "the actress's teachers" có chữ actress ở đúng chỗ, nhưng danh từ chính là "teachers".
+#FSS H
+P A castaway who was found on a small island in the Pacific in 1966 had kept a diary on the walls of a cave. What the sailors who rescued him noticed first, more than the beard or the clothes made of leaves, ______ the handwriting, which was neat on the first wall, careless on the second, and on the third neater than it had ever been.
+Q Which choice completes the text so that it conforms to the conventions of Standard English?
++ was
+- were || Các danh từ số nhiều "sailors", "leaves", "clothes" đều không phải chủ ngữ.
+- have been || Vừa số nhiều vừa lệch thời với "noticed" và "had kept".
+- being || Không chia nên cả câu không có động từ chính.
+E Chủ ngữ là mệnh đề "What the sailors... noticed first", số ít, và bổ ngữ "the handwriting" cũng số ít → was.
+#TRA H
+P The weathercock on our church has pointed east for eleven years. It is rusted in place. The council has twice voted money to repair it and has twice spent the money on the road. Strangers who ask the way are told to follow the cock to the harbor, and the baker has named a bun for it. ______ a working one would now be a serious inconvenience to everybody.
+Q Which choice completes the text with the most logical transition?
++ It has come to the point where
+- It remains to be seen whether || Tác giả khẳng định một điều đã thành thật, không nêu một điều còn chờ xem.
+- There was a time when || Câu nói về hiện nay ("would now be"), không phải về một thời đã qua.
+- The council has denied that || Không có chi tiết nào về việc hội đồng bác bỏ điều gì.
+E Con gà gió hỏng đã được cả làng dùng theo cách mới → sự việc ĐÃ TỚI MỨC một con chạy tốt lại gây phiền.
+#TRA X
+P A toll bridge on the river near my home was built in 1790 by a family that was allowed to charge a penny for every sheep. The sheep are gone. The family is not, and it still collects a few pence from each car, though the cost of collecting them is said to be greater than the sum. Economists who hear of this shake their heads. ______ I have met the man who sits in the booth, and I have seen the line of drivers who have exact change in their hands and something to tell him.
+Q Which choice completes the text with the most logical transition?
++ They may be right, but
+- They are right, because || Cảnh người lái xe có chuyện muốn kể là lý do để GIỮ cây cầu thu phí, không phải lý do đồng ý với giới kinh tế.
+- They would agree that || Giới kinh tế lắc đầu; không có gì cho thấy họ gật đầu với điều tác giả thấy.
+- They have forgotten how || "Forgotten how I have met the man" không có nghĩa: họ chưa bao giờ biết chuyện ấy.
+E Giới kinh tế chê. Tác giả nhường một bước ("may be right") rồi đưa ra điều họ không tính tới: cuộc trò chuyện ở trạm → BUT.
+K Hỏi: cảnh ở câu cuối đứng về phía nào? Nó bênh trạm thu phí, nên cụm nối phải vừa công nhận vừa quay hướng.
+#TRA H
+P Bow ties are harder to knot than neckties, and a badly tied one looks worse. A man who has learned to do it will therefore sometimes leave one end a little crooked, so that nobody will suppose that it came ready tied from a shop. The makers of ready-tied ones have not been slow to understand this. ______ their best model now has one end a little crooked.
+Q Which choice completes the text with the most logical transition?
++ Sure enough,
+- By contrast, || Kiểu buộc sẵn nay cũng lệch một đầu, tức là GIỐNG kiểu tự thắt.
+- Until recently, || Câu nói về hiện nay ("now has"), nên "cho tới gần đây" làm hỏng thời gian.
+- In either case, || Không có hai trường hợp nào được đặt ra để gộp lại.
+E "have not been slow to understand this" khiến ta đoán họ sẽ bắt chước → ĐÚNG NHƯ VẬY (Sure enough), mẫu tốt nhất nay cũng lệch.
+#SYN H
+N Glass balls that held fishing nets were once made in large numbers in Japan.
+N Many broke loose and are still floating in the Pacific Ocean.
+N A current carries them in a circle, so that some have been at sea for more than fifty years.
+N Strong west winds in spring push some of them out of the circle.
+N They are then found on beaches in Oregon and Washington.
+Q The student wants to explain why the glass balls are found on beaches in Oregon and Washington at a particular time of year. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Strong west winds in spring push some of the balls out of the current that circles the ocean and onto beaches in those states.
+- Some of the balls, which once held fishing nets, have been carried in a circle for more than fifty years by a current. || Giải thích vì sao chúng ở ngoài biển lâu, không giải thích vì sao tới bờ vào mùa xuân.
+- Glass balls that broke loose from fishing nets in Japan are found on beaches in Oregon and Washington in spring. || Nhắc lại điều cần giải thích (ở đâu, khi nào) mà không nêu lý do.
+- Although most are still floating in the Pacific, some of the balls have reached beaches in Oregon and Washington. || Không có mùa nào và cũng không có nguyên nhân.
+E "why... at a particular time of year" → cần MÙA và NGUYÊN NHÂN: gió tây mạnh vào mùa xuân đẩy chúng ra khỏi vòng hải lưu.
+#SYN X
+N It is often said that Marie Antoinette, on hearing that the poor had no bread, replied, "Let them eat cake."
+N The philosopher Jean-Jacques Rousseau tells the story of "a great princess" in a book written in about 1765.
+N Marie Antoinette was nine years old in 1765 and lived in Austria.
+N No newspaper of her own time accuses her of having said it.
+N The words were first linked to her in print about fifty years after her death.
+Q The student wants to present the strongest evidence in the notes that the words could not have begun with Marie Antoinette. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ Rousseau had already told the story of a princess in about 1765, when Marie Antoinette was a nine-year-old girl in Austria.
+- No newspaper of Marie Antoinette's own time accuses her of having replied to the poor in the words that are linked to her. || Báo không nhắc thì đáng ngờ, nhưng chưa chứng minh bà KHÔNG THỂ là người nói đầu tiên.
+- The words were not linked to Marie Antoinette in print until about fifty years after her death, although they are often said to be hers. || Việc ghi chép muộn làm yếu câu chuyện, song vẫn để ngỏ khả năng bà đã nói.
+- Rousseau, who tells the story in one of his books, says only that the words were spoken by "a great princess" and does not name her. || Nếu chỉ không nêu tên thì người ấy vẫn có thể là bà; thiếu năm và tuổi của bà.
+E "could not have begun with" → bằng chứng mạnh nhất: câu chuyện có từ 1765, khi bà mới chín tuổi và ở Áo.
+K Phân biệt "khó tin" với "không thể". Ba lựa chọn kia làm câu chuyện đáng ngờ; chỉ mốc thời gian 1765 mới loại hẳn bà ra.

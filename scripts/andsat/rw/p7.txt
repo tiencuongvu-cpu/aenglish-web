@@ -4,8 +4,8 @@ P2 Many owners believe that cats like to be alone. But in a recent study, cats t
 Q Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1 that cats "are happy to spend the day alone"?
 + By pointing to evidence that cats may miss their owners
 - By agreeing that cats need less attention than dogs do || Không văn bản nào so với chó.
-- By arguing that busy people should not keep any pets || Quá xa: Text 2 chỉ nói về mèo ở một mình.
-- By explaining how cats are able to clean themselves || Text 2 không nói chuyện này.
+- By arguing that cats enjoy long hours without company || Đây là điều nhiều người nuôi mèo tin; chữ But cho thấy tác giả không đồng ý.
+- By noting that cats purr less after a long day alone || Sai dữ kiện: mèo ở một mình tám giờ kêu gừ gừ nhiều hơn.
 E Text 2: mèo ở một mình lâu thì quấn chủ hơn, tức là có thể chúng nhớ chủ.
 #CTC E
 P1 School should start later in the morning. Teenagers' bodies are set to fall asleep late, so an early bell robs them of the rest that they need to learn.
@@ -14,7 +14,7 @@ Q Which choice best describes the relationship between the two texts?
 + Text 2 provides results that support the argument made in Text 1.
 - Text 2 describes a problem that the author of Text 1 has overlooked. || Text 2 không nêu vấn đề nào.
 - Text 2 offers a different explanation for the facts given in Text 1. || Không có lời giải thích khác.
-- Text 2 shows that the change suggested in Text 1 is too expensive. || Không nói tới chi phí.
+- Text 2 shows that the change suggested in Text 1 had little effect. || Ngược lại: học sinh ngủ thêm nửa giờ và đi học đều hơn.
 E Text 1 đề nghị học muộn hơn; Text 2 cho thấy nơi làm vậy có kết quả tốt.
 #CTC E
 P1 The new city museum is a waste of space. Its huge entrance hall holds no art at all, only benches and light.
@@ -68,7 +68,7 @@ Q Based on the texts, what advice would the author of Text 2 most likely give to
 + Leave the dandelions in place for a short time.
 - Plant dandelions in every part of the garden. || Text 2 chỉ xin đợi, không khuyên trồng thêm.
 - Remove the dandelions before the bees arrive. || Ngược: nhổ trước khi ong tới thì ong mất nguồn thức ăn mà Text 2 muốn giữ.
-- Keep bees in order to control the dandelions. || Không nói ong kiểm soát bồ công anh.
+- Cut off the yellow flowers but leave the roots. || Ong cần chính những bông hoa; cắt hoa đi thì ong mất thức ăn.
 E "Waits two or three weeks before pulling them": cứ để đó một thời gian ngắn.
 #CTC M
 P1 The sudden silence of the city of Cahokia, once home to thousands, has long been blamed on its own people. They cut too many trees, scholars argued, and the bare hillsides sent floods and mud into their fields.

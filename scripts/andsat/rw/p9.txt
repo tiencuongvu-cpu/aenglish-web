@@ -4,7 +4,7 @@ Q Which finding, if true, would most directly support the claim?
 + After a staircase was painted in bright colors, twice as many people used it.
 - After an elevator was repaired, it carried people up more quickly than before. || Nói về tốc độ thang máy, không nói về cầu thang được làm đẹp.
 - Most people in one building said that they knew where the staircase was. || Biết chỗ không phải là chịu đi.
-- Most staircases in the city are made of either concrete or polished wood. || Cho biết cầu thang làm bằng gì, không cho biết làm đẹp có khiến người ta dùng nhiều hơn không.
+- After the elevators became more crowded, twice as many people used the stairs. || Họ đi thang bộ vì thang máy đông, không phải vì cầu thang đẹp.
 E Làm đẹp cầu thang rồi số người dùng tăng gấp đôi.
 #COT E
 P Some animals are born knowing how to make the sounds of their species. A calf, for example, needs no lessons in order to moo. Researcher Lila Moreau claims that baby songbirds learn their songs by listening to adults. Moreau has studied this question in finches for more than ten years.

@@ -9,7 +9,7 @@
 ## Đọc kết quả
 | Đúng | Nghĩa là | Việc tiếp theo |
 | 21 đến 22 | Sẵn sàng cho module khó | Sang sách Intensive 1600 |
-| 18 đến 20 | Trong tầm khóa Basic 1400 | Sửa từng câu sai, luyện lại đúng kỹ năng đó |
+| 18 đến 20 | Trong tầm khóa Basic 1450 | Sửa từng câu sai, luyện lại đúng kỹ năng đó |
 | 14 đến 17 | Vững phần lớn | Xem lỗi do đọc đề hay do kiến thức; ôn chương 2 |
 | Dưới 14 | Cần củng cố | Học lại phần Algebra, chương 4 đến 8, trước |
-> tip Mục tiêu 1400 thường cần khoảng 730 trở lên ở Math, mục tiêu 1500 cần khoảng 780. Với học sinh Việt, đây là phần nên nhắm gần tuyệt đối để bù cho phần đọc.
+> tip Mục tiêu 1450 thường cần khoảng 750 trở lên ở Math, mục tiêu 1500 cần khoảng 780. Với học sinh Việt, đây là phần nên nhắm gần tuyệt đối để bù cho phần đọc.

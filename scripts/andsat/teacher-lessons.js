@@ -5,7 +5,7 @@ const front = [
 % part: Phần 1: Trước khi vào lớp
 % desc: Khung một buổi 90 phút, và ba nguyên tắc giữ cho lớp học thật sự làm việc
 > en The student who does the thinking does the learning. Plan every lesson so that the students talk about their reasons.
-Cuốn này có giáo án cho hai khóa: **Basic 1400** (12 tuần) và **Intensive 1600** (8 tuần), mỗi tuần hai buổi 90 phút: buổi 1 Reading and Writing, buổi 2 Math. Tên tuần và kỹ năng khớp với phần giao bài theo tuần trên trang, nên thầy cô có thể giao bài đúng tuần chỉ bằng một lần bấm.
+Cuốn này có giáo án cho hai khóa: **Basic 1450** (12 tuần) và **Intensive 1600** (8 tuần), mỗi tuần hai buổi 90 phút: buổi 1 Reading and Writing, buổi 2 Math. Tên tuần và kỹ năng khớp với phần giao bài theo tuần trên trang, nên thầy cô có thể giao bài đúng tuần chỉ bằng một lần bấm.
 ## Khung một buổi 90 phút
 @TIME
 Lớp 60 phút thì bỏ phần luyện tính giờ trên lớp và giao về nhà. Dạy kèm một học sinh thì giữ nguyên, phần tranh luận do thầy cô đóng vai người chọn đáp án á quân.
@@ -36,10 +36,10 @@ Học sinh làm **bài chẩn đoán** trên trang, đúng giờ, không trợ g
 > think Nghe học sinh nghĩ thành tiếng cho nhiều thông tin hơn mọi bảng điểm. Hai bạn cùng sai một câu có thể vì hai lý do khác hẳn: một bạn không biết từ, một bạn hiểu nhưng dính bẫy.
 ## Chọn khóa nào?
 | Điểm chẩn đoán | Nên học |
-| Dưới khoảng 1000 | Học sách Ngữ pháp và Từ vựng 4 đến 6 tuần trước, rồi vào khóa Basic 1400 |
-| Khoảng 1000 đến 1350 | Khóa Basic 1400 |
-| Khoảng 1350 đến 1400 | Khóa Basic 1400, bắt đầu từ tuần 6, tự ôn các tuần trước |
-| Trên 1400 và vững | Khóa Intensive 1600 |
+| Dưới khoảng 1000 | Học sách Ngữ pháp và Từ vựng 4 đến 6 tuần trước, rồi vào khóa Basic 1450 |
+| Khoảng 1000 đến 1350 | Khóa Basic 1450 |
+| Khoảng 1350 đến 1450 | Khóa Basic 1450, bắt đầu từ tuần 6, tự ôn các tuần trước |
+| Trên 1450 và vững | Khóa Intensive 1600 |
 Điểm trên trang là ước lượng, nên coi các mốc này là gợi ý. Khi phân vân, chọn khóa thấp hơn: học chắc rồi chuyển lên dễ hơn là hụt rồi quay lại.
 ## Thỏa thuận lớp học
 - Bật camera khi làm bài chung. Trả lời trong chat cùng lúc.
@@ -141,7 +141,7 @@ const back = [
 | Mỗi tuần | Số câu đã chữa kỹ, số lỗi tới hạn còn lại | Biết ai đang hụt nhịp |
 | Ba tuần một lần | Mock test | Xem bản đồ kỹ năng, chỉnh kế hoạch |
 | Cuối khóa | Đề chính thức trên Bluebook | So với mục tiêu |
-> warn Đừng cho thi thử dày hơn hai tuần một lần trong khóa Basic 1400. Đề mới chỉ đo, không dạy. Tiến bộ đến từ phần chữa.
+> warn Đừng cho thi thử dày hơn hai tuần một lần trong khóa Basic 1450. Đề mới chỉ đo, không dạy. Tiến bộ đến từ phần chữa.
 ## Khi một học sinh đứng yên ba tuần
 1. Xem **thời gian học thật**, không phải thời gian hứa.
 2. Xem sổ lỗi: lỗi mới hay lỗi cũ lặp lại? Lỗi cũ nghĩa là chữa chưa tới.

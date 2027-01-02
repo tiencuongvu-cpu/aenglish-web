@@ -111,19 +111,37 @@ export function computeStats(rows: Omit<LogRow, "student_id">[], now = new Date(
 
 type Reader = { from: (t: string) => any }; // eslint-disable-line @typescript-eslint/no-explicit-any
 
-/** Streak and weekly numbers for several students at once (one query). */
-export async function loadStudyStats(supabase: Reader, ids: string[]): Promise<Map<string, StudyStats>> {
-  const out = new Map<string, StudyStats>();
-  if (!ids.length) return out;
-  const since = vnDay(new Date(Date.now() - 90 * 86400000));
-  const { data } = await supabase.from("study_log").select("student_id, day, kind, ref").in("student_id", ids).gte("day", since).limit(20000);
-  const by = new Map<string, LogRow[]>();
-  for (const r of (data ?? []) as LogRow[]) {
-    const day = String(r.day).slice(0, 10);
-    (by.get(r.student_id) ?? by.set(r.student_id, []).get(r.student_id)!).push({ ...r, day });
+/** The database answers at most 1,000 rows at a time: read every page (the query must have a fixed order). */
+export async function allRows<T>(page: (from: number, to: number) => PromiseLike<{ data: unknown; error?: unknown }>, max = 20000): Promise<T[]> {
+  const out: T[] = [];
+  for (let from = 0; from < max; from += 1000) {
+    const { data, error } = await page(from, from + 999);
+    if (error) break; // a table that does not exist yet counts as empty
+    const rows = (data ?? []) as T[];
+    out.push(...rows);
+    if (rows.length < 1000) break;
   }
-  for (const id of ids) out.set(id, by.has(id) ? computeStats(by.get(id)!) : EMPTY_STATS);
   return out;
+}
+
+/** Every study day of these students in the last 90 days, oldest first. */
+export async function loadStudyLog(supabase: Reader, ids: string[]): Promise<LogRow[]> {
+  if (!ids.length) return [];
+  const since = vnDay(new Date(Date.now() - 90 * 86400000));
+  const rows = await allRows<LogRow>((a, b) => supabase.from("study_log").select("student_id, day, kind, ref").in("student_id", ids).gte("day", since).order("day").order("student_id").order("kind").order("ref").range(a, b));
+  return rows.map((r) => ({ ...r, day: String(r.day).slice(0, 10) }));
+}
+
+/** Streaks and weekly numbers per student, worked out from the study days already read. */
+export function statsFromLog(log: LogRow[], ids: string[]): Map<string, StudyStats> {
+  const by = new Map<string, LogRow[]>();
+  for (const r of log) (by.get(r.student_id) ?? by.set(r.student_id, []).get(r.student_id)!).push(r);
+  return new Map(ids.map((id) => [id, by.has(id) ? computeStats(by.get(id)!) : EMPTY_STATS]));
+}
+
+/** Streak and weekly numbers for several students at once. */
+export async function loadStudyStats(supabase: Reader, ids: string[]): Promise<Map<string, StudyStats>> {
+  return statsFromLog(await loadStudyLog(supabase, ids), ids);
 }
 
 /** "today", "yesterday", "3 days ago" or "never". */
@@ -223,12 +241,12 @@ export type PulseRow = {
   level: { level: string; taken_at: string } | null;
 };
 
-/** Everything the teacher's "Study this week" table needs, for a list of students, in three queries. */
-export async function loadPulse(supabase: Reader, students: { id: string; full_name: string; extra?: string }[]): Promise<PulseRow[]> {
+/** Everything the teacher's "Study this week" table needs, for a list of students, in three queries. Pass `log` when the study days are read anyway. */
+export async function loadPulse(supabase: Reader, students: { id: string; full_name: string; extra?: string }[], log: Promise<LogRow[]> = loadStudyLog(supabase, students.map((s) => s.id))): Promise<PulseRow[]> {
   const ids = students.map((s) => s.id);
   if (!ids.length) return [];
   const [stats, { data: lr }, { data: lc }] = await Promise.all([
-    loadStudyStats(supabase, ids),
+    log.then((rows) => statsFromLog(rows, ids)),
     supabase.from("lesson_results").select("student_id, score, total, done_parts, all_parts").in("student_id", ids).limit(20000),
     supabase.from("level_checks").select("student_id, level, taken_at").in("student_id", ids).order("taken_at", { ascending: false }).limit(5000),
   ]);

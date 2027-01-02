@@ -1,0 +1,232 @@
+#WIC H
+P The diving bell spider lives its whole life under water, although it breathes air. It spins a small silk tent among the weeds and fills it with bubbles that it carries down from the surface on its belly. Biologists long supposed that it had to go up for more every half hour. When they measured the oxygen inside, they found that it was seeping in from the pond through the silk as fast as the spider used it. The tent was not a tank but a lung. It had to be ______ no more than once a day.
++ replenished
+- abandoned || Con nhện sống cả đời trong lều; câu này nói bao lâu phải lấy thêm khí một lần.
+- inspected || Đoạn bàn về lượng khí, không nói con nhện kiểm tra lều.
+- emptied || Ngược chiều: việc nó làm là mang khí xuống cho đầy, không phải rút khí ra.
+E Khí tự thấm vào qua tơ → con nhện chỉ cần BƠM THÊM (replenished) mỗi ngày một lần, thay vì nửa giờ một lần.
+#WIC H
+P The cane toad was brought to Australia in 1935 to eat the beetles that were destroying the sugarcane. The beetles lived at the top of the cane, and the toads, which are poor climbers, lived at the bottom. The two seldom met. The toads ate everything else, and they poisoned whatever tried to eat them. An animal that had been chosen for its appetite turned out to have nothing wrong with the appetite. What had been ______ was the plant.
++ overlooked
+- overpraised || Không ai khen cây mía; lỗi là không để ý rằng bọ ở ngọn còn cóc thì ở gốc.
+- poisoned || Cóc đầu độc những con ăn nó; không có gì cho thấy cây mía bị nhiễm độc.
+- replaced || Cây mía vẫn là cây mía; thứ được đưa từ nơi khác tới là con cóc.
+E Cóc ăn khỏe đúng như mong đợi, nhưng người ta quên tính tới chiều cao cây mía → cái bị BỎ QUA (overlooked) là cái cây.
+#WIC X
+P A horned lizard of the American desert has one last defense, and it is an odd one. When a coyote or a fox has it by the head, the lizard squirts blood from the corners of its eyes into the animal's mouth. Coyotes drop it at once and shake their heads. People who have tasted the blood report nothing remarkable, and a roadrunner, which also hunts the lizard, pays no attention to it. The lizard seems to know this, for it never bleeds at a roadrunner. What looks like an act of desperation is, on closer inspection, a remarkably ______ one.
++ discriminating
+- generous || Con vật tiết kiệm máu: nó chỉ dùng chiêu này với kẻ thù sợ máu.
+- reckless || "Reckless" cùng nghĩa với vẻ ngoài tuyệt vọng, mà câu này lại nói điều trái với vẻ ngoài ấy.
+- ineffective || Chó sói đồng cỏ nhả ra ngay, nên chiêu này rất hiệu quả với đúng đối tượng.
+E Chỉ phun máu với sói, cáo; không bao giờ phun với chim chạy → một hành động CÓ CHỌN LỌC (discriminating).
+K "What looks like... is, on closer inspection" báo từ cần điền trái với "desperation". Trái với liều mạng là biết chọn lúc, chọn kẻ; chi tiết con chim chạy chính là bằng chứng.
+#WIC X
+P Every new medicine is tested against something, and the makers may choose what. A pill for headaches will look well beside a sugar pill and may look very ordinary beside the best pill already sold. Both results are true, and both may be printed. In one review of five hundred such trials, almost none of the numbers were found to be wrong. The reviewers were not reassured by this. To catch a false number, they wrote, one has only to check it, but there is no sum that will reveal a question that has been ______ put.
++ shrewdly
+- carelessly || Câu hỏi được chọn rất khéo để thuốc trông tốt; không có gì là cẩu thả.
+- honestly || Nếu hỏi một cách ngay thẳng thì người rà soát đã chẳng có gì phải lo.
+- repeatedly || Vấn đề nằm ở cách chọn vật so sánh, không ở chỗ hỏi bao nhiêu lần.
+E Số liệu đúng cả, chỗ gian nằm ở việc CHỌN so với cái gì → một câu hỏi được đặt ra rất KHÔN KHÉO (shrewdly).
+K Người rà soát không yên tâm dù số nào cũng đúng. Vậy sự thiên lệch phải nằm ở câu hỏi, và phải là cố ý, vì "the makers may choose what".
+#WIC X
+P Zhang Heng, a court astronomer in China, built in the year 132 a bronze jar that was said to report distant earthquakes. Eight dragons around its rim each held a ball, and a shock from any direction would make one dragon drop its ball into the mouth of a toad below. One day a ball fell, and nobody in the capital had felt anything. The scholars found this very strange. Some days later a messenger rode in from the west with news of an earthquake four hundred miles away. The chronicle that tells the story records no apology. It notes only that from then on the clerks were ordered to write down the direction of every ball, which is perhaps as handsome a ______ as an office can make.
++ concession
+- refusal || Ghi lại mọi lần bóng rơi là chịu tin cái bình, không phải từ chối nó.
+- calculation || Các thư lại chỉ ghi hướng bóng rơi; câu này nói về việc họ chịu nhận mình sai.
+- promise || Mệnh lệnh đã được thi hành; điểm chính là thái độ thay đổi, không phải lời hứa.
+E Không có lời xin lỗi, nhưng từ đó phải ghi hướng của mọi quả bóng → một sự THỪA NHẬN (concession) theo kiểu của cơ quan.
+K "Records no apology. It notes only that..." → hành động thay cho lời xin lỗi. Từ cần điền phải cùng loại với "apology" mà một văn phòng có thể "make".
+#TSP H
+P The following text is from George and Weedon Grossmith's 1892 novel "The Diary of a Nobody." The speaker is a London clerk. Why should I not publish my diary? I have often seen reminiscences of people I have never even heard of, and I fail to see—because I do not happen to be a 'Somebody'—why my diary should not be interesting. My only regret is that I did not commence it when I was a youth.
+Q Which choice best states the main purpose of the text?
++ To let a narrator defend a project in a way that reveals his sense of his own importance
+- To let a narrator express his doubts about whether his diary deserves to be read by others || Ông hỏi "Why should I not" và không tìm ra lý do nào; ông không hề nghi ngờ.
+- To let a narrator complain that the memoirs of famous people are seldom worth reading || Ông nói tới người ông chưa nghe tên bao giờ, và dùng họ làm cớ, không chê sách họ dở.
+- To let a narrator explain which events of his youth first led him to begin keeping a diary || Ông tiếc là hồi trẻ KHÔNG viết, nên không có chuyện thời trẻ nào được kể.
+E Ông cãi cho việc in nhật ký; điều duy nhất ông tiếc là chưa viết sớm hơn → lộ ra ông thấy mình quan trọng.
+#TSP X
+P Schools of speed reading promise two thousand words a minute, and they offer proof. Students are tested before the course and after it. By the end, their eyes do move down a page at that speed, and they still answer more than half of the questions that are put to them about it. **What the schools do not mention is a third test, which anyone can give.** Hand the questions, without the page, to people who have taken no course. In one study they, too, answered more than half, because most of the questions could be worked out from common sense and from one another. The speed is real. What the questions had measured is less clear.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It leads into a comparison that deprives the proof offered by the schools of much of its value.
+- It introduces evidence that the students' eyes do not really move as fast as the schools have claimed. || "The speed is real": tốc độ mắt không bị bác; cái bị nghi là bài kiểm tra hiểu.
+- It explains why the schools of speed reading test their students both before the course and after it. || Lý do kiểm tra hai lần không được bàn; câu này nói về phép thử thứ ba mà trường bỏ qua.
+- It concedes that the questions used by the schools are harder than those that other people could answer. || Ngược lại: người chưa đọc trang ấy cũng trả lời được hơn nửa, tức là câu hỏi dễ đoán.
+E Trước: bằng chứng của trường (trả lời được hơn nửa). Sau: người KHÔNG đọc cũng trả lời được hơn nửa → bằng chứng ấy mất giá trị.
+K Tìm con số lặp lại: "more than half" xuất hiện hai lần, một lần cho học viên, một lần cho người không đọc. Câu in đậm là bản lề dẫn từ lần thứ nhất sang lần thứ hai.
+#CTC X
+P1 A skeleton in a museum case was once somebody's grandmother. Descendants who ask for her return should not have to prove that she would have minded. We do not ask that of anyone else who wishes to bury the dead.
+P2 Among the people I work with, some want every ancestor sent home, and others, no less devoted, have asked the museum to keep theirs, because what the bones can tell about old illnesses may help grandchildren who have them. What has wronged both is that for a century nobody asked.
+Q Based on the texts, how would the author of Text 2 most likely regard the position taken in Text 1?
++ As sound in leaving the matter to descendants, but as assuming too readily what all descendants want
+- As mistaken, because the knowledge to be gained from the bones matters more than the wishes of descendants || Text 2 coi việc "nobody asked" là điều sai; tác giả đặt ý muốn của con cháu lên trước.
+- As sound, because it recognizes that most of the descendants would prefer to have the bones stay in museums || Text 1 chỉ nói tới người xin đưa về, và Text 2 không nói số đông muốn gì.
+- As unfair to museums, which have for a century been careful to consult the families of those whose bones they keep || "For a century nobody asked": bảo tàng đã không hỏi ý kiến ai.
+E Hai bài cùng cho rằng con cháu là người quyết định. Text 2 thêm: con cháu không phải ai cũng muốn một điều.
+K Tìm chỗ CHUNG trước (quyền của con cháu), rồi chỗ Text 2 bổ sung ("others, no less devoted"). Đáp án dạng "đúng ở..., nhưng..." phải khớp cả hai nửa.
+#CID H
+P The following text is from Elizabeth von Arnim's 1898 novel "Elizabeth and Her German Garden." I love my garden. I am writing in it now in the late afternoon loveliness, much interrupted by the mosquitoes and the temptation to look at all the glories of the new green leaves washed half an hour ago in a cold shower.
+Q Based on the text, what makes it hard for the narrator to go on with her writing?
++ She is distracted both by something unpleasant and by something beautiful.
+- She is waiting for a shower of rain to end so that she can go out to the garden. || Mưa đã tạnh nửa giờ trước, và bà đang ngồi ngay trong vườn.
+- She finds that there is not enough light in the garden late in the afternoon. || "Late afternoon loveliness" là lời khen cảnh chiều, không phải lời than thiếu sáng.
+- She cannot find the words to describe how much the garden means to her. || Câu đầu nói thẳng "I love my garden"; bà không hề bí từ.
+E "much interrupted by the mosquitoes [khó chịu] and the temptation to look at all the glories [đẹp]" → hai thứ trái ngược cùng làm bà phân tâm.
+#CID X
+P The first Post-it notes owed their existence to a failure, as everybody knows. Spencer Silver had been trying to make a very strong glue and had made a very weak one. What is less often told is how long the failure lasted. For five years Silver went about the company giving talks on a glue that held paper and let it go, and his colleagues listened politely. He was sure that it was a solution, and he said so; he could not say to what. Then one of the listeners, Art Fry, lost his place in a book of hymns when the paper markers slid out, and remembered the talk. It is usual to say that Fry supplied the idea. One might as well say that he supplied the problem, and that the idea had been walking the halls for years in search of one.
+Q Which choice best states the main idea of the text?
++ What Silver's discovery had lacked was not merit but a need that it could answer, and Fry's trouble provided one.
+- Silver's colleagues failed to understand his talks because he had not made clear how the new glue had been produced. || Đồng nghiệp nghe lịch sự; cái thiếu là CÔNG DỤNG, không phải cách chế ra keo.
+- Fry deserves more credit than Silver, because without him nobody would have remembered the glue after five years. || Câu kết kéo công về phía Silver: ý tưởng đã "walking the halls for years".
+- Discoveries that are made by accident usually take longer to find a use than discoveries that are made on purpose. || Đoạn kể một trường hợp, không rút ra quy luật so sánh nào.
+E "a solution... he could not say to what" → thiếu BÀI TOÁN. Fry đánh rơi giấy đánh dấu → đem tới bài toán.
+K Câu cuối đảo lời kể quen thuộc: Fry đưa "the problem", không phải "the idea". Đáp án phải giữ cú đảo ấy.
+#COT H
+P "One day I wrote her name upon the strand" is a 1595 sonnet by Edmund Spenser. The speaker writes the name of the woman he loves in the sand, and the tide washes it away. A student claims that the speaker expects his own writing to keep the woman's memory alive after her death.
+Q Which quotation from the sonnet most effectively illustrates the student's claim?
++ "My verse your virtues rare shall eternize, / And in the heavens write your glorious name."
+- "Again I wrote it with a second hand, / But came the tide, and made my pains his prey." || Ông viết lại tên trên cát và lại bị cuốn mất: việc viết này không giữ được gì.
+- "'Vain man,' said she, 'that dost in vain assay / A mortal thing so to immortalize;'" || Đây là lời CÔ GÁI cho rằng ông phí công, trái với điều ông trông đợi.
+- "For I myself shall like to this decay, / And eke my name be wiped out likewise." || Vẫn lời cô gái: cô tin mình và tên mình sẽ tan biến.
+E "his own writing" = "My verse"; "keep alive" = "shall eternize" (làm cho bất tử).
+#COT X
+P Plants called resurrection ferns can lose almost all of their water, turn brown and brittle, and become green again within a day of rain. Most plants that are dried in this way die, because their cells collapse and tear. Botanist Thandeka Mokoena claims that what saves the fern is a sugar that it produces as it dries, which holds the parts of the cell in place as water once did, and that the slow pace at which the fern dries matters only because it gives the plant time to make enough of the sugar.
+Q Which finding, if true, would most directly support Mokoena's claim?
++ Ferns that were dried too quickly to make the sugar died, but ferns that had been given the sugar beforehand lived even when they were dried just as quickly.
+- Ferns that were dried over several days lived much more often than ferns that were dried within a few hours, whatever the temperature at which they were kept. || Chỉ cho thấy khô chậm thì tốt, chưa biết có phải NHỜ có thời gian làm đường hay không.
+- Ferns that had been dried for a year contained as much of the sugar as ferns that had been dried for a week, and both became green again within a day of rain. || Cho thấy đường bền lâu, nhưng không thử trường hợp thiếu đường hay khô nhanh.
+- Ferns contained more of the sugar at the end of a dry season than at the beginning of it, and so did two other plants that are able to survive being dried. || Đường đi cùng với việc sống sót, nhưng đi cùng không có nghĩa là nguyên nhân.
+E Claim có hai tầng: đường cứu cây, và khô chậm CHỈ quan trọng vì kịp làm đường. Cho sẵn đường mà khô nhanh vẫn sống → đúng cả hai.
+K Chữ "only because" là chìa khóa. Muốn kiểm nó phải tách hai thứ vốn đi cùng nhau: khô nhanh NHƯNG có đường. Chỉ một lựa chọn làm vậy.
+#COQ X
+P A chain of bakeries began printing the number of calories beside every item in half of its shops. In the following month, customers in those shops bought items with fewer calories than before, and the company called the plan a success. A nutritionist who advised the company pointed out that the whole of the difference had come from one group. Customers who came every day had not changed at all. She warned that the effect might therefore be small in the long run, since ______
+T Average Calories per Purchase in Shops That Printed Calories
+R Type of customer | Before | After | Share of yearly sales
+R Daily | 410 | 411 | 70%
+R Weekly | 420 | 415 | 22%
+R First-time | 450 | 372 | 8%
+Q Which choice most effectively uses data from the table to complete the statement?
++ the customers whose purchases fell sharply, from 450 calories to 372, account for only 8% of yearly sales.
+- daily customers, who account for 70% of yearly sales, had been buying items with fewer calories than the others. || Số đúng (410 là thấp nhất), nhưng không giải thích vì sao TÁC DỤNG của kế hoạch sẽ nhỏ.
+- weekly customers, who account for 22% of yearly sales, went from an average of 420 calories to one of 415. || Nhóm này gần như không đổi; câu cần nói tới nhóm tạo ra toàn bộ khác biệt.
+- first-time customers bought items with more calories than the others did before the numbers were printed. || Đúng (450), nhưng thiếu phần doanh số nên không cho thấy tác dụng nhỏ đi.
+E Toàn bộ khác biệt đến từ khách lần đầu (450 → 372), mà nhóm ấy chỉ là 8% doanh số → về lâu dài tác dụng nhỏ.
+K "Since" đòi một lý do cho "small in the long run". Cần ghép hai cột: ai thay đổi, và họ chiếm bao nhiêu.
+#INF H
+P The impala, an antelope of the African savanna, is often found feeding beside baboons. Baboons watch from the trees and bark when a leopard is near, and impalas have a keener nose and raise the alarm for dangers that the baboons cannot see. Each seems to gain. Yet in the dry season, when green grass is scarce, baboons sometimes kill and eat newborn impalas. Mothers with very young calves are almost never seen near baboons in those months, while impalas without calves stay as close to them as before. This suggests that the impalas ______
+Q Which choice most logically completes the text?
++ weigh the protection that the baboons offer against the danger that they pose.
+- have learned in the dry season to warn baboons only of the dangers that they cannot see. || Đoạn không nói linh dương thay đổi cách báo động theo mùa.
+- are unable to tell baboons that have eaten a calf from baboons that have never done so. || Không có chi tiết nào về việc phân biệt từng con khỉ.
+- depend on the baboons more in the dry season than they do when green grass is plentiful. || Con không có con nhỏ thì vẫn ở gần "as before", tức là không phụ thuộc hơn.
+E Có con nhỏ (nguy cơ cao) thì tránh, không có con nhỏ (nguy cơ thấp) thì vẫn ở gần → chúng CÂN giữa lợi và hại.
+#INF X
+P Rotifers are animals smaller than a grain of salt, and one large group of them contains no males. The females have been producing daughters without fathers for some forty million years. By every rule this should have ended them. Animals that do not mix their genes with others cannot easily get rid of harmful ones, and they are helpless against a parasite that has once learned how to attack them. But rotifers can be dried to dust and blown away by the wind, and they wake when they are wet. The fungus that kills them cannot survive so long a drying. It may be, then, that the rotifers have done without mates for so long because ______
+Q Which choice most logically completes the text?
++ they can leave a parasite behind instead of having to change in order to resist it.
+- the fungus that kills them has never learned how to attack animals without males. || "The fungus that kills them": nấm có tấn công và giết được chúng.
+- being dried to dust from time to time removes the harmful genes that they carry. || Đoạn nói khô đi thì thoát được NẤM; không có cơ sở nào về việc loại gen xấu.
+- females that are carried by the wind are more likely to meet rotifers of other groups. || Gặp nhóm khác để ghép đôi thì trái với điều cần giải thích: sống không cần bạn tình.
+E Không ghép đôi thì không đổi gen để chống ký sinh được. Nhưng khô và bay đi thì nấm chết, rotifer sống → chúng BỎ lại ký sinh thay vì chống nó.
+K Đoạn nêu hai mối nguy của việc không có con đực, rồi chỉ giải một mối (nấm). Đáp án phải nối đúng mối nguy với cách thoát được mô tả ngay trước chỗ trống.
+#BOU H
+P Where the sea floor is cracked, cold water rich in methane seeps up through the mud. No light reaches these ______ whole communities live there, fed by bacteria that draw their energy from the gas. Some of the tube worms around the cracks grow less than an inch a year, and the largest are thought to be more than three hundred years old.
++ places, yet
+- places yet, || "Yet" nối hai mệnh đề nên dấu phẩy phải đứng trước nó, không đứng sau.
+- places || Không có dấu và không có từ nối thì hai câu độc lập dính vào nhau.
+- places, || Một dấu phẩy không đủ để nối hai mệnh đề độc lập.
+E "No light reaches these places" | "whole communities live there" → hai mệnh đề độc lập trái ý nhau: dấu phẩy + yet.
+#BOU H
+P A barrier island is a long strip of sand that lies between the open sea and the coast, and it is never still. Storms wash sand from its front over to its back, so that over the centuries the whole island rolls slowly toward the land. Houses that are built on it do not ______ is why the same town may have lost three lighthouses to the sea in two hundred years.
++ roll, which
+- roll. Which || "Which is why..." là mệnh đề quan hệ, tách riêng thành câu thiếu.
+- roll; which || Dấu chấm phẩy không đứng trước một mệnh đề phụ bắt đầu bằng "which".
+- roll which || Mệnh đề "which" ở đây bổ nghĩa cho cả ý trước, phải có dấu phẩy ngăn.
+E "which is why..." bổ nghĩa cho cả mệnh đề trước (nhà không lăn theo) → nối bằng dấu phẩy.
+#BOU X
+P Joseph von Fraunhofer, who ground the finest lenses in Europe, noticed in 1814 that the rainbow made by sunlight is crossed by hundreds of thin dark lines. He measured the position of more than five hundred of ______ they were missing colors, each swallowed by some substance on the way, was not understood for another forty-five years, by which time the man who had mapped them was long dead.
++ them. That
+- them, that || Chỉ có dấu phẩy thì hai câu độc lập bị nối sai: câu sau có động từ chính "was not understood".
+- them that || Không có dấu thì "that they were missing colors" bị đọc như bổ nghĩa cho "them" và câu sau mất chủ ngữ.
+- them; which, that || Thêm "which" làm "was not understood" thuộc mệnh đề phụ, không đứng sau chấm phẩy được.
+E "That they were missing colors... was not understood": cả mệnh đề "That..." làm chủ ngữ của câu mới → dấu chấm.
+K Gặp "that" ngay sau chỗ trống, hãy tìm động từ phía sau. "was not understood" cần chủ ngữ, và chủ ngữ ấy chính là cả cụm "That they were missing colors".
+#BOU X
+P Rocks in many deserts are covered with a black coating called desert varnish, which is thinner than a sheet of paper. Most of it is clay that the wind has brought, and an inch of it would need millions of years to build up. The coating takes its color from manganese—a metal that the stone beneath it hardly ______ is thought to have been laid down, over thousands of years, with the help of microbes.
++ contains—and
+- contains, and || Cụm chen đã mở bằng gạch ngang sau "manganese" nên phải đóng bằng gạch ngang, không bằng dấu phẩy.
+- contains and || Cụm chen không được đóng, nên "is thought" bị gắn nhầm vào "the stone" hay "a metal".
+- contains; and || Chấm phẩy không đóng được cụm mở bằng gạch ngang, và phần sau "and" không có chủ ngữ riêng.
+E "The coating takes its color from manganese [—a metal that the stone hardly contains—] and is thought...": gạch ngang mở thì gạch ngang đóng.
+K Bỏ cụm chen ra và đọc phần còn lại: "The coating takes its color from manganese and is thought to have been laid down". Câu trôi chảy, vậy cụm ở giữa cần cùng một loại dấu ở hai đầu.
+#FSS H
+P A seamount is a mountain that does not reach the surface of the sea. Currents that strike its side are turned upward and carry food with them, and for that reason the water above a seamount, like the slopes below it, ______ with life that is absent from the flat sea floor a few miles away.
++ teems
+- teem || Chủ ngữ là "the water", số ít; cụm "like the slopes below it" nằm giữa hai dấu phẩy không tính.
+- teeming || Dạng "-ing" làm mệnh đề sau "and" không có động từ chính.
+- have teemed || Chủ ngữ số ít không đi với "have", và đoạn tả điều luôn đúng ở hiện tại.
+E Chủ ngữ "the water (above a seamount, like the slopes...)" số ít → teems.
+#FSS H
+P Pluto's largest moon, Charon, is half as wide as Pluto itself. The two keep the same side turned toward each other forever, and they circle a point in empty space between them. Only one half of Pluto, therefore, has a moon in its sky. Seen from that half, ______
++ Charon never rises or sets but hangs in one place in the sky.
+- there is never a time when Charon rises or sets in the sky. || Cụm "Seen from that half" phải tả thứ được nhìn thấy; "there" không phải thứ ấy.
+- the sky always has Charon hanging in the same place in it. || Đặt "the sky" làm chủ ngữ thì thành bầu trời được nhìn thấy, không phải Charon.
+- an observer would find that Charon never rises or sets. || Người quan sát là người NHÌN, không phải thứ được nhìn thấy.
+E "Seen from that half" (bị động) tả vật ĐƯỢC nhìn → ngay sau dấu phẩy phải là Charon.
+#FSS X
+P Capuchin monkeys in one valley in Brazil crack nuts with stones, and archaeologists have dug up stones that the monkeys' ancestors used three thousand years ago. Not until the layers of soil had been compared ______ that the tools had changed: small stones had given way to large ones, and then to small ones again, as the nuts of the valley changed.
++ did the researchers realize
+- the researchers realized || "Not until..." đứng đầu câu thì mệnh đề chính phải đảo trợ động từ lên trước chủ ngữ.
+- the researchers did realize || Có "did" nhưng chưa đảo: "did" phải đứng trước "the researchers".
+- had the researchers realized || Có đảo, nhưng quá khứ hoàn thành đặt việc nhận ra TRƯỚC việc so sánh, trái với "not until".
+E "Not until + mệnh đề" đứng đầu → đảo ngữ ở mệnh đề chính: did the researchers realize.
+K Hai việc phải kiểm: có đảo không, và thì nào. So sánh xong (had been compared) rồi MỚI nhận ra, nên việc nhận ra ở quá khứ đơn: did realize.
+#TRA H
+P The spitting cobra of Africa can hit a pair of eyes from eight feet away. It does not aim at where the eyes are. When scientists wore a visor and moved their heads, they found that the snake began to spray only after the head had started to move, and that the venom landed where the head would be a fifth of a second later. ______ a snake with a brain the size of a pea had done what an outfielder does in running to meet a ball.
+Q Which choice completes the text with the most logical transition?
++ In effect,
+- For all that, || Câu sau không trái với kết quả đo; nó gọi tên điều kết quả ấy có nghĩa.
+- In addition, || Câu sau không thêm một phát hiện mới, chỉ nói lại phát hiện bằng hình ảnh dễ hiểu.
+- Until recently, || Không có sự thay đổi nào theo thời gian giữa trước đây và bây giờ.
+E Kết quả đo: phun tới chỗ đầu SẼ ở đó → nói gọn lại, nó đón đầu như cầu thủ đón bóng: In effect.
+#TRA H
+P Impressed by the strength of its shell, engineers studied the sand dollar, a flat relative of the sea urchin, as a model for light roofs. Its two faces are joined by hundreds of thin pillars, and a load that is placed on one point spreads at once through all of them. Nature did not design it for loads, however. A sand dollar lies buried just below the surface of the sand and has little to carry. ______ the pillars seem to have grown where currents would otherwise lift and flip the animal: they make it heavy.
+Q Which choice completes the text with the most logical transition?
++ Rather,
+- Accordingly, || Câu trước phủ nhận một mục đích; câu sau đưa ra mục đích khác, không phải hệ quả của nó.
+- Similarly, || Chịu tải và làm nặng thân là hai công dụng khác nhau, được đặt đối nhau.
+- Even then, || Không có điều kiện hay thời điểm nào để "ngay cả khi ấy" chỉ về.
+E "did not design it for loads... has little to carry" (KHÔNG phải A) → mà là B: làm con vật nặng để khỏi bị lật: Rather.
+#TRA X
+P Blue holes, old mines, and wells have all been said to have no bottom, and the claim is easily tested with a weight and a line. It is harder to know what to say of the cloud of comets named for Jan Oort. It is supposed to surround the solar system at a distance so great that light needs a year or more to cross it. No telescope has seen a single object in it. The only evidence is that new comets keep arriving, from every direction, on paths that lead back there. ______ almost no astronomer doubts that it exists.
+Q Which choice completes the text with the most logical transition?
++ Slender as this may seem,
+- Because of this distance, || Khoảng cách xa làm khó thấy hơn, không phải lý do khiến các nhà thiên văn tin.
+- To take one example, || Câu cuối là đánh giá chung về cả đám mây, không phải một ví dụ.
+- Until such a line is found, || Sợi dây dò chỉ dùng cho giếng và hố; câu cuối nói họ ĐÃ tin, không chờ gì nữa.
+E Bằng chứng duy nhất là gián tiếp (ít) NHƯNG gần như ai cũng tin → Slender as this may seem (dù trông mỏng manh).
+K "The only evidence" báo ít bằng chứng; "almost no astronomer doubts" báo niềm tin mạnh. Từ nối phải vừa chỉ về bằng chứng ấy vừa nhượng bộ.
+#SYN H
+N The thorny devil is a small lizard of the Australian desert.
+N Its skin is covered with spines, and between them run grooves thinner than a hair.
+N Water that touches any part of the skin is drawn along the grooves to the corners of the mouth.
+N The lizard can take in water by standing on damp sand.
+N It moves its jaws to swallow, but its tongue does not touch the water.
+Q The student wants to emphasize an unusual feature of the way in which the thorny devil drinks. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The thorny devil can drink with its feet: grooves in its skin draw water from damp sand all the way to its mouth.
+- The thorny devil, a small lizard whose skin is covered with spines, lives in the desert of Australia, where the sand may be damp. || Giới thiệu con vật và nơi sống, chưa nói nó uống nước thế nào.
+- Like other lizards, the thorny devil moves its jaws when it swallows the water that has reached the corners of its mouth. || Nhấn điểm GIỐNG loài khác, trong khi đề đòi điều khác thường; ghi chú cũng không so với loài khác.
+- Between the spines of the thorny devil, a small lizard, run grooves that are thinner than a hair and that cover its whole body. || Tả các rãnh mà không nói chúng để làm gì, nên không thấy điều lạ khi uống.
+E "Unusual feature of the way it drinks" → uống qua da chân: rãnh dẫn nước từ cát ẩm tới miệng.
+#SYN X
+N The transistor, a tiny switch without moving parts, was first shown to the public in June 1948.
+N The New York Times gave it four and a half inches on page 46, in a column of radio news.
+N Most newspapers did not mention it at all.
+N By 1954, transistors were being used in hearing aids and pocket radios.
+N A single modern computer chip may contain more than fifty billion of them.
+Q The student wants to contrast the attention that the transistor first received with its later importance. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ The New York Times gave the transistor a few inches on page 46 in 1948; today a single computer chip may contain more than fifty billion of them.
+- First shown to the public in June 1948, the transistor was being used in hearing aids and in pocket radios only six years later, in 1954. || Cho thấy tiến triển nhanh, không nói gì về việc ban đầu ít được chú ý.
+- Most newspapers did not mention the transistor when it was first shown, and the New York Times placed it in a column of radio news. || Chỉ có nửa đầu (bị coi nhẹ), thiếu tầm quan trọng về sau.
+- The transistor, which is a tiny switch without moving parts, is now so important that a modern computer chip may contain billions of them. || Chỉ có nửa sau, thiếu sự thờ ơ lúc đầu nên không có tương phản.
+E Cần hai đầu: lúc đầu vài inch ở trang 46 ↔ bây giờ năm mươi tỉ trên một con chip.
+K Gạch hai cột: "attention at first" và "importance later". Ba câu sai đều đúng sự thật nhưng mỗi câu chỉ đầy một cột.

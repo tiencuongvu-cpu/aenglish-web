@@ -1,0 +1,648 @@
+@t59a.1 45a5e4
+S Con chipmunk nhét hạt vào túi má cho tới khi mặt rộng gấp ba, rồi chạy về đổ hết xuống một căn phòng dưới đất.
+S Câu cuối giả sử không có túi: muốn được "the same amount of food" thì phải đi nhiều chuyến.
+S Việc nó đi nhiều chuyến để làm là thu thức ăn về: gather.
+A Share = chia sẻ. Cả đoạn chỉ có một con sóc mang hạt về kho của nó, không có con thứ hai để chia.
+C Taste = nếm. Nếm thì một chuyến là đủ, không cần "many trips".
+D Plant = trồng. Hạt được đổ vào phòng chứa chứ không vùi xuống đất cho mọc.
+M Gặp câu "Without X, ... would have to", hãy hỏi X giúp việc gì, rồi chọn từ gọi tên đúng việc đó.
+@t59a.2 b2953b
+S Phi công khinh khí cầu không rẽ trái hay phải được, chỉ làm bóng lên hoặc xuống được.
+S Nhưng gió "blows one way near the ground and another way higher up": mỗi độ cao là một hướng đi.
+S Lên tới độ cao nào là đi theo hướng ở đó, tức là phi công chọn hướng: chooses.
+A Loses = mất. Mất hướng là chuyện của phi công kém, còn câu nói "a good pilot".
+B Hides = giấu. Hướng bay ai đứng dưới cũng thấy, và không có lý do nào để giấu.
+D Forgets = quên. Đổi độ cao là một việc làm có tính toán, người đang quên hướng thì không làm thế.
+M Cụm "by + V-ing" ở cuối câu cho biết cách làm. Đọc nó trước, rồi hỏi cách ấy đem lại điều gì.
+@t59a.3 808394
+S Chân chim shrike "too weak to hold such large animals" trong lúc nó xé mồi.
+S Nó xiên mồi lên gai, và ở đó "the meat stays still". Cái gai đang giữ mồi thay cho chân.
+S "In other words" yêu cầu nói gọn lại ý ấy: cái gai replaces, thay cho bộ vuốt khỏe mà nó thiếu.
+A Damages = làm hỏng. Con chim không có vuốt khỏe thì chẳng có gì để bị gai làm hỏng.
+B Resembles = trông giống. Đây là bẫy gần nhất, vì gai và vuốt cùng nhọn. Nhưng hai câu trước chỉ nói về công việc giữ mồi, không nói về hình dáng.
+C Sharpens = mài sắc. Mài một thứ "that the bird does not have" là chuyện vô lý.
+M "In other words" nghĩa là câu này không có ý mới. Tóm câu đứng trước trong vài chữ rồi so với từng lựa chọn.
+@t59a.4 97dd9f
+S Với hành khách đọc sách, mắt báo không có gì chuyển động, còn tai trong "feels every turn in the road".
+S Đoạn gọi tình trạng đó bằng một từ: eyes and ears "disagree".
+S Người lái không bị như vậy, tức là không nhận những tin trái nhau: conflicting.
+B Frightening = đáng sợ. Người ngồi xe thấy khó chịu trong người, không phải sợ.
+C Detailed = chi tiết. Tai của người lái cũng cảm thấy từng khúc cua, nên hai người nhận tin chi tiết như nhau.
+D Delayed = bị trễ. Mắt và tai báo về cùng lúc; cái sai là nội dung không khớp, không phải giờ tới.
+M "Such" trỏ ngược lên. Tìm từ phía trên mà "such ___" đang nhắc lại, ở đây là "disagree".
+@t59a.5 88fc51
+S Lá và rêu giữ các giọt nước từ mây cho tới khi nước "runs down to the roots". Khi cây bị chặt, mây vẫn qua mà suối cạn.
+S Vậy nước trong suối có được là nhờ rừng gom về.
+S Câu cuối có khung "not merely using... It had been ___": từ cần tìm phải mạnh hơn "dùng", đó là thu hoạch, harvesting.
+A Wasting = lãng phí. Nếu rừng phí nước thì chặt rừng xong suối phải đầy hơn, mà thực tế suối cạn.
+B Measuring = đo. Rừng chỉ làm nước đọng lại và chảy xuống, không có phép đo nào.
+D Resisting = chống lại. Cây đón lấy nước trên từng chiếc lá, trái hẳn với đẩy ra.
+M "Not merely A. B" cho biết B cùng chiều với A nhưng đi xa hơn. Loại trước những từ ngược chiều.
+@t59a.6 4079d5
+S Tên ngày hôm ấy được viết hoa, "a Perfectly Awful Day", và được kể bằng ba vế đều nhau: chờ trong sợ, chịu bằng can đảm, quên cho nhanh. Đó là giọng đùa.
+S Hai câu sau liệt kê việc: sàn, ghế, giường, rồi chín mươi bảy đứa trẻ phải tắm, chải, cài áo.
+S Ghép lại: kể một cách hài hước về ngày ai cũng ngán vì công việc nó đem tới.
+B Câu này đổi cảm xúc ngược lại. "Dread" là nỗi sợ khi chờ một điều khó chịu, không phải háo hức.
+C Đoạn không có câu nào đòi thêm giờ chơi. Người kể đang cười chứ không lên tiếng bênh vực.
+D Chỗ sai là "so few workers": đoạn không hề đếm người làm, và sự sạch sẽ này chỉ dành cho một ngày trong tháng.
+M Hỏi mục đích của đoạn văn kể chuyện thì xét hai thứ: nội dung (ngày nhiều việc) và giọng kể (đùa). Đáp án đúng có cả hai.
+@t59a.7 9f2ab6
+S Câu trước cho biết nhu cầu: mã cần "a mark of its own" để máy tìm ra giữa bao nhiêu chữ và hình trên hộp.
+S Câu in đậm là việc làm: đo phần đen và phần trắng trong tạp chí, tờ rơi.
+S Câu sau cho biết để làm gì: tìm kiểu "that printers used least". Vậy câu in đậm tả công việc đi tìm một dấu không giống gì trong bản in thường.
+A Đảo thứ tự sự việc. Câu đầu nói mã được đặt làm cho "car parts" ngay từ đầu; tạp chí chỉ để đo.
+B Không có lỗi lầm nào. Mấy tuần đo đạc đem lại đúng thứ họ cần, tỉ lệ 1, 1, 3, 1, 1.
+C Nhầm việc của máy. Máy phải tìm ra cái mã, và đoạn không so tốc độ đọc chữ của máy với người.
+M Hỏi chức năng của một câu thì đọc câu ngay trước (cần gì) và câu ngay sau (để làm gì).
+@t59a.8 40fcd0
+S Text 1 đoán: pika sống ở thấp "will soon be gone", vì chúng không chịu được nóng.
+S Text 2 tìm thấy pika ở Oregon gần ngang mực nước biển: "They do very well".
+S Lý do có hai: khe đá phủ rêu mát như hầm, và rêu là thức ăn ngay tại chỗ. Đáp án B nói đủ chỗ trú và thức ăn.
+A Nửa đầu đã sai: người viết Text 2 không đồng ý rằng chúng sắp mất.
+C Dựng ra một chuyến di cư mà hai bài đều không kể.
+D Bẫy tinh vi. Text 2 công nhận mùa hè ở đó "far too hot for them"; pika sống được vì trốn nóng, không phải vì chịu nóng giỏi.
+M Với câu hỏi hai bài, tìm riêng điều Text 2 đồng ý (pika sợ nóng) và điều nó bổ sung (nơi thấp vẫn có chỗ mát).
+@t59a.9 600b1f
+S Câu hỏi bắt đầu bằng "why", nên tìm từ chỉ lý do trong đoạn: "for" và "because".
+S "For it's not the important thing in the story": nơi ấy không quan trọng với câu chuyện.
+S "Because it was probably very much like the place you live in yourself": người đọc tự hình dung được. Đáp án C gộp cả hai.
+A Không có người lạ hay lời dặn nào. Người không muốn kể là người kể chuyện.
+B Trái với chữ "medium-sized" được lặp lại hai lần: cỡ vừa, không phải lớn và nổi tiếng.
+D Đoạn so nơi ấy với chỗ ở của bạn bây giờ, không kể nó đã đổi khác về sau.
+M "For" đứng sau dấu phẩy trong văn cũ thường có nghĩa "vì". Hãy gạch chân nó như gạch chân "because".
+@t59a.10 4812c2
+S Câu chốt là "It is not really a fire", và lời giải thích nằm ngay sau đó.
+S Không khí dưới mây dông mang điện mạnh. Ở đầu một vật cao và nhọn, "the charge leaks into the air and makes it glow".
+S Đổi sang lời khác: điện thoát vào không khí từ đầu vật cao, là đáp án B.
+A Không có ánh sáng nào bị phản chiếu. Chính không khí phát sáng.
+C Trái với chi tiết "a hand held near it felt no heat".
+D Trái với "it did not burn the wood". Điện rỉ ra từ từ, khác với tia sét đánh xuống.
+M Hỏi nguyên nhân thì nhảy tới câu có động từ "makes", "causes", "leads to" rồi so từng chữ với đáp án.
+@t59a.11 be90da
+S Nhận định của Sant có hai vế: việc chính của con bố KHÔNG phải cho con ăn, MÀ là giữ xác chuột khỏi bị cướp.
+S Muốn biết con bố làm gì thì bỏ nó ra rồi xem điều gì hỏng.
+S Ở D, khi vắng bố, con non vẫn "grew just as well" (vế thứ nhất) nhưng chuột bị chiếm nhiều gấp ba (vế thứ hai).
+A Đo việc giữ thịt khỏi thối. Đó là một việc thứ ba, nhận định không nhắc tới.
+B Cho biết bố ở lại bao lâu, chưa cho biết trong thời gian ấy bố làm gì.
+C Nếu đúng thì làm yếu nhận định: vắng bố mà mẹ phải cho ăn nhiều hơn, tức là bố vốn có phần cho ăn.
+M Nhận định dạng "not A but B" cần bằng chứng chạm cả A lẫn B. Lựa chọn chỉ nói một bên thì chưa đủ.
+@t59a.12 abc7f9
+S Gạch hai ý trong nhận định: người cha muốn GIỮ tình yêu ấy, và giữ MÃI.
+S Ở A, ông nói "will not let you depart", không cho đi, và nơi giữ là "the round-tower of my heart", trong tim.
+S Cả hai ý đều có, nên A là câu minh họa.
+B Chỉ là lời mở bài, cho biết giờ nào trong ngày được gọi là giờ của trẻ con.
+C Ba cô bé đang tấn công thư phòng của cha. Người hành động là các con, chưa phải ý định của cha.
+D Gọi tên và tả từng cô con gái dưới ánh đèn. Có vẻ trìu mến nhưng không có ý giữ lại.
+M Dịch nhận định thành hai, ba chữ khóa (giữ, mãi) rồi tìm câu thơ có chữ cùng nghĩa với từng chữ ấy.
+@t59a.13 c873e8
+S Bà quản lý không chọn nơi đông khách nhất (Hill Park) mà chọn nơi "the most bottles had been filled".
+S Trên biểu đồ, cột cao nhất là River Park với 400 chai.
+S Cột thứ hai là Station Park, 300 chai, kém 100. Đáp án B đúng cả tên lẫn hai con số.
+A Số đọc đúng, 250 và 150. Nhưng Hill Park là nơi đông người nhất, và đoạn nói rõ bà không chọn nó.
+C Số cũng đúng, 300 và 250, nhưng đây là cột cao thứ nhì.
+D Đúng tên công viên, sai số: cột River Park lên tới 400, còn 300 là của Station Park.
+M Trước khi nhìn biểu đồ, viết ra tiêu chí chọn. Ở đây là "nhiều chai nhất", không phải "đông khách nhất".
+@t59a.14 ee4ee7
+S Ống hẹp và chỉ có một đầu hở. Con cái nằm trong cùng, con đực nằm gần cửa.
+S Con đực chui ra "several days earlier", nên nằm gần cửa thì ra được ngay.
+S Đảo lại, con đực nằm trong cùng. Đến lúc muốn ra, phía trước nó là những con cái chưa tới ngày: lối ra bị chặn.
+A Ong mẹ quyết định đực hay cái lúc đẻ. Xếp trước hay sau không làm mất khả năng ấy.
+B Nhầm vị trí với thời gian. Đổi chỗ nằm không làm con cái nở sớm lên.
+C Mỗi hai trứng có một vách bùn, nên số trứng như cũ thì lượng bùn cũng như cũ.
+M "If the order were reversed": vẽ nhanh cái ống với hai đầu, đổi chỗ rồi xem ai ra trước, ai đang chắn.
+@t59a.15 e47a4c
+S Thí nghiệm: bài hát bị cắt trước khi hết thì quay lại trong đầu thường hơn hẳn bài được nghe trọn.
+S Farrow giải thích rằng trí óc cứ quay về "a task that has been left undone".
+S Vậy muốn bài hát thôi quay lại thì làm cho nó xong: hát tới nốt cuối. Lời khuyên nghe lạ, "strange at first", vì phải hát đúng bài mình muốn quên.
+B Né bài hát là điều ai cũng nghĩ tới, không lạ chút nào, và việc dở dang vẫn dở dang.
+C Nghe vài giây đầu của bài khác là tạo thêm một bài bị bỏ dở, đúng thứ gây ra rắc rối.
+D Hát chậm đoạn đang lặp thì vẫn chưa đi tới hết bài.
+M Câu suy luận dạng lời khuyên: tìm nguyên nhân mà đoạn đưa ra (chưa xong), rồi chọn việc xóa đúng nguyên nhân ấy.
+@t59a.16 da990d
+S Trước chỗ trống: "The sun bear is the smallest bear... and it has the longest tongue" đã đủ câu.
+S Sau chỗ trống: "It uses it to reach honey" có chủ ngữ It và động từ uses, cũng đủ câu.
+S Hai câu đủ thì ngăn bằng dấu chấm.
+A Có "and" nhưng dấu phẩy đặt sai chỗ. Đúng ra phải đứng trước "and", không đứng sau.
+B Hai câu đủ mà chỉ có dấu phẩy ở giữa là lỗi nối câu (comma splice).
+D Không có dấu nào thì người đọc gặp "tongue it uses it" và không biết câu trước hết ở đâu.
+M Thử đọc riêng từng bên. Hai bên cùng đứng được một mình thì cần dấu chấm, chấm phẩy, hoặc dấu phẩy kèm liên từ.
+@t59a.17 204827
+S "An artist covers a copper plate with wax and draws through the wax with a needle": đủ câu.
+S "The plate is then lowered into acid": chủ ngữ plate, động từ is lowered, cũng đủ câu.
+S Hai bước nối nhau của một việc, nên chấm phẩy ngăn vừa khéo.
+B Thiếu dấu, hai câu dính thành "a needle the plate".
+C Dấu phẩy một mình không nối nổi hai câu đủ, kể cả khi có "then". "Then" là trạng từ, không phải liên từ.
+D Dấu hai chấm mở ra lời giải thích hoặc danh sách, và không đứng ngay trước "and".
+M "Then", "however", "therefore" không thay được liên từ. Thấy chúng ở vế sau thì vẫn cần chấm hoặc chấm phẩy.
+@t59a.18 a422f2
+S Tìm động từ chính: "was soon used by thousands". Chủ ngữ của nó là "The first public fountain".
+S Vậy "was opened in 1859 beside a church" chỉ là thông tin chen vào, phải mở bằng "which".
+S Cụm chen đã đóng bằng dấu phẩy sau "church", nên cũng phải mở bằng dấu phẩy: fountain, which.
+A Có "which" nhưng chỉ có dấu phẩy ở một đầu, cụm chen bị hở.
+C Chấm phẩy đòi một câu đủ ở phía sau, mà phần sau bắt đầu bằng "which".
+D Mất "which" thì câu có hai động từ "was opened" và "was soon used" tranh nhau một chủ ngữ.
+M Dấu phẩy thứ hai đã in sẵn trong đề là gợi ý. Thấy nó thì tìm chỗ đặt dấu phẩy thứ nhất.
+@t59a.19 a6b468
+S Vế trước: "A berry is picked... and passed from beak to beak down the row". Đủ câu.
+S Vế sau: "the last bird in line sometimes eats it, and sometimes sends it all the way back". Đủ câu.
+S Hai câu đủ nối ý liền nhau, nên dùng chấm phẩy.
+A Chỉ có dấu phẩy giữa hai câu đủ là lỗi nối câu.
+B Không dấu thì đọc thành "down the row the last bird", không rõ chim nào làm gì.
+D "And" đứng giữa hai dấu phẩy bị biến thành một từ chen vào, nên nó không còn nối hai câu nữa.
+M Câu dài có nhiều "and" dễ làm rối. Chỉ cần tìm cặp chủ ngữ và động từ ở mỗi bên chỗ trống.
+@t59a.20 851af6
+S Chủ ngữ của mệnh đề sau "and" là "each of them".
+S "Each" luôn là số ít. Chữ "them" đứng sau "of" không đổi được điều đó.
+S "Once a year, in spring" là thói quen, nên dùng hiện tại đơn bị động: is cut.
+A Were vừa là số nhiều vừa là quá khứ, trong khi các câu xung quanh đều ở hiện tại.
+B Have been là số nhiều, và thì hoàn thành không hợp với một việc lặp lại mỗi năm.
+C Are theo số nhiều của "alpacas" hay "them", đúng cái bẫy của câu này.
+M Gạch bỏ cụm "of them" rồi đọc lại: each... is cut.
+@t59a.21 a33e31
+S Câu mở bằng nơi chốn: "On top of every leg". Đó không phải chủ ngữ.
+S Chủ ngữ đứng sau động từ: "a flat, round stone", số ít.
+S Đoạn tả ở hiện tại (stand, can climb), nên dùng lies.
+A Have là số nhiều, và cả đoạn không dùng thì hoàn thành.
+B Lying không phải động từ chia thì. Câu sẽ không có động từ chính.
+C Lie đi với số nhiều. Dễ chọn nhầm vì "every leg" làm ta nghĩ tới nhiều cái chân.
+M Câu bắt đầu bằng "On", "In", "Under" + nơi chốn thì chủ ngữ thường nằm sau động từ. Đảo lại để thử: "A flat, round stone lies on top of every leg."
+@t59a.22 79321b
+S Sau dấu phẩy là câu chính: "a crab dies within minutes".
+S Phần trước dấu phẩy tả con cua ấy gặp chuyện gì, nên phải là một cụm phụ.
+S Con cua tự rơi xuống, ý chủ động: Falling into the lake by mistake.
+B Fell là động từ chia ở quá khứ nhưng không có chủ ngữ, nên không mở đầu cụm phụ được.
+C "It falls into the lake by mistake" là câu đủ. Nối tiếp bằng dấu phẩy thành lỗi nối câu.
+D "To have fallen" nói về mục đích hay giả định, trái với "by mistake", nghĩa là lỡ xảy ra.
+M Chỗ trống đứng đầu câu và có dấu phẩy phía sau: nghĩ tới dạng "-ing" hoặc "-ed", rồi hỏi chủ ngữ làm hay bị làm.
+@t59a.23 e43410
+S Câu đầu nói về nấm puffball lúc còn non: trắng, chắc, ăn được.
+S Câu sau nói nó "turns brown" và ruột thành bột khô, là lúc đã già.
+S Từ nối phải đưa người đọc từ lúc non sang lúc già: As it grows older.
+A "For this reason" biến việc chiên nấm thành nguyên nhân làm nấm đổi màu, vô lý.
+B Hai câu tả hai trạng thái trái nhau, không "in the same way".
+D Nấm già không phải là một ví dụ của món nấm chiên.
+M Câu mở bằng "When... is young" thường có một câu sau nói về giai đoạn kế tiếp. Tìm cụm chỉ thời gian.
+@t59a.24 c217de
+S Mốc đầu là "a bicycle of the 1870s", với lời giải thích vì sao bánh trước to.
+S Câu có chỗ trống kể chuyện xảy ra sau: dây xích ra đời, bánh to "lost its purpose".
+S Hai câu nối nhau theo thời gian, nên cần mốc thời gian kế tiếp: In the 1880s.
+A Dây xích khiến bánh to thành thừa. Hai thứ không cùng một lý do.
+C "Above all" nêu điều quan trọng nhất trong các ý cùng loại, mà câu sau kể một sự kiện mới.
+D Câu sau không nhắc lại lý do bánh to, nó kể lúc bánh to hết cần.
+M Khi lựa chọn có cả mốc năm lẫn từ nối quen, hãy xem đoạn có đi theo thời gian không. Có thì mốc năm thường đúng.
+@t59a.25 2e7c8f
+S Câu trước gây yên tâm: mảnh lớn đều được theo dõi, trạm vũ trụ tránh được.
+S Câu sau gây lo: hơn một triệu mảnh quá nhỏ để theo dõi, mà con ốc cũng làm vỡ được cửa kính.
+S Hai câu kéo về hai phía, nên dùng However.
+A "In fact" đẩy tiếp ý vừa nói cho mạnh hơn. Ở đây câu sau lại kéo ngược ý ấy.
+B Mảnh lớn thì theo dõi được, mảnh nhỏ thì không, nên không thể "similarly".
+D Theo dõi mảnh lớn không sinh ra một triệu mảnh nhỏ.
+M Ghi dấu cộng hay trừ cho mỗi câu: câu trước cộng (an toàn), câu sau trừ (nguy hiểm). Dấu khác nhau thì tìm từ đối lập.
+@t59a.26 f5df0b
+S Yêu cầu là trình bày "the results", kết quả của nghiên cứu ở Alaska.
+S Trong ghi chú, dòng bốn là cách làm (đánh dấu ba mươi quả, theo dõi hai tháng), dòng năm mới là kết quả.
+S B có kết quả: đi khoảng một inch mỗi ngày, gần như cùng hướng.
+A Chuyện đặt tên năm 1951, xảy ra trước nghiên cứu và không liên quan.
+C Tả quả rêu và nói chúng được đánh dấu. Người đọc vẫn chưa biết nhà nghiên cứu thấy gì.
+D Có nơi chốn và thời gian theo dõi, nhưng dừng ở cách làm.
+M Phân biệt "study", "method" và "results". Kết quả trả lời câu hỏi: họ tìm ra điều gì?
+@t59a.27 5b469e
+S Yêu cầu là đưa BẰNG CHỨNG rằng hố xanh ở Belize từng là hang khô.
+S Bằng chứng cần hai mảnh: thứ nhìn thấy được và lý do nó chứng minh.
+S D có đủ: thợ lặn thấy thạch nhũ trong hố, mà thạch nhũ "can form only in air".
+A Chỉ cho biết hình dáng và vị trí của hố hiện nay.
+B Kể lại điều cần chứng minh như thể đã biết chắc, không đưa ra dấu vết nào.
+C Nói vì sao miệng hố tròn. Trần hang có thể sập dù bên dưới khô hay ướt.
+M Với yêu cầu "give evidence", thử hỏi "sao bạn biết?". Câu nào trả lời được câu hỏi ấy mới là bằng chứng.
+@t59e.1 98a2e5
+S Bobcat để lại vết cào và mùi dọc theo rìa khu đất của mình, vì nó không muốn có con khác ở gần.
+S Con khác tới, gặp dấu rồi "usually turns back", tức là đã hiểu nơi này có chủ.
+S "This place ... to someone else": nơi này thuộc về con khác, belongs to.
+A Happens to = xảy ra với ai. Chỉ dùng cho sự việc, không dùng cho một khu đất.
+B Listens to = lắng nghe. Một nơi chốn không nghe được.
+C Returns to = quay về. Khu đất đứng yên, chỉ con vật mới quay về.
+M Chữ "to" đứng ngay sau chỗ trống cũng là manh mối. Ghép từng động từ với "to" và với chủ ngữ rồi đọc thử.
+@t59e.2 978ad9
+S Câu đầu cho thấy chó bloodhound rất giỏi: lần theo được người đã đi qua hai ngày trước.
+S Ở vài bang, "a judge will listen to" điều nó tìm ra. Tòa dựa vào nó để xét một vụ việc.
+S Người ta chỉ dựa vào thứ mình tin: trusted.
+A Hidden = bị giấu. Kết quả của con chó được đem ra trước tòa, công khai.
+C Hurried = bị giục. Đoạn không có chi tiết nào về làm nhanh hay chậm.
+D Feared = bị sợ. Thẩm phán nghe theo vì nó đúng, không phải vì nó dữ.
+M "That much" nhắc lại mức độ vừa kể. Hỏi: việc một thẩm phán nghe theo con chó cho thấy thái độ gì?
+@t59e.3 1b0fe6
+S Cát trượt dưới chân kiến, và mỗi lần antlion ném cát lại làm vách lở thêm.
+S Câu cuối có khung "The harder... the more": kiến càng cố thì càng lở nhiều cát.
+S Cát lở nhiều thì khó thoát hơn: escape trở nên unlikely.
+A Familiar = quen thuộc. Kiến không được kể là đã từng rơi vào đây.
+B Peaceful = yên bình. Cảnh vừa trèo vừa bị ném cát không yên bình chút nào.
+D Rapid = nhanh. Đây là bẫy của lẽ thường "càng cố càng nhanh", mà đoạn cho thấy điều ngược lại.
+M Với khung "The harder..., the more...", dựa vào chi tiết của đoạn để biết kết quả tốt lên hay xấu đi, đừng dựa vào lẽ thường.
+@t59e.4 9be993
+S Con bọ nằm ngửa bật người lên không để lật lại.
+S Nhưng nó "may fall on its back again", tức là lần đó chưa thành.
+S Chưa thành thì "simply" làm lại cú nhảy: repeats.
+B Measures = đo. Không có chi tiết nào nói con bọ để ý độ cao.
+C Prevents = ngăn. Cú nhảy là cách duy nhất để nó lật người, nên nó không ngăn.
+D Regrets = hối tiếc. "Simply" cho thấy nó làm tiếp ngay, không có cảm xúc gì.
+M "Again" và "in which case" cho biết tình huống quay về như cũ. Tình huống như cũ thì hành động cũng như cũ.
+@t59e.5 000bf8
+S Cầu vồng ban đêm có đủ màu như cầu vồng thường, nhưng mắt người nhìn màu kém khi ánh sáng yếu nên chỉ thấy vòm trắng.
+S "The colors are there": màu có thật, chỉ là mắt không nhận ra.
+S Máy ảnh làm cho thấy thứ vốn có mà bị khuất: reveal.
+A Soften = làm dịu. Màu đã nhạt tới mức không thấy, làm dịu thêm thì vô ích.
+B Replace = thay thế. Câu "The colors are there" nói màu đã có, không cần màu khác.
+C Borrow = mượn. Không hợp nghĩa với máy ảnh và màu sắc.
+M Khi đoạn nói một thứ "có đó nhưng không thấy", động từ tiếp theo thường là làm lộ ra: reveal, show, expose.
+@t59e.6 cccdbe
+S Người kể nhắc tên Mariposa rồi nói không biết cũng chẳng sao.
+S Lý do: nếu biết Canada thì bạn đã quen "a dozen towns just like it". Nó là một thị trấn tiêu biểu.
+S Câu cuối tả nó nằm bên hồ, dưới chân đồi. Vậy đoạn dùng để giới thiệu một thị trấn điển hình.
+A Trái với "just like it". Nó giống các nơi khác, không lớn nhanh hơn.
+C "It is of no consequence" nghĩa là không quan trọng. Đó là lời trấn an, không phải phàn nàn.
+D Đoạn tả cảnh đẹp nhưng không có lời khuyên dọn nhà nào, và không nhắc tới thành phố lớn.
+M Đoạn mở đầu truyện thường có mục đích giới thiệu. Xem nó giới thiệu cái gì, và như một thứ khác thường hay bình thường.
+@t59e.7 5b6bec
+S Câu trước: Edison "saw no reason" để chiếu hình lên tường.
+S Câu in đậm đưa lý do: cả đám đông xem chung một máy thì ai mua máy thứ hai. Đó là lý do buôn bán.
+S Câu sau: chỉ ba năm, người ta đã xem chung và hộp gỗ hết thời. Quyết định ấy sai.
+B Trái lại. Ông giữ hộp gỗ vì tin nó bán được, không đoán nó sẽ hết thời.
+C Người lo là người bán máy. Đoạn không kể khách gặp khó khăn gì.
+D Cách làm hình chuyển động nằm ở câu thứ hai ("ran past a light"), không ở câu in đậm.
+M Câu in đậm là câu hỏi thì hỏi: ai hỏi, hỏi để bênh cho điều gì, và đoạn sau cho thấy người ấy đúng hay sai.
+@t59e.8 b13b5e
+S Text 1 khuyên: quên từ thì tra ngay, vì đáp án "will be fixed in your mind the moment you see it".
+S Text 2 thử đúng điều đó. Một nhóm được cho đáp án, nhóm kia chỉ được gợi âm đầu và phải tự tìm.
+S Một tuần sau, nhóm tự tìm vấp "on far fewer of the same words". Vậy tự tìm ra với một gợi ý nhỏ thì nhớ lâu hơn.
+A Đồ vật hiếm chỉ là thứ được dùng để thử. Bài không nói từ thường gặp thì không bao giờ quên.
+B Lẫn số liệu với lời khuyên. Một tuần là lúc kiểm tra lại.
+D Ngược với kết quả. Nhóm được xem đáp án vẫn vấp nhiều hơn.
+M Tìm câu trong Text 1 mà thí nghiệm của Text 2 kiểm tra được, rồi xem kết quả ủng hộ hay bác.
+@t59e.9 b83f5f
+S Lúc mới tới, bà không biết "even one word of the American language".
+S Năm năm sau, chồng nói "There are no more American words for her learning", và ai cũng đồng ý.
+S Từ số không đến không còn gì để học: bà đã học tiếng Anh rất giỏi.
+B Câu của chồng có chữ "words" và "learning" nên dễ nghĩ tới sách từ vựng, nhưng không có việc viết sách.
+C Mọi người "agreed with Mr. Spring Fragrance", không phải được bà dạy đọc.
+D Không câu nào nói bà vui hay buồn ở Seattle.
+M Câu hỏi "did what" trong một khoảng thời gian: so tình trạng lúc đầu với tình trạng lúc cuối, phần thay đổi là đáp án.
+@t59e.10 f57b3f
+S Câu hỏi có cụm "dissolved and formed again", nằm ở câu cuối đoạn.
+S Ngay sau nó là "so that", dấu hiệu của mục đích.
+S "So that the light would pass through them more clearly": để ánh sáng đi qua rõ hơn.
+A "Polished stone" là để tả cái sàn, không phải đèn.
+B "Dangerous" ở đầu đoạn nói về công việc của thợ mỏ, không phải về muối.
+D Đoạn không so cách nào nhanh hơn. Thợ làm gần bảy mươi năm mà không ai vội.
+M Hỏi "why" mà câu gốc có "so that" hay "in order to" thì đáp án là phần đi sau các từ ấy.
+@t59e.11 46ce3c
+S Nhận định: nhờ vết cắt trên mí, chim nhận ra nguy hiểm khi mắt đang NHẮM.
+S Bằng chứng tốt phải có mắt nhắm, một mối nguy, và chim phản ứng.
+S B có cả ba. Diều hâu giả lại di chuyển "silently", nên chim không thể biết nhờ tai.
+A So với loài không có vết cắt, nhưng không cho biết vết cắt làm được gì cho potoo.
+C Nói về màu lông và chỗ đậu. Việc ẩn nấp không kiểm tra được mí mắt.
+D Mắt ở đây đang mở và là ban đêm, trái với điều kiện của nhận định.
+M Để ý từ loại bỏ cách giải thích khác, như "silently" ở đây. Nó thường nằm trong đáp án đúng.
+@t59e.12 e24e40
+S Nhận định nói chính bài thơ giải thích ba người đánh cá là các phần của một đứa bé buồn ngủ.
+S Cần câu nói thẳng "người này là phần này".
+S D làm đúng vậy: hai người "are two little eyes", còn Nod "is a little head".
+A Tả mặt trăng cười hát trong chuyến đi, chưa giải thích điều gì.
+B Có dạng "X là Y", dễ nhầm. Nhưng X ở đây là các ngôi sao, không phải ba người.
+C Câu mở truyện, mới kể họ lên đường.
+M Nhận định nói "the poem itself explains" thì tìm câu có động từ "be" nối nhân vật với nghĩa của nó.
+@t59e.13 f74f4e
+S Báo cáo nói hai điều: thức ăn CÓ ích, nhưng sự thay đổi KHÔNG tới ngay.
+S Thức ăn thêm bắt đầu từ tháng Hai. Trên đường biểu diễn, tháng Hai vẫn 200 như tháng Một: chưa tăng ngay.
+S Sau đó lên tới 350 vào tháng Năm: có ích. B nói đủ cả hai.
+A Đọc sai đồ thị. Từ tháng Một sang tháng Hai đường nằm ngang.
+C Hai con số đều đúng nhưng chỉ cho thấy Pip nặng lên, không cho thấy sự chậm trễ.
+D Cũng đúng số, nhưng nhảy từ tháng Một sang tháng Ba nên bỏ mất tháng Hai, tháng quan trọng nhất.
+M Với đồ thị đường, đoạn nằm ngang cũng là thông tin. "Not immediate" chính là đoạn nằm ngang ấy.
+@t59e.14 1b8e92
+S Thủ phạm là con non, và trứng được đẻ trên len "that has sweat or food on it".
+S Lý do: len sạch "alone does not give the young all that they need".
+S Vậy muốn giữ áo thì làm cho nó sạch: giặt trước khi cất.
+A Ngăn kéo nào cũng vậy. Áo còn bẩn thì vẫn là chỗ đẻ trứng tốt.
+B Tìm lỗ chỉ phát hiện hư hại cũ, không ngăn hư hại sắp xảy ra trong mùa hè.
+C Bướm trưởng thành "never eat", nên chờ nó ăn xong là chờ mãi.
+M Câu kết luận bằng "should therefore" thì tìm điều kiện làm rắc rối xảy ra (len bẩn), rồi chọn việc bỏ điều kiện ấy đi.
+@t59e.15 f5eda0
+S Dòng rip current hẹp: "rarely wider than a road".
+S Bơi thẳng vào bờ là bơi ngược dòng, nên kiệt sức. Cứu hộ khuyên cách khác.
+S Dòng đã hẹp thì bơi ngang, dọc theo bãi một đoạn ngắn là ra khỏi: đáp án C.
+A Đoạn không so dòng hẹp với dòng rộng, và còn nói dòng này "fast".
+B Nhìn thấy dòng nước không phải điều câu này bàn. Người bơi đã ở trong nó rồi.
+D Đó là việc mọi người vẫn làm và thất bại. "Different advice" buộc đáp án phải khác.
+M "Because the current is so narrow" là lý do cho sẵn. Đáp án phải là điều chỉ đúng khi dòng HẸP.
+@t59e.16 07750a
+S Vế trước: "Each ocelot has its own pattern of spots and stripes". Đủ câu.
+S Vế sau: "no two of them are alike". Đủ câu, chủ ngữ là "no two of them".
+S Hai câu đủ nối bằng dấu phẩy rồi "and".
+B Không dấu, không từ nối, hai câu dính làm một.
+C Dấu phẩy đứng sau "and" là sai chỗ.
+D Thiếu "and" thì dấu phẩy không đủ sức nối hai câu.
+M "And" thứ nhất nối hai danh từ (spots and stripes), "and" thứ hai nối hai câu. Chỉ "and" nối hai câu mới cần dấu phẩy.
+@t59e.17 7422fc
+S Vế trước kết thúc ở cụm "go on" (làm tiếp): "before her teacher lets her go on".
+S Vế sau: "The teacher is not being cruel", đủ chủ ngữ và động từ.
+S Hai câu riêng, nên dùng dấu chấm và viết hoa The.
+A Không có dấu thì đọc thành "go on the teacher", sai nghĩa hẳn.
+B Dấu hai chấm mở ra lời giải thích và không đi cùng "and".
+D Dấu phẩy giữa hai câu đủ là lỗi nối câu.
+M Nhận ra động từ hai chữ như "go on". Chữ "on" thuộc về câu trước, không mở cụm mới.
+@t59e.18 4dba69
+S "Each vine stands alone in the bottom of a round pit as wide as a car": đủ câu.
+S "A low wall of stones curves around one side of it": chủ ngữ wall, động từ curves, đủ câu.
+S Nối hai câu bằng dấu phẩy và "and".
+B Dấu phẩy phải đứng trước "and", vì "and" mở ra câu thứ hai.
+C Chỉ có dấu phẩy là lỗi nối câu.
+D "A car a low wall" dính nhau, người đọc không biết câu trước hết ở đâu.
+M "Curves" ở đây là động từ, không phải danh từ số nhiều. Nhận nhầm từ loại sẽ làm bạn tưởng vế sau chưa đủ câu.
+@t59e.19 c2bc9f
+S Chủ ngữ là "Shen Kuo", động từ chính là "wrote down".
+S Ở giữa là phần giới thiệu ông: "a Chinese official who lived in the eleventh century".
+S Phần ấy mở bằng dấu phẩy sau "Kuo" nên phải đóng bằng dấu phẩy sau "century".
+A Thiếu dấu đóng, phần giới thiệu dính vào động từ.
+B Chấm phẩy tách chủ ngữ khỏi động từ của nó.
+C Nếu chấm ở đây thì câu đầu chỉ có tên và lời giới thiệu, chưa kể ông làm gì.
+M Che phần giữa hai dấu phẩy rồi đọc: "Shen Kuo wrote down everything that interested him." Trôi chảy là đúng.
+@t59e.20 830624
+S Chủ ngữ là "the males", số nhiều. "In each group" chỉ nói họ ở đâu.
+S "Every morning at sunrise" cho biết đây là thói quen, nên dùng hiện tại đơn.
+S Số nhiều, hiện tại đơn: call.
+A Calls đi với số ít. Chữ "group" đứng sát chỗ trống là cái bẫy.
+C Calling một mình không làm động từ chính được.
+D Has là số ít, và thì hoàn thành không hợp với "every morning".
+M Gạch bỏ cụm giới từ (in each group) rồi mới chia động từ.
+@t59e.21 6be5a4
+S Cả đoạn kể một việc năm nào cũng xảy ra: ride, bury, return, hatch, đều ở hiện tại.
+S Vế cuối nối bằng "and" vào "the eggs hatch", nên giữ hiện tại.
+S Cá con không tự bơi ra mà được sóng đưa đi, nên dùng bị động: are carried.
+A Quá khứ hoàn thành cần một việc quá khứ xảy ra sau nó, mà ở đây không có.
+B Quá khứ đơn phá vỡ chuỗi hiện tại.
+C "To be carried" không chia, nên vế này mất động từ chính.
+M Gạch chân mọi động từ đã chia trong đoạn. Nếu chúng cùng một thì, chỗ trống gần như chắc chắn cùng thì ấy.
+@t59e.22 a59dfd
+S Câu mở bằng "By tracing the picture with a pencil": ai đó cầm bút đồ lại hình.
+S Ngay sau dấu phẩy phải là người làm việc ấy.
+S Người đó là các họa sĩ nhắc ở câu trước, "they": they could draw...
+A "It" ở đây là chủ ngữ giả, không cầm bút được.
+C Chủ ngữ thành "perfect proportion", tức là tỉ lệ hoàn hảo đi đồ tranh.
+D Chủ ngữ thành "a building", tòa nhà cầm bút chì.
+M Cụm "By + V-ing" ở đầu câu: hỏi "ai làm?", rồi chỉ giữ lựa chọn có người ấy đứng ngay sau dấu phẩy.
+@t59e.23 31ee6e
+S Hai chi tiết trước: mỗi giấc mười tới mười lăm phút, và mỗi ngày chỉ vài giấc.
+S Câu cuối cộng chúng lại thành kết luận: có lẽ ngủ ít nhất trong các loài thú.
+S Từ nối tổng kết: All in all.
+B Câu cuối rộng hơn các chi tiết trước, nên không phải là ví dụ.
+C "Even so" cần hai ý trái nhau. Ngủ ngắn và ngủ ít thì cùng chiều.
+D "At first" phải có một giai đoạn sau. Đoạn dừng ở đây.
+M Câu cuối có "may" kèm so sánh nhất (less than any other) thường là kết luận từ các con số phía trước.
+@t59e.24 77feba
+S "At first" dây đàn làm đau.
+S Cơ thể trả lời bằng cách thêm lớp da. Việc này cần thời gian.
+S Người chơi lâu năm bấm hàng giờ không đau. Đó là kết cục: Eventually.
+A "Likewise" nối hai trường hợp giống nhau, mà ở đây là trước và sau của cùng một việc.
+B "In particular" thu hẹp vào một chi tiết, mà câu sau kể kết quả.
+D "Instead" báo một điều thay cho điều kia. Hết đau là nhờ da dày, không phải thay cho da dày.
+M Thấy "At first" thì tìm bạn của nó ở phía sau: "eventually", "in time", "later".
+@t59e.25 1f6c0f
+S Câu trước: dải băng "as thin as paper".
+S Câu sau: nắng chạm vào là tan.
+S Mỏng nên mau tan, quan hệ nguyên nhân và kết quả: Consequently.
+A "Nevertheless" cần ý trái nhau. Vật mỏng mà lâu tan thì mới là trái.
+C "Meanwhile" là việc khác xảy ra cùng lúc. Ở đây vẫn là những dải băng ấy.
+D Việc tan nhanh không phải là một ví dụ về độ mỏng.
+M Thử chèn chữ "nên" giữa hai câu. Nghe xuôi thì chọn nhóm consequently, therefore, as a result.
+@t59e.26 63c54f
+S Yêu cầu là giải thích một "advantage", điểm lợi của cách đóng thuyền.
+S Cách đóng: khâu ván bằng dây, không dùng đinh. Điểm lợi: "could bend a little when it hit sand or a reef".
+S D nối hai phần ấy bằng "Because".
+A Có cách đóng (không đinh), thiếu điểm lợi.
+B So với thuyền châu Âu nhưng không nói bên nào hơn ở chỗ nào.
+C Chỉ kể vật liệu và nơi dùng. Người đọc chưa biết khâu bằng dây thì hơn đóng đinh ở điểm nào.
+M Yêu cầu có chữ "advantage" thì hỏi từng lựa chọn: "nhờ vậy thì được gì?". Không trả lời được thì loại.
+@t59e.27 d950ae
+S Yêu cầu là tả "the method", cách ông đo.
+S Ghi chú cuối cho biết cách đó: dùng góc của bóng nắng và khoảng cách giữa hai thành phố.
+S C có cả góc bóng ở Alexandria lẫn khoảng cách tới Syene.
+A Kể điều quan sát được, nhưng chưa nói ông lấy nó tính ra chu vi thế nào.
+B Cho biết ông là ai và muốn gì. Đó là mục đích, không phải phương pháp.
+D Khen ông tìm được đáp số. Người đọc vẫn không biết bằng cách nào.
+M Tách ba thứ: muốn biết gì (goal), làm thế nào (method), tìm ra gì (result). Đề hỏi thứ nào thì chọn đúng thứ ấy.
+@t59h.1 9ee6fa
+S Chim frigatebird sống trên biển hàng tuần và chỉ ăn đồ biển, nên biển là "its only table".
+S Nhưng lông nó thấm nước "like a wool coat", đáp xuống sóng là có thể không bay lên nổi nữa.
+S "Both... and a thoroughly ___ place" đặt mặt kia của biển cạnh bàn ăn: nơi nguy hiểm dù trông như nơi nuôi sống nó, treacherous.
+A Unfamiliar = lạ. Con chim ở đó hàng tuần liền, không thể lạ.
+C Tranquil = yên bình. Nơi có thể chết vì ướt lông thì không yên bình với nó.
+D Bountiful = trù phú. Đây là bẫy vì biển cho nó thức ăn, nhưng ý ấy đã nằm trong "table". Lặp lại thì chi tiết bộ lông thấm nước thành thừa.
+M Khung "both A and B" trong câu khó thường ghép hai mặt trái nhau. Gán mỗi mặt cho một nửa của đoạn rồi xem nửa nào chưa được nhắc.
+@t59h.2 9a35d4
+S Bệnh viện thưởng cho khoa nào rút ngắn thời gian chờ. Con số giảm từ bốn mươi xuống chín phút.
+S Nhưng "the patients had noticed no difference": y tá chỉ ra ghi tên, ghi giờ rồi đi. Việc chờ thật vẫn như cũ.
+S Vậy con số không còn dính với điều nó phải đo. Nó bị cắt rời khỏi điều ấy: severed from.
+A Derived from = lấy ra từ. Nghĩa này hợp với một con số trung thực, trái với câu chuyện.
+B Protected from = được bảo vệ khỏi. Không ai coi việc chờ thật là mối đe dọa cho con số.
+C Inferred from = suy ra từ. Con số được ghi trực tiếp ở cửa, và nếu suy từ thời gian chờ thật thì nó đã không đẹp lên.
+M Cả bốn lựa chọn đều đi với "from", nên ngữ pháp không giúp. Hãy tự nói quan hệ giữa hai vật (còn dính hay đã rời) trước khi nhìn đáp án.
+@t59h.3 d7580f
+S Con siphonophore vừa là một (lớn lên từ một trứng) vừa là nhiều (mỗi phần như một con vật trọn vẹn). Người đếm một và người đếm một nghìn "have both looked carefully".
+S Vậy với nó, câu hỏi "một hay nhiều?" là câu hỏi thật.
+S Chữ "animal" được đặt ra cho những con không khiến ai phải hỏi như vậy: creatures that do not raise the question.
+A Survive = sống sót. Câu hỏi không làm hại con vật nào.
+B Settle = giải quyết. Bẫy mạnh vì "settle a question" là cụm quen. Nhưng với con bò hay con cá voi, không có câu hỏi nào nảy ra để mà giải quyết.
+D Understand = hiểu. Con siphonophore cũng không hiểu, nên từ này không tách nó ra khỏi các con khác.
+M Thay "creatures" bằng một con cụ thể, như con bò, rồi hỏi: câu này nói gì về con bò? Nó không làm ai phải hỏi "một hay nhiều".
+@t59h.4 395bb5
+S Anh Adeyemi không hình dung được hình ảnh trong đầu, và nghe người khác nói về hình ảnh suốt đời.
+S Anh coi mỗi câu ấy là "a figure of speech", một lối nói ví von. Vì đã có nghĩa để hiểu nên anh không hỏi lại.
+S Điều che giấu tình trạng của anh không phải sự im lặng mà là những lời anh thấy hoàn toàn dễ hiểu: intelligible.
+B Unfamiliar = lạ. Nếu lạ thì anh đã thắc mắc, và sự thật đã lộ ra.
+C Deceitful = dối trá. Anh nghĩ bạn nói ví von, không nghĩ bạn nói dối.
+D Precise = chính xác. Anh cho rằng các câu ấy không có nghĩa đen, tức là không chính xác.
+M Hỏi: vì sao anh không nhận ra? Vì câu nào anh cũng tự hiểu được theo cách của mình. Câu trả lời ấy chính là từ cần điền.
+@t59h.5 b4b5b1
+S Khoảng một nửa số người không nhận ra người hỏi đường đã bị đổi. Khi được cho biết, nhiều người không tin.
+S Đoạn tách hai thứ: việc bỏ sót, và niềm tin "we would have noticed" (tôi hẳn đã nhận ra).
+S Bỏ sót thì không để lại dấu hiệu nào cho người bỏ sót. Vì vậy bản thân nó không sửa được niềm tin sai: correct.
+A Justify = chứng minh là đúng. Câu này đúng về lý nhưng lạc ý. Đoạn hỏi vì sao niềm tin sai không bao giờ bị phát hiện, không hỏi nó có cơ sở không.
+B Outlast = tồn tại lâu hơn. Không có sự so sánh về thời gian.
+D Produce = tạo ra. Đoạn không bàn niềm tin ấy từ đâu mà có.
+M "Nothing in the missing itself can ever ___": đặt mình vào vai người bỏ sót. Lúc ấy bạn có biết mình vừa bỏ sót không?
+@t59h.6 da5d3c
+S Nhìn các chữ của người quan sát: "sight", "spectacle", "illustrative of an obscure human problem". Gia đình Forsyte được đặt ra như một thứ để nghiên cứu.
+S Nhìn chỗ giễu: tài phân tích tâm lý là "a talent without monetary value and properly ignored by the Forsytes". Họ chỉ coi trọng thứ ra tiền.
+S Ghép hai ý: một đề tài để quan sát, kèm lời chế nhạo điều gia đình ấy quý. Đó là D.
+A "Obscure human problem" nghĩa là một vấn đề khó hiểu về con người, không phải một vụ cãi nhau giấu kín.
+B Không có gốc gác nghèo khó nào được kể. Họ xuất hiện đã là "an upper middle-class family".
+C "Privileged" và "charming" là giọng mỉa. Không có cử chỉ tử tế nào với khách.
+M Với văn mỉa mai, chú ý phần trong ngoặc đơn. Tác giả hay giấu lời giễu ở đó.
+@t59h.7 4f7a99
+S Trước câu in đậm: một người hơi chậm lại, người sau chậm hơn chút nữa, rồi nhiều xe dừng hẳn. Chỗ dừng "did not stay with the driver who began it".
+S Câu in đậm tả chỗ dừng chạy lùi từ xe này sang xe kia "like a rumor", như thể tự nó có đời sống riêng.
+S Phần sau: không ai làm gì sai, và hỏi "who had caused the jam" là giả định quá nhiều. Câu in đậm chuẩn bị cho ý ấy.
+A Câu nói chỗ dừng đi về phía sau. Không có chi tiết nào về người đầu tiên dừng sớm hơn.
+C Hiểu phép so sánh theo nghĩa đen. "Like a rumor" nói cách nó lan từ người này sang người kia, không nói có tin sai.
+D Đoạn bắt đầu bằng kẹt xe trên đường thật rồi dùng đường thử để giải thích. Không có sự nghi ngờ nào.
+M Khi câu in đậm là hình ảnh so sánh, hỏi: hai vật giống nhau ở điểm nào? Ở đây là cách lan đi. Rồi xem câu kết dùng điểm ấy làm gì.
+@t59h.8 3bccee
+S Text 1: lời không được chú ý "goes no further than the ear". Bằng chứng là vị khách không kể lại được gì.
+S Text 2 đồng ý khách sẽ nói "she heard nothing". Nhưng khẽ gọi tên cô thì cứ ba lần có một lần cô quay lại.
+S Muốn nhận ra tên mình, phải có phần nào đó trong cô đọc từng lời. Vậy Text 1 nhầm điều cô kể lại được với tất cả những gì trí óc cô đã làm.
+B Đảo ngược. Phần Text 2 phản bác chính là nghĩa của lời ("the sense of the words"), còn giọng nam hay nữ thì không bàn tới.
+C Đọc sai "one time in three". Đó là số lần quay lại, không phải một phần ba số khách.
+D Text 2 nói mọi lời đã bị "throwing it away", nên cô không nhắc lại được gì.
+M Tìm bằng chứng mà Text 1 dựa vào (không kể lại được) rồi xem Text 2 cho thấy bằng chứng ấy chưa đủ ở đâu.
+@t59h.9 dc9149
+S Câu cuối là chìa khóa: quyền lực của vua "so irresistible that, at his will, he turned his varied fancies into facts".
+S Fancies = điều tưởng tượng. Facts = sự thật.
+S Nghĩ ra gì thì biến thành thật được: đáp án A.
+B "Varied fancies" cho biết ông có nhiều ý, nhưng ông thực hiện chúng, không hề lưỡng lự.
+C "Authority so irresistible" là quyền không ai cưỡng được. Chữ ấy không có nghĩa công bằng hay được yêu mến.
+D Láng giềng chỉ làm ý của ông bóng bẩy thêm đôi chút. Chúng "were still large, florid, and untrammeled".
+M Văn cũ hay có câu dài nhiều dấu phẩy. Tìm động từ chính của câu cuối (turned... into) rồi dịch riêng cụm ấy.
+@t59h.10 dc07f5
+S Ba mươi năm nay người ta nói cây nuôi nhau qua sợi nấm. Karst không nói điều ấy sai: bà "does not claim that the trees never help one another".
+S Điều bà phản đối là "the certainty". Các bài viết đã coi thí nghiệm là "proof of more than they proved".
+S Vậy ý chính có hai nửa: điều phổ biến đã đi xa hơn bằng chứng, nhưng chưa bị chứng minh là sai.
+A "So are the experiments": thí nghiệm là thật. Lỗi nằm ở người trích dẫn, không ở người làm.
+C "The threads are real". Không có chuyện bà đổi ý về việc sợi nấm có thật hay không.
+D Bẫy tinh vi. Đoạn chỉ nói carbon "may have leaked into the soil". "Demonstrated" biến một khả năng thành điều đã chứng minh, đúng lỗi mà bà phê phán.
+M Với đoạn bàn về bằng chứng, xếp các lựa chọn theo độ mạnh: có thể, chưa chắc, đã chứng minh. Đáp án phải mạnh vừa bằng đoạn văn.
+@t59h.11 3103e0
+S Hai cách giải thích: ong điều khiển con sâu, hoặc con sâu bị thương nên tự vệ.
+S Muốn tách chúng ra, cần sâu bị thương mà không có ong. Nếu nó vẫn lắc đầu thì là tự vệ.
+S Ở D, sâu bị kim chọc vết thương y như vậy "neither stopped eating nor swung their heads". Tự vệ bị loại. Và sâu nào có hành vi ấy thì bên trong vẫn còn ong.
+A Cho thấy ong được lợi. Nhưng sâu tự vệ vì đau thì ong cũng được lợi như thế.
+B Nhiều ong chui ra thì vết thương cũng nhiều. Kết quả này hợp với cả hai cách giải thích.
+C Ủng hộ phía bên kia: con sâu chưa gặp ong cũng biết lắc đầu, tức là đó là phản ứng có sẵn.
+M Claim dạng "because A and not because B": tìm thí nghiệm giữ B mà bỏ A. Kết quả ở trường hợp ấy mới phân xử được.
+@t59h.12 e0ef1c
+S Hai ý trong nhận định: ông ĐƯỢC BẢO, và được bảo tìm trong cảm xúc của chính mình.
+S "Said my Muse to me" là lời bảo. "Look in thy heart, and write" là nơi phải tìm.
+S C có cả hai ý, nên là câu minh họa.
+A Ông đang lật sách người khác, đúng việc mà lời bảo sau đó khuyên ông thôi.
+B Cho biết học theo sách làm ý tưởng chạy mất. Chưa có lời khuyên, cũng chưa nhắc tới trái tim.
+D Ông đang nghiên cứu những sáng tác hay của người khác. Đây là tình trạng trước khi được bảo.
+M Nhận định dùng "is told" thì câu trích phải có người nói. Tìm động từ nói năng (said, cried, bade) trước.
+@t59h.13 df117c
+S Tờ báo nhìn cột gộp: 2,9 và 5,1, nên tưởng quảng cáo có tác dụng.
+S Kỹ sư so xe chạy "on the same kind of road". Đường vắng: 2,1 và 2,0. Đường đông: 6,4 và 6,2.
+S Ở cả hai loại đường, xe sơn bị đâm nhiều hơn một chút. Kết luận của báo không đứng vững: đáp án C.
+A Số đúng nhưng so xe sơn ở đường vắng với xe không sơn ở đường đông. Đó là so lệch, đúng lỗi kỹ sư muốn tránh.
+B Đúng, 6,4 gấp khoảng ba lần 2,1. Nhưng câu này so hai loại đường, không so hai loại xe.
+D Đúng số, và đây chính là bằng chứng của tờ báo. Dùng nó thì không bác được tờ báo.
+M Số gộp và số tách có thể nói ngược nhau khi hai nhóm không được chia đều. Đề nhắc "same kind of road" thì chỉ dùng các cột tách.
+@t59h.14 3c7a93
+S Sọc vàng đen chỉ che chở ruồi khi chim đã biết sợ sọc, tức là đã từng bị ong đốt.
+S Chim non gặp ruồi trước thì thấy ngon và "goes on looking for more".
+S Nơi ruồi nhiều hơn ong rất nhiều, chim non thường gặp ruồi trước. Vậy sọc che chở ruồi kém hơn: đáp án A.
+B Ngược chiều. Chim quen thấy sọc là ngon thì ong ở đó cũng ít được nể hơn.
+C Đoạn chỉ bàn điều chim học được, không có cơ sở nào để nói màu sọc đổi.
+D Chim non ở đó hay gặp ruồi trước, nên học rằng sọc là ngon, chứ không né sớm hơn.
+M Câu suy luận về tỉ lệ: tưởng tượng một con chim non tới nơi ấy và hỏi con đầu tiên nó gặp có lẽ là con gì.
+@t59h.15 20bcf6
+S Bệnh nhân nhìn rõ mặt nhưng đoán người nổi tiếng thì sai như đoán mò. Ở mức ý thức, họ không nhận ra.
+S Nhưng cảm biến ở ngón tay phản ứng mạnh hơn với mặt nổi tiếng. Ở đâu đó, trí nhớ vẫn còn.
+S Vậy cái thiếu không phải "every trace of memory" mà là đường để dấu vết ấy lên tới ý thức: đáp án B.
+A Câu đầu đã nói họ "see faces clearly". Mắt không phải chỗ hỏng.
+C Họ "were as surprised as anyone". Đoạn không nói họ thiếu cảm xúc nào.
+D Ngược lại, họ không nhận ra cả người nổi tiếng. Và thí nghiệm không thử mặt người quen.
+M Khung "not X, but Y": X là điều dữ kiện vừa bác (mất hết trí nhớ). Y phải giải thích được cả hai dữ kiện cùng lúc: ngón tay biết, còn người thì không.
+@t59h.16 fab7f7
+S "The saiga... has a nose so large and soft that it hangs down over the mouth": đủ câu.
+S "In summer it filters the dust..., and in winter it warms the freezing air": đủ câu, chủ ngữ it.
+S Hai câu đủ, câu sau giải thích thêm về cái mũi: chấm phẩy.
+A "Which" đã là chủ ngữ của filters, nên "it" thành thừa.
+B Dấu phẩy giữa hai câu đủ là lỗi nối câu. "In summer" chỉ là trạng ngữ, không nối câu được.
+C Không dấu thì "over the mouth in summer" đọc thành mũi chỉ rủ xuống vào mùa hè.
+M Trạng ngữ như "in summer" có thể thuộc câu trước hoặc câu sau. Tìm bạn của nó, ở đây là "in winter", để biết nó thuộc câu nào.
+@t59h.17 2111bf
+S Câu trước: nguy hiểm đến từ bầu trời "and not even from the sky that they can see". Hết ý.
+S Câu sau: "Rain falling on hills twenty miles away can fill the canyon". Chủ ngữ rain, động từ can fill.
+S Hai câu độc lập: dấu chấm và viết hoa Rain.
+A "See rain falling" nghe rất xuôi, và đó là bẫy. Đọc tiếp tới "can fill" thì động từ ấy mất chủ ngữ.
+C Chấm phẩy rồi "and" là thừa khi chỉ nối hai câu đơn giản.
+D Dấu phẩy không nối nổi hai câu đủ.
+M Cụm nghe quen tai ở chỗ trống có thể đánh lừa. Luôn đọc tiếp cho tới động từ chính kế tiếp rồi mới quyết định.
+@t59h.18 7427f0
+S Tìm động từ chính: "is reported there". Chủ ngữ của nó là cả mệnh đề "What nobody in Europe could then have known".
+S "That Mars has two small moons" chen vào để nói rõ điều ấy là gì.
+S Cụm chen đã đóng bằng dấu phẩy sau "moons", nên mở bằng dấu phẩy: known,
+A Dấu hai chấm cần một câu đủ phía trước. Ở đây phía trước mới là chủ ngữ.
+B Thêm "is" thì câu có hai động từ chính, "is that" và "is reported", không có gì nối.
+D Thiếu dấu mở, trong khi dấu đóng đã có.
+M Che cụm giữa và đọc: "What nobody... could then have known is reported there as an ordinary fact." Xuôi thì cụm ấy cần đủ hai dấu phẩy.
+@t59h.19 2be381
+S Vế trước: nhiều bài mới viết trên hợp âm của các bài "that everyone knew".
+S Vế sau: người không nhận ra "Ornithology" rất có thể năm trước đã nhảy theo bài gốc. Đó là kết quả của vế trước.
+S "So that" chỉ kết quả, mở một mệnh đề phụ, chỉ cần dấu phẩy phía trước: knew, so that.
+A Sau chấm phẩy phải là câu đủ. Mệnh đề "so that" không đứng riêng được.
+B Dấu phẩy cắt đôi "so that" thành "so, that".
+C Tách bằng dấu chấm thì "So that a dancer..." thành câu thiếu.
+M "So that" là một liên từ hai chữ. Giữ nó liền nhau và để nó dựa vào câu chính.
+@t59h.20 b68947
+S Bỏ hết phần bổ nghĩa: "The discovery ... ___ astronomers to ask".
+S Chủ ngữ là "discovery", số ít. Sự việc diễn ra trong quá khứ (1930, sáu mươi hai năm sau).
+S Quá khứ của lead là led.
+B Lead là hiện tại và đi với số nhiều. Nhiều người còn nhầm vì "lead" (chì) đọc giống "led".
+C Have đi với số nhiều. Cụm "hundreds more" đứng gần chỗ trống là cái bẫy.
+D Leading không phải động từ chia thì, câu sẽ thiếu động từ chính.
+M Hai dấu phẩy ôm "and of hundreds more..." là gợi ý gạch bỏ. Gạch xong, chủ ngữ đứng ngay cạnh động từ.
+@t59h.21 c75f76
+S "Were it to lie every time" là "If it were to lie every time" viết đảo, bỏ chữ If.
+S Đó là giả định không có thật ở hiện tại: con chim đâu có nói dối mọi lần.
+S Mệnh đề chính của loại câu này dùng would + nguyên mẫu: would soon cease.
+A Quá khứ đơn kể việc đã xảy ra. Các con vật vẫn đang nghe nó.
+B Will đi với điều kiện có thể xảy ra (If it lies...), không đi với "were".
+D Would have ceased nói về quá khứ đã qua, trong khi cả đoạn ở hiện tại.
+M Thấy Were, Had, Should đứng đầu mệnh đề rồi tới chủ ngữ: đó là câu điều kiện đảo. Viết lại bằng "If" rồi chọn thì.
+@t59h.22 515627
+S Sau dấu phẩy là "a small disk will float": cái đĩa là thứ được tả.
+S Cụm đầu có hai phần nối bằng "and": Cooled in this way and ___ above a magnet.
+S Cái đĩa được làm lạnh và ĐƯỢC đặt, nên hai phần cùng dạng bị động: placed.
+A Chen cả "it is placed" vào thì hai vế sau và trước "and" không còn cùng dạng.
+C Placing nghĩa là chính cái đĩa đi đặt thứ gì đó.
+D To place chỉ mục đích, không song song với Cooled.
+M Chữ "and" đòi hai bên cùng dạng. Nhìn từ đứng trước "and" (Cooled) rồi chép lại dạng đó.
+@t59h.23 1e307b
+S Câu trước: lông bụng của con chim giữ nước "as a sponge does".
+S Câu sau: nó chở được nước về qua không khí khô. Chở được là nhờ bộ lông ấy.
+S "Thus equipped" nghĩa là được trang bị như thế, vừa nhắc lại bộ lông vừa báo kết quả.
+A Việc so với chim khác đã xong ở câu trước, câu sau không so gì nữa.
+B "Even so" cần kết quả trái mong đợi. Lông giữ nước mà chở được nước thì đúng như mong đợi.
+C "Until then" cần một mốc thời gian, mà ở đây không có.
+M Từ nối có thể là cả một cụm. Hỏi cụm ấy nhắc lại điều gì (equipped = có bộ lông đó) và báo quan hệ gì (thus = nên).
+@t59h.24 c70df3
+S Xếp chuỗi: lạnh thì nước nhẹ bị giữ trong băng, biển còn lại nặng hơn, vỏ sò ghi lại điều đó.
+S Câu cuối: một vỏ sò nhỏ cho biết trên núi có bao nhiêu băng. Đó là hệ quả của cả chuỗi.
+S Cụm báo hệ quả: It is for this reason that.
+B "It does not follow" phủ nhận hệ quả. Nhưng vỏ sò đúng là "can tell us".
+C Bẫy tinh vi vì chuyện nghe lạ. Nhưng chuỗi vừa giải thích xong, nên điều này bớt lạ đi, không phải "all the more surprising".
+D "It was not until much later that" cần động từ quá khứ và một mốc thời gian. Câu dùng "can tell".
+M Đoạn đi từng bước nhân quả thì vẽ mũi tên giữa các bước. Mũi tên cuối cùng chính là từ nối cần chọn.
+@t59h.25 b966d6
+S Ba mốc: hai tỉ năm phủ khắp biển nông, rồi có động vật ăn chúng, rồi câu có chỗ trống.
+S Câu cuối ở hiện tại: "are found in only a few places".
+S Vậy đoạn đã tới bây giờ: Today.
+A Câu cuối là tình trạng mới, không phải cách nói lại việc động vật xuất hiện.
+B Có loài ăn chúng nên chúng hiếm đi, thuận chiều, không phải "nevertheless".
+C Từ khắp thế giới còn vài nơi là một thay đổi, không phải "likewise".
+M Khi động từ chuyển từ quá khứ (appeared) sang hiện tại (are found), hãy nghĩ tới mốc thời gian như "today", "now".
+@t59h.26 c9314c
+S Người nghe chưa biết PET, và câu hỏi là máy tìm tế bào hoạt động mạnh BẰNG CÁCH NÀO.
+S Cần đủ chuỗi: đường phóng xạ tụ ở tế bào ấy, phát ra phản vật chất, gặp vật chất thì tỏa năng lượng, năng lượng báo chỗ.
+S Chỉ C có đủ từ đầu tới cuối chuỗi.
+A Dừng ở bước đầu: đường tụ lại. Máy thấy nó nhờ gì thì chưa nói.
+B Chỉ có phần vật lý. Không nhắc tới đường hay tế bào thì không biết máy đang tìm gì.
+D Nói xét nghiệm dùng để làm gì. Người mới nghe vẫn chưa hiểu máy làm việc ra sao.
+M Yêu cầu "how" thì đánh số các bước trong ghi chú, rồi đếm xem mỗi lựa chọn có mấy bước.
+@t59h.27 2513af
+S Yêu cầu trình bày phát hiện như một lời SỬA LẠI quan niệm cũ.
+S Cần hai đầu: điều từng được tin (uống nước biển rồi thải muối) và điều nhóm chứng minh (tuyến muối thải quá ít).
+S A đặt điều được tin trước chữ "but" và điều nhóm Lillywhite cho thấy ở sau.
+B Có tên nhóm và năm, nhưng không nhắc quan niệm cũ, nên không thấy điều gì được sửa.
+C Kể như thể việc thải muối và việc uống nước mưa cùng đúng. Mâu thuẫn giữa cũ và mới biến mất.
+D Có quan niệm cũ, nhưng vế sau chỉ nói cơ thể cần nước ngọt. Thiếu điều nhóm tìm ra về tuyến muối.
+M "Correction" luôn có khung "từng nghĩ X, nhưng nay cho thấy Y". Thiếu X hoặc thiếu Y thì loại.

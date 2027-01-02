@@ -1,0 +1,219 @@
+#WIC M
+P The binturong, a shy animal of the forests of Asia, smells like hot buttered popcorn. Scientists who studied the smell found the very same substance that forms when popcorn is heated in a pan. In the binturong, it comes from bacteria in the animal's urine. The animal drags its tail and feet through the urine as it climbs, and so it leaves its smell on every branch. To another binturong, the popcorn is a ______ that says who has passed by.
++ message
+- meal || Mùi giống bắp rang, nhưng con khác đọc được thông tin chứ không ăn được gì.
+- disguise || Mùi cho biết rõ con nào đã đi qua, trái với việc giấu mình.
+- mistake || Con vật để lại mùi trên mọi cành cây nó trèo; đó là có ích, không phải lỗi.
+E Mùi trên cành "says who has passed by" → nó là một LỜI NHẮN (message).
+#WIC M
+P A sheepdog in the hills of Scotland may work half a mile from the shepherd, and at that distance words cannot be understood. The shepherd whistles instead. One whistle sends the dog to the left and another to the right. When two dogs work together, each has its own set of whistles and pays no attention to the other set. That way, a command that is meant for one dog does not ______ the other.
++ confuse
+- reward || Tiếng huýt là mệnh lệnh, không phải phần thưởng.
+- protect || Đoạn không nói tới mối nguy nào mà con chó cần được che chở.
+- resemble || Hai bộ tiếng huýt đúng là khác nhau, nhưng "a command" không thể giống một con chó.
+E Mỗi con có bộ hiệu lệnh riêng và bỏ qua bộ kia → lệnh cho con này không LÀM RỐI (confuse) con kia.
+#WIC H
+P The shoebill, a gray bird as tall as a twelve-year-old child, catches lungfish in the swamps of East Africa. It stands over a pool without moving for so long that visitors have taken it for a statue. Then it falls forward, beak first, on whatever has come up to breathe. Guides advise people who hope to see this to bring a chair. What the bird has in place of speed is ______.
++ patience
+- elegance || Đổ người về phía trước, mỏ cắm xuống, không phải cảnh tao nhã; đoạn nhấn vào việc chờ lâu.
+- curiosity || Con chim đứng yên chờ cá ngoi lên; nó không đi tìm hiểu điều gì.
+- strength || Thân nó to, nhưng chi tiết được nhấn là đứng bất động rất lâu, khách phải mang ghế.
+E Đứng yên như tượng, khách nên mang ghế → thứ nó có thay cho tốc độ là sự KIÊN NHẪN (patience).
+#WIC H
+P Every violin maker in the workshop was given the same wood, the same tools, and the same drawing. At the end of the year, the twelve violins were played behind a curtain, and a customer who knew the makers was asked to say who had made which. He was right about ten of them. The drawing had set down every measurement, it seems, but each maker's habits had been ______ all the same.
++ audible
+- forgotten || Khách nhận ra mười trong mười hai cây đàn, tức là thói quen của từng người vẫn còn rõ.
+- identical || Nếu thói quen giống hệt nhau thì không ai đoán được cây nào của ai.
+- written || Bản vẽ ghi số đo, còn thói quen thì không được ghi ở đâu cả.
+E Ngồi sau rèm, chỉ NGHE mà đoán đúng mười trên mười hai → dấu riêng của từng thợ vẫn NGHE RA được (audible).
+#WIC H
+P The pain that comes from eating ice cream too fast is felt in the forehead, although nothing cold has touched it. What has been chilled is the roof of the mouth. One nerve serves both places, and the brain, when an alarm arrives on the line that they share, guesses the wrong one. A person who wants relief should press a warm tongue to the roof of the mouth and not a hand to the forehead. The pain is real enough. It is only the address that is ______.
++ mistaken
+- familiar || Trán là nơi quen thuộc hay không không quan trọng; điểm chính là não đoán SAI chỗ.
+- missing || Có địa chỉ hẳn hoi (trán), chỉ là địa chỉ ấy không đúng.
+- distant || Trán và vòm miệng dùng chung một dây thần kinh; khoảng cách không được bàn tới.
+E Đau thật, nhưng não "guesses the wrong one": lạnh ở vòm miệng mà thấy đau ở trán → địa chỉ bị NHẦM (mistaken).
+#TSP M
+P The following text is from George MacDonald's 1871 novel "At the Back of the North Wind." I have been asked to tell you about the back of the north wind. An old Greek writer mentions a people who lived there, and were so comfortable that they could not bear it any longer, and drowned themselves. My story is not the same as his. I do not think Herodotus had got the right account of the place. I am going to tell you how it fared with a boy who went there.
+Q Which choice best states the main purpose of the text?
++ To introduce a story by setting it apart from an earlier account of the same place
+- To explain why a Greek writer described a place that he had never been able to visit || Người kể chỉ nói Herodotus kể không đúng, không bàn lý do hay việc ông có tới đó chưa.
+- To warn readers that a place that seems comfortable may turn out to be dangerous || Chi tiết "so comfortable" là lời kể của người xưa, không phải lời khuyên cho độc giả.
+- To describe the people whom a boy met when he went to live in a distant country || Chuyện cậu bé mới chỉ được hứa kể; đoạn chưa tả cậu gặp ai.
+E "My story is not the same as his" (khác bản cũ) + "I am going to tell you how it fared with a boy" (sắp kể) → mở truyện bằng cách phân biệt với lời kể trước.
+#TSP H
+P Some brittle stars, relatives of the starfish, can see, although they have no eyes. Thousands of tiny spots all over their arms react to light. **For a while, the explanation seemed to lie in the crystals of their skin.** The crystals are shaped like lenses, and in 2001 researchers showed that they focus light on a point just below the surface. Seventeen years later, another group looked for the cells that should have been waiting at that point and found none there. The cells that react to light turned out to lie between the crystals. The animal sees, but not through its lenses.
+Q Which choice best describes the function of the bolded sentence in the text as a whole?
++ It introduces an idea that was supported by one discovery and overturned by a later one.
+- It states the conclusion that the author reaches after comparing the work of two groups. || Kết luận nằm ở câu cuối, "not through its lenses", và trái với câu in đậm.
+- It gives the reason why researchers first began to ask whether brittle stars are able to see. || Chuyện chúng nhìn được đã nêu từ câu đầu; câu này nói về cách giải thích.
+- It points out a difference between the skin of brittle stars and the skin of other starfish. || Đoạn không so da của hai loài này.
+E "For a while... seemed" báo một ý chỉ đúng tạm thời: năm 2001 được ủng hộ, mười bảy năm sau bị bác.
+#CTC H
+P1 The machines that let shoppers scan their own groceries have been good for everyone. Stores need fewer clerks, and the customer who has only a loaf of bread to buy no longer stands behind a full cart. In our survey, most shoppers who chose the machines said that they saved time.
+P2 We timed eight hundred shoppers with a stopwatch. Those who scanned their own groceries spent slightly longer at it, on average, than a clerk would have. Most of them believed that they had been quicker. Time goes faster, evidently, when one has something to do.
+Q Based on the texts, how would the author of Text 2 most likely respond to the survey result in Text 1?
++ By saying that it shows how long the process felt to shoppers but not how long it took
+- By saying that it would have been different if shoppers with full carts had been included || Text 2 không nói gì về xe đầy hay chỉ mua một ổ bánh.
+- By saying that it proves that clerks are slower than they were before the machines came || Text 2 thấy thu ngân nhanh hơn một chút so với khách tự quét.
+- By saying that it cannot be trusted, because few shoppers are willing to answer a survey || Text 2 giải thích vì sao người ta TƯỞNG là nhanh, không nghi ngờ số người trả lời.
+E Khảo sát hỏi CẢM GIÁC ("said that they saved time"). Đồng hồ cho thấy họ chậm hơn một chút mà cứ tưởng nhanh.
+#CID M
+P A synthetic gem is easy to tell from a real one under a microscope, and a real one often turns out to be worth more because of something that is wrong with it. Inside many emeralds there are tiny drops of salt water. They were trapped as the crystal grew, millions of years ago, and each of them may hold a bubble of gas and a grain of salt. Dealers look for these drops with care. Their shape is different in stones from Colombia and in stones from Zambia, and a buyer will pay much more for the first. The drops make the stone a little less clear, but they also tell where it was born.
+Q According to the text, why do dealers look carefully at the drops inside an emerald?
++ The drops can show which country the stone came from.
+- The drops make the stone clearer than a synthetic gem. || Câu cuối nói các giọt làm viên đá KÉM trong hơn một chút.
+- The drops contain salt that can damage the stone over time. || Hạt muối đã nằm đó hàng triệu năm; đoạn không nói nó gây hại.
+- The drops reveal how many years the crystal took to grow. || Chúng cho biết NƠI sinh ra viên đá, không cho biết mất bao nhiêu năm.
+E "Their shape is different in stones from Colombia and in stones from Zambia" và "tell where it was born" → cho biết nguồn gốc.
+#CID H
+P The serval, a spotted cat of the African grasslands, has the longest legs of any cat in proportion to its body, but it is not a fast runner. The legs lift its ears above the grass. Standing still with its eyes half closed, it can hear a mouse moving in a tunnel under the ground. Then it leaps, higher than a man's head, and comes down with both front feet on the spot. About half of its jumps are successful, which is far better than a lion does. On windy days, a serval often does not hunt at all. It lies down and waits for the weather to change.
+Q Based on the text, why does a serval most likely avoid hunting on windy days?
++ The sound of the wind keeps it from hearing the animals that it hunts.
+- The wind carries its smell to the mice, which then stay in their tunnels. || Đoạn không nhắc tới mùi; mọi chi tiết đều nói về tai và tiếng động.
+- The grass moves so much that the cat is unable to see over the top of it. || Nó săn với mắt "half closed", nên nhìn không phải cách nó tìm mồi.
+- The wind makes it difficult for the cat to leap as high as it usually does. || Không có chi tiết nào nối gió với độ cao của cú nhảy.
+E Nó tìm mồi bằng TAI (chân dài để nâng tai, nghe chuột dưới đất) → trời gió thì ồn, không nghe được nên không săn.
+#COT M
+P A dimple is a small hollow that some people have in each cheek. In many people it appears only during a smile. Psychologist Renske Aalders claims that dimples help a person's smile to be noticed, because they make it easier to see from a distance that the face has moved.
+Q Which finding, if true, would most directly support Aalders's claim?
++ From twenty meters away, volunteers could tell that people with dimples were smiling more quickly than they could tell it of people without them.
+- Volunteers who were shown photographs of twenty faces said that the people with dimples looked younger and kinder than the people without them. || Nói về ấn tượng trẻ và hiền, không nói về việc nhận ra nụ cười từ xa.
+- People who had dimples as small children were found to smile no more often, when they were grown, than people who had never had them. || Nói tần suất cười, không nói người khác có nhận ra nụ cười hay không.
+- Dimples were found to be more common in some families than in others, and they were often deeper in one cheek than in the other cheek. || Nói dimples di truyền và lệch hai bên, không liên quan tới nhận định.
+E Claim: giúp người khác NHẬN RA nụ cười TỪ XA. Bằng chứng: đứng cách hai mươi mét vẫn nhận ra nhanh hơn.
+#COT H
+P "Jenny Kiss'd Me" is an 1838 poem by Leigh Hunt. The speaker remembers how a friend jumped up from her chair to greet him, and he speaks to Time, which he calls a thief. A student claims that, in the poem, the speaker admits that his life has had disappointments but holds that one happy moment stands against them.
+Q Which quotation from "Jenny Kiss'd Me" most effectively illustrates the student's claim?
++ "Say that health and wealth have miss'd me, / Say I'm growing old, but add, / Jenny kiss'd me."
+- "Jenny kiss'd me when we met, / Jumping from the chair she sat in;" || Chỉ có khoảnh khắc vui, chưa thừa nhận điều không may nào.
+- "Time, you thief, who love to get / Sweets into your list, put that in:" || Ông bảo Thời gian ghi lại kỷ niệm ấy, nhưng chưa nói tới những thiếu hụt của đời mình.
+- "Say I'm weary, say I'm sad, / Say that health and wealth have miss'd me," || Có nỗi buồn nhưng thiếu hẳn vế "but", tức là khoảnh khắc vui đứng đối lại.
+E Cần HAI vế: nhận là không có sức khỏe, của cải, tuổi trẻ + "but add, Jenny kiss'd me".
+#COQ H
+P Gray whales swim from Mexico to the Arctic each spring, and a team on a cliff in California counts them as they pass. Counting stops when there is fog. In a report on four spring weeks, a student wrote that the third week had been the best for whales, because more of them were counted then than in any other week. Her teacher asked her to look again. Measured by the number of whales counted per hour of clear weather, the best week was not the third but ______
+T Whales Counted in Four Weeks
+R Week | Whales counted | Hours of clear weather | Whales per hour
+R First | 60 | 30 | 2
+R Second | 120 | 20 | 6
+R Third | 200 | 50 | 4
+R Fourth | 135 | 45 | 3
+Q Which choice most effectively uses data from the table to complete the statement?
++ the second, when 120 whales were counted in only 20 hours, or 6 per hour.
+- the second, when there were only 20 hours of clear weather, the fewest of any week. || Đúng tuần và đúng số giờ, nhưng thiếu số cá voi mỗi giờ nên không cho thấy vì sao là tốt nhất.
+- the fourth, when 135 whales were counted in 45 hours, or 3 per hour. || Số đúng, nhưng 3 con mỗi giờ thấp hơn cả tuần thứ ba (4).
+- the first, when 60 whales were counted in 30 hours, or 2 per hour. || Số đúng nhưng đây là tuần THẤP nhất theo số con mỗi giờ.
+E Tiêu chí mới: số con mỗi giờ trời quang → cao nhất là tuần thứ hai, 6 con mỗi giờ.
+#INF H
+P A planarian is a flat worm as long as a fingernail. If it is cut in two, each half grows into a whole worm, and the half that had only a tail grows a new head with a new brain. In one experiment, worms were taught that food could be found on a rough surface, which worms usually avoid. Their heads were then cut off. Two weeks later, when new heads had grown, the worms were placed in the same dish. They went to the rough surface sooner than worms that had never been taught. The result suggests that in planarians, ______
+Q Which choice most logically completes the text?
++ some of what an animal has learned is kept outside the brain.
+- a new brain is able to learn more quickly than an old one. || Con đối chứng cũng có não mà không tới nhanh như vậy; khác biệt là ĐÃ được dạy trước.
+- worms prefer a rough surface once their heads have been cut off. || Đoạn so với con "never been taught", không so con bị cắt với con không bị cắt.
+- the half with the tail finds food more easily than the half with the head. || Thí nghiệm không so hai nửa với nhau.
+E Đầu cũ (não cũ) đã mất, não là não mới, mà vẫn nhớ bài học → một phần điều học được nằm NGOÀI não.
+#INF H
+P The evening sky is full of red stars, and for most of history nobody knew how far away they were. Some are small, cool, and close. Others, called red giants, are old stars that have swollen to a hundred times the size of the sun. A giant is no hotter than a small red star, so each square mile of its surface gives off about the same amount of light. But it has far more square miles. When two red stars look equally bright from the Earth, and one of them is known to be a giant, it follows that the giant ______
+Q Which choice most logically completes the text?
++ must be much farther away than the other star is.
+- must be much hotter than the other star is. || Đoạn nói rõ sao khổng lồ "no hotter than a small red star".
+- gives off less light in all than the other star does. || Bề mặt rộng hơn nhiều thì tổng lượng sáng phải NHIỀU hơn.
+- will one day swell to the size of the other star. || Nó đã phồng lên rồi và đang lớn hơn ngôi sao kia nhiều lần.
+E Sao khổng lồ phát ra nhiều ánh sáng hơn hẳn; nhìn từ Trái Đất lại sáng BẰNG nhau → nó phải ở xa hơn nhiều.
+#BOU M
+P Macaws gather by the hundreds on certain river banks in Peru to eat clay. For a long time it was thought that the clay protected the birds from poisons in the ______ recent studies point to salt instead. The clay that the birds choose is the saltiest on the river, and the habit is most common in the forests that are farthest from the sea.
++ seeds they eat, but
+- seeds they eat but, || Dấu phẩy phải đứng trước "but" nối hai mệnh đề, không đứng sau.
+- seeds they eat || Không có dấu và từ nối thì hai câu độc lập dính vào nhau.
+- seeds they eat, || Chỉ có dấu phẩy thì hai mệnh đề độc lập bị nối sai.
+E "it was thought that..." | "recent studies point to salt instead" → hai mệnh đề độc lập trái nhau: dấu phẩy + but.
+#BOU H
+P Klezmer, the dance music of the Jewish villages of Eastern Europe, was carried to New York by musicians who had never learned to read a note. They had learned instead to make a clarinet laugh, sob, and ______ sounds that they had borrowed from the singers in the synagogue, and a wedding without them was hardly thought to be a wedding.
++ hiccup,
+- hiccup; || Sau chấm phẩy phải là câu đủ; "sounds that they had borrowed..." chỉ là cụm danh từ.
+- hiccup || Không có dấu thì "hiccup sounds" bị đọc thành một cụm và mất ý "những âm thanh mà...".
+- hiccup. These || "These sounds that they had borrowed from the singers" chưa có động từ chính, không thành câu.
+E "sounds that they had borrowed..." là cụm đồng vị giải thích cho "laugh, sob, and hiccup" → ngăn bằng dấu phẩy.
+#BOU M
+P A bagworm spends its life inside a house that it carries. As soon as the young caterpillar hatches, it spins a bag of silk and covers it with bits of leaves and ______ the bag is heavy, the caterpillar holds on to its branch with six strong legs and drags the house along behind it. Birds take the bag for a pine cone.
++ twigs. Because
+- twigs, because || Mệnh đề "because" sẽ gắn vào câu trước và "the caterpillar holds on..." bị nối sai bằng dấu phẩy.
+- twigs because || Không có dấu thì cái túi nặng bị hiểu là lý do con sâu phủ lá lên, sai nghĩa.
+- twigs, and because, || Dấu phẩy sau "because" cắt liên từ khỏi mệnh đề của nó.
+E "it spins... and covers it with bits of leaves and twigs." là hết câu. Câu mới: "Because the bag is heavy, the caterpillar holds on..."
+#BOU H
+P The word "quarantine" comes from the Italian for "forty days," the time for which ships from ports with plague had to wait outside Venice before anyone could go ashore. The number was not chosen by ______ had at first been thirty. It was raised, historians suppose, because forty days were familiar to everyone from the Bible and from Lent.
++ doctors, and it
+- doctors, it || Dấu phẩy một mình không nối được hai câu độc lập.
+- doctors it || Không có dấu và không có từ nối thì hai câu độc lập dính vào nhau.
+- doctors and it, || Thiếu dấu phẩy trước "and", lại thêm dấu phẩy cắt "it" khỏi động từ "had".
+E "The number was not chosen by doctors" | "it had at first been thirty" → hai mệnh đề độc lập: dấu phẩy + and.
+#FSS M
+P The fossa looks like a cat but is a relative of the mongoose. It lives only in Madagascar, where it hunts lemurs in the trees. Its ankles, which can turn almost all the way around, ______ it to run down a trunk headfirst, and its tail, which is as long as its body, keeps it from falling.
++ allow
+- allows || Chủ ngữ là "Its ankles", số nhiều; "trunk" và "it" không phải chủ ngữ.
+- allowing || Dạng "-ing" không làm được động từ chính của câu.
+- has allowed || Chủ ngữ số nhiều không đi với "has", và câu tả khả năng luôn có.
+E Chủ ngữ "Its ankles (, which can turn...,)" số nhiều → allow.
+#FSS H
+P In the 1930s, mandolins, banjos, and fiddles were thought of as old-fashioned. Bill Monroe played the mandolin faster than anyone had before and built a band around it. The name of the band, the Blue Grass Boys, was later given to the whole style of music, and every bluegrass band that has been formed since then ______ something to those early records.
++ owes
+- owe || Chủ ngữ là "every bluegrass band", luôn số ít.
+- owing || Dạng "-ing" làm mệnh đề sau "and" thiếu động từ chính.
+- have owed || "Every" đòi động từ số ít; "have" là số nhiều.
+E Chủ ngữ "every bluegrass band (that has been formed since then)" số ít → owes.
+#FSS M
+P The Zulu and Xhosa languages of South Africa use clicks as ordinary consonants. Long ago, their speakers had no such sounds. They learned them from ______ neighbors, the Khoisan peoples, who had been living in the region for thousands of years and whose languages may have five kinds of clicks or more.
++ their
+- there || "There" chỉ nơi chốn, không chỉ sự sở hữu.
+- they're || "They're" = "they are"; "from they are neighbors" không có nghĩa.
+- its || Từ được thay là "speakers", số nhiều, nên không dùng "its".
+E Láng giềng CỦA "their speakers" (số nhiều) → tính từ sở hữu their.
+#TRA M
+P At the moment when the top edge of the setting sun disappears, a flash of bright green light can sometimes be seen. The air bends green light a little more than red, so the last piece of the sun that is visible is green. The flash lasts for a second or two. ______ many people who have lived beside the sea all their lives have never noticed it.
+Q Which choice completes the text with the most logical transition?
++ Not surprisingly,
+- On the contrary, || Chớp nhanh nên ít người thấy: hai ý thuận nhau, không trái nhau.
+- For example, || Nhiều người chưa thấy không phải là một ví dụ của việc ánh sáng kéo dài một, hai giây.
+- In the meantime, || Câu sau không kể một việc diễn ra trong lúc tia sáng lóe lên.
+E Chỉ kéo dài một hai giây → ít người để ý là điều dễ hiểu: Not surprisingly.
+#TRA M
+P Spacesuits are made by hand. The gloves are the hardest part, since an astronaut has to hold small tools in them, and each pair is shaped for one person. The suits that were worn on the moon were sewn in Delaware by women who had made girdles and bras for the same company. They were allowed an error of one sixty-fourth of an inch. ______ they could not use extra pins, because a forgotten pin might have killed the man inside.
+Q Which choice completes the text with the most logical transition?
++ Moreover,
+- Otherwise, || Câu sau không nói hậu quả nếu làm sai số đo; nó nêu thêm một quy định.
+- Instead, || Hai quy định cùng áp dụng một lúc, không cái nào thay cái nào.
+- By contrast, || Cả hai câu đều cho thấy yêu cầu khắt khe, không đối nhau.
+E Yêu cầu thứ nhất (sai số cực nhỏ) + yêu cầu thứ hai (không dùng thêm ghim) → Moreover.
+#TRA H
+P Cordyceps is a fungus that grows inside ants. An infected ant leaves its nest, climbs a plant, bites into the underside of a leaf, and dies there, and the fungus sends a stalk up out of its head. It was natural to suppose that the fungus had taken over the ant's brain. ______ when biologists cut dead ants into thousands of thin slices, they found the fungus around the muscles of the jaws and the legs, and none of it in the brain.
+Q Which choice completes the text with the most logical transition?
++ Yet
+- Thus || Kết quả trái với điều người ta đoán, không phải hệ quả của nó.
+- Likewise, || Chỗ người ta đoán (não) và chỗ tìm thấy nấm (cơ) là khác nhau.
+- That is, || Câu sau không diễn đạt lại ý trước; nó bác ý ấy.
+E "It was natural to suppose" nấm chiếm não ↔ cắt lát ra thì não KHÔNG có nấm → Yet.
+#SYN M
+N Bush babies are small African animals with large eyes that are active at night.
+N Their cries sound like the cries of a human baby.
+N A bush baby can jump more than two meters straight up.
+N Most of the force of the jump comes from tendons in its legs.
+N The tendons are stretched slowly before the jump and then spring back all at once.
+Q The student wants to explain how bush babies are able to jump so high. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ A bush baby jumps high because tendons in its legs are stretched slowly and then spring back all at once.
+- Bush babies, small African animals that are active at night, can jump more than two meters straight up. || Nói nhảy cao bao nhiêu, không giải thích NHỜ ĐÂU.
+- Although they are small, bush babies are able to jump very high, and their cries sound like a human baby's. || Ghép hai đặc điểm không liên quan, không có cơ chế nào.
+- Bush babies have large eyes that help them at night and tendons in their legs that help them when they jump. || Có nhắc gân chân nhưng không nói gân hoạt động thế nào để nhảy cao.
+E "Explain how" = nêu cơ chế: gân bị kéo căng từ từ rồi bật lại một lúc.
+#SYN H
+N Galaxies give off light that is stretched, or redshifted, when they move away from us.
+N Vesto Slipher began to measure the redshifts of galaxies in Arizona in 1912.
+N By 1917, he had shown that most of the galaxies he measured were moving away.
+N In 1929, Edwin Hubble showed that the farther away a galaxy is, the faster it is moving away.
+N Hubble used Slipher's measurements but did not say so in his paper.
+Q The student wants to emphasize that Hubble's result depended on the work of another astronomer. Which choice most effectively uses relevant information from the notes to accomplish this goal?
++ To show in 1929 that distant galaxies move away faster, Edwin Hubble used redshifts that Vesto Slipher had measured.
+- Vesto Slipher, who began to measure the redshifts of galaxies in 1912, had shown by 1917 that most of them were moving away. || Chỉ kể việc của Slipher, không nối với kết quả của Hubble.
+- In 1929, twelve years after Vesto Slipher's work on redshifts, Edwin Hubble showed that distant galaxies move away faster. || Chỉ xếp theo thời gian; "twelve years after" không cho biết Hubble có DÙNG số liệu ấy.
+- Both Vesto Slipher and Edwin Hubble studied the light of galaxies, which is stretched when the galaxies move away from us. || Đặt hai người ngang hàng, không thấy ai dựa vào ai.
+E "Depended on" → phải nói rõ Hubble DÙNG các phép đo của Slipher.

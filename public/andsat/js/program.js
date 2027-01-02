@@ -71,5 +71,7 @@ W.path = (now, goal, n) => {
   else if (now < 1350) { if (!add(15, 12)) return null; } else if (now < 1450) { if (!add(15, 7, `${link(15)}, bắt đầu từ tuần 6. Kỹ năng nào của năm tuần đầu còn yếu thì tự ôn.`)) return null; } else if (!add(16, 8)) return null;
   if (now < 1450 && goal > 1450) add(16, 8, `${link(16)}, khi mock test đã ổn định từ khoảng 1450. Chưa tới thì ôn lại các kỹ năng yếu của khóa Basic.`); if (at <= n) L.push(at === n ? [`Tuần ${n}`, 'Một mock test trên Bluebook đầu tuần. Ba ngày cuối chỉ ôn sổ lỗi.'] : [`Tuần ${at} đến ${n}`, 'Mỗi tuần một mock test, có ít nhất hai đề trên Bluebook. Ba ngày cuối chỉ ôn sổ lỗi.']); return L;
 };
+/* who still needs the advice: not staff, and not a student whose class already gives the path */
+W.guide = () => { const A = root.Access; return !A.staff() && !(A.member() && (A.course('S15') || A.course('S16'))); };
 root.Program = W;
 })(window);

@@ -33,7 +33,7 @@ async function save(part: Partial<AdsatSettings>): Promise<VState> {
 export async function saveWords(_p: VState, f: FormData): Promise<VState> {
   const until = str(f, "news_until"), link = str(f, "news_link");
   if (until && !isDate(until)) return { error: "Ngày cuối hiện thông báo chưa đúng." };
-  if (link && !/^(https:\/\/|#|\/andsat)/.test(link)) return { error: "Link phải bắt đầu bằng https://, hoặc #ten-trang của ADSAT, ví dụ #khoa-1400." };
+  if (link && !/^(https:\/\/|#|\/andsat)/.test(link)) return { error: "Link phải bắt đầu bằng https://, hoặc #ten-trang của ADSAT, ví dụ #khoa-1450." };
   const d = mergeAdsat(null);
   return save({
     news: { text: str(f, "news_text").slice(0, 200), link: link.slice(0, 300), until },

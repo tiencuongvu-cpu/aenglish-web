@@ -74,7 +74,7 @@ export default async function ClassPage({ params }: { params: Promise<{ id: stri
       <ClassFrame c={c} tab="">
         <p className="flex flex-wrap gap-2 text-sm">
           {manage && <a href="#giao-bai" className="btn btn-accent">Giao bài</a>}
-          <a href={A(course === "S16" ? "khoa-1600" : "khoa-1400")} className="btn-soft">Giáo trình của khóa</a>
+          <a href={A(course === "S16" ? "khoa-1600" : "khoa-1450")} className="btn-soft">Giáo trình của khóa</a>
           <a href={A("giao-vien")} className="btn-soft">Ra đề và in phiếu</a>
           {students.length > 0 && <a href={`/andsat/teacher/classes/${id}/bang-diem`} download className="btn-soft">Tải bảng điểm</a>}
         </p>

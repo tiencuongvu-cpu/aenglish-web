@@ -18,6 +18,7 @@ import { EMPTY_STATS, lastSeen, loadStudyStats } from "@/lib/progress/study";
 import { deleteAccount } from "../../actions";
 import ActionForm from "@/components/ActionForm";
 import { findCv } from "@/lib/teacher-cv";
+import { realAuthEmail } from "@/lib/school-accounts";
 
 export const metadata = { title: "Person" };
 
@@ -46,7 +47,7 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
   const cv = p.role === "teacher" ? await findCv(p.id) : null;
   const [classOptions, email, mail] = await Promise.all([
     waiting ? loadClassOptions(supabase) : Promise.resolve([]),
-    createAdminClient().auth.admin.getUserById(id).then((r) => r.data?.user?.email ?? ""),
+    createAdminClient().auth.admin.getUserById(id).then((r) => realAuthEmail(r.data?.user?.email)),
     loadContactEmails([id]).then((m) => m.get(id)),
   ]);
 

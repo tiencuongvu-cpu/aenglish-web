@@ -5,7 +5,7 @@ import { courseKey, courseProgress, progMap } from "@/lib/andsat/course";
 import { sayWhere, whereIs } from "@/lib/andsat/course-say";
 import Docs, { AddDocs } from "@/components/andsat/Docs";
 import { classDocs } from "@/lib/andsat/hand-in";
-import { addDsatStudent, addOldStudents, assignDsat, deleteDsatTask, importDsat, remindDsat } from "@/app/andsat/actions";
+import { addDsatStudent, addOldStudents, assignDsat, deleteDsatTask, importDsat, remindDsat, setCourse, takeBackCourse } from "@/app/andsat/actions";
 import AssignForm from "@/components/andsat/AssignForm";
 import { loadClass } from "@/components/andsat/ClassFrame";
 import Act from "@/components/andsat/Act";
@@ -18,11 +18,15 @@ import Copy from "@/components/andsat/Copy";
 import Desk, { type DeskTab } from "@/components/andsat/Desk";
 import { boardData } from "@/lib/andsat/board-data";
 import { summary } from "@/lib/andsat/summary";
-import { errorsOf, lastVi, latestScore, membersOf, progressOf, resultsOf, timeVi, week } from "@/lib/andsat/data";
+import { errorsOf, lastVi, today, latestScore, membersOf, progressOf, resultsOf, timeVi, week } from "@/lib/andsat/data";
 import { BOOKS, Content, Eng, LONG, readItem, SKILLS, skillName } from "@/lib/andsat/engine";
 import { A } from "@/lib/andsat/site";
 import { studentCandidates } from "@/lib/class-roster";
+import { addDays, weekdayMon0 } from "@/lib/schedule";
 import { DSAT_COURSES } from "@/lib/class-course";
+import CourseWeeks, { Fold } from "@/components/andsat/CourseWeeks";
+import { courseKit, weekNow } from "@/lib/andsat/weeks";
+import { isNear, weekData } from "@/lib/andsat/week-data";
 
 export const metadata = { title: "Lớp" };
 type Task = { id: string; title: string; ielts_item: string; max_score: number; due_at: string | null };
@@ -33,10 +37,11 @@ export default async function ClassPage({ params, searchParams }: { params: Prom
   const preset = ((await searchParams).kn ?? "").split(",").filter((x) => x in SKILLS);
   const c = await loadClass(id);
   const { supabase, cls, course, manage } = c;
-  const [students, pool, { data: taskRows }] = await Promise.all([
+  const [students, pool, { data: taskRows }, { data: sessionRows }] = await Promise.all([
     membersOf(supabase, [id]),
     manage ? studentCandidates(supabase, id) : null,
-    supabase.from("assignments").select("id, title, ielts_item, max_score, due_at").eq("class_id", id).eq("ielts_kind", "dsat").order("created_at", { ascending: false }).limit(60),
+    supabase.from("assignments").select("id, title, ielts_item, max_score, due_at").eq("class_id", id).eq("ielts_kind", "dsat").order("due_at", { ascending: false, nullsFirst: true }).limit(200),
+    supabase.from("class_sessions").select("id, starts_at, minutes, topic").eq("class_id", id).order("starts_at").limit(400),
   ]);
   const ids = students.map((s) => s.id);
   const tasks = (taskRows ?? []) as Task[];
@@ -72,8 +77,27 @@ export default async function ClassPage({ params, searchParams }: { params: Prom
   const at = new Map(r0.people.map((p) => [p.id, { p, ...whereIs(p, r0.weeks) }])), going = [...at.values()].filter((x) => x.started), stopped = going.filter((x) => x.stopped).length;
   const mid = going.map((x) => (x.end ? r0.weeks.length : x.at + 1)).sort((a, b) => a - b)[Math.floor((going.length - 1) / 2)];
   const bd = boardData({ people: students.map((s) => ({ id: s.id, name: s.full_name, stats: map.get(s.id)?.stats, err: errs.get(s.id), classIds: [id] })), results, classes: manage ? [{ id, name: cls.name }] : [], lines: 120 });
-  const want = tasks.length * students.length, base = `/andsat/teacher/classes/${id}`;
+  const near = tasks.filter((t) => isNear(t.due_at)), later = tasks.filter((t) => !isNear(t.due_at)).reverse(), nearIds = new Set(near.map((t) => t.id)), handedNear = [...subs.values()].filter((s) => nearIds.has(s.assignment_id)).length;
+  const sessions = (sessionRows ?? []) as { id: string; starts_at: string; minutes: number; topic: string | null }[];
+  const kit = courseKit(course, true), nowWeek = weekNow(course, sessions, tasks), anyWeek = given.some(Boolean);
+  const inWeeks = weekData(course, tasks, sessions, (t) => ({ href: t.ielts_item === "own" ? `/andsat/teacher/cham-bai/${t.id}` : `#bai-${t.id}`, handed: students.filter((s) => subs.has(`${t.id} ${s.id}`)).length, total: students.length }));
+  const want = near.length * students.length, base = `/andsat/teacher/classes/${id}`;
   const tabs: DeskTab[] = [
+    { id: "chuong-trinh", label: "Chương trình", value: `Tuần ${nowWeek + 1}/${kit.length}`, note: "bài giảng, bài tập", body: (
+      <CourseWeeks course={DSAT_COURSES[course]} kit={kit} data={inWeeks} now={nowWeek} staff assign={manage ? assignDsat.bind(null, id) : undefined} timetable={manage ? `${base}/lich` : undefined}>
+        {manage && (
+          <Fold open={!anyWeek} title={anyWeek ? "Giao bài cả khóa, hoặc rút bài đã giao" : `Lớp chưa có bài về nhà. Giao luôn cả ${kit.length} tuần một lần`}>
+            <div className="mt-2 flex flex-wrap items-end justify-between gap-x-8 gap-y-3"><p className="min-w-0 flex-1 basis-96 text-sm">Mỗi tuần có bộ đọc viết, bộ Toán, bộ ôn và đề của tuần, tự chấm khi học sinh nộp. {sessions.length ? "Hạn nộp đi theo lịch học của lớp." : "Lớp chưa có lịch học, nên hạn nộp tính từ ngày bắt đầu: đọc viết sau 3 ngày, phần còn lại sau 6 ngày."} Bài đã giao rồi thì không giao lại.</p>
+            <div className="flex flex-wrap items-end gap-4">
+              <VForm action={setCourse.bind(null, id)} label="Giao bài cả khóa" busyLabel="Đang giao…" button="btn btn-accent" className="flex flex-wrap items-end gap-3" reset={false}>
+                {!sessions.length && <label><span className="label">Ngày bắt đầu</span><input name="start" type="date" className="input" defaultValue={addDays(today(), 7 - weekdayMon0(today()))} required /></label>}
+              </VForm>
+              {anyWeek && <Act action={takeBackCourse.bind(null, id)} label="Rút bài chưa ai nộp" ask="Xóa mọi bài theo tuần mà chưa em nào nộp?" yes="Rút bài" tell />}
+            </div></div>
+          </Fold>
+        )}
+      </CourseWeeks>
+    ) },
     { id: "hoc-sinh", label: "Học sinh", value: students.length, note: `${S.active} em học tuần này`, body: (
       <div className="dgr" style={{ "--n": 3 } as React.CSSProperties}>
         <section className="dcd w2"><h2>Từng em</h2>{students.length ? <div className="relative overflow-x-auto">
@@ -89,7 +113,7 @@ export default async function ClassPage({ params, searchParams }: { params: Prom
                         <td className="py-2.5 pr-4 whitespace-nowrap">{w.n} câu, {w.days} ngày</td>
                         <td className="py-2.5 pr-4 whitespace-nowrap">{st?.err ?? 0} câu{st?.due ? <span className="font-bold text-rose-500">, {st.due} tới hạn</span> : null}</td>
                         <td className="py-2.5 pr-4 whitespace-nowrap">{at.get(s.id)?.stopped ? <>Tuần {at.get(s.id)!.at + 1}, <span className="font-bold text-rose-500">dừng {at.get(s.id)!.p.quiet} ngày</span></> : sayWhere(at.get(s.id)!.p, r0.weeks)}</td>
-                        <td className="py-2.5 pr-4 whitespace-nowrap">{tasks.filter((t) => subs.has(`${t.id} ${s.id}`)).length}/{tasks.length}</td>
+                        <td className="py-2.5 pr-4 whitespace-nowrap">{near.filter((t) => subs.has(`${t.id} ${s.id}`)).length}/{near.length}</td>
                         <td className="py-2.5 whitespace-nowrap">{lastVi(w.last)}</td>
                       </tr>
                     );
@@ -127,17 +151,17 @@ export default async function ClassPage({ params, searchParams }: { params: Prom
         </div>
       </div>
     ) },
-    { id: "giao-bai", label: "Bài giao", value: want ? `${Math.round((subs.size / want) * 100)}%` : tasks.length, note: want ? `đã nộp, ${tasks.length} bài` : "chưa giao bài nào", body: (
+    { id: "giao-bai", label: "Bài giao", value: want ? `${Math.round((handedNear / want) * 100)}%` : tasks.length, note: want ? `đã nộp, ${near.length} bài` : tasks.length ? "bài đã giao" : "chưa giao bài nào", body: (
       <div className="dgr" style={{ "--n": manage ? 5 : 3 } as React.CSSProperties}>
-        {manage && <section className="dcd w2"><h2>Giao bài mới</h2><AssignForm action={assignDsat.bind(null, id)} courseName={DSAT_COURSES[course]} weeks={weeks} nextWeek={nextWeek} skills={[...domains].map(([domain, list]) => ({ domain, list }))} tests={tests} books={BOOKS} weak={weak} preset={preset} key={preset.join()} /></section>}
+        {manage && <section className="dcd w2"><h2>Giao bài mới</h2><AssignForm action={assignDsat.bind(null, id)} courseName={DSAT_COURSES[course]} weeks={weeks} nextWeek={given[nextWeek] ? nowWeek : nextWeek} skills={[...domains].map(([domain, list]) => ({ domain, list }))} tests={tests} books={BOOKS} weak={weak} preset={preset} key={preset.join()} /></section>}
         <section className="dcd w3"><h2>Bài đã giao</h2>{tasks.length ? (
             <div className="relative overflow-x-auto">
               <table className="w-full text-left text-sm">
                 <thead><tr className="text-mute"><th className="min-w-56 py-2 pr-4 font-semibold">Bài</th>{students.map((s) => <th key={s.id} className="px-2 py-2 text-center font-semibold whitespace-nowrap">{s.full_name.split(" ").slice(-2).join(" ")}</th>)}</tr></thead>
                 <tbody className="divide-y divide-line">
-                  {tasks.map((t) => (
-                    <tr key={t.id}>
-                      <td className="py-2.5 pr-4"><b>{t.title}</b><span className="mt-0.5 block text-mute">{t.due_at ? `Hạn ${timeVi(t.due_at)}` : "Không có hạn"}</span>{manage && students.some((s) => !subs.has(`${t.id} ${s.id}`)) && <span className="mr-3"><Act action={remindDsat.bind(null, id, t.id)} label="Nhắc em chưa nộp" tell className="text-xs font-semibold text-mute underline" /></span>}{manage && <DeleteTask action={deleteDsatTask.bind(null, id, t.id)} />}</td>
+                  {[...near, ...later].map((t) => (
+                    <tr key={t.id} id={`bai-${t.id}`}>
+                      <td className="py-2.5 pr-4"><b>{t.title}</b><span className="mt-0.5 block text-mute">{t.due_at ? `${isNear(t.due_at) ? "Hạn" : "Chưa tới tuần này, hạn"} ${timeVi(t.due_at)}` : "Không có hạn"}</span>{manage && students.some((s) => !subs.has(`${t.id} ${s.id}`)) && <span className="mr-3"><Act action={remindDsat.bind(null, id, t.id)} label="Nhắc em chưa nộp" tell className="text-xs font-semibold text-mute underline" /></span>}{manage && <DeleteTask action={deleteDsatTask.bind(null, id, t.id)} />}</td>
                       {students.map((s) => {
                         const x = subs.get(`${t.id} ${s.id}`), v = cell(t, x), late = !x && t.due_at && Date.parse(t.due_at) < Date.now();
                         const share = v === "Chờ chấm" || v === "Đã xem" ? 0.7 : x ? (x.score ?? 0) / t.max_score : 0;
@@ -148,14 +172,14 @@ export default async function ClassPage({ params, searchParams }: { params: Prom
                 </tbody>
               </table>
             </div>
-          ) : <p className="mt-3">Chưa giao bài nào. Bắt đầu từ {plan[0].t.split(":")[0]} của khóa ở phần bên trái.</p>}</section>
+          ) : <p className="mt-3">Chưa giao bài nào. Giao theo từng tuần hoặc cả khóa ở mục Chương trình.</p>}</section>
       </div>
     ) },
     { id: "diem", label: "Điểm", value: S.avg ?? "Chưa thi", note: S.avg ? `trung bình ${S.tested} em` : "chưa em nào thi thử", view: "score" },
     { id: "luyen-tap", label: "Luyện tập", value: `${S.week} câu`, note: "trong 7 ngày qua", view: "study" },
     { id: "ky-nang", label: "Kỹ năng", value: S.weakPct === null ? "–" : `${S.weakPct}%`, note: S.weakPct === null ? "hiện khi có bài làm" : `yếu nhất: ${skillName(S.weak)}`, view: "skill" },
     { id: "so-loi", label: "Sổ lỗi", value: S.err, note: `${S.due} câu tới hạn`, alert: S.due > 0, view: "err" },
-    { id: "giao-trinh", label: "Giáo trình", value: mid ? `Tuần ${mid}` : "Chưa có", note: stopped ? `${stopped} em đang dừng` : going.length ? `${going.length}/${students.length} em đang học` : "chưa em nào bắt đầu", alert: stopped > 0, body: <CourseMap courses={road} /> },
+    { id: "giao-trinh", label: "Tiến độ tuần", value: mid ? `Tuần ${mid}` : "Chưa có", note: stopped ? `${stopped} em đang dừng` : going.length ? `${going.length}/${students.length} em đang học` : "chưa em nào bắt đầu", alert: stopped > 0, body: <CourseMap courses={road} /> },
     { id: "tai-lieu", label: "Tài liệu", value: docs.length, note: "tệp và đường dẫn", body: <div className="dcd max-w-4xl space-y-5">{docs.length ? <Docs list={docs} classId={manage ? id : undefined} /> : <p>Chưa có tài liệu. Tệp và đường dẫn thêm ở đây thì cả lớp mở được.</p>}{manage && <AddDocs classId={id} />}</div> },
   ];
   const links: [string, string][] = [[`${base}/lich`, "Lịch và điểm danh"], ...(manage ? ([[`${base}/hoc-phi`, "Học phí"], [`${base}/cai-dat`, "Cài đặt lớp"]] as [string, string][]) : [])];

@@ -60,7 +60,7 @@ const IRR = { overcome: 'overcame', arise: 'arose', forgo: 'forgoes', undergo: '
 const gap = v => { const w = v.w.split(' ')[0], st = w.replace(/(e|y)$/, ''), re = new RegExp(`\\b(${IRR[w] ? IRR[w] + '|' : ''}${st}[a-z-]*)`, 'i'), m = re.exec(v.x); return m ? [v.x.replace(m[0], m[0][0] + '_____'), m[0]] : [v.m, v.w]; };
 
 const cover = (b, big) => `<div class="bcv c-${b.id}${big ? ' big' : ''}"><span class="bg1" aria-hidden="true">${b.g}</span><span class="bt1">${b.t}</span><span class="bs1">${b.s}</span><span class="bl1"><img src="icon.svg" alt="" width="40" height="40">DSAT</span></div>`;
-const wrap = '<div class="wrap boot" id="bkp"><p>Đang mở sách…</p></div>';
+const wrap = '<div class="wrap boot wsk" id="bkp" role="status" aria-label="Đang mở"><i></i><i></i><i></i></div>';
 const put = (h, t) => { const o = document.getElementById('bkp'); if (!o) return; o.outerHTML = h; if (t) document.title = t + ' · ADSAT'; };
 const fail = () => put('<div class="wrap boot"><h2>Chưa mở được sách</h2><p>Kiểm tra mạng rồi tải lại trang.</p></div>');
 const done = b => b.ch.filter(c => E.D.read[rkey(b.id, c)]).length;

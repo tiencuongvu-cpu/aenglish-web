@@ -215,7 +215,7 @@ function guessed(id, src) { const q = get(id); if (!q) return; const e = D.err[i
 function weeks() { const o = {}; Object.values(D.log).flat().forEach(x => { if (!x[3]) return; const d = new Date(x[3]); d.setDate(d.getDate() - (d.getDay() + 6) % 7); const k = day(d.getTime()), r = o[k] = o[k] || [k, 0, 0]; r[1]++; r[2] += x[1]; }); return Object.values(o).sort((a, b) => a[0] < b[0] ? -1 : 1).slice(-8); }
 const W = [.6, .85, 1.1, 1.25];
 function mastery(s) { const L = (D.log[s] || []).slice(-20); if (L.length < 4) return { n: L.length, p: null, lv: 0 }; let a = 0, b = 0; L.forEach(([d, ok], i) => { const w = W[d] * (.5 + .5 * (i + 1) / L.length); a += ok ? w : 0; b += ok ? w : 1.7 - W[d] > .4 ? (1.7 - W[d]) * (.5 + .5 * (i + 1) / L.length) : .4; }); const p = a / b, hard = L.filter(x => x[0] >= 2 && x[1]).length; let lv = p < .5 ? 1 : p < .7 ? 2 : p < .87 ? 3 : 4; if (lv === 4 && hard < 3) lv = 3; return { n: L.length, p, lv }; }
-const LV = ['Chưa đủ dữ liệu', 'Yếu', 'Đang lên', 'Khá', 'Vững'];
+const LV = ['Mới', 'Yếu', 'Đang lên', 'Khá', 'Vững'];
 const due = () => Object.entries(D.err).filter(([id, e]) => !e.done && e.due <= day() && get(id)).map(([id]) => id);
 const streak = () => { let n = 0; const d = new Date(); if (!D.days[day(d)]) d.setDate(d.getDate() - 1); while (D.days[day(d)]) { n++; d.setDate(d.getDate() - 1); } return n; };
 /* A skill with one to three answers has no level yet, but those answers already count here (pulled towards .62, the value of a skill never tried),

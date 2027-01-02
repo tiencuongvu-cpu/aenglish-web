@@ -58,7 +58,7 @@ export default async function Certificate({ params, searchParams }: { params: Pr
           <section className="mx-auto max-w-2xl">
             <h1 className="h1">Chứng nhận {DSAT_COURSES[course]}</h1>
             <p className="mt-3">Chứng nhận tự cấp khi {own ? "bạn" : "em"} làm đủ ba việc dưới đây.</p>
-            <ul className="card mt-6 divide-y divide-line">{steps.map((s) => <li key={s.text} className="flex items-start justify-between gap-4 py-3"><div><b>{s.text}</b><p className="text-sm text-mute">{s.now}</p></div><span className={`badge whitespace-nowrap ${s.ok ? "bg-lime-300" : "bg-paper-2"}`}>{s.ok ? "Xong" : "Chưa đủ"}</span></li>)}</ul>
+            <ul className="card mt-6 divide-y divide-line">{steps.map((s) => <li key={s.text} className="flex items-start justify-between gap-4 py-3"><div><b>{s.text}</b><p className="text-sm text-mute">{s.now}</p></div><span className={`badge whitespace-nowrap ${s.ok ? "bg-lime-300" : "bg-paper-2"}`}>{s.ok ? "Xong" : "Còn nữa"}</span></li>)}</ul>
             {own && <p className="mt-6"><a href={A("viec")} className="btn">Mở bài được giao</a></p>}
           </section>
         )}

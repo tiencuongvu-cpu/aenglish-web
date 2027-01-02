@@ -24,7 +24,7 @@ export default async function Bank() {
       </section>
       <section>
         <h2 className="h2 text-2xl">Câu học sinh hay sai nhất</h2>
-        {top.length ? <ol className="card mt-4 divide-y divide-line">{top.map(([q, n]) => <li key={q} className="flex flex-wrap justify-between gap-x-6 gap-y-1 py-3 text-sm"><p className="max-w-2xl"><b>{skillName(Eng.get(q)!.skill)}</b> <span lang="en">{questionLine(q)}</span></p><p className="whitespace-nowrap"><b>{n} em sai</b> · <a href={A(`cau-${q}`)} className="font-bold text-brand-700 underline">Xem câu</a></p></li>)}</ol> : <p className="mt-3">Chưa có dữ liệu. Danh sách hiện ra khi học sinh bắt đầu luyện.</p>}
+        {top.length ? <ol className="card mt-4 divide-y divide-line">{top.map(([q, n]) => <li key={q} className="flex flex-wrap justify-between gap-x-6 gap-y-1 py-3 text-sm"><p className="max-w-2xl"><b>{skillName(Eng.get(q)!.skill)}</b> <span lang="en">{questionLine(q)}</span></p><p className="whitespace-nowrap"><b>{n} em sai</b> · <a href={A(`cau-${q}`)} className="font-bold text-brand-700 underline">Xem câu</a></p></li>)}</ol> : <p className="mt-3">Danh sách hiện ra khi học sinh bắt đầu luyện.</p>}
       </section>
     </>
   );

@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { speak, stopSpeaking } from "@/components/Speak";
+import { speak, stopSpeaking, useRecordedVoices } from "@/components/Speak";
 import { useVoice, type VoiceResult } from "@/components/pig/useVoice";
 import { compareWords, splitSentences, type Comparison } from "@/lib/story-practice";
 
@@ -100,6 +100,7 @@ function Score({ pct }: { pct: number }) {
 
 function PlayButtons({ sentence, slowLabel = "Slower" }: { sentence: string; slowLabel?: string }) {
   const [playing, setPlaying] = useState<number | null>(null);
+  useRecordedVoices();
   const alive = useRef(true);
   useEffect(() => {
     alive.current = true;

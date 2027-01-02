@@ -1,5 +1,6 @@
 import Form from "next/form";
 import Link from "next/link";
+import MoreLink from "@/components/MoreLink";
 import ConfirmButton from "@/components/ConfirmButton";
 import LevelChip from "@/components/LevelChip";
 import { requireRole } from "@/lib/auth";
@@ -30,9 +31,12 @@ const STATUS: [string, string][] = [
   ["draft", "Drafts"],
 ];
 
-export default async function AdminPosts({ searchParams }: { searchParams: Promise<{ kind?: string; status?: string; q?: string }> }) {
+/** Drafts come first, then the newest posts; the rest opens with "Show all". */
+const FIRST_POSTS = 40;
+
+export default async function AdminPosts({ searchParams }: { searchParams: Promise<{ kind?: string; status?: string; q?: string; all?: string }> }) {
   const { supabase } = await requireRole("admin");
-  const { kind = "", status = "", q = "" } = await searchParams;
+  const { kind = "", status = "", q = "", all = "" } = await searchParams;
   let query = supabase
     .from("posts")
     .select("id, kind, title, slug, level, published, published_at, created_at, profiles(full_name)")
@@ -124,7 +128,7 @@ export default async function AdminPosts({ searchParams }: { searchParams: Promi
 
         <p className="text-sm text-mute">{posts.length} {posts.length === 1 ? "post" : "posts"}</p>
         <ul className="divide-y divide-line">
-          {posts.map((p) => (
+          {posts.slice(0, all ? undefined : FIRST_POSTS).map((p) => (
             <li key={p.id} className="flex flex-wrap items-center justify-between gap-3 py-3">
               <div className="min-w-0 flex-1">
                 <div className="flex flex-wrap items-center gap-2">
@@ -154,6 +158,7 @@ export default async function AdminPosts({ searchParams }: { searchParams: Promi
           ))}
           {!posts.length && <li className="py-6 text-center text-mute">No posts match.</li>}
         </ul>
+        {!all && <MoreLink href={link({ all: "1" })} shown={Math.min(FIRST_POSTS, posts.length)} total={posts.length} />}
       </section>
     </>
   );

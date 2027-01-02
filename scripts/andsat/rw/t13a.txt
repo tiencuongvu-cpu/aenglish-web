@@ -42,10 +42,10 @@ Q Which choice best states the main purpose of the text?
 - To describe how a street changed after one of its houses was abandoned || Không có sự thay đổi trước và sau.
 E Phố cụt, yên tĩnh; nhà cửa "conscious of decent lives", "imperturbable": tĩnh lặng và tự mãn. "Blind street" nghĩa là phố cụt.
 #TSP M
-P For decades, engineers who wished to make concrete stronger tried to keep it from cracking. A team led by materials scientist Hana Okafor has taken another approach. The team mixes into the concrete the spores of a bacterium that can lie inactive for years. **When a crack forms and water seeps in, the bacteria awaken and begin to produce limestone.** Within weeks, the limestone fills the crack. The team's test walls have now sealed themselves repeatedly over five winters, although cracks wider than a millimeter remain beyond the bacteria's reach.
+P For decades, engineers who wished to make concrete stronger tried to keep it from cracking. A team led by materials scientist Hana Okafor has taken another approach. The team mixes into the concrete the spores of a bacterium that can lie inactive for years. **When a crack forms and water seeps in, the bacteria awaken and begin to produce limestone.** Within weeks, the limestone fills the crack. The team's test walls have now sealed themselves repeatedly over five winters, although cracks wider than a millimeter remain beyond the bacteria's reach. She does not regard this as a failure. A crack that wide, she says, ought to be seen by somebody.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It explains how a material described in the text responds to damage.
-- It identifies a weakness that limits the usefulness of the new material. || Giới hạn nằm ở câu cuối (vết nứt rộng hơn một milimét).
+- It identifies a weakness that limits the usefulness of the new material. || Giới hạn nằm ở cuối đoạn (vết nứt rộng hơn một milimét).
 - It describes the problem that engineers had previously failed to solve. || Vấn đề cũ là ngăn nứt, nêu ở câu đầu.
 - It presents the results of a test that the team conducted over several years. || Kết quả thử là câu về "five winters".
 E Trước đó: trộn bào tử vào bê tông. Câu in đậm: cơ chế hoạt động khi có vết nứt. Sau đó: kết quả và giới hạn.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - The cranes gain more weight in Nebraska than at any other place where they stop on the way north. || Không so với nơi khác.
 E "They come for two things": ngô ban ngày, nước nông ban đêm. Câu cuối củng cố: thiếu nước nông thì có ngô cũng không dừng.
 #COT M
-P Archaeologist Tomás Arrieta studies the remains of a village that was abandoned suddenly about 3,000 years ago. Some researchers have proposed that the villagers fled an attack. Arrieta argues instead that they left because of a flood and that they had enough warning to take what they valued most.
+P Archaeologist Tomás Arrieta studies the remains of a village that was abandoned suddenly about 3,000 years ago. Some researchers have proposed that the villagers fled an attack. Arrieta argues instead that they left because of a flood and that they had enough warning to take what they valued most. The question is not an easy one, he admits, because people who have to leave their homes in a hurry behave in much the same way whatever the cause. They take what they can carry, and they do not sweep the floor. What matters is which things they took and what happened to the houses afterward.
 Q Which finding, if true, would most directly support Arrieta's argument?
 + The houses contain heavy grinding stones but almost no metal tools or jewelry, and a layer of river mud covers their floors.
 - The houses contain many metal tools and pieces of jewelry, and several of them show signs of having been burned. || Dấu cháy và đồ quý bỏ lại hợp với bị tấn công, không hợp với Arrieta.
@@ -113,7 +113,7 @@ Q Which choice most logically completes the text?
 - proved that armchairs discourage customers from buying books. || Tiệm có ghế bán nhiều hơn; không có gì chứng minh điều ngược lại.
 E Tiệm có ghế còn lớn hơn, nhiều sách hơn, ở phố đông hơn. Không tách được tác dụng của ghế: chênh lệch có thể do yếu tố khác.
 #INF H
-P In many species of frogs, males gather at a pond and call to attract females. Calling is costly: a male that calls all night may use as much energy as he does in three days of feeding. In one species, some males do not call at all. They sit silently near a calling male and try to intercept females that approach him. Researchers found that when they removed the calling males, most of the silent ones began to call within minutes. This suggests that the silent males ______
+P In many species of frogs, males gather at a pond and call to attract females. Calling is costly: a male that calls all night may use as much energy as he does in three days of feeding. In one species, some males do not call at all. They sit silently near a calling male and try to intercept females that approach him. Nobody hears them, and for a long time nobody had counted them. Researchers found that when they removed the calling males, most of the silent ones began to call within minutes. This suggests that the silent males ______
 Q Which choice most logically completes the text?
 + are able to call but avoid the cost of doing so when another male's calls will serve.
 - are too young or too weak to produce the calls that would attract a female. || Chúng kêu được ngay trong vài phút, nên không phải vì yếu.

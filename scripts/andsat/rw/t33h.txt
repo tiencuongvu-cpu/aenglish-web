@@ -46,7 +46,7 @@ Q Which choice best describes the function of the last two lines ("From rest... 
 E Ngủ giống cái chết mà ngủ thì dễ chịu → cái chết hẳn còn dễ chịu hơn: lý do để KHÔNG SỢ.
 K "then... must": đây là một suy luận. Hỏi nó phục vụ kết luận nào: câu đầu "thou art not so (dreadful)".
 #TSP H
-P A theory called the "mere exposure" effect holds that people come to like a thing simply by meeting it often. The evidence is strong for shapes, tunes, and strangers' faces. It is weaker for things that people disliked at the start: for these, each new meeting may make matters worse. **Advertisers, who have quoted the theory for half a century, seldom quote that part.** They might consider it before they show the same unpleasant little song to the same viewer for the ninth time in an evening.
+P A theory called the "mere exposure" effect holds that people come to like a thing simply by meeting it often. The evidence is strong for shapes, tunes, and strangers' faces. It is weaker for things that people disliked at the start: for these, each new meeting may make matters worse. **Advertisers, who have quoted the theory for half a century, seldom quote that part.** They might consider it before they show the same unpleasant little song to the same viewer for the ninth time in an evening. A viewer who groaned at it the first time is not, on this evidence, being won over.
 Q Which choice best states the function of the bolded sentence in the text as a whole?
 + It points out that a limit of the theory is ignored by people who make practical use of it.
 - It points out that the evidence for the theory comes mainly from people who have an interest in it. || Câu nói nhà quảng cáo TRÍCH DẪN thuyết, không nói họ cung cấp bằng chứng.
@@ -81,7 +81,7 @@ Q Which choice best states the main idea of the text?
 E Hai ý: quyết định đúng với điều biết lúc đó; và cụm "false alarm" làm người ta chậm sơ tán hơn.
 K Hỏi thứ gì "has consequences": chủ ngữ là "the phrase", không phải cuộc sơ tán.
 #COT X
-P On an island in the Pacific, a kind of lizard eats insects on the ground. After a larger lizard was brought to the island, the small one was seen more and more often in the trees. Ecologist Yusuf Demirci holds that the newcomer, which hunts only on the ground, drives the small lizards upward by eating those that stay below. Others hold that the two kinds eat the same insects and that the small lizards climb because there is too little food left for them on the ground.
+P On an island in the Pacific, a kind of lizard eats insects on the ground. After a larger lizard was brought to the island, the small one was seen more and more often in the trees. Ecologist Yusuf Demirci holds that the newcomer, which hunts only on the ground, drives the small lizards upward by eating those that stay below. Others hold that the two kinds eat the same insects and that the small lizards climb because there is too little food left for them on the ground. Either account would explain why the trees are now full of them.
 Q Which finding, if true, would most directly support Demirci's view over the other?
 + In places where the ground insects were as plentiful as before, the small lizards had moved into the trees to the same extent as elsewhere.
 - In places where the larger lizards were most numerous, the small lizards were seen in the trees more often than elsewhere. || Cả hai giả thuyết đều dự đoán: nhiều thằn lằn lớn thì vừa nguy hiểm hơn vừa ít thức ăn hơn.
@@ -99,12 +99,13 @@ Q Which quotation from the poem most effectively illustrates the student's claim
 E "creeds" = tín điều được phát biểu thành lời; "Vain", "Worthless as withered weeds" = coi thường chúng.
 #COQ X
 T Percentage of Travelers Who Stopped to Help a Stranger
+G bar
 R Number of other people present|Stranger silent|Stranger asked the group for help|Stranger pointed at one person
 R None|71%|84%|85%
 R One|52%|70%|83%
 R Four or more|23%|38%|81%
 P It is an old finding that a person in trouble is less likely to be helped when many people are looking on, since each of them supposes that someone else will act. In a railway station, a researcher had an actor drop a heavy bag and hold his arm as if he were hurt. Sometimes the actor said nothing, sometimes he called out to everyone, and sometimes he pointed at one person and asked that person. The researcher concluded that asking for help is useful but that it does not by itself remove the effect of a crowd; what removes it is leaving nobody in doubt about whose job it is. This is clear from the fact that, as the number of other people rose from none to four or more, ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + the percentage fell from 84% to 38% when the actor asked the group but only from 85% to 81% when he pointed at one person.
 - the percentage fell from 71% to 23% when the actor was silent but only from 85% to 81% when he pointed at one person. || Bỏ qua trường hợp "nhờ cả nhóm", nên không chứng minh được rằng CHỈ nhờ thôi là chưa đủ.
 - the percentage fell from 71% to 23% when the actor was silent and from 84% to 38% when he asked the group. || Cho thấy nhờ chung chưa xóa được hiệu ứng, nhưng thiếu cách XÓA được nó.

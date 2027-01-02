@@ -67,7 +67,7 @@ Q According to the text, what did railways mean to the children at first?
 - A sign that they would soon have to leave their home || Không có chuyện chuyển nhà trong đoạn.
 E "except as a means of getting to..." rạp xiếc, vườn thú, bảo tàng sáp: chỉ là phương tiện đi chơi.
 #CID M
-P In 1945, an engineer named Percy Spencer was standing near a machine that made waves for radar when he noticed that a chocolate bar in his pocket had melted. Others had felt the heat of such machines before, but he was the first to ask what it might be good for. He put corn near the machine, and it popped. He tried an egg, and it burst. The first oven that his company sold was as tall as a refrigerator, but smaller ones are now found in most kitchens.
+P In 1945, an engineer named Percy Spencer was standing near a machine that made waves for radar when he noticed that a chocolate bar in his pocket had melted. Others had felt the heat of such machines before, but he was the first to ask what it might be good for. He put corn near the machine, and it popped. He tried an egg, and it burst. The first oven that his company sold was as tall as a refrigerator, but smaller ones are now found in most kitchens. Spencer, who had left school at the age of twelve, was given many prizes for his work.
 Q Which choice best states the main idea of the text?
 + A common kitchen machine began with an engineer who grew curious about something that others had ignored.
 - A machine that was built to cook food proved to be more useful for making radar. || Ngược lại: máy radar gợi ra lò nướng.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - An oven that was sold by an engineer's company failed because it was as tall as a refrigerator. || Đoạn không nói lò thất bại.
 E Người khác cũng thấy nóng nhưng bỏ qua; Spencer tò mò thử, và từ đó có lò vi sóng.
 #COT M
-P Many people who want to lose weight find it hard to change what they eat. It may be easier to change something else. Nutritionist Paula Brandão claims that people eat less when their food is served on smaller plates, because a small plate looks full even when it holds little.
+P Many people who want to lose weight find it hard to change what they eat. It may be easier to change something else. Nutritionist Paula Brandão claims that people eat less when their food is served on smaller plates, because a small plate looks full even when it holds little. She does not think that anyone is deceived for long. A person who is still hungry can always go back for more. But many people, she says, stop eating when the plate is empty and not when they are full, and they seldom think about the size of the plate at all.
 Q Which finding, if true, would most directly support Brandão's claim?
 + Diners who were given small plates took less food and said that their plates were full.
 - Diners who were given small plates said that they preferred plates with a colored edge. || Màu viền không liên quan tới lượng ăn.
@@ -107,7 +107,7 @@ Q Which choice most effectively uses data from the graph to complete the text?
 - the pool had 310 visitors, while the day before it had 180. || Ngày trước thứ Tư là 150, không phải 180.
 E Ngày miễn phí là ngày số khách vọt lên: thứ Tư, 310, so với nhiều nhất 180 ở các ngày khác.
 #INF M
-P Some orchids look and smell like female wasps. A male wasp that is deceived lands on the flower and leaves with pollen on his back. He then lands on another orchid of the same kind and leaves the pollen there. The orchid makes no nectar, and the wasp gets no food from his visits. If male wasps learned to tell the flowers from real wasps, the orchids would probably ______
+P Some orchids look and smell like female wasps. A male wasp that is deceived lands on the flower and leaves with pollen on his back. He then lands on another orchid of the same kind and leaves the pollen there. The trick works best early in spring, when the male wasps have already come out of the ground and the females have not. For a week or two, the flowers have very little competition. The orchid makes no nectar, and the wasp gets no food from his visits. If male wasps learned to tell the flowers from real wasps, the orchids would probably ______
 Q Which choice most logically completes the text?
 + have difficulty in spreading their pollen.
 - begin to receive visits from more wasps. || Ong nhận ra hoa giả thì sẽ thôi tới.

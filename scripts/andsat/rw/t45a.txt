@@ -42,12 +42,12 @@ Q Which choice best states the main purpose of the text?
 - To describe a journey that the speaker made along a river to the ocean || Không có chuyến đi nào.
 E Sông, biển, gió đều hòa vào nhau → "Why not I with thine?": lời THUYẾT PHỤC người mình yêu.
 #TSP M
-P Halley's Comet is named after a man who never saw it come back. Edmond Halley noticed that comets had been recorded in 1531, 1607, and 1682, and that they had all taken much the same path across the sky. **He suspected that they were not three comets but one.** If he was right, it would return at the end of 1758. He was about fifty when he made the prediction, and he died in 1742. On Christmas night of 1758, a German farmer with a telescope found it.
+P Halley's Comet is named after a man who never saw it come back. Edmond Halley noticed that comets had been recorded in 1531, 1607, and 1682, and that they had all taken much the same path across the sky. **He suspected that they were not three comets but one.** If he was right, it would return at the end of 1758. He was about fifty when he made the prediction, and he died in 1742. On Christmas night of 1758, a German farmer with a telescope found it. The comet has come back three times since then, and nobody is surprised by it any longer.
 Q Which choice best states the function of the bolded sentence in the text as a whole?
 + It presents an idea on which a prediction described later in the text was based.
 - It presents an idea that the rest of the text goes on to prove wrong. || Ngược: sao chổi quay lại đúng như ông đoán.
 - It gives the reason why three comets were recorded by different people. || Câu nói ba lần ghi là MỘT sao chổi, không giải thích ai ghi.
-- It describes what a German farmer saw when he looked through a telescope. || Người nông dân xuất hiện ở câu cuối.
+- It describes what a German farmer saw when he looked through a telescope. || Người nông dân xuất hiện ở gần cuối đoạn.
 E Ý "chỉ là một sao chổi" → dự đoán năm 1758 → được xác nhận.
 #CTC M
 P1 Nobody needs a phone book any longer. Every spring, a heavy one is left on my doorstep, and every spring I carry it straight to the recycling bin. The company should stop printing them.
@@ -75,7 +75,7 @@ Q Based on the text, why were these workers still needed after films had recorde
 - Audiences preferred to see the men who made the sounds. || Họ đứng SAU màn, rồi trong studio.
 E "caught voices well and everything else badly": tiếng động thường ngày thu KÉM nên vẫn phải làm bằng tay.
 #COT M
-P Children who are told a story with pictures sometimes remember less of it than children who are only told it. Psychologist Renata Moreau claims that this happens because children who see pictures look at details that have nothing to do with the story.
+P Children who are told a story with pictures sometimes remember less of it than children who are only told it. Psychologist Renata Moreau claims that this happens because children who see pictures look at details that have nothing to do with the story. A picture shows much more than a story says. If a fox runs past a window, the artist must decide what kind of window it is, what stands on the sill, and whether it is raining. The child looks at all of it. By the time she has finished with the curtains, Moreau says, the fox has gone and the sentence has gone with him.
 Q Which finding, if true, would most directly support Moreau's claim?
 + Children who were shown pictures with no unnecessary details remembered more of the story than children who were shown crowded pictures.
 - Children who were shown crowded pictures remembered more of the story than children who were shown pictures with no unnecessary details. || Ngược với nhận định của Moreau.
@@ -106,7 +106,7 @@ Q Which choice most effectively uses data from the graph to complete the text?
 - on Fridays, the number of visitors fell from 140 to 135, while on Mondays it fell from 120 to 115. || Chỉ nói các ngày giảm, không nói thứ Tư tăng.
 E Thứ Tư +80; các ngày khác chỉ giảm 5, 5 và 10 (cộng lại 20): phần lớn là người MỚI.
 #INF M
-P Caravaggio left no drawings. This troubled scholars, since other painters of his day drew everything before they touched the canvas. Some supposed that the drawings had been lost. Then his pictures were examined closely under a light from the side. Here and there, in the wet ground beneath the paint, someone had scratched short lines with the end of a brush: the edge of a shoulder, the place of an ear. They agree with the figures painted over them. It seems that Caravaggio had not lost his drawings. He had ______
+P Caravaggio left no drawings. This troubled scholars, since other painters of his day drew everything before they touched the canvas. A large picture was expensive, and a mistake in it was hard to hide. Some supposed that the drawings had been lost. Then his pictures were examined closely under a light from the side. Here and there, in the wet ground beneath the paint, someone had scratched short lines with the end of a brush: the edge of a shoulder, the place of an ear. They agree with the figures painted over them. It seems that Caravaggio had not lost his drawings. He had ______
 Q Which choice most logically completes the text?
 + planned his pictures directly on the canvas.
 - given his drawings to other painters. || Đoạn bác ý "từng có bản vẽ".

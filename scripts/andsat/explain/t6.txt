@@ -82,7 +82,7 @@ A Bài nói chúng VÀO trạng thái đó, không nói cả đời phần lớn
 B Chúng đi lại trên rêu ướt bình thường. Thứ giết chúng là nước ấm như nước tắm, không phải rêu ướt.
 D Không so với loài vật nhỏ nào khác.
 M "Often called X... But only when...": ý chính là lời khen có điều kiện. Tìm đáp án có but only.
-@t6a.11 7de95e
+@t6a.11 c0caa4
 S Ý của Boateng: tài xế sơn khẩu hiệu để HÚT KHÁCH QUEN, không phải để nói niềm tin riêng.
 S Nếu để hút khách thì khách đổi, khẩu hiệu phải đổi theo.
 S Tài xế chuyển tuyến sơn lại cho hợp "the tastes of the riders there". Đúng như vậy.
@@ -116,7 +116,7 @@ B Người khách TÌM THẤY nó ở đó. Bài không gợi ý người đó m
 C Trái với câu đầu: không con vật nào được cho là sống sót.
 D Trứng cũng là sinh vật trên đảo lúc phun trào. Cách này còn bỏ phí chi tiết về gió.
 M Bài loại dần từng khả năng (không bơi, không thuyền), rồi however đưa ra khả năng cuối. Đáp án phải dùng chi tiết sau however.
-@t6a.15 eb9906
+@t6a.15 7b4d3e
 S Nhóm đọc bảng giải thích cách pha màu xanh: nhìn tranh LÂU hơn.
 S Nhưng bấm nút "moved" ÍT hơn. Sau đó họ tả kỹ màu sơn, "seldom mentioned the woman".
 S Được: chú ý tới kỹ thuật. Mất: cảm xúc.
@@ -261,7 +261,7 @@ A Generous = hào phóng. Ngược hẳn với hai lần trong ba mươi năm.
 B Careless = bừa bãi. Thầy "never says that a page is good when it is only better", tức là rất cân nhắc.
 C Familiar with = quen với. Câu này sẽ nói thầy biết lời khen là gì, không ăn nhập với con số hai.
 M Sparing, generous, careless đều đi với "with praise". Con số trong câu sau (only two) quyết định.
-@t6e.6 c147eb
+@t6e.6 7ac304
 S Câu một: nhiều người chạy giỏi nhất thế giới tới từ một vùng ở Kenya.
 S Câu hai: "Scientists have offered several reasons".
 S Sau đó là ba lý do: vùng cao, chạy bộ tới trường, tin mình có thể thành nhà vô địch.
@@ -311,7 +311,7 @@ A Chi phí xây rẻ hơn không cho biết an toàn ra sao.
 C Nhiều cửa hàng xe đạp cho thấy nhiều người đi, không phải đi an toàn hơn.
 D Đi làm hay đi chơi chỉ là mục đích chuyến đi.
 M Số liệu tính "cho mỗi nghìn chuyến" mạnh hơn số tổng, vì nó công bằng khi số người đi thay đổi.
-@t6e.12 5bacd1
+@t6e.12 aa7797
 S Ý của Lind: quạ đoán được con khác THẤY gì, kể cả khi nó không nhìn thấy con kia.
 S Cần tình huống chỉ khác nhau ở khả năng bị nhìn.
 S Cửa sổ nhỏ mở thì quạ giấu kỹ hơn, đóng thì không. Nó hiểu cửa mở nghĩa là có thể bị nhìn.
@@ -335,7 +335,7 @@ A Bài không đếm số trứng mỗi năm.
 B Chim ở thung lũng một nhận ra trứng lạ để ném, nên phân biệt được.
 C Đảo vai: chim cu mới là loài đẻ nhờ.
 M "The same species" + hai nơi khác nhau: khác biệt về hành vi phải tới từ khác biệt của nơi ở.
-@t6e.15 1fcd69
+@t6e.15 c1c01e
 S Hai lớp học cùng danh sách hai mươi từ, tổng thời gian đều ba mươi phút.
 S Lớp một học một lần. Lớp hai chia ba lần: thứ Hai, thứ Tư, thứ Sáu.
 S Lớp hai nhớ nhiều hơn hẳn. Khác biệt duy nhất là cách chia thời gian.
@@ -524,7 +524,7 @@ A Không có loài hót bẩm sinh nào được đem ra so.
 B Dạy bằng băng ghi âm là giải pháp người đọc có thể nghĩ ra, nhưng bài không nhắc.
 C Chim non không CHỌN bài của loài khác. Chúng không có ai cùng loài để bắt chước.
 M Câu cuối có "the second hastens the first": đổi the first và the second thành tên thật (số lượng, bài hót) rồi tìm đáp án nói cả hai chiều.
-@t6h.11 fcdb3b
+@t6h.11 83c794
 S Kowalczyk: khách tới quán cà phê vì được đọc BÁO, không vì cà phê.
 S Cách thử tốt nhất: bỏ báo thì sao, đổi đồ uống thì sao?
 S Quán ngừng đặt báo mất gần hết khách. Quán đổi đồ uống rẻ hơn mà giữ báo thì không mất.
@@ -541,14 +541,14 @@ A Cạo lông thì mất cả cát lẫn khả năng giữ nước. Không biế
 B Hai loài khác nhau ở nhiều điểm (vị, chất độc, độ cứng), không riêng lông.
 D Nhiều lông ở nơi nhiều cát có thể vì nơi đó khô hơn. Không có sâu trong kết quả này.
 M Giả thuyết là một chuỗi (lông, giữ cát, sâu tránh). Bằng chứng mạnh nhất tác động đúng vào mắt xích bị nghi ngờ, ở đây là cát.
-@t6h.13 1e29d1
+@t6h.13 a7a9eb
 S Lời cảnh báo: thành công NGAY sau khi học có thể báo sai giá trị lâu dài.
 S Cần một phương pháp thắng lúc đầu mà thua về sau.
 S Sau 5 phút: đọc lại 21, làm bài kiểm tra 18. Sau một tuần: đọc lại 8, kiểm tra 15. Thứ hạng đảo ngược.
 A Đúng số, và cho thấy kiểm tra giúp nhớ bền. Nhưng thiếu việc đọc lại từng DẪN đầu, nên chưa thấy lời cảnh báo.
 C Cách này cao lúc đầu và vẫn cao về sau. Thành công sớm ở đây lại báo đúng.
 D Ai cũng quên bớt. Không cho thấy phương pháp nào bị đánh giá nhầm.
-M "Poor guide" = dự báo sai. Trong bảng, tìm hai hàng đổi chỗ cho nhau giữa hai cột.
+M "Poor guide" = dự báo sai. Trong biểu đồ, tìm hai nhóm đổi chỗ cho nhau giữa hai cột.
 @t6h.14 7eb09d
 S Làng hai có hội đồng đặt số lưới và phạt người vượt.
 S Năm hội đồng KHÔNG họp, các nhà vẫn dùng số lưới như cũ.

@@ -75,7 +75,7 @@ Q Based on the text, which statement about the jellyfish is most strongly suppor
 - It returns to an early stage of its life in order to find a warmer part of the sea. || Không có chi tiết này.
 E Có thể "trẻ lại", nhưng "most of these jellyfish are eaten" trước đó.
 #COT M
-P Scientists noticed that people put off unpleasant tasks even when they know that the delay will cost them something. Psychologist Renske Bakker claims that people put off a task mainly because of the feelings that it gives them, and not because they are bad at planning their time.
+P Scientists noticed that people put off unpleasant tasks even when they know that the delay will cost them something. Psychologist Renske Bakker claims that people put off a task mainly because of the feelings that it gives them, and not because they are bad at planning their time. Shops are full of calendars and diaries for people who are always late, she says, and most of these are bought by people who know perfectly well what day it is. What they feel when they sit down to begin is another matter. They are bored, or afraid of doing badly, and it is pleasant to do something else.
 Q Which finding, if true, would most directly support Bakker's claim?
 + Students who were helped to feel calm about an essay started it earlier, while students who were taught to plan their time started it no earlier than before.
 - Students who were taught to plan their time started an essay earlier, while students who were helped to feel calm about it started it no earlier than before. || Ngược: kết quả này ủng hộ lý do LẬP KẾ HOẠCH kém.
@@ -111,7 +111,7 @@ Q Which choice most logically completes the text?
 - led people to buy their coffee at a different store. || Không nói tới cửa hàng khác.
 E Người dùng phiếu vốn đã mua giá đủ hằng tuần → siêu thị giảm giá cho người KHÔNG CẦN giảm.
 #INF H
-P Cicadas of one American kind live underground for seventeen years and then come out of the soil all at once, as many as a million to an acre. They are slow and easy to catch. Birds, squirrels, and dogs eat them until they can eat no more. Yet, when the feast is over, most of the cicadas are still there, singing and laying eggs. Had they come out a few at a time, every one of them might have been eaten. What protects them, in short, is not any skill in escaping but ______
+P Few animals seem so badly prepared for life above the ground. Cicadas of one American kind live underground for seventeen years and then come out of the soil all at once, as many as a million to an acre. They are slow and easy to catch. Birds, squirrels, and dogs eat them until they can eat no more. Yet, when the feast is over, most of the cicadas are still there, singing and laying eggs. Had they come out a few at a time, every one of them might have been eaten. What protects them, in short, is not any skill in escaping but ______
 Q Which choice most logically completes the text?
 + their sheer number.
 - their unpleasant taste. || Chim chóc ăn tới no nê, tức là không dở.

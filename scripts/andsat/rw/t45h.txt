@@ -79,7 +79,7 @@ Q Based on the text, what makes some of the old dioramas valuable to scientists 
 - They combine plants from many different grasslands in a single scene. || "one spot, on one day".
 E Vẽ đúng MỘT nơi, MỘT ngày + sườn đồi ấy đã bị cày năm 1940 → là bản ghi của nơi nay đã đổi.
 #COT X
-P A test in which people are asked questions while their pulse and breathing are recorded is widely believed to catch liars. Psychologist Dagny Aasen grants that guilty people often confess during such a test. She claims, however, that it is their belief in the machine, and not anything that the machine detects, that makes them do so.
+P A test in which people are asked questions while their pulse and breathing are recorded is widely believed to catch liars. Psychologist Dagny Aasen grants that guilty people often confess during such a test. She claims, however, that it is their belief in the machine, and not anything that the machine detects, that makes them do so. It is not hard to see how this might happen. A man who is sure that he will be found out in the next five minutes may decide that it is wiser to speak first. Aasen has read the records of several hundred such tests, and in most of those that ended in a confession, she says, nobody had yet looked at what the machine had written down.
 Q Which finding, if true, would most directly support Aasen's claim?
 + Guilty people confessed just as often when they were attached to a machine that, unknown to them, had been switched off.
 - Guilty people confessed more often when they were attached to a working machine than when they were only asked questions. || Cả máy lẫn niềm tin đều có mặt: không tách được.

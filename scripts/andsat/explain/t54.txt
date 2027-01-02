@@ -310,14 +310,14 @@ A Chỉ có tiếng chó tru lúc bị đánh thức. Không có nước nào v�
 B Đáp án á quân vì súng "readiness to avenge" nghe hiếu chiến. Nhưng đó là tiếng súng của một phía, chưa có nhiều nước và chưa có ý tăng dần.
 D Người chết kể quan tài bị rung. Đây là hậu quả của tiếng súng, không phải nhận xét về các quốc gia.
 M Nhận xét có "even more" thì câu thơ gần như phải có một dạng so sánh: -er, more, yet. Quét tìm nó trước.
-@t54e.13 0636cf
+@t54e.13 eaa950
 S Câu cuối: "To compare the two devices directly". Hai thiết bị là túi khí và dây an toàn, mỗi thứ dùng RIÊNG.
-S Hai hàng cần lấy trong bảng: Airbag only là 30%, Seat belt only là 50%.
+S Hai nhóm cần lấy trong biểu đồ: Airbag only là 30%, Seat belt only là 50%.
 S Đáp án D ghép đúng số với đúng thiết bị, và cho thấy dây tốt hơn, khớp với "far less well than belts do".
 A Số 61 đúng, nhưng là dùng CẢ HAI. Nó không cho biết cái nào hơn cái nào.
-B Đáp án á quân: đúng hai hàng nhưng đổi chỗ hai số. Dây là 50, túi khí là 30.
-C Số 50 đúng, nhưng kết luận "airbags are not needed" trái với bảng: có thêm túi khí thì từ 50 lên 61. Học sinh cũng nói túi khí "save lives on their own".
-M Chữ directly, alone, together trong câu dẫn cho biết phải lấy hàng nào. Khoanh chúng trước khi nhìn bảng.
+B Đáp án á quân: đúng hai nhóm nhưng đổi chỗ hai số. Dây là 50, túi khí là 30.
+C Số 50 đúng, nhưng kết luận "airbags are not needed" trái với biểu đồ: có thêm túi khí thì từ 50 lên 61. Học sinh cũng nói túi khí "save lives on their own".
+M Chữ directly, alone, together trong câu dẫn cho biết phải lấy nhóm nào. Khoanh chúng trước khi nhìn biểu đồ.
 @t54e.14 423ce7
 S Kính hiện đại có nhược điểm: "cloud over when warm breath meets the cold surface", tròng kính bị mờ hơi nước.
 S Kính của người Bắc Cực chỉ có khe hẹp, "Having no lens at all". Không có tròng thì không có bề mặt nào để hơi nước bám.

@@ -42,7 +42,7 @@ Q Which choice best states the main purpose of the text?
 - To tell readers that they must know an earlier book to understand this one || "that ain't no matter": chưa đọc cũng không sao.
 E Huck tự giới thiệu: bạn biết tôi qua cuốn Tom Sawyer, và cuốn ấy phần lớn là thật.
 #TSP M
-P Nobody in our family can throw away a jar. There are forty of them in the cupboard above the stove. **My mother keeps buttons in them, and rice, and nails, and once, for a week, a frog.** When I moved to my own apartment, I promised myself that I would live without jars. Last night I finished the jam, washed the glass, held it up to the light, and put it on a shelf.
+P Nobody in our family can throw away a jar. There are forty of them in the cupboard above the stove. **My mother keeps buttons in them, and rice, and nails, and once, for a week, a frog.** When I moved to my own apartment, I promised myself that I would live without jars. Last night I finished the jam, washed the glass, held it up to the light, and put it on a shelf. It is a good jar. It has a wide mouth and a lid that closes with a click, and I have no idea what it is for.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It gives examples of how a family uses something that it keeps.
 - It explains why the narrator moved to another apartment. || Không có chuyện lọ làm người kể dọn đi.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Toast falls with the butter down because butter is heavier than bread. || Lý do là số vòng xoay, không phải trọng lượng của bơ.
 E Bàn thường: đủ nửa vòng, bơ xuống dưới. Bàn cao ba mét: đủ một vòng. Vậy do chiều cao.
 #COT M
-P A town would like more people to use its new bus. The mayor claims that people will ride it more often if they can see, on a sign at the stop, how many minutes they have to wait. She has asked for two of the signs so that she can try the idea.
+P A town would like more people to use its new bus. The mayor claims that people will ride it more often if they can see, on a sign at the stop, how many minutes they have to wait. She has asked for two of the signs so that she can try the idea. The driver of the bus thinks that the money would be better spent on running it more often. A person who sees that there are twenty minutes to wait, he says, may simply walk home. The mayor agrees that this may happen now and then, but she believes that not knowing is worse than waiting.
 Q Which finding, if true, would most directly support the mayor's claim?
 + At stops where such signs were put up, the number of riders rose, while at the other stops it stayed the same.
 - At stops with a roof, there were more riders on rainy days than there were at stops without one. || Nói về mái che, không về bảng giờ.
@@ -92,12 +92,13 @@ Q Which quotation from the poem most effectively illustrates the student's claim
 E "O for the touch of a vanish'd hand": ước được chạm bàn tay đã mất, nghe giọng nói đã im.
 #COQ M
 T Bicycles Found by the Police, by Whether They Had Been Marked
+G bar
 R Year|Marked bicycles returned|Unmarked bicycles returned
 R 2021|64%|9%
 R 2022|71%|8%
 R 2023|78%|11%
 P The police in one city will mark a bicycle with its owner's name for nothing. They say that it is worth the ten minutes it takes. When a stolen bicycle is found, it cannot be given back unless somebody can say whose it is, and most owners do not know the number on the frame. The records of the police show how much a mark can matter: ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + in 2023, 78% of the marked bicycles that were found were returned, but only 11% of the unmarked ones.
 - in 2023, 78% of the marked bicycles that were found were returned, up from 64% in 2021 and 71% in 2022. || So các năm với nhau, không so CÓ dấu với KHÔNG dấu.
 - in 2022, only 8% of the unmarked bicycles that were found were returned, fewer than in 2021. || Chỉ có xe không dấu.
@@ -112,7 +113,7 @@ Q Which choice most logically completes the text?
 - the people who sit nearby. || Đoạn không nhắc tới ai ngồi gần.
 E Trời mây thì bỏ đi, mùa đông nắng chếch thì dời chỗ: nó đi theo nắng.
 #INF M
-P The vampire bat drinks blood, and it must find some every two nights or it will die. A bat that has had a bad night goes home hungry. There, another bat will often give it some of its own meal. Scientists who watched the same group for years noticed that not every hungry bat was fed. Those that had shared with others in the past were given blood quickly. Those that had always kept their meal to themselves were often left to wait. It seems that a vampire bat ______
+P The vampire bat drinks blood, and it must find some every two nights or it will die. A bat that has had a bad night goes home hungry. There, another bat will often give it some of its own meal. This is no small gift, since the one that gives it may go hungry tomorrow. Scientists who watched the same group for years noticed that not every hungry bat was fed. Those that had shared with others in the past were given blood quickly. Those that had always kept their meal to themselves were often left to wait. It seems that a vampire bat ______
 Q Which choice most logically completes the text?
 + remembers which of the others have been generous.
 - shares its meal only with its own young. || Đoạn nói về những con đã từng chia, không nói con non.

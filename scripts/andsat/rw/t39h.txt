@@ -72,7 +72,7 @@ Q Based on the text, what does the speaker suggest about the people who are call
 E "Assent – and you are sane / Demur – you're... dangerous": tỉnh hay điên do SỐ ĐÔNG định, theo việc đồng ý hay không.
 K Từ khó: assent = đồng ý, demur = phản đối. Hai dòng song song ấy là chìa khóa của cả bài.
 #CID H
-P As the sea rises, a salt marsh can save itself by creeping uphill. The grass at its lower edge drowns, new grass takes root at its upper edge, and the marsh as a whole moves inland. Along many coasts, however, a wall now stands at the upper edge. It was built to keep the sea out of fields and houses, and it does. The lower edge goes on drowning. Seen from the air, the marsh in front of such a wall becomes a narrower ribbon every year, though the wall has never touched a blade of it.
+P As the sea rises, a salt marsh can save itself by creeping uphill. The grass at its lower edge drowns, new grass takes root at its upper edge, and the marsh as a whole moves inland. Along many coasts, however, a wall now stands at the upper edge. It was built to keep the sea out of fields and houses, and it does. The lower edge goes on drowning. Seen from the air, the marsh in front of such a wall becomes a narrower ribbon every year, though the wall has never touched a blade of it. The people behind the wall, who can see only the top of the grass from their windows, usually say that it has not changed.
 Q Based on the text, how does a wall harm the marsh in front of it?
 + By taking away the land into which the marsh would otherwise move
 - By holding back the seawater on which the marsh depends || Tường chặn nước vào ruộng và nhà, không chặn nước tới đầm lầy.
@@ -111,7 +111,7 @@ Q Which choice most effectively uses data from the table to support Osei's argum
 E Khách mới vốn không lái xe: đi bộ, xe đạp mất 250.000 − 160.000 = 90.000, xe hơi chỉ mất 5.000.
 K Lập luận về NGUỒN của phần tăng → tìm hàng nào giảm nhiều nhất, và so với hàng "by car".
 #INF H
-P Around the year 1000, Norse sailors from Greenland built a few houses on the northern tip of Newfoundland, in Canada. Archaeologists who dug there in the 1960s and 1970s found, among the wood chips and iron nails, three butternuts. The butternut tree does not grow on the island and never has. Its northern limit lies hundreds of miles to the south. Nuts of that size are not carried over the open sea by birds. The find suggests, therefore, that the houses ______
+P Around the year 1000, Norse sailors from Greenland built a few houses on the northern tip of Newfoundland, in Canada. Archaeologists who dug there in the 1960s and 1970s found, among the wood chips and iron nails, three butternuts. They were small, brown, and easy to overlook, and it was some time before anyone asked what they were doing there. The butternut tree does not grow on the island and never has. Its northern limit lies hundreds of miles to the south. Nuts of that size are not carried over the open sea by birds. The find suggests, therefore, that the houses ______
 Q Which choice most logically completes the text?
 + were used by people who had traveled farther south.
 - were built at a time when the island was much warmer. || "does not grow on the island and never has".

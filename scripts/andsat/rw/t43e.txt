@@ -67,7 +67,7 @@ Q According to the text, what is true of the house?
 - It has seven chimneys that point in different directions. || Bảy cái là "gables" (đầu hồi); ống khói chỉ có một.
 E "wooden house", "a huge, clustered chimney in the midst" (ở giữa).
 #CID M
-P The Inca ruled a long, mountainous country without horses and without writing. Messages were carried by runners called chasquis, who waited in small huts along the road. A runner who was coming near a hut blew on a shell. The next man came out, ran beside him for a short way, and learned the message by heart. Then he ran on alone. In this way, news could travel about two hundred kilometers in a day, and no one had to run for more than a few of them.
+P The Inca ruled a long, mountainous country without horses and without writing. Messages were carried by runners called chasquis, who waited in small huts along the road. A runner who was coming near a hut blew on a shell. The next man came out, ran beside him for a short way, and learned the message by heart. Then he ran on alone. In this way, news could travel about two hundred kilometers in a day, and no one had to run for more than a few of them. A message that was heard wrongly at one hut would be wrong at all the others.
 Q According to the text, why did the next runner run beside the one who had arrived?
 + He needed to hear the message and remember it.
 - He needed to show the other man the way to the hut. || Người kia vừa chạy tới chòi, không cần chỉ đường.
@@ -75,7 +75,7 @@ Q According to the text, why did the next runner run beside the one who had arri
 - He needed to check that the message had been written down. || "without writing": không có chữ viết.
 E "ran beside him for a short way, and learned the message by heart": để NGHE và THUỘC lời nhắn.
 #COT M
-P At many schools, children throw away most of the vegetables that they are given at lunch. Some of these meals are paid for by the city. Teacher and researcher Anneke Dahl claims that children are more willing to eat vegetables if they have helped to grow them.
+P At many schools, children throw away most of the vegetables that they are given at lunch. Teacher and researcher Anneke Dahl claims that children are more willing to eat vegetables if they have helped to grow them. The cooks have tried other things. They have cut the carrots into stars, and they have put up a picture of a smiling tomato. Neither made any difference. Dahl thinks that a child who has pulled a carrot out of the ground looks at it in another way, and she has asked three schools to let her find out.
 Q Which finding, if true, would most directly support Dahl's claim?
 + Children who had worked in a school garden ate more of the carrots at lunch than children who had not.
 - Children who had worked in a school garden ate fewer of the carrots at lunch than children who had not. || Ngược với giả thuyết.
@@ -113,7 +113,7 @@ Q Which choice most logically completes the text?
 - taught the sailors to speak with people on shore. || Không nói ông dạy ai.
 E Đi về phía tây tới châu Âu, rồi lại đi về phía tây mà gặp người hiểu tiếng mình: gần như đã ĐI TRỌN một vòng trái đất.
 #INF M
-P Two shops on the same street sold the same lamp. In the first, it stood beside a lamp that cost twice as much. In the second, it stood alone. The price was the same in both shops. At the end of a month, the first shop had sold none of the expensive lamps, but it had sold three times as many of the others as the second shop had. The owner was not sorry that she had bought the expensive lamps. They had made the other lamp look ______
+P Two shops on the same street sold the same lamp. In the first, it stood beside a lamp that cost twice as much. In the second, it stood alone. The price was the same in both shops. Both were cleaned every morning, and both were kept near the window, where people could see them from the street. At the end of a month, the first shop had sold none of the expensive lamps, but it had sold three times as many of the others as the second shop had. The owner was not sorry that she had bought the expensive lamps. They had made the other lamp look ______
 Q Which choice most logically completes the text?
 + cheap.
 - old. || Không nói tuổi của đèn.

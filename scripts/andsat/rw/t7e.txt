@@ -42,7 +42,7 @@ Q Which choice best states the main purpose of the text?
 - To compare the foods eaten in winter with those of summer || Không có món mùa hè.
 E "The best part of gimjang is the company": trọng tâm là truyền thống gắn kết mọi người.
 #TSP M
-P A cat dropped from a height almost always lands on its feet. For a long time this puzzled scientists, since a falling object with nothing to push against should not be able to turn. **High-speed photographs solved the puzzle.** They showed that the cat bends in the middle and turns the front and back halves of its body in opposite directions, one after the other. Neither half needs anything to push against except the other half.
+P A cat dropped from a height almost always lands on its feet. For a long time this puzzled scientists, since a falling object with nothing to push against should not be able to turn. **High-speed photographs solved the puzzle.** They showed that the cat bends in the middle and turns the front and back halves of its body in opposite directions, one after the other. Neither half needs anything to push against except the other half. The whole movement takes less than a second, which is why nobody had been able to see it with the naked eye.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It tells how the question raised earlier in the text came to be answered.
 - It gives a reason to doubt that cats can land safely after a long fall. || Đoạn khẳng định mèo tiếp đất bằng chân.
@@ -75,7 +75,7 @@ Q Based on the text, what does the explorer expect that he will have to do durin
 - Persuade others to turn back if the danger is too great || Không nói quay về.
 E "Not only to raise the spirits of others, but sometimes to sustain my own": vừa vực người khác, vừa vực chính mình.
 #COT E
-P Young sea turtles swim thousands of kilometers through open water, where there is no land to guide them. A scientist believes that sea turtles use Earth's magnetic field to find their way across the ocean. He has noticed that turtles released on a cloudy night, with no moon or stars, still swim in the right direction.
+P Young sea turtles swim thousands of kilometers through open water, where there is no land to guide them. A scientist believes that sea turtles use Earth's magnetic field to find their way across the ocean. He has noticed that turtles released on a cloudy night, with no moon or stars, still swim in the right direction. He admits that this does not settle the matter. Waves also have a direction, and a turtle near the beach may simply be swimming against them. To be sure, he would like to study the animals somewhere quiet, where there are no waves at all and where he can change one thing at a time.
 Q Which finding, if true, would most directly support the scientist's belief?
 + Turtles in a tank turned and swam in a new direction when magnets changed the field around the tank.
 - Turtles in a tank swam more slowly when the water in the tank was colder than the water in the ocean. || Nói về nhiệt độ, không nói về từ trường.
@@ -92,12 +92,13 @@ Q Which quotation from "The Long Table" most effectively illustrates the student
 E Nói rất ít ("only that I looked thin") nhưng nấu ba tiếng và ngồi chờ cháu ăn hết: yêu bằng hành động.
 #COQ E
 T How Students at One School Travel to School
+G bar
 R Way of traveling|2015|2025
 R Bus|310|290
 R Car|240|180
 R Bicycle|40|150
 P At one school, hardly anyone used to come by bicycle, partly because a bicycle left in the rain was soon covered with rust. The school added covered bicycle racks in 2016 and began offering free repairs. The principal says that these changes made a real difference to the way that students travel. By 2025, ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + the number of students who came by bicycle had risen from 40 to 150.
 - the number of students who came by bus had fallen from 310 to 290. || Thay đổi nhỏ và không trực tiếp về xe đạp.
 - more students came to school by bus than came by car or by bicycle. || Không cho thấy thay đổi nhờ nhà để xe.
@@ -111,7 +112,7 @@ P Huge explosions take place on the Sun, and we can watch them through special t
 - can see the Sun only through the water. || Ánh sáng không cần gì để truyền.
 E Ánh sáng qua được khoảng không, âm thanh thì không: thấy mà không nghe.
 #INF M
-P Doctors in one hospital were reminded to wash their hands by signs of two kinds. One sign said, "Clean hands protect you from disease." The other said, "Clean hands protect patients from disease." The first sign made no difference. After the second sign was put up, doctors used much more soap. It seems that the doctors ______
+P Doctors in one hospital were reminded to wash their hands by signs of two kinds. Both were printed in the same size and the same color, and each was hung above the soap for two weeks. One sign said, "Clean hands protect you from disease." The other said, "Clean hands protect patients from disease." The first sign made no difference. After the second sign was put up, doctors used much more soap. It seems that the doctors ______
 + were moved more by concern for their patients than by concern for themselves.
 - did not know that washing their hands could protect them from disease. || Bác sĩ biết; đoạn không nói họ thiếu kiến thức.
 - did not notice the first sign because it had been hung in the wrong place. || Không có thông tin về vị trí.

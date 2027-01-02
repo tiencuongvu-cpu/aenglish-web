@@ -67,7 +67,7 @@ Q Based on the text, what did the narrator do on the morning that he describes?
 - He told his father that he would be leaving home. || Không có cuộc nói chuyện nào.
 E "for the last time": lần cuối khóa cửa nhà cha, rồi lên đường.
 #CID M
-P It is not true that every snowflake has six points. Some are needles, and some are plain little plates. But it is true of the ones that we draw. Those form in air that is damp and very cold, and they grow fastest at the corners, which reach farther out than the sides and so meet more water. The more a corner grows, the farther out it reaches. A snowflake with long arms is one in which a small advantage was given, at the beginning, to the parts that were already ahead.
+P It is not true that every snowflake has six points. Some are needles, and some are plain little plates. But it is true of the ones that we draw. Those form in air that is damp and very cold, and they grow fastest at the corners, which reach farther out than the sides and so meet more water. The more a corner grows, the farther out it reaches. A snowflake with long arms is one in which a small advantage was given, at the beginning, to the parts that were already ahead. Nobody has to plan the pattern. It comes of itself.
 Q Which choice best states the main idea of the text?
 + The long arms of some snowflakes form because corners that stick out grow faster than the sides do.
 - All snowflakes begin with six points, but some of them lose their points as they fall. || "It is not true that every snowflake has six points", và không nói chúng rụng.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Snowflakes that form in very cold air are smaller than those that form in warm air. || Đoạn không so kích thước.
 E Góc nhô ra gặp nhiều hơi nước → mọc nhanh hơn → càng nhô ra: thành cánh dài.
 #COT M
-P A swimming teacher thinks that children learn to float sooner if they are first taught to blow bubbles under the water. Another teacher says that the bubbles are fun but make no difference. They teach two classes of the same age in the same pool.
+P A swimming teacher thinks that children learn to float sooner if they are first taught to blow bubbles under the water. Another teacher says that the bubbles are fun but make no difference. They teach two classes of the same age in the same pool. They have argued about it for years, in the friendly way of people who share an office. Each of them can name a child who proves the point, and each of them has forgotten the children who do not. This summer, they have at last agreed to keep a list and to count the lessons.
 Q Which finding, if true, would most directly support the first teacher?
 + Children who had been taught to blow bubbles floated after four lessons, and other children of the same age after seven.
 - Children who had been taught to blow bubbles said that they enjoyed their lessons more than other children did. || Ủng hộ ý "fun", không nói gì về việc nổi sớm hơn.

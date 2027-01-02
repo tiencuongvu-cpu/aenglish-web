@@ -79,7 +79,7 @@ B Không nói người kể dậy lúc nào, cũng không nói Holmes đang đ�
 C Cây gậy còn đó, khách chưa quay lại.
 M Chữ "usually" đặt ra thói quen, và câu chuyện thường bắt đầu từ chỗ KHÁC thói quen. Save upon = trừ những khi.
 
-@t17a.10 1422f6
+@t17a.10 1bd9ce
 S Hai nét của bản đồ sao: ba màu mực là công của "three earlier astronomers, whose lists the maker had combined".
 S Và khá chính xác: phần lớn sai "by only a few degrees".
 S Gom lại: gộp công nhiều người, với độ chính xác đáng kể. Đáp án C.
@@ -88,7 +88,7 @@ B Ba người ấy để lại danh sách, một người khác vẽ. Màu theo 
 D Hang bị bịt kín, nhưng không nói vì sao.
 M Đáp án sai hay dùng đúng chi tiết (ba màu, ba nhà thiên văn, hang) rồi nối sai với nhau. Kiểm tra động từ nối: drew, corrected, disagreed.
 
-@t17a.11 0be3e1
+@t17a.11 f20a1a
 S Kovar: chim đáp lại một TIẾNG GỌI riêng, không phải cứ nghe tiếng người là tới.
 S Cần so tiếng gọi với tiếng nói thường.
 S B: dẫn đường "three times as often" khi có tiếng gọi. Đúng phép so cần.
@@ -106,7 +106,7 @@ C Câu nổi tiếng nhất bài, nên dễ chọn. Nhưng đó là lời chào 
 D Cũng là lời đón người vô gia cư.
 M Nhận định có "different from" thì câu trích phải có dấu hiệu so sánh: not like, unlike, than. Đừng chọn câu chỉ vì nó nổi tiếng.
 
-@t17a.13 9bdb9a
+@t17a.13 11aaf8
 S Khách nói: sau một năm, tủ lạnh gần bằng tủ đông. Vậy mua tủ đông làm gì?
 S Giám đốc: tủ đông dành cho thời gian DÀI, khi ấy chênh lệch lớn.
 S Sau mười năm: tủ đông 92, tủ lạnh 60. Đáp án B so đúng hai thứ, đúng thời gian.
@@ -124,7 +124,7 @@ B Lưới nằm "beneath the figures", bên dưới hình, không ở chỗ tr�
 D Mười tám ô là chiều cao của MỘT hình, không phải số hình.
 M Tìm con số không đổi (eighteen) giữa những thứ thay đổi (cỡ hình). Công dụng của vật là giữ cho con số ấy không đổi.
 
-@t17a.15 9ae260
+@t17a.15 044344
 S Ếch trong thung lũng kêu cao giọng hơn. Hai giả thuyết: do tiếng suối ồn, hoặc do ếch nhỏ.
 S Đo kích thước: "no smaller than the others". Loại giả thuyết hai.
 S Khi đập chặn nước, suối im, ếch kêu bình thường. Vậy giọng cao là để nghe được giữa tiếng suối: A.
@@ -322,7 +322,7 @@ C Chuyện rời nhà không có trong đoạn này, dù ai đọc cả truyện
 D Các em hầu như không nghĩ tới nó, nói gì tới thích bàn luận.
 M "As a means of" = như một phương tiện để. "Never... except as X" nghĩa là chỉ là X mà thôi.
 
-@t17e.10 bf148f
+@t17e.10 899a59
 S Thanh sô-cô-la chảy trong túi Spencer khi ông đứng gần máy radar.
 S Người khác cũng từng thấy nóng, nhưng "he was the first to ask what it might be good for".
 S Từ đó có lò nướng nay ở hầu hết bếp. A gom cả sự tò mò lẫn chiếc lò.
@@ -331,7 +331,7 @@ C Chỉ có sô-cô-la chảy, không ai bị thương.
 D Lò đầu tiên to, nhưng không nói là thất bại.
 M Chuyện phát minh: tìm câu nói vì sao NGƯỜI NÀY làm được mà người khác không. Câu ấy gần như là ý chính.
 
-@t17e.11 f36bd7
+@t17e.11 71a04d
 S Brandão nói hai điều: đĩa nhỏ thì ăn ÍT hơn, VÌ đĩa trông đầy.
 S Bằng chứng tốt phải có cả kết quả lẫn lý do.
 S D: lấy ít đồ ăn hơn, và nói đĩa mình đầy. Đủ cả hai.
@@ -358,7 +358,7 @@ C 140 là thứ Hai, ngày vắng nhất.
 D 180 là thứ Sáu, và chỉ hơn hôm trước 20 người.
 M Bảng không ghi ngày nào miễn phí, bạn phải tự suy ra từ con số nổi bật. Sau đó kiểm tra từng số trong đáp án với đúng hàng.
 
-@t17e.14 beb289
+@t17e.14 e90c9c
 S Phấn hoa lan chỉ đi được khi ong đực bị LỪA hai lần.
 S Hoa không có mật, nên ong không có lý do nào khác để tới.
 S Ong mà phân biệt được thì không tới nữa, phấn khó lan đi: D.
@@ -574,7 +574,7 @@ B "If the instruments are superior, the reason must be sought elsewhere": bài �
 D Câu cuối "What the varnish explains is the price" là nói mỉa: chuyện kể về véc-ni làm đàn bán được giá, không phải lượng dầu quyết định giá.
 M Câu kết ngắn và lạ thường là mỉa mai. Đừng hiểu theo nghĩa đen; hỏi nó nói gì về những người trong bài.
 
-@t17h.11 c68823
+@t17h.11 d75b4f
 S Brandvold: bữa trưa chung KHÔNG có tác dụng. Người cởi mở vừa thích ăn chung vừa thành công.
 S Muốn làm yếu bà thì phải cho thấy bữa trưa có tác dụng, dù tính cách như nhau.
 S A: chia nhóm NGẪU NHIÊN nên tính cách đều nhau, mà ai ăn chung vẫn lương cao hơn. Bữa trưa có tác dụng.
@@ -601,7 +601,7 @@ C Điểm trước chương trình không cho biết chương trình giúp bao n
 D Đây là lý lẽ của phóng viên.
 M Phần trăm của một nhóm nhỏ có thể ít hơn phần trăm bé của nhóm lớn. Thấy "the larger number of" thì nhân phần trăm với tổng.
 
-@t17h.14 7b270f
+@t17h.14 6bf17f
 S Cảnh hai: người hầu đi lấy đèn. Cảnh bốn: đèn trên bàn, có người than là đợi lâu.
 S Bỏ cảnh ba thì người hầu vừa đi đèn đã có. Lời than thành vô lý.
 S Vậy phải từng có THỨ GÌ ĐÓ ở giữa. Chưa chắc là cảnh ba đang có: C.

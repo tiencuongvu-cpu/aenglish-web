@@ -42,7 +42,7 @@ Q Which choice best states the main purpose of the text?
 - To suggest that a place has been spoiled by the painters who have visited it || Họa sĩ cũng hầu như chưa đặt chân tới.
 E "secluded", "untrodden as yet by tourist" + "though within a four hours' journey from London": gần mà vẫn vắng.
 #TSP M
-P Every year on the last day of school, the children of one village throw their teacher into the lake. **It began in 1961, when a teacher named Olsen fell in by accident and came up laughing.** Since then there have been nine teachers, and all of them have known when they took the job what would happen in June. One of them could not swim. She was thrown in where the water came up to her knees, and she said afterward that it was the kindest thing that anyone had ever done to her.
+P Every year on the last day of school, the children of one village throw their teacher into the lake. **It began in 1961, when a teacher named Olsen fell in by accident and came up laughing.** Since then there have been nine teachers, and all of them have known when they took the job what would happen in June. One of them could not swim. She was thrown in where the water came up to her knees, and she said afterward that it was the kindest thing that anyone had ever done to her. Nobody has ever asked her to teach swimming.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It explains how an unusual custom started.
 - It shows that an unusual custom is dangerous. || Ông Olsen "came up laughing", và người không biết bơi được thả chỗ nông.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - A touch that people make themselves can never cause them to laugh. || Khi chổi chạy chậm, họ vẫn tự làm mà vẫn cười.
 E Đoán trước được thì không nhột; chậm 1/5 giây, não bị bất ngờ, thì nhột.
 #COT M
-P Potatoes that are stored for a long time begin to sprout, and sprouted potatoes cannot be sold. Farmer Ignacio Prell claims that keeping apples in the same room makes potatoes sprout later. He began to do it by accident, when he ran out of space.
+P Potatoes that are stored for a long time begin to sprout, and sprouted potatoes cannot be sold. Farmer Ignacio Prell claims that keeping apples in the same room makes potatoes sprout later. He began to do it by accident, when he ran out of space. His neighbors were amused. His own grandmother had always kept the two apart, one of them told him, and she had never lost a potato. Prell answered that she had never grown forty tons of them either. He has written down the date on which he filled each room, and he looks inside them every week.
 Q Which finding, if true, would most directly support Prell's claim?
 + Potatoes that were stored with apples sprouted two weeks later than potatoes from the same field that were stored in a room without them.
 - Potatoes that were stored in a dark room sprouted two weeks later than potatoes that were stored in the light. || So ánh sáng, không có táo.
@@ -105,7 +105,7 @@ Q Which choice most effectively uses data from the graph to complete the text?
 - tomato seeds sprouted almost as well after three years, 90 of 100, as they had after one. || Sai tuổi hạt, và không cho biết gì về hành.
 E Hạt "five years earlier" → đọc mốc 5 năm, cả hai loại: cà chua 83, hành 4.
 #INF M
-P Reindeer have eyes that change color. In summer they are gold, and in winter, when the sun does not rise for weeks, they turn a deep blue. Scientists found that the blue eyes let in far more light than the gold ones do, but that the picture they make is less sharp. For an animal that must watch for wolves in the dark, this seems to be a good exchange. It is more useful in winter for a reindeer to ______
+P Reindeer have eyes that change color. In summer they are gold, and in winter, when the sun does not rise for weeks, they turn a deep blue. A visitor who has seen the animals only in July may find it hard to believe that these are the same ones. Scientists found that the blue eyes let in far more light than the gold ones do, but that the picture they make is less sharp. For an animal that must watch for wolves in the dark, this seems to be a good exchange. It is more useful in winter for a reindeer to ______
 Q Which choice most logically completes the text?
 + see that something is moving than to see exactly what it looks like.
 - see the color of a wolf than to hear the sound of its feet. || Đoạn không so nhìn với nghe.

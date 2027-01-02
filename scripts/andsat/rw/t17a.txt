@@ -67,7 +67,7 @@ Q Based on the text, what is unusual about the morning that the narrator describ
 - A visitor has come back to look for a stick that he left behind. || Cây gậy bị bỏ quên, nhưng không có chi tiết nào nói khách quay lại.
 E Holmes "was usually very late in the mornings", vậy mà lúc này đang ngồi ở bàn ăn sáng.
 #CID M
-P The oldest known map of the stars that shows them with accuracy was made in China about 1,300 years ago and was found in a sealed cave at Dunhuang. It is drawn by hand on a roll of paper two meters long, and it shows more than 1,300 stars. Three colors of ink mark the work of three earlier astronomers, whose lists the maker had combined. Astronomers who have measured the positions of the brightest stars on it have found that most are wrong by only a few degrees.
+P The oldest known map of the stars that shows them with accuracy was made in China about 1,300 years ago and was found in a sealed cave at Dunhuang. It is drawn by hand on a roll of paper two meters long, and it shows more than 1,300 stars. Three colors of ink mark the work of three earlier astronomers, whose lists the maker had combined. Astronomers who have measured the positions of the brightest stars on it have found that most are wrong by only a few degrees. The name of the person who made it is not written anywhere on the roll.
 Q Which choice best states the main idea of the text?
 + An early Chinese map of the stars united the work of several astronomers with considerable accuracy.
 - An early Chinese map of the stars was sealed in a cave because three astronomers had disagreed about it. || Đoạn không nói vì sao hang bị bịt kín.
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Modern astronomers have corrected the mistakes that they found in an early Chinese map of the stars. || Họ đo sai số, không sửa bản đồ.
 E Hai nét chính: gộp ba danh sách của ba nhà thiên văn và sai lệch chỉ vài độ.
 #COT M
-P Biologist Renata Kovar claims that honeyguide birds, which lead people to wild bees' nests and eat the wax that is left behind, respond to a particular call that honey hunters use and not simply to human noise. The birds are wild, and no one trains them.
+P Biologist Renata Kovar claims that honeyguide birds, which lead people to wild bees' nests and eat the wax that is left behind, respond to a particular call that honey hunters use and not simply to human noise. The birds are wild, and no one trains them. She first heard about the call from a hunter who had learned it from his father: a loud trill followed by a grunt. Visitors who go into the forest with the hunters, and who talk and laugh all the way, sometimes see the birds as well. It is not clear, then, what it is that the birds are listening for.
 Q Which finding, if true, would most directly support Kovar's claim?
 + The birds led hunters to a nest three times as often when the hunters made the call as when they spoke in ordinary voices.
 - The birds led hunters to a nest more often in dry months, when there are fewer flowers, than in rainy months. || So theo mùa, không so tiếng gọi với tiếng ồn thường.
@@ -92,12 +92,13 @@ Q Which quotation from the poem most effectively illustrates the student's claim
 E "Not like" là đối chiếu; "conquering limbs" là quyền lực đối với kẻ khác của tượng khổng lồ Hy Lạp.
 #COQ M
 T Seeds That Sprouted After Storage (percent)
+G bar
 R Years in storage|Kept at 20°C|Kept at 5°C|Kept at −18°C
 R 1|88|94|95
 R 5|31|82|93
 R 10|4|60|92
 P A seed bank tested wheat seeds that it had kept at three temperatures. A visitor asked whether the expense of the freezers was justified, since after one year nearly as many seeds sprouted from the refrigerator as from the freezer. The director replied that the freezers were meant for longer periods, and that over such periods the difference was considerable: ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + after ten years, 92% of the frozen seeds sprouted, compared with 60% of those kept at 5°C.
 - after ten years, 60% of the seeds kept at 5°C sprouted, compared with 4% of those kept at 20°C. || So tủ lạnh với nhiệt độ phòng, không nói tới tủ đông.
 - after five years, 93% of the frozen seeds sprouted, compared with 95% after one year. || Chỉ có tủ đông, không thấy chênh lệch với tủ lạnh.
@@ -112,7 +113,7 @@ Q Which choice most logically completes the text?
 - to record how much of the painting had been finished each day. || Không có chi tiết nào về từng ngày làm việc.
 E Cỡ nào cũng đúng mười tám ô: lưới giữ tỉ lệ không đổi.
 #INF H
-P Ecologist Matilde Ferro wondered why the frogs of one valley call at a higher pitch than frogs of the same species elsewhere. The valley has a loud stream, and low sounds are easily lost in its noise. But a high pitch might also be due to the frogs' size, since small frogs have high voices. Ferro measured frogs from the valley and found them no smaller than the others. When a dam upstream later silenced the water for a season, the valley's frogs called at the usual pitch. The frogs' high calls are therefore best explained ______
+P Ecologist Matilde Ferro wondered why the frogs of one valley call at a higher pitch than frogs of the same species elsewhere. The valley has a loud stream, and low sounds are easily lost in its noise. A visitor has to shout there to be heard. But a high pitch might also be due to the frogs' size, since small frogs have high voices. Ferro measured frogs from the valley and found them no smaller than the others. When a dam upstream later silenced the water for a season, the valley's frogs called at the usual pitch. The frogs' high calls are therefore best explained ______
 Q Which choice most logically completes the text?
 + as a way of being heard above the noise of the stream.
 - as a consequence of their being smaller than other frogs. || Ferro đo và thấy chúng không nhỏ hơn.

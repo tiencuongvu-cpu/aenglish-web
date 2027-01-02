@@ -81,7 +81,7 @@ Q According to the text, what did Schmidt propose?
 E Chuyện cũ: trồng trọt → đền. Schmidt: xây đền → cần nuôi thợ → TRỒNG TRỌT.
 K "turned around" = đảo chiều nguyên nhân. Viết hai mũi tên ra giấy rồi tìm đáp án có mũi tên đảo. Đáp án thứ ba là mũi tên cũ, cài để bẫy người đọc lướt.
 #COT X
-P When a trap-jaw ant is attacked, it may snap its jaws against the ground so hard that it is thrown into the air and lands many centimeters away. The same jaws are used to catch prey. Some biologists believe that the jump is an accident: an ant that snaps at an enemy and misses will strike the ground now and then. Entomologist Diego Salas contends instead that the ants snap at the ground on purpose in order to escape.
+P When a trap-jaw ant is attacked, it may snap its jaws against the ground so hard that it is thrown into the air and lands many centimeters away. The same jaws are used to catch prey. Some biologists believe that the jump is an accident: an ant that snaps at an enemy and misses will strike the ground now and then. Entomologist Diego Salas contends instead that the ants snap at the ground on purpose in order to escape. Slowed-down films show clearly enough what happens, but they do not show what it is for.
 Q Which finding, if true, would most directly support Salas's contention?
 + Ants that were approached by a large predator lowered their heads until their jaws faced the ground before they snapped, but ants that were approached by prey did not.
 - Ants that were thrown into the air by their jaws were more likely to survive an attack by a large predator than ants that were not thrown into the air. || Cú nhảy có ích không chứng minh nó CỐ Ý; tai nạn cũng có thể có ích.
@@ -100,17 +100,18 @@ E "perfect with my art: the worse!" → HOÀN HẢO mà lại là điều TỆ h
 #COQ X
 P Parents often believe that the eldest child is the responsible one. A psychologist asked parents to rate how responsible each of their children was, from 1 to 10, and then asked the children's teachers, who did not know which child was the eldest, to do the same. She suspects that what parents are noticing is age rather than birth order: an eldest child is always being compared with somebody younger. The results fit her suspicion, because ______
 T Average Ratings for Responsibility
+G bar
 R Who gave the rating | Eldest children | Second children | Youngest children
 R Parents, all children rated on the same day | 7.9 | 6.6 | 5.8
 R Parents, remembering each child at age ten | 6.9 | 6.8 | 6.7
 R Teachers, each child rated at age ten | 6.5 | 6.6 | 6.5
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + the gap of 2.1 points between eldest and youngest in parents' same-day ratings shrank to 0.2 when parents thought of every child at age ten, and teachers' ratings at that age differed by no more than 0.1.
 - parents rated eldest children at 7.9 on the same day and at 6.9 when they remembered them at age ten, which is a full point lower, whereas teachers rated eldest children at age ten lower still, at only 6.5. || Chỉ theo dõi con cả; không cho thấy KHOẢNG CÁCH giữa các con biến mất khi cùng tuổi.
 - teachers, who did not know which child was the eldest, gave lower ratings on average than parents did, both when parents rated their children on the same day and when they remembered each child at age ten. || Sai: con út được cha mẹ chấm 5,8 trong cùng ngày, thấp hơn 6,5; và cũng không nói về tuổi.
 - parents rated eldest children higher than second children, and second children higher than youngest children, both on the same day and when they remembered each child at the age of ten. || Đúng số nhưng nghe như ủng hộ thứ tự sinh, ngược với nghi ngờ của bà.
 E Nghi ngờ: khác biệt do TUỔI. Nếu đúng, cho mọi đứa trẻ về cùng 10 tuổi thì khác biệt phải mất: 2,1 → 0,2 (cha mẹ), 0,1 (giáo viên).
-K Dịch giả thuyết thành dự đoán trên bảng: "cùng tuổi thì hết chênh". Vậy phải so CHÊNH LỆCH giữa các cột ở hàng 1 với hàng 2 và 3, không phải so các hàng trong một cột.
+K Dịch giả thuyết thành dự đoán trên biểu đồ: "cùng tuổi thì hết chênh". Vậy phải so CHÊNH LỆCH giữa các cột ở nhóm 1 với nhóm 2 và 3, không phải so các nhóm trong một cột.
 #INF H
 P In 1377 the city of Ragusa, on the Adriatic Sea, ordered travelers from places with plague to wait thirty days outside its walls. Other ports copied the rule, and the thirty days became forty. No one then knew what caused plague or how long a person might carry it before falling ill. Forty was a number that mattered in religion: it had rained for forty days in the story of Noah. We know now that a person who is infected with plague will usually be sick within a week. The ports had chosen their number for reasons that had nothing to do with medicine, and yet ______
 Q Which choice most logically completes the text?

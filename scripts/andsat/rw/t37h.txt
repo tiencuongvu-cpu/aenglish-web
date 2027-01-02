@@ -45,7 +45,7 @@ Q Which choice best describes the overall structure of the text?
 E Nến ngắn, bóng, diễn viên một giờ (NGẮN) → chuyện của kẻ ngốc, "Signifying nothing" (VÔ NGHĨA).
 K Đánh dấu từng hình ảnh và hỏi nó nói gì: candle, shadow, player = ngắn ngủi; tale = vô nghĩa.
 #TSP H
-P Barbed wire was invented to keep cattle out of cornfields. It cost little, a man could put up a mile of it in a day, and within twenty years it had closed off the open plains of the American West. **It did one thing more that nobody had planned.** Ranchers who were too far apart for the telephone company to trouble with them found that a fence will carry a voice. They hooked their telephones to the top wire, and by 1900 whole counties were gossiping over their fences in the most literal sense.
+P Barbed wire was invented to keep cattle out of cornfields. It cost little, a man could put up a mile of it in a day, and within twenty years it had closed off the open plains of the American West. **It did one thing more that nobody had planned.** Ranchers who were too far apart for the telephone company to trouble with them found that a fence will carry a voice. They hooked their telephones to the top wire, and by 1900 whole counties were gossiping over their fences in the most literal sense. On wet days, it is said, nobody could hear a thing.
 Q Which choice best states the function of the bolded sentence in the text as a whole?
 + It marks a turn from the intended effects of an invention to an unexpected use of it.
 - It marks a turn from the advantages of an invention to the harm that was done by it. || Việc gọi điện qua hàng rào là có ích, không phải tác hại.
@@ -122,7 +122,7 @@ Q Which choice most logically completes the text?
 E Hát sai câu thì bị tấn công → nhiều bài hát chỉ thêm RẮC RỐI với hàng xóm.
 K "not a sign of A but B": B phải nói việc có nhiều bài gây ra gì trong xã hội ấy, không phải nói về trí khôn.
 #INF X
-P Visitors to the ruined city are told that it was abandoned when its river moved away. The river did move. Cores taken from the old bed show that it had begun to shift by the year 900 and had gone by 950. But the last great hall in the city bears the date 1010, and its builders brought their stone from a hundred miles off. People do not carry stone a hundred miles to a place that they are about to leave. If the river's departure drove them out, it took ______
+P Visitors to the ruined city are told that it was abandoned when its river moved away. It is a good story, and there is a painted sign that tells it beside the gate. The river did move. Cores taken from the old bed show that it had begun to shift by the year 900 and had gone by 950. But the last great hall in the city bears the date 1010, and its builders brought their stone from a hundred miles off. People do not carry stone a hundred miles to a place that they are about to leave. If the river's departure drove them out, it took ______
 Q Which choice most logically completes the text?
 + considerably longer to do so than visitors are led to suppose.
 - with it the stone from which the last great hall was to be built. || Đá được chở tới từ xa, không phải do sông mang đi.

@@ -67,7 +67,7 @@ Q According to the text, why did the narrator think that his wife should live so
 - He believed that her illness could be passed to the other people in the family. || Không nói bệnh lây.
 E "tended to aggravate my wife's difficulty" = thời tiết mùa đông làm bệnh NẶNG THÊM.
 #CID M
-P Magicians have a name for the moment when the audience looks the wrong way. They call it misdirection, and beginners think it means doing something loud with one hand while the other hand does the trick. Good magicians say that this is nearly useless. People who see a hand waving become suspicious. What works better is a question. Asked "What was your card?", a person looks up at the magician's face and thinks, and for a second or two sees nothing else at all.
+P Magicians have a name for the moment when the audience looks the wrong way. They call it misdirection, and beginners think it means doing something loud with one hand while the other hand does the trick. Good magicians say that this is nearly useless. People who see a hand waving become suspicious. What works better is a question. Asked "What was your card?", a person looks up at the magician's face and thinks, and for a second or two sees nothing else at all. By the time the answer has been given, the work is done.
 Q Based on the text, why do good magicians prefer to ask a question?
 + It holds people's attention without making them suspect that they are being tricked.
 - It allows the magician to find out which card a person has chosen from the deck. || Câu hỏi để đánh lạc hướng, không phải để biết lá bài.
@@ -75,7 +75,7 @@ Q Based on the text, why do good magicians prefer to ask a question?
 - It is easier for beginners to learn than waving one hand in a loud way is. || Không so độ dễ học.
 E Vẫy tay → nghi ngờ. Câu hỏi → người ta ngước nhìn mặt và nghĩ, không thấy gì khác, cũng không nghi.
 #COT M
-P Students who must remember a long list sometimes use a memory palace. They imagine a house that they know well, and they put one item from the list in each room. To remember the list, they walk through the house in their minds. Psychologist Hanna Weiss claims that the method works because the house is familiar, and not simply because the students are picturing things.
+P Students who must remember a long list sometimes use a memory palace. They imagine a house that they know well, and they put one item from the list in each room. To remember the list, they walk through the house in their minds. Psychologist Hanna Weiss claims that the method works because the house is familiar, and not simply because the students are picturing things. The method is more than two thousand years old, and it is often said that any picture will do as well as any other. Weiss doubts this. A person who has lived in a house for years, she says, does not have to think about which room comes next. The list can take up all of her attention, because the house takes up none of it.
 Q Which finding, if true, would most directly support Weiss's claim?
 + Students who placed the items in their own homes remembered more than students who placed them in a house they had just been shown in a photograph.
 - Students who placed the items in their own homes remembered more than students who read the list aloud several times. || Không tách được "quen thuộc" khỏi "hình dung".
@@ -93,12 +93,13 @@ E "Let them be left" = hãy để yên chúng → lời kêu gọi giữ nguyên
 #COQ M
 P Chefs disagree about how long a cut eggplant should be salted before it is fried. Salt draws out water, and a drier slice is thought to take up less oil. A cooking teacher salted slices for different lengths of time, fried them, and weighed the oil that each one had taken up. She told her class that salting does help but that there is little reason to wait for more than half an hour, because ______
 T Oil Taken Up by a Slice of Eggplant
+G bar
 R Minutes salted | Oil (grams)
 R 0 | 20
 R 15 | 15
 R 30 | 11
 R 60 | 10
-Q Which choice most effectively uses data from the table to complete the statement?
+Q Which choice most effectively uses data from the graph to complete the statement?
 + slices took up 20 grams with no salting and 11 after 30 minutes, but 10 after 60.
 - slices that were salted for 15 minutes took up 15 grams of oil, 5 fewer than unsalted slices did. || Chỉ cho thấy muối có ích, không cho thấy chờ quá 30 phút là thừa.
 - slices that were salted for 60 minutes took up only half as much oil as unsalted slices did. || Nghe như nên chờ 60 phút, không ủng hộ "chỉ cần nửa giờ".

@@ -106,11 +106,11 @@ B Ông quát cơn bão.
 C Ông trách đứa con vô ơn.
 M Ba câu sai đều xoay quanh Lear. Với nhận định "aware of people", câu thơ phải nhắc tới người khác. Ta'en = taken, take care of = quan tâm.
 
-@t26a.13 d1b83c
+@t26a.13 edbaf8
 S Cần chứng minh: điểm một tháng sau GẦN điểm lúc cuối, dù dọc đường thấy thế nào.
 S Cần tuyến có điểm dọc đường KHÁC HẲN điểm cuối thì mới thấy trí nhớ theo bên nào.
 S Steep ridge: 4,9 rồi 9,3 rồi 9,0. Đáp án B.
-A So ba tuyến với nhau ở một cột. Không có điểm lúc cuối.
+A So ba tuyến với nhau ở cùng một màu cột. Không có điểm lúc cuối.
 C Có 8,1 và 6,4 nhưng bỏ 6,2 lúc cuối, nên không cho thấy hai số gần nhau.
 D Đủ ba số, mà cả ba gần bằng nhau (7,4, 7,2, 7,3). Không biết trí nhớ theo đoạn nào. Đáp án á quân.
 M Bằng chứng tốt phải tách được hai khả năng. Khi các số gần bằng nhau thì khả năng nào cũng hợp, nên không chứng minh được gì.
@@ -592,7 +592,7 @@ C Giọng nàng thua tiếng nhạc. Vẫn là tả nàng.
 D Nàng đi trên mặt đất, không như nữ thần. Có ý giễu, nhưng không nói thẳng rằng ai đó khen dối. Đáp án á quân.
 M Belie = làm cho hiểu sai, false compare = so sánh giả dối. Nhận định có chữ "untrue" thì tìm câu thơ có chữ cùng nghĩa: false.
 
-@t26h.13 bfc901
+@t26h.13 8b9970
 S Cần hai nửa: quản lý ĐÚNG với nhóm này và SAI với nhóm kia, về chuyện quen dần.
 S Quen dần = số lỗi giảm từ lúc mới vào phòng ồn tới hai tuần sau.
 S Thợ giỏi 9 xuống 4: quen. Người mới 22 xuống 21: không. Đáp án D.

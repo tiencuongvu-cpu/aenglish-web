@@ -88,7 +88,7 @@ C Cần sức nhấc một chiếc ô tô thì không dễ thoát.
 D Vẫn lún tới thắt lưng, và tác giả nhấn rằng nó không an toàn.
 M Bài sửa một hiểu lầm rồi chặn luôn hiểu lầm ngược lại (tưởng là an toàn). Ý chính phải có cả hai nửa: nguy hiểm, nhưng vì lý do khác. Câu cuối có khuôn "not because... but because".
 
-@t23a.11 b30d7b
+@t23a.11 393615
 S Carvalho: ngáp lây giữa người THÂN dễ hơn giữa người LẠ.
 S Cần so bạn bè với người lạ, và đo việc ngáp.
 S C có cả hai: xem bạn ngáp thì ngáp theo nhiều hơn.
@@ -115,7 +115,7 @@ B Nói về dăm gỗ, trong khi bà đề nghị chỗ nhựa đường.
 C Cỏ mát nhất thì đúng, nhưng không giải thích vì sao chọn nhựa đường.
 M "Do the most good" = khác biệt lớn nhất giữa hai cột, không phải con số lớn nhất hay nhỏ nhất. Tự trừ trước: 24, 17, 10.
 
-@t23a.14 dd7dc6
+@t23a.14 dba5e3
 S Chuột nhai cả hạt, hạt không mọc nữa. Chuột sợ cay.
 S Chim nuốt nguyên, hạt còn sống và được mang đi xa. Chim không thấy cay.
 S Vị cay đuổi đúng kẻ phá hạt: A.
@@ -295,7 +295,7 @@ C Mặt nạ ở đây là hình ảnh, không phải đồ diễn hài.
 D Bài không khuyên ai tin hay không tin ai.
 M Tìm dòng có hai điều trái nhau: bleeding hearts và smile. Mâu thuẫn ấy là ý chính của bài. C là bẫy cho người hiểu chữ mask theo nghĩa đen.
 
-@t23e.7 5b2312
+@t23e.7 290e88
 S Nhà ở Nhật đánh số theo THỨ TỰ XÂY.
 S Câu in đậm: số 3 có thể nằm giữa số 12 và số 7.
 S Đó là một ví dụ cho kết quả của cách đánh số vừa kể: C.
@@ -331,7 +331,7 @@ B Không nói câu nói ấy bắt đầu từ núi lửa.
 D Hai năm rưỡi một lần là trăng thứ hai trong tháng, mà trăng ấy không xanh.
 M Bài chơi chữ: tên là blue mà không xanh, xanh thật thì không mang tên ấy. D trộn hai loại trăng làm một. Kẻ hai cột để tách chúng ra.
 
-@t23e.11 89e4fb
+@t23e.11 7ef057
 S Taufa: cây mọc từ quả dừa TRÔI qua biển tới.
 S Muốn vậy thì dừa ngâm nước biển lâu vẫn phải mọc được.
 S A: ngâm một trăm ngày, đem trồng vẫn thành cây.
@@ -349,11 +349,11 @@ C Hỏi dùng búa, xích, lò nào để làm ra hổ.
 D Tả hổ sáng rực trong đêm, không có câu hỏi.
 M Ba câu đều là câu hỏi về người làm ra hổ. Chỉ một câu có con vật hiền. Tìm danh từ tương ứng với "gentle animals".
 
-@t23e.13 8bc023
+@t23e.13 6f4db8
 S Câu cần điền nói về người ở cách TÁM kilômét, và rằng xe buýt nhanh nhất.
-S Hàng 8 km: đi bộ 96, xe đạp 34, xe buýt 28.
+S Nhóm 8 km: đi bộ 96, xe đạp 34, xe buýt 28.
 S C: buýt 28 phút, xe đạp 34 phút.
-A Đúng hàng nhưng không có xe buýt.
+A Đúng nhóm nhưng không có xe buýt.
 B 15 và 12 là số của 1 km.
 D 21 và 13 là số của 3 km, và ở đó xe đạp mới nhanh hơn.
 M "The bus is the fastest": phải có số của xe buýt và số của đối thủ gần nhất (xe đạp, không phải đi bộ). Chữ "it" trong đáp án chỉ xe buýt.
@@ -367,7 +367,7 @@ C Tuần sau khách bỏ súp để ăn rau trộn, không theo thói quen.
 D Món ăn không đổi, nên không phải vì nấu ngon hơn.
 M Cái gì thay đổi cùng lúc với kết quả thì là nguyên nhân. Ở đây chỉ có dòng chữ di chuyển. Câu "had not changed" được cài để loại D.
 
-@t23e.15 aa9343
+@t23e.15 a546b6
 S Người đếm tới lúc MƯỜI MỘT giờ sáng, thấy vắng.
 S Cô bé: cả lớp ngày nào cũng ra công viên, "but never at eleven".
 S Lúc ấy trẻ em đang ở trường: A.
@@ -574,7 +574,7 @@ C Đây là điều các cán bộ TƯỞNG: "They took it for a habit".
 D Các nhà "had both", họ có sẵn sắn ngọt.
 M Khi người ngoài đoán một lý do, người trong cuộc thường đưa lý do khác ở cuối bài. Lý do ấy là ý chính. Câu nói mỉa phải dịch ra nghĩa thật.
 
-@t23h.11 a875d0
+@t23h.11 b63959
 S Keita: người ta nhìn cả số người đứng SAU mình, dù họ không làm mình chờ ngắn đi.
 S Phép thử: thời gian còn phải chờ như nhau, chỉ khác số người phía sau.
 S C: nhiều người phía sau thì ít bỏ hàng hơn.
@@ -592,7 +592,7 @@ B Nói về điều gì đó làm đổ tường.
 C Chính NGƯỜI KỂ đang đặt câu hỏi, không phải ông hàng xóm.
 M A và D cùng có câu "Good fences". Khi hai đáp án giống nhau, tìm chữ chỉ có ở một bên: father's. Nó khớp với "inherited".
 
-@t23h.13 f92cda
+@t23h.13 cb1bb7
 S Nông dân có 100 kg cho HAI hecta. Hai cách: dồn một ruộng, hoặc chia đôi.
 S Chia đôi: 3.3 + 3.3 = 6.6 tấn. Dồn: 4.1 + 1.9 = 6.0 tấn.
 S Chia đôi được nhiều hơn: A.

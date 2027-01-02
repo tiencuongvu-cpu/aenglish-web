@@ -67,7 +67,7 @@ Q According to the text, how does the speaker know that time is passing quickly?
 - He counts the minutes on a clock in the open air. || Không có đồng hồ nào; mặt trời là đồng hồ.
 E "leaping it every minute, and every minute marking a day": mặt trời băng qua mỗi phút, tức mỗi phút là một ngày.
 #CID M
-P The giant redwoods of California can live for two thousand years, and people often suppose that fire is their enemy. A fire does kill the young trees. But the bark of an old redwood may be thirty centimeters thick, and it holds almost nothing that burns easily. Flames pass through the forest, clear away the dead leaves and the smaller plants, and leave the giants with black feet and more light. Their seeds need bare earth to grow in, and after a fire there is plenty of it.
+P The giant redwoods of California can live for two thousand years, and people often suppose that fire is their enemy. A fire does kill the young trees. But the bark of an old redwood may be thirty centimeters thick, and it holds almost nothing that burns easily. Flames pass through the forest, clear away the dead leaves and the smaller plants, and leave the giants with black feet and more light. Their seeds need bare earth to grow in, and after a fire there is plenty of it. Visitors who see the black marks on the bark are often told that they are hundreds of years old.
 Q Which choice best states the main idea of the text?
 + Fire does old redwoods little harm and helps new ones to begin.
 - Fire is a danger to redwoods of every age because their bark burns easily. || Vỏ cây "holds almost nothing that burns easily".
@@ -75,7 +75,7 @@ Q Which choice best states the main idea of the text?
 - Redwoods need fire because it kills the insects that eat their seeds. || Đoạn không nhắc tới côn trùng.
 E Cây già có vỏ dày nên không sao, còn lửa dọn đất trống cho hạt nảy mầm.
 #COT M
-P Many teachers ask students to put away their phones during a lesson. Psychologist Hanna Lindqvist claims that a phone makes it harder to pay attention even when nobody is using it, simply because it can be seen. Some schools have begun to collect them at the door.
+P Many teachers ask students to put away their phones during a lesson. Psychologist Hanna Lindqvist claims that a phone makes it harder to pay attention even when nobody is using it, simply because it can be seen. Some schools have begun to collect them at the door. Parents have complained about this, since they like to be able to reach their children, and some teachers think that it goes too far. A phone that is switched off, they say, does nothing at all. Lindqvist answers that the phone may do nothing, but that the student who can see it is busy trying not to think about it.
 Q Which finding, if true, would most directly support Lindqvist's claim?
 + Students did worse on an attention test when a switched-off phone lay on the desk than when it lay in a bag.
 - Students who sent messages during an attention test did worse than students who did not. || Ở đây điện thoại ĐANG được dùng.

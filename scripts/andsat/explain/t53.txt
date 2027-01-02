@@ -79,7 +79,7 @@ B Sai cả sự việc: cây "grew so well on Java". "Native to the Andes" chỉ
 C Bác sĩ trong bài chỉ xuất hiện để cho thấy thuốc mua ở đâu. Họ biết hay không biết cách làm thuốc thì bài không bàn tới.
 D Các nhà hóa học "hurried to find something else that would work". Họ đi tìm; bài dừng ở đó, chưa nói tìm được, càng chưa nói tốt hơn quinine.
 M Ý chính của một câu chuyện có biến cố phải nhắc tới biến cố ấy. Đáp án chỉ nói được nửa đầu thì chưa đủ.
-@t53a.11 f529e8
+@t53a.11 7d83b5
 S Tách lời khẳng định: điều kiện là "promised a friend to go with them", kết quả là "more likely to keep exercising".
 S Bằng chứng tốt phải so hai nhóm: có hứa với bạn và không hứa với bạn, rồi xem nhóm nào còn tập.
 S Đáp án đúng làm đúng thế: nhóm hứa đi cùng bạn "twice as likely to be exercising" so với nhóm chỉ hứa với chính mình.
@@ -95,15 +95,15 @@ A Người nói là ông già ("Said his father"), và ông chê con hỏi nhi�
 B Cũng là lời ông già, kể rằng hồi trẻ ông sợ trồng cây chuối hại não. Đây là lý do của ông, không phải nhận xét của con.
 C Đáp án á quân: đúng người nói và có nhắc tuổi ("You are old", tóc đã bạc). Nhưng câu này chỉ tả ngoại hình, chưa nhắc hành vi nào và chưa nói hành vi ấy không hợp.
 M Với thơ đối thoại, việc đầu tiên là ghi ai đang nói ở mỗi đáp án. Chỉ riêng bước đó thường đã loại được hai câu.
-@t53a.13 09b0b7
+@t53a.13 dae001
 S Đọc kỹ điều cần chứng minh. Nó có hai phần: mưa làm giảm tổng số, nhưng "did not lower the sales of every item".
-S Phần sau "since" phải cho thấy có một món KHÔNG giảm khi trời mưa. Nhìn bảng: Soup từ 18 ngày khô lên 46 ngày mưa.
+S Phần sau "since" phải cho thấy có một món KHÔNG giảm khi trời mưa. Nhìn biểu đồ: Soup từ 18 ngày khô lên 46 ngày mưa.
 S Đáp án phải so cùng một món giữa hai loại ngày: 46 bát súp ngày mưa và 18 ngày khô.
 A Tacos từ 84 xuống 41 là đúng số, nhưng đó là một món GIẢM. Nó làm mạnh nửa đầu của câu, không làm mạnh nửa sau.
 B Tổng từ 139 xuống 99 là nửa đầu của nhận xét, phần "did lower her total sales". Người bán cần bằng chứng cho phần "did not lower the sales of every item".
 D Đáp án á quân: có con số 46 của súp. Nhưng nó so súp với salad trong cùng ngày mưa, nên không biết súp tăng hay giảm so với ngày khô.
-M Muốn nói cái gì tăng hay giảm thì phải có hai con số của CÙNG một dòng. Đáp án so hai dòng khác nhau trong một cột không nói được điều đó.
-@t53a.14 36a70d
+M Muốn nói cái gì tăng hay giảm thì phải có hai con số của CÙNG một nhóm. Đáp án so hai món khác nhau trong cùng một màu cột không nói được điều đó.
+@t53a.14 82a400
 S Có hai nhóm người. Người ở gần ga "did walk faster". Người ở đầu xa cầu, còn ba mươi giây, thì "slowed down".
 S Vì sao lại chậm lại? Ở xa như thế mà chỉ còn ba mươi giây thì có chạy cũng không kịp.
 S Đồng hồ đã cho họ biết điều đó: đã quá muộn để bắt chuyến tàu, nên vội cũng vô ích.
@@ -286,7 +286,7 @@ A Người Anh là bố, không phải cậu bé. Bài không kể cậu từng 
 B Cậu nhớ bố cao lớn, mắt xanh, ria dài, và được cõng trên vai. Trong những điều nhớ được không có giọng nói.
 C Bố mất khi cậu còn "so little a boy" nên không nhớ gì nhiều. Người nói chuyện này là mẹ.
 M Truyện xưa viết câu rất dài nối bằng dấu chấm phẩy. Cứ cắt ở mỗi dấu, đọc riêng mảnh có từ khóa của câu hỏi.
-@t53e.10 13a99e
+@t53e.10 9713a2
 S Đoạn có hai nửa, chia bởi "But". Nửa đầu là lợi: đê "keeps the water off the fields".
 S Nửa sau là hại: không còn phù sa mới, đất khô, nén xuống, "the land slowly sinks".
 S Ý chính phải có cả lợi lẫn hại, và đáp án đúng nối hai phần bằng but.
@@ -294,7 +294,7 @@ A Ngược với bài: lớp bùn ấy là "rich mud", tốt cho đất.
 B Bài nói "now lie lower than the river", bây giờ mới thấp hơn, do đất lún dần. Không phải thấp từ đầu.
 D Đáp án á quân vì có đủ levee, farmers, rich soil. Nhưng đê lại CHẶN bùn màu mỡ, nên quan hệ bị đảo ngược.
 M Đoạn có "But" ở giữa: ý chính gần như luôn nằm ở cả hai phía của nó. Đáp án chỉ nói một phía là chưa đủ.
-@t53e.11 f8bc5b
+@t53e.11 d9aa40
 S Ý của Reyes: đặt chai ở chỗ mắt người ta "already had to look", tức là cạnh biển chỉ đường dưới sàn, thì nhiều người dùng hơn.
 S Bằng chứng tốt phải thay đổi VỊ TRÍ và đo số người dùng.
 S Đáp án đúng: chuyển chai tới cạnh tấm biển, số người dùng tăng gấp ba.
@@ -326,9 +326,9 @@ A Nếu các cửa hàng khác hết ván thì khách chuyển vì không còn l
 B Không cần mua ván thì việc trừ tiền vào giá ván chẳng có gì hấp dẫn.
 D Dễ học hay không là như nhau với mọi cửa hàng trong cùng thị trấn, nên không giải thích được vì sao chọn cửa hàng NÀY.
 M Khi người ta đổi hành vi, hãy tìm điều gì vừa thay đổi ngay trước đó. Đáp án phải dùng tới thay đổi ấy.
-@t53e.15 12200a
+@t53e.15 c611c8
 S Chuông reo khi nào? Nó "hangs on the door" và reo khi có người vào, tức là khi cánh cửa chuyển động.
-S Ngày ấm, cửa để mở sẵn, chim bay vào "without touching it". Cửa không động đậy thì chuông không kêu.
+S Ngày ấm, cửa thường "left open", chim cứ thế bay vào. Cửa không động đậy thì chuông không kêu.
 S Bà không nghe thấy gì vì không ai làm cửa chuyển động.
 B Chuông quá to thì bà càng phải nghe thấy. Câu này còn ngược với "She had heard nothing".
 C Bà "had been listening all the time", nên bà có ở đó, không đi mua bột.
@@ -474,7 +474,7 @@ A "For years and years it seemed" là cảm giác chờ lâu của một đứa 
 C Mẹ nói vui vẻ, còn nhắc con dậy sớm "up with the lark". Không có dấu hiệu hối tiếc.
 D "A night's darkness" chỉ là khoảng thời gian còn lại trước chuyến đi. Cậu đang vui sướng, không sợ.
 M "As if" trong văn học là tín hiệu vàng: nó tách điều nhân vật TƯỞNG khỏi điều thật. So hai điều ấy thường ra mục đích của đoạn.
-@t53h.7 008a31
+@t53h.7 a01c1e
 S Trước câu in đậm: mọi người đoán sai xác suất trùng ngày sinh.
 S Câu in đậm: "We have answered a question that nobody asked", nêu lỗi nằm ở đâu, như bác sĩ gọi tên bệnh.
 S Hai câu sau giải thích: ta nghĩ tới người trùng với CHÍNH MÌNH, trong khi "any two people will do". Chẩn đoán rồi giải thích: đáp án A.
@@ -506,7 +506,7 @@ A Việc tìm chuỗi bước xoắn là trường hợp dễ: "one performs the
 B Đáp án á quân và là bẫy logic. Bài chỉ nói giá trị KHÁC thì nút khác. Giá trị giống nhau thì chưa biết gì.
 D Chuyện hai mục trùng trong bảng do một luật sư phát hiện năm 1974. Bài không nói các đại lượng đếm số mục trùng.
 M "Nếu khác giá trị thì khác nút" không cho phép suy ra "cùng giá trị thì cùng nút". SAT rất hay bẫy chiều ngược này.
-@t53h.11 dfcd6a
+@t53h.11 31cffd
 S Mokoena nói hai điều: chim mái nhìn MÀU, và không xét tay nghề của chim trống.
 S Muốn thử thì giữ tay nghề như nhau, chỉ đổi màu. Đáp án B làm đúng thế: nhuộm nâu tổ mới, so với tổ không nhuộm "that the same males had built".
 S Cùng con trống, cùng độ mới, chỉ khác màu, mà chim mái tránh tổ nâu. Vậy màu là thứ quyết định.
@@ -530,7 +530,7 @@ B Chỉ dùng số liệu sau khi chuyển, 102 và 35. Không có số trước
 C Đáp án á quân: có tin nhắn tăng và số 9 giữ nguyên. Nhưng thiếu việc trò chuyện giảm, nên nghe như họ giao tiếp NHIỀU hơn, hợp với sếp hơn là với nhà nghiên cứu.
 D Con số giảm là đúng, nhưng "begun to dislike one another" là điều tự thêm. Bảng chỉ đếm phút và tin nhắn, không đo tình cảm.
 M Gặp nhận định có nhiều vế, chia mỗi vế cho một hàng của bảng. Đáp án bỏ trống một vế là chưa đủ.
-@t53h.14 ea436f
+@t53h.14 be627b
 S Ở phần lớn các khu rừng, kiếm ấu trùng trong gỗ là việc của chim gõ kiến.
 S Madagascar có "thousands of species of insects that burrow in wood" nhưng "no woodpeckers". Thức ăn nhiều mà không có loài nào chuyên ăn.
 S Vậy ngón tay lạ kia tiến hóa được vì chưa có con vật nào khai thác hết nguồn thức ăn ấy.

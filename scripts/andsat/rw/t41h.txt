@@ -80,7 +80,7 @@ Q Which choice best states the main idea of the text?
 - The islanders ruined themselves by using too many people to move statues that had little value. || Chỉ cần mười tám người.
 E Thí nghiệm "walked forward... not one tree was needed" → lời buộc tội các bức tượng làm mất rừng YẾU đi.
 #COT X
-P Towns that have more storks have more babies. Nobody believes that the birds bring the children, and statistician Oriol Casals claims that the explanation is simply size: a large town has more roofs, on which storks build their nests, and it also has more families.
+P Towns that have more storks have more babies. Nobody believes that the birds bring the children, and statistician Oriol Casals claims that the explanation is simply size: a large town has more roofs, on which storks build their nests, and it also has more families. The case is a favorite with teachers, who bring it out every year on the first day of the course. Students laugh, and then somebody always asks how we can be so sure. Casals is fond of that student. It is not enough to find an idea ridiculous, he says; one ought to be able to say what would be seen if it were false.
 Q Which finding, if true, would most directly support Casals's claim?
 + Among towns with about the same number of inhabitants, those with many storks had no more babies than those with few.
 - Among towns with about the same number of inhabitants, those with many storks had more babies than those with few. || Cỡ thị trấn đã bằng nhau mà chênh lệch vẫn còn: cỡ KHÔNG phải lời giải thích.
@@ -98,17 +98,18 @@ Q Which quotation from the poem most effectively illustrates the student's claim
 E "Nought may endure but Mutability": không gì BỀN ngoài SỰ THAY ĐỔI, đúng nghịch lý trong nhận định.
 #COQ X
 T Average Number of Words Remembered, Out of 30
+G bar
 R Place of study|Tested in the same room|Tested in a different room
 R One room, two sessions|15.9|11.2
 R Two rooms, one session in each|24.4|23.8
 P Students are often told to choose one quiet place and always to study there. Psychologist Amara Nwosu asked students to learn a list of words in two sessions, held either in one room or in two different rooms, and then tested them either in a room that they had used or in a new one. She concludes that studying in more than one place frees a memory from the place where it was formed. Her data support this conclusion: ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + moving to a new room for the test cost students who had studied in one room 4.7 words, but it cost those who had studied in two rooms only 0.6.
-- students who were tested in the same room in which they had studied remembered more words than students who were tested in a different one. || Đúng với cả hai hàng, nhưng đó là bằng chứng trí nhớ GẮN với nơi học.
+- students who were tested in the same room in which they had studied remembered more words than students who were tested in a different one. || Đúng với cả hai nhóm, nhưng đó là bằng chứng trí nhớ GẮN với nơi học.
 - students who had studied in two rooms and were tested in a room that they had used remembered 24.4 of the 30 words, more than any other group. || Chỉ một con số; không cho thấy việc đổi phòng ảnh hưởng ra sao.
 - moving to a new room for the test cost students who had studied in two rooms 4.7 words, but it cost those who had studied in one room only 0.6. || Đảo hai nhóm.
 E 15,9 − 11,2 = 4,7 (một phòng); 24,4 − 23,8 = 0,6 (hai phòng): học ở hai nơi thì đổi phòng hầu như KHÔNG ảnh hưởng.
-K "frees a memory from the place" = đổi nơi mà không mất. Vậy phải so HIỆU của hai cột ở từng hàng.
+K "frees a memory from the place" = đổi nơi mà không mất. Vậy phải so HIỆU của hai cột ở từng nhóm.
 #INF H
 P Most of the medieval wooden statues that stand in our museums are bare wood, brown and smooth, and visitors admire the honesty of the material. Under a microscope, however, flecks of blue, red, and gold can be found in the folds of nearly every robe. Account books show what happened. In the nineteenth century, dealers discovered that collectors would pay double for plain wood, and they boiled the statues in lye. What visitors now admire as the taste of the Middle Ages is in fact ______
 Q Which choice most logically completes the text?

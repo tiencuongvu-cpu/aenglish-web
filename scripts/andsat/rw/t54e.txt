@@ -93,15 +93,16 @@ E "All nations striving" = cùng đua; "red war yet REDDER" = làm chiến tranh
 #COQ H
 P Airbags were fitted to some cars before others, which made it possible to compare them. A student used the figures below to judge how good the device is. Airbags save lives on their own, she wrote, but they do so far less well than belts do, and they were never meant to take the place of one. To compare the two devices directly, the student points out that, measured against having no protection, ______
 T Reduction in Risk of Death for Drivers in Front-End Crashes
+G bar
 R Protection used | Reduction in risk
 R Airbag only | 30%
 R Seat belt only | 50%
 R Airbag and seat belt | 61%
-Q Which choice most effectively uses data from the table to complete the student's statement?
+Q Which choice most effectively uses data from the graph to complete the student's statement?
 + an airbag by itself cut the risk by 30 percent, while a belt by itself cut it by 50 percent.
 - an airbag and a belt together cut the risk by 61 percent, more than either did alone. || Đúng số liệu nhưng không cho thấy túi khí KÉM dây an toàn.
-- a belt by itself cut the risk by 30 percent, while an airbag by itself cut it by 50 percent. || Đảo ngược hai con số: trong bảng, túi khí là 30% còn dây an toàn là 50%.
-- a belt by itself cut the risk by 50 percent, which shows that airbags are not needed. || Con số 50% đúng, nhưng bảng cho thấy thêm túi khí thì mức giảm lên 61%, nên kết luận "không cần" là sai.
+- a belt by itself cut the risk by 30 percent, while an airbag by itself cut it by 50 percent. || Đảo ngược hai con số: trong biểu đồ, túi khí là 30% còn dây an toàn là 50%.
+- a belt by itself cut the risk by 50 percent, which shows that airbags are not needed. || Con số 50% đúng, nhưng biểu đồ cho thấy thêm túi khí thì mức giảm lên 61%, nên kết luận "không cần" là sai.
 E Ý cần minh họa: túi khí một mình cứu được nhưng KÉM dây → 30% so với 50%.
 #INF H
 P Long before sunglasses were sold in shops, people of the Arctic carved goggles from bone or wood with only a narrow slit for each eye. Sunlight on snow is strong enough to burn the surface of the eye and leave a hunter blind for days. The goggles had no dark glass in them. They worked simply by keeping out most of the light. They had another advantage over modern lenses, which cloud over when warm breath meets the cold surface. Having no lens at all, ______

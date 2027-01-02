@@ -35,7 +35,7 @@ P Botanists had assumed that the valley's wildflowers were ______, found there a
 - ephemeral || Chóng tàn: không liên quan tới nơi phân bố.
 E Phần sau dấu phẩy là định nghĩa: chỉ có ở một nơi = đặc hữu (endemic).
 #TSP M
-P In the 1850s, most physicians believed that cholera spread through bad air. **John Snow, a London doctor, suspected water instead.** He marked each death from an outbreak on a map and saw that the deaths clustered around a single public pump. After officials removed the pump's handle, attention turned to the possibility that Snow had been right. Some of the cases at first seemed not to fit. One woman who died had lived far from the pump; her family later explained that she had liked the taste of its water and had it brought to her.
+P In the 1850s, most physicians believed that cholera spread through bad air. **John Snow, a London doctor, suspected water instead.** He marked each death from an outbreak on a map and saw that the deaths clustered around a single public pump. After officials removed the pump's handle, attention turned to the possibility that Snow had been right. Some of the cases at first seemed not to fit. One woman who died had lived far from the pump; her family later explained that she had liked the taste of its water and had it brought to her. The family had not thought of mentioning it until they were asked.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It introduces an alternative explanation that is supported by details that follow.
 - It summarizes evidence that led most physicians to change their minds about air. || Câu này là phỏng đoán, chưa phải bằng chứng.
@@ -76,7 +76,7 @@ Q Which choice best states the main idea of the text?
 - People should plan their hours as carefully as they plan the way that they spend money. || Lời khuyên này dựa trên chính phép so sánh bị bác bỏ.
 E "The comparison flatters us": tiền để dành được, giờ thì không.
 #COT M
-P It might be expected that the more money there is in a lost wallet, the more tempting it will be to keep it. Sociologist Owen Mbeki claims that people are more likely to return a lost wallet when it contains more money, because keeping a larger sum would make them feel more like thieves.
+P It might be expected that the more money there is in a lost wallet, the more tempting it will be to keep it. Sociologist Owen Mbeki claims that people are more likely to return a lost wallet when it contains more money, because keeping a larger sum would make them feel more like thieves. He expects many people to doubt this. When he describes the idea to his students, most of them laugh and say that they know what their neighbors would do. But very few of them, he has noticed, believe that they would keep the money themselves.
 Q Which finding, if true, would most directly support both parts of Mbeki's claim?
 + Wallets with more cash were returned more often, and people who found them more often said that keeping the money would feel like stealing.
 - Wallets with more cash were returned more often, and people who found them more often said that they hoped to be given a reward by the owner. || Đúng hành vi nhưng sai lý do.
@@ -112,7 +112,7 @@ P A skeleton can be preserved in rock only if it lasts long enough to be buried 
 - scientists have never found any trace of an ancient shark. || Răng cứng nên có dấu vết.
 E Bộ xương phân hủy nhanh, răng thì cứng và rất nhiều: hóa thạch chủ yếu là răng.
 #INF H
-P Letters from the 1700s show that residents of one coastal town complained constantly about the smell of its fish market. After 1790 the complaints stop, though the market, according to tax records, sold more fish each year. The town had not become cleaner; visitors from inland continued to mention the smell with disgust. The end of the residents' complaints probably reflects the fact that ______
+P Letters from the 1700s show that residents of one coastal town complained constantly about the smell of its fish market. They wrote of it to their cousins, to the mayor, and once to the king. It spoiled their dinners, they said, and it got into their clothes. After 1790 the complaints stop, though the market, according to tax records, sold more fish each year. The town had not become cleaner; visitors from inland continued to mention the smell with disgust. The end of the residents' complaints probably reflects the fact that ______
 + residents had grown so used to the smell that they no longer remarked on it.
 - residents had moved inland, where they could not smell the town's fish market. || "Residents" vẫn ở đó; người từ nội địa là khách.
 - the market had begun to sell fish that were fresher than those it had sold before. || Khách vẫn thấy hôi.

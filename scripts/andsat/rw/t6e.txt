@@ -34,7 +34,7 @@ P Mr. Alvarez is known for being ______ with praise. In thirty years of teaching
 - familiar || Không hợp nghĩa với "with praise".
 E Ba mươi năm chỉ hai lần khen xuất sắc: dè sẻn lời khen, sparing.
 #TSP E
-P Some of the best runners in the world come from the Rift Valley of Kenya. Scientists have offered several reasons. The land is high, so the air is thin and the body learns to use oxygen well. Many children run to school. And because so many champions come from the region, young runners there grow up believing that they can become champions too.
+P Some of the best runners in the world come from the Rift Valley of Kenya. Scientists have offered several reasons. The land is high, so the air is thin and the body learns to use oxygen well. Many children run to school. And because so many champions come from the region, young runners there grow up believing that they can become champions too. None of these reasons, the scientists say, is likely to be enough by itself. There are high places in the world that have produced no great runners, and there are many countries in which children run to school. It may be that what matters is finding all of these things together.
 Q Which choice best states the main purpose of the text?
 + To present possible explanations for the success of runners from one region
 - To describe how young people in one region prepare to become champion runners || Không mô tả việc tập luyện.
@@ -83,7 +83,7 @@ Q Which finding, if true, would most directly support the council member's state
 - The new lanes are used more often by people who ride to work than by people who ride for pleasure. || Mục đích đi xe không cho biết độ an toàn.
 E An toàn hơn = ít bị thương hơn trên mỗi chuyến đi.
 #COT M
-P Ravens sometimes hide food and return for it later. Biologist Sara Lind thinks that ravens can guess what other ravens are able to see. A raven that is being watched may lose its food to a thief. Lind wanted to know whether a raven also takes care when it cannot see another bird but might be seen by one.
+P Ravens sometimes hide food and return for it later. Biologist Sara Lind thinks that ravens can guess what other ravens are able to see. A raven that is being watched may lose its food to a thief. Lind wanted to know whether a raven also takes care when it cannot see another bird but might be seen by one. She has watched the birds for many winters and has often seen one turn its back on the others before it digs in the snow. But a bird may turn its back for all sorts of reasons. What she needed was a case in which nothing at all could be seen except, perhaps, a place to look from.
 Q Which finding, if true, would most directly support Lind's idea?
 + Ravens hid their food more carefully when a small window through which another raven could watch them was open than when it was closed.
 - Ravens hid more food in the fall, when there was plenty of it, than they did in the spring, when there was much less of it to be found. || Mùa vụ không liên quan tới việc bị nhìn.
@@ -113,7 +113,7 @@ P Cuckoos lay their eggs in the nests of other birds. In one valley, warblers of
 - have begun to lay their own eggs in the nests of cuckoos. || Đảo ngược quan hệ.
 E Chỉ nơi có chim cu thì chim chích mới ném trứng lạ: đó là cách tự vệ có được vì chim cu.
 #INF M
-P A teacher gave the same list of twenty words to two classes. The first class studied the list for thirty minutes on Monday. The second class studied it for ten minutes on Monday, ten on Wednesday, and ten on Friday. The next week, the second class remembered many more of the words. Because both classes had studied for the same total time, the difference suggests that ______
+P A teacher gave the same list of twenty words to two classes. The first class studied the list for thirty minutes on Monday. The second class studied it for ten minutes on Monday, ten on Wednesday, and ten on Friday. Neither class was told that there would be a test, and nobody was given the list to take home. The next week, the second class remembered many more of the words. Because both classes had studied for the same total time, the difference suggests that ______
 + spreading study over several days helps people remember.
 - thirty minutes is too long for anyone to study a list. || Cả hai lớp đều học tổng cộng 30 phút.
 - students learn new words more easily on Wednesdays. || Không có dữ liệu riêng cho thứ Tư.

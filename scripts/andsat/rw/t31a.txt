@@ -43,7 +43,7 @@ Q Which choice best states the main purpose of the text?
 - To ask the reader to help the speaker find a young woman whom he once knew || "whom you may know" chỉ là cách mời gọi người nghe, không phải nhờ tìm người.
 E Sáu dòng mở đầu cho biết cô là ai và điều duy nhất trong tâm trí cô: "to love and be loved by me".
 #TSP M
-P There are almost no rivers on the surface of the northern Yucatán, in Mexico, although a good deal of rain falls there. **The ground is limestone, which is full of holes, and the water goes straight down through it.** Below, it collects in caves and flows slowly toward the sea. Here and there, the roof of a cave has fallen in and left a deep round pool, called a cenote, that is open to the sky. The ancient Maya built their cities near these pools, which gave them water all year.
+P There are almost no rivers on the surface of the northern Yucatán, in Mexico, although a good deal of rain falls there. **The ground is limestone, which is full of holes, and the water goes straight down through it.** Below, it collects in caves and flows slowly toward the sea. Here and there, the roof of a cave has fallen in and left a deep round pool, called a cenote, that is open to the sky. The ancient Maya built their cities near these pools, which gave them water all year. Divers who explore the pools today sometimes find pots and beads that were dropped into them long ago.
 Q Which choice best describes the function of the bolded sentence in the text as a whole?
 + It explains the surprising fact that is stated in the sentence before it.
 - It gives an example of a place where there are more rivers than might be expected. || Nơi này hầu như KHÔNG có sông.
@@ -76,7 +76,7 @@ Q Which choice best states the main idea of the text?
 - A starfish that grows from a single arm is weaker than one that has never been broken. || Đoạn không so sánh sức khỏe.
 E Ý chính là phần sau "But": ở một số loài, cánh tay rời sống tiếp và mọc đủ thân mới, thành hai con.
 #COT M
-P Pitcher plants catch insects in leaves that are shaped like cups. The rim of each cup is smooth and becomes very slippery when it is wet. Botanist Ilse Brandt noticed that on dry afternoons, ants walk around the rim in safety. She claims that these safe visits help the plant, because an ant that finds sweet liquid on the rim goes home and brings back many others, which arrive when the rim is wet again.
+P Pitcher plants catch insects in leaves that are shaped like cups. The rim of each cup is smooth and becomes very slippery when it is wet. Botanist Ilse Brandt noticed that on dry afternoons, ants walk around the rim in safety. She claims that these safe visits help the plant, because an ant that finds sweet liquid on the rim goes home and brings back many others, which arrive when the rim is wet again. Other botanists have taken a simpler view. A rim that cannot hold an ant on a dry afternoon is a trap that is out of order, they say, and the plant would surely do better if it could stay wet from morning to night.
 Q Which finding, if true, would most directly support Brandt's claim?
 + Plants whose rims were kept wet all day caught fewer ants altogether than plants whose rims were dry for part of the day.
 - Plants whose rims were kept wet all day caught single ants at every hour, in the morning and in the afternoon. || Không so sánh với cây có lúc khô, nên không biết việc khô có lợi hay không.

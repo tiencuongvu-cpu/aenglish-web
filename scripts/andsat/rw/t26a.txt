@@ -104,12 +104,13 @@ E Có đủ hai vế: thấy người khốn khổ ngoài bão ("Poor naked wret
 K Nhận định có hai phần: AWARE of people + NEGLECTED khi làm vua. Câu "More sinn'd against" cũng nói về khổ đau nhưng hướng vào bản thân.
 #COQ H
 T Average Rating of Three Hikes, on a Scale of 1 to 10
+G bar
 R Hike|During the hike|At the end|One month later
 R Lake path|8.1|6.2|6.4
 R Forest loop|7.4|7.2|7.3
 R Steep ridge|4.9|9.3|9.0
 P Psychologists have suggested that when we look back on an experience, we do not add up all of its moments and divide by their number. The end counts for far more than the rest. A hiking club asked its members to rate three walks while they were on them, again as they reached the end, and once more a month later. The psychologists' suggestion would lead us to expect that the ratings given a month later would be close to those given at the end, however the hike had felt on the way, and ______
-Q Which choice most effectively uses data from the table to complete the text?
+Q Which choice most effectively uses data from the graph to complete the text?
 + so they were: the steep ridge, which had been rated only 4.9 during the hike, was rated 9.3 at the end and 9.0 a month later.
 - so they were: the forest loop, which had been rated 7.4 during the hike, was rated 7.2 at the end and 7.3 a month later. || Ở đây ba số gần bằng nhau, nên không biết trí nhớ theo đoạn cuối hay theo cả chuyến.
 - so they were: a month later, the steep ridge was rated 9.0, higher than either the forest loop or the lake path. || So các tuyến với nhau, không so lúc cuối với một tháng sau.
